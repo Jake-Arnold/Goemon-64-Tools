@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 407,
-    "accepted_original_C": 3426,
-    "accepted_original_bytes": 246520,
-    "asm_remaining": 3950,
+    "new_original_C": 528,
+    "accepted_original_C": 3547,
+    "accepted_original_bytes": 261744,
+    "asm_remaining": 3829,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1372,7 +1372,8 @@
       "exec_batch12_66",
       "exec_batch13_47",
       "exec_batch14_40",
-      "pending_replay_jp33"
+      "pending_replay_jp33",
+      "colab_donor_wave125"
     ]
   }
 }

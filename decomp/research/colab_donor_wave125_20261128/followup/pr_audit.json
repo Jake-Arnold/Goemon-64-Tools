@@ -1,0 +1,133 @@
+{
+  "base_commit": "4b95994e8c33f03acd7c68fe630f1627a646e399",
+  "base_tree": "14e0fea3bf015fb00751a3b745a306e4c9c01e1d",
+  "reviewed_open_research_prs": [
+    299,
+    298,
+    297,
+    296,
+    285,
+    284,
+    283,
+    280,
+    279,
+    276,
+    272,
+    270,
+    269,
+    268,
+    267,
+    266,
+    263,
+    260,
+    257,
+    256,
+    246,
+    244,
+    240,
+    236,
+    234,
+    233,
+    232,
+    231,
+    230,
+    229,
+    228,
+    227,
+    226,
+    225,
+    220,
+    214,
+    213,
+    212,
+    210,
+    209,
+    208,
+    207,
+    206,
+    205,
+    203,
+    202,
+    200,
+    199,
+    198,
+    195,
+    194,
+    192,
+    191,
+    190,
+    189,
+    188,
+    186,
+    184,
+    183,
+    161,
+    160,
+    156,
+    155,
+    152,
+    144
+  ],
+  "reviewed_count": 65,
+  "result": "No selected successful target definition overlap found in available patches and candidate indexes. Not exhaustive; unavailable patches and historical failure records require review before publication.",
+  "unavailable_patch_prs": [
+    284,
+    283,
+    194,
+    200,
+    144
+  ],
+  "not_reviewed": [
+    "non-native semantic/geometry and toolkit PRs",
+    "all historical closed PRs and missing patch contents"
+  ],
+  "known_references_not_ownership": {
+    "297": [
+      "func_8021DCA0_5D9230"
+    ],
+    "269": [
+      "func_80013D54_14954"
+    ],
+    "194": [
+      "func_08000434_6D3F34",
+      "func_080004E8_6B15B8"
+    ],
+    "199": [
+      "func_0800185C_6B575C",
+      "func_080004E8_6B15B8"
+    ]
+  },
+  "prior_failed_donors_now_matching": {
+    "194": [
+      "func_8000A3A8_AFA8",
+      "func_8000A1F4_ADF4",
+      "func_8000A2E0_AEE0"
+    ]
+  },
+  "held_existing_pr_284": "usa:func_801CB5D0_5874E0",
+  "publication_status": "Candidate for PR; native proof reauthenticated; hosted candidate CI required before merge.",
+  "publication_reaudit": {
+    "base_commit": "4b95994e8c33f03acd7c68fe630f1627a646e399",
+    "scope": "Prior 65 open native-research PR patch audit retained. Re-fetched open PR list; no new PR. Checked previously unavailable patch PRs against pinned head authoritative target manifests/indexes/README. No selected successful candidate definition overlap. References and failed hypotheses are not ownership. Closed historical research not exhaustively re-read; canonical ownership and prior candidate ledger remain the authority.",
+    "checked_blob_ids": {
+      "284": [
+        "628ddfa5e0a0277916d057ca530d91ecd55b79df",
+        "e2b53c5075a686b54e388171a14d15558cd1d5c9"
+      ],
+      "283": [
+        "84bcb5a10ea4328562836b517cb73e9b08e4df93"
+      ],
+      "194": [
+        "211a1c479c76c3f101029caacac2dceafa0ee972"
+      ],
+      "200": [
+        "466c2b5a8f1d42884ef7b5f4ac5f225d0f47b453"
+      ],
+      "144": [
+        "3985b06ead39a0c3b14800b0e350127e402209d2"
+      ]
+    },
+    "candidate_success_overlap": [],
+    "limitations": "Some historical compressed variant contents and closed research records not exhaustively re-audited. PR review must account for this; do not claim novelty solely from the audit."
+  }
+}

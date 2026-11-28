@@ -126,7 +126,8 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
             src_rel = f[key]
             need(src_rel.endswith("/" + fname) and sha((batch_dir / src_rel).read_bytes()) == f[hkey], f"source drift {n} {key}")
         if "headers_sha256" in f:
-            actual_hdrs = {p.name: sha(p.read_bytes()) for p in sorted((batch_dir / f["source"]).parent.glob("*.h"))}
+            source_dir = (batch_dir / f["source"]).parent
+            actual_hdrs = {p.relative_to(source_dir).as_posix(): sha(p.read_bytes()) for p in sorted(source_dir.rglob("*.h"))}
             need(f["headers_sha256"] == actual_hdrs, f"header drift {n}")
         need(f["source_sha256"] != f["negative_sha256"] and re.fullmatch(r"[a-f0-9]{64}", f["code_sha256"]) is not None, f"control/code {n}")
         if rom is not None:

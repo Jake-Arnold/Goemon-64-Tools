@@ -2523,6 +2523,158 @@
         "proof": "results/japan_0_pending_replay_jp33_g2_20261128.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "colab_donor_wave125",
+      "namespace": "colabwave125",
+      "base_commit": "4b95994e8c33f03acd7c68fe630f1627a646e399",
+      "research_dir": "research/colab_donor_wave125_20261128",
+      "usa": {
+        "added": 4,
+        "bytes": 408,
+        "manifest_sha256": "ebfabe5c33ca773afd30a9df38ba7d2ec052c832f91bf438d886ff32992d1c98",
+        "prior_elf_sha256": "35e66b1fbcac6bfbed677f4f4b220ee8e006332eaa476c72a590b43af8c105e9",
+        "elf_sha256": "27093e500c0534b645ec430585076de3d7b29950b15eca75beb5b08318018a26",
+        "guarded_abs": [],
+        "proof": "results/usa_colab_donor_wave125_g2_20261128.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 121,
+        "bytes": 15224,
+        "manifest_sha256": "74e720eee70e098e1b942f1af537c066c3f82ee973917a7795a7655f452815f9",
+        "prior_elf_sha256": "fe1e4143bac0d8fbcfc4eaba208957080c1c9f4f879d99616c32caefa7f8cca9",
+        "elf_sha256": "53d3be1325129da2bfd975931b733227375b61c39d95233280f789da216591fd",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/colabwave125/func_801D0CBC_58CC8C.c.o",
+            "D_3ADDF"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801D0CF0_5FB770.c.o",
+            "D_3ADDF"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801E05E8_60B068.c.o",
+            "D_3B07C"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801FC9AC_5B897C.c.o",
+            "D_3AFE0"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801FFC9C_5BBC6C.c.o",
+            "D_3AE23"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_80212090_699790.c.o",
+            "D_3ADD2"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_802120D0_67B7C0.c.o",
+            "D_3ADB2"
+          ]
+        ],
+        "proof": "results/japan_0_colab_donor_wave125_g2_20261128.json",
+        "sdk_flags": {
+          "func_8003CB94_3D794": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_801D0CBC_58CC8C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_801D0CF0_5FB770": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_801FFC9C_5BBC6C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      }
     }
   ],
   "frozen_usa_before_registry": {
