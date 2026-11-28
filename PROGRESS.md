@@ -3,6 +3,18 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 28 November 2026 — Colab wave125 publication review
+
+- Reauthenticated exact live `stable/decomp` base and source tree, and the prior native successor ELF hashes USA `27093e500c0534b645ec430585076de3d7b29950b15eca75beb5b08318018a26`, Japan `53d3be1325129da2bfd975931b733227375b61c39d95233280f789da216591fd`; both expanded ROM SHA-1s exact. No new native compile in this publication-only step. The candidate source hashes remain unchanged. Both registry/integrity checks and six targeted tests PASS.
+- Re-fetched open PRs and resolved the earlier missing-patch scope against the pinned target lists/README of #284, #283, #194, #200 and #144. No overlapping successful selected definition identified. Closed historical research and compressed variants not exhaustively re-read; prior failed variants are retained rather than counted as independent successes. See the audit JSON. Publication only via `decomp/*` PR against `stable/decomp`, requiring full hosted regression and routing. No stable branch claim before merge.
+
+## 28 November 2026 — Colab wave125 publication candidate + bidirectional harvesting follow-up
+
+- Local proposed projection, not published: authenticated live base `4b95994e8c33f03acd7c68fe630f1627a646e399`, tree `14e0fea3bf015fb00751a3b745a306e4c9c01e1d`. Existing full native G2 evidence: USA +4 / +408 B -> 3,533 reconstructed C / 259,708 B; Japan +121 / +15,224 B -> 3,547 C / 261,744 B. Reauthenticated predecessor and successor ELF hashes; full G2 was run in the previous session, not repeated in this follow-up. Registry projection uses those exact source manifests and proofs.
+- Reviewed available patches/indexes of 65 open research PRs; no successful selected target definition overlap found. Some missing patches and historical records remain; audit in `decomp/research/colab_donor_wave125_20261128/followup/pr_audit.json`. No remote PR or candidate hosted CI.
+- Normalised cross-region census: USA targets 47 -> 47, Japan 92 -> 31, all 78 residual targets already in Colab ledger. No new fingerprint opportunities. Both-direction harvester held 65 known unambiguous targets, 13 ambiguous. New nested header and conservative typed relocation-addend adaptation. Native retrospective replay: 19/31 recovered (2,128 B already counted), 71 compiler invocations; no new matching claims.
+- Remaining queue: 46 hypotheses for 29 previously uncompiled targets held before compiler invocation, primarily unresolved symbol-bearing instruction correspondence. No conventional broad CPU sweep rerun; historical coverage must be reconciled first. No new matches in this follow-up. Full hosted ROM-free and branch routing checks remain mandatory.
+
 ## 28 November 2026 — Pending native replay Japan +33 (pending_replay_jp33)
 
 - Rebuilt all Japanese predecessor stages from original ROM with pinned upstream and IDO 5.3; exact Batch #14 ELF `dd315530109d5597f36696fe39cabcd02ee78c135dad60ef26845a70962bc059` at live base `997dc92c69ef8170a14eae4b4086a78aca6f0dd8`.

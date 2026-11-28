@@ -1,0 +1,2528 @@
+[
+  {
+    "target": {
+      "name": "func_08000ADC_6D4E1C",
+      "region": "usa",
+      "rom_offset": 7163420,
+      "vma": 134220508,
+      "size": 228,
+      "fp": "52744ca6005de169616a",
+      "digest": "032bf414e44e2c2dfeec73fb2a1ccba3e98f9a33f598a2b548150ae5780427ec",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08000ADC_6D978C",
+        "region": "japan_0",
+        "rom_offset": 7182220,
+        "vma": 134220508,
+        "size": 228,
+        "fp": "52744ca6005de169616a",
+        "digest": "703e3d531464ac93b2140eedc5a3e7d74fdd057ce8b13a8e044bc9b68d4e2a8a",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08003548_737CD8",
+      "region": "usa",
+      "rom_offset": 7568600,
+      "vma": 134231368,
+      "size": 204,
+      "fp": "9be7e6066d6b2ee34d48",
+      "digest": "ea5efc816a35aa593633136dc7ad15b1724c19beca3cecb6fd802f4359d26ea7",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003548_73C088",
+        "region": "japan_0",
+        "rom_offset": 7585928,
+        "vma": 134231368,
+        "size": 204,
+        "fp": "9be7e6066d6b2ee34d48",
+        "digest": "8aaae3a4e2ac02e1b34016f64776fe88864e67c44d6435d5cf065cb12da41c09",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08003DB0_6B7050",
+      "region": "usa",
+      "rom_offset": 7041104,
+      "vma": 134233520,
+      "size": 188,
+      "fp": "5e84f67f625a5d0834e6",
+      "digest": "ed7cb80d51c4a864075e6fef4f65318283905c6388feed6c5ffd566ab3a25c8e",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003D4C_6BBACC",
+        "region": "japan_0",
+        "rom_offset": 7060172,
+        "vma": 134233420,
+        "size": 188,
+        "fp": "5e84f67f625a5d0834e6",
+        "digest": "7d0a5021f208324972ed9690523623ea0fc7e17125f17bc16d2a0357b151c9a3",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80006220_6E20",
+      "region": "usa",
+      "rom_offset": 28192,
+      "vma": 2147508768,
+      "size": 84,
+      "fp": "50cb7772a813bee5650a",
+      "digest": "b68848d317dd7b6591afc3ec9c757da1fba2907a479a1ea42b3aa5e4bd732bda",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_800060D0_6CD0",
+        "region": "japan_0",
+        "rom_offset": 27856,
+        "vma": 2147508432,
+        "size": 84,
+        "fp": "50cb7772a813bee5650a",
+        "digest": "913268b59c5c72d8fe96e8e8c85c56ce3ec34a9aa813f7fa40c84bfd06460adc",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ISOLATED_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_08001A54_6B0E64",
+      "region": "usa",
+      "rom_offset": 7016036,
+      "vma": 134224468,
+      "size": 152,
+      "fp": "3e62ac2ed4d98fc0f951",
+      "digest": "e4ed998976d863d9c37679af22384e83b737bf9a789959755a937b56f646c742",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08001A40_6B5940",
+        "region": "japan_0",
+        "rom_offset": 7035200,
+        "vma": 134224448,
+        "size": 152,
+        "fp": "3e62ac2ed4d98fc0f951",
+        "digest": "f9f85448ce10644ae3a83f28a919cb9f8e9357a1c92cf4f493b812033b405e52",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_080002A0_6FB4A0",
+      "region": "usa",
+      "rom_offset": 7320736,
+      "vma": 134218400,
+      "size": 120,
+      "fp": "e533168d63b0a1d61a09",
+      "digest": "699324f0f533ca116cb7273999394278b828d026d4dd7e82cd5c4ff9954e1f81",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080002A0_6FFA70",
+        "region": "japan_0",
+        "rom_offset": 7338608,
+        "vma": 134218400,
+        "size": 120,
+        "fp": "e533168d63b0a1d61a09",
+        "digest": "bf7881e5c8e47a75222436b15601d9a16a8a3eaaabef1813202287a84458d80d",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_080011CC_712CBC",
+      "region": "usa",
+      "rom_offset": 7417020,
+      "vma": 134222284,
+      "size": 252,
+      "fp": "89b2a0160cb87a2243b0",
+      "digest": "04269b750a232a6f967914690e78c4d448de3e36aa77f0317c70737b05237be8",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080011CC_7171EC",
+        "region": "japan_0",
+        "rom_offset": 7434732,
+        "vma": 134222284,
+        "size": 252,
+        "fp": "89b2a0160cb87a2243b0",
+        "digest": "1465798ba0688f2c8b24ba0aff9a86aa0be0b731391e1fd3ed6206e2a6679422",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08001CD0_6D0DB0",
+      "region": "usa",
+      "rom_offset": 7146928,
+      "vma": 134225104,
+      "size": 172,
+      "fp": "ecb8a8dcfa2143877654",
+      "digest": "bacbb73d804942473e570a0fbb03caeb3fd6becc1e49d59baac82005c6996f1a",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08001CD0_6D57D0",
+        "region": "japan_0",
+        "rom_offset": 7165904,
+        "vma": 134225104,
+        "size": 172,
+        "fp": "ecb8a8dcfa2143877654",
+        "digest": "f5194d2db4bbfc59534ca221cbf44d1295cbfb690e339e90bf6c11e3730e8eed",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_080021BC_6D129C",
+      "region": "usa",
+      "rom_offset": 7148188,
+      "vma": 134226364,
+      "size": 132,
+      "fp": "81aa9377930778af9963",
+      "digest": "0e867f49361857dfb0770e676c059e3ecae86d1e3262f1e1e59dc35290519952",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080016B0_6E9E00",
+        "region": "japan_0",
+        "rom_offset": 7249408,
+        "vma": 134223536,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "0c965265322b3faa5d62b05825d1b7afff727aac557facbf41f76403eb050eca",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08002164_6D5C64",
+        "region": "japan_0",
+        "rom_offset": 7167076,
+        "vma": 134226276,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "893489775dc539f9f8fbc625285b4f47b77d981dee5fabc67c46a0d5ddbc9471",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08002894_6D6394",
+        "region": "japan_0",
+        "rom_offset": 7168916,
+        "vma": 134228116,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "9e30d5d57b415ee28e33d9edc6e1c1ff4b57c68fd1d520f6a416b31c3b5d8e36",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_0800317C_6E231C",
+      "region": "usa",
+      "rom_offset": 7217948,
+      "vma": 134230396,
+      "size": 144,
+      "fp": "9a1a70748cac592e9c7a",
+      "digest": "e6eb77768c11a2ce8ad766a855ff8352af270c72753e4fb57f0f6555c0d08ff9",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003160_6E6AD0",
+        "region": "japan_0",
+        "rom_offset": 7236304,
+        "vma": 134230368,
+        "size": 144,
+        "fp": "9a1a70748cac592e9c7a",
+        "digest": "34cc0b543bb7bf4f459acc92cf4f1f65c3c80a583035e9fcce895951fa3a64c0",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_080027A0_6E6110",
+        "region": "japan_0",
+        "rom_offset": 7233808,
+        "vma": 134227872,
+        "size": 144,
+        "fp": "9a1a70748cac592e9c7a",
+        "digest": "3eea0827fd1e9ee8d9c199e0f70a81287c76f7adbc563b4dbd04cfc1e4fe28fe",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08000E44_71C8C4",
+      "region": "usa",
+      "rom_offset": 7456964,
+      "vma": 134221380,
+      "size": 156,
+      "fp": "5393ba9faeacc8469292",
+      "digest": "280c53f0152700ca530e7fa3ba6a83859182079015860453274b00c9d8c6bc96",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08000E44_720D94",
+        "region": "japan_0",
+        "rom_offset": 7474580,
+        "vma": 134221380,
+        "size": 156,
+        "fp": "5393ba9faeacc8469292",
+        "digest": "27d7e5caca741137365b9772f0d0ab62df6a24bd2a5acd722532b8d296c89cf2",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80002040_2C40",
+      "region": "usa",
+      "rom_offset": 11328,
+      "vma": 2147491904,
+      "size": 120,
+      "fp": "d7235a1914af88b78bac",
+      "digest": "04bf9e09cf0a54953375c4c060064db5611525a0f90aba98193a771a9d31db44",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80001FE0_2BE0",
+        "region": "japan_0",
+        "rom_offset": 11232,
+        "vma": 2147491808,
+        "size": 120,
+        "fp": "d7235a1914af88b78bac",
+        "digest": "b9fb4d42ce7d73da6bf609ad97073c0309c52d0f40cd0ae14a391e215bba7f4a",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80037470_38070",
+      "region": "usa",
+      "rom_offset": 229488,
+      "vma": 2147710064,
+      "size": 60,
+      "fp": "efd376db7b2659c45d41",
+      "digest": "8146bf54fcb2a778451ae4a71348b588e15dac9cd72ac49293de5c261edf1ad5",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_800370E0_37CE0",
+        "region": "japan_0",
+        "rom_offset": 228576,
+        "vma": 2147709152,
+        "size": 60,
+        "fp": "efd376db7b2659c45d41",
+        "digest": "87cef426499b311de736aac89c16ce213812a5b6409c3b9d7fea8613dbdb83ed",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_080027BC_6E195C",
+      "region": "usa",
+      "rom_offset": 7215452,
+      "vma": 134227900,
+      "size": 144,
+      "fp": "9a1a70748cac592e9c7a",
+      "digest": "464cfa21e72f659dec13815fae3e8df3737e10f052bffbdda6487f7379f90924",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003160_6E6AD0",
+        "region": "japan_0",
+        "rom_offset": 7236304,
+        "vma": 134230368,
+        "size": 144,
+        "fp": "9a1a70748cac592e9c7a",
+        "digest": "34cc0b543bb7bf4f459acc92cf4f1f65c3c80a583035e9fcce895951fa3a64c0",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_080027A0_6E6110",
+        "region": "japan_0",
+        "rom_offset": 7233808,
+        "vma": 134227872,
+        "size": 144,
+        "fp": "9a1a70748cac592e9c7a",
+        "digest": "3eea0827fd1e9ee8d9c199e0f70a81287c76f7adbc563b4dbd04cfc1e4fe28fe",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_080021AC_6E134C",
+      "region": "usa",
+      "rom_offset": 7213900,
+      "vma": 134226348,
+      "size": 240,
+      "fp": "57b5c74d759a91dc48c7",
+      "digest": "2eaa1dde7a7dc9bc7498bb8274616a39a27b485e15f2cbb394df27f16d808663",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080021AC_6E5B1C",
+        "region": "japan_0",
+        "rom_offset": 7232284,
+        "vma": 134226348,
+        "size": 240,
+        "fp": "57b5c74d759a91dc48c7",
+        "digest": "c1b398f73d618cfc80dfffb4c7cb2a42db100afcc09707f5755a5e7861224d7f",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08002BBC_73734C",
+      "region": "usa",
+      "rom_offset": 7566156,
+      "vma": 134228924,
+      "size": 220,
+      "fp": "4af648c7427c2aeaa52d",
+      "digest": "9fdefed22caffc791f4014d77e94b5a652a01a42e786b352d2afa047de750d41",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08002BBC_73B6FC",
+        "region": "japan_0",
+        "rom_offset": 7583484,
+        "vma": 134228924,
+        "size": 220,
+        "fp": "4af648c7427c2aeaa52d",
+        "digest": "f71c65e72a9daf62d9b336ba2881821440c6dfceca38e1533959b57613bb711f",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80002DE4_39E4",
+      "region": "usa",
+      "rom_offset": 14820,
+      "vma": 2147495396,
+      "size": 140,
+      "fp": "842ff016ba4ff14fb6a6",
+      "digest": "68e3ac8f4cb5fe1eab74dabe6453ed44a12e0c47dc82069800ebe3cd3bd42be8",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80002E10_3A10",
+        "region": "japan_0",
+        "rom_offset": 14864,
+        "vma": 2147495440,
+        "size": 140,
+        "fp": "842ff016ba4ff14fb6a6",
+        "digest": "f1d0dc27426b6136372b032f682a37bd249fd44a54dec6417012aa6a9165f88c",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80002D84_3984",
+        "region": "japan_0",
+        "rom_offset": 14724,
+        "vma": 2147495300,
+        "size": 140,
+        "fp": "842ff016ba4ff14fb6a6",
+        "digest": "4b9dfe37b441670fe222bdb4e65553bd7a1c21cd4de99d2ed2b8dca3d5673639",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_080014B0_6B08C0",
+      "region": "usa",
+      "rom_offset": 7014592,
+      "vma": 134223024,
+      "size": 184,
+      "fp": "1cb98f96978861424c8d",
+      "digest": "e1d326d5795c18b2ca0e4b8f67fe3d7860f1043e7999752db3cc4ce7855e4d68",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_0800149C_6B539C",
+        "region": "japan_0",
+        "rom_offset": 7033756,
+        "vma": 134223004,
+        "size": 184,
+        "fp": "1cb98f96978861424c8d",
+        "digest": "d2e27bc8228553dec4df8e275fd1befb54f40a6eb07b028a39c97f58d67444ad",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08001C20_723240",
+      "region": "usa",
+      "rom_offset": 7483968,
+      "vma": 134224928,
+      "size": 224,
+      "fp": "9c5a7f3533795d053a31",
+      "digest": "bf9a7be7ac4af043deff7c071d46e60ab7e1d993b9b18dc191ed70c77d8f8d0c",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08001C28_727658",
+        "region": "japan_0",
+        "rom_offset": 7501400,
+        "vma": 134224936,
+        "size": 224,
+        "fp": "9c5a7f3533795d053a31",
+        "digest": "877f9064e68c0f8bb4bae1bde97b44cd226b4ebfbd5fd0a2b251edc6c55d2349",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08000340_71BDC0",
+      "region": "usa",
+      "rom_offset": 7454144,
+      "vma": 134218560,
+      "size": 104,
+      "fp": "b4ceab031dfd46e678a9",
+      "digest": "97f9779d4ed5d136845ff21a1d1c4cd002234f37e17e61ffd4aa44cb53a0307c",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08000340_720290",
+        "region": "japan_0",
+        "rom_offset": 7471760,
+        "vma": 134218560,
+        "size": 104,
+        "fp": "b4ceab031dfd46e678a9",
+        "digest": "21768e4b706f4af7772e40dc769ca8870dd300b2312b29dec5235f326a1ceba3",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8002A718_2B318",
+      "region": "usa",
+      "rom_offset": 176920,
+      "vma": 2147657496,
+      "size": 56,
+      "fp": "264ab6c9f9b28c7bcab5",
+      "digest": "3df3f423779eb982e696b7e5f63991b8dbc32fd45cf3063b03a162a9a46b34eb",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8002A398_2AF98",
+        "region": "japan_0",
+        "rom_offset": 176024,
+        "vma": 2147656600,
+        "size": 56,
+        "fp": "264ab6c9f9b28c7bcab5",
+        "digest": "6c384231e7dbf0d78eb356af351d7b9eae0638b47eb69f6452087df397fe3de7",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_0800184C_71D2CC",
+      "region": "usa",
+      "rom_offset": 7459532,
+      "vma": 134223948,
+      "size": 104,
+      "fp": "e80d5489d58ef3815c80",
+      "digest": "a45e1abe2704497c71b64ebe62e1e5b13e5e114a9255c51067a6d26c9d1814ec",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08001390_7212E0",
+        "region": "japan_0",
+        "rom_offset": 7475936,
+        "vma": 134222736,
+        "size": 104,
+        "fp": "e80d5489d58ef3815c80",
+        "digest": "f9fda254e22675b5c0bf1cecfc55e20c11de4f20d8f0badaed41348d5bd9d6b5",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08001844_721794",
+        "region": "japan_0",
+        "rom_offset": 7477140,
+        "vma": 134223940,
+        "size": 104,
+        "fp": "e80d5489d58ef3815c80",
+        "digest": "35e862b86cf24ce23ca2a99be16cc63f55d4e0bd624f83759b1be60cab36468a",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08001610_721560",
+        "region": "japan_0",
+        "rom_offset": 7476576,
+        "vma": 134223376,
+        "size": 104,
+        "fp": "e80d5489d58ef3815c80",
+        "digest": "3ddcc2c6c379a322941caea85653e82e44d7716b2d8d1b6b4fb3b19698637db8",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08001B74_721AC4",
+        "region": "japan_0",
+        "rom_offset": 7477956,
+        "vma": 134224756,
+        "size": 104,
+        "fp": "e80d5489d58ef3815c80",
+        "digest": "e295c1c7245d75d2a6fa987ef9a4859c512b5fee0898ce86d3689fd3b0a6ce69",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08001900_721850",
+        "region": "japan_0",
+        "rom_offset": 7477328,
+        "vma": 134224128,
+        "size": 104,
+        "fp": "e80d5489d58ef3815c80",
+        "digest": "29796654a93398719b7e614e8f1cc420d2765c354f44073c4d0752ed092e2db9",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08001788_7216D8",
+        "region": "japan_0",
+        "rom_offset": 7476952,
+        "vma": 134223752,
+        "size": 104,
+        "fp": "e80d5489d58ef3815c80",
+        "digest": "b67a0b8d5fd6b1cbc61a917ea298fa814b1b372dfcacb0efd32231c42a06e0c0",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_080016CC_72161C",
+        "region": "japan_0",
+        "rom_offset": 7476764,
+        "vma": 134223564,
+        "size": 104,
+        "fp": "e80d5489d58ef3815c80",
+        "digest": "651d28248ab17658f494b4f931aa7e20c70a79c28b6af318372cde78ddb64849",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08003620_737DB0",
+      "region": "usa",
+      "rom_offset": 7568816,
+      "vma": 134231584,
+      "size": 204,
+      "fp": "d99ae637c32248f9f5f5",
+      "digest": "ecfecfad00bf0ea26648ecbda8501ca77ce17aa4459b656f0fa4e1d97007377b",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003620_73C160",
+        "region": "japan_0",
+        "rom_offset": 7586144,
+        "vma": 134231584,
+        "size": 204,
+        "fp": "d99ae637c32248f9f5f5",
+        "digest": "a77dfb0b73ce1cf1725e2b907f1875a5627b5ef3297f06cc13751886a6f6f2cb",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08000590_71C010",
+      "region": "usa",
+      "rom_offset": 7454736,
+      "vma": 134219152,
+      "size": 104,
+      "fp": "5720fa5abede0f4989aa",
+      "digest": "360cab7e0ccdff4f0482720d00e013a62ab681abf610cc312c6905ec8e580eb4",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08000590_7204E0",
+        "region": "japan_0",
+        "rom_offset": 7472352,
+        "vma": 134219152,
+        "size": 104,
+        "fp": "5720fa5abede0f4989aa",
+        "digest": "0d74890e065984dd8a52f493875fa9c92a26d4eef1464737229693f4ea5563b1",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_08006B40_6C6290",
+      "region": "usa",
+      "rom_offset": 7103120,
+      "vma": 134245184,
+      "size": 216,
+      "fp": "000e7ddeb6e52ecc2a7b",
+      "digest": "ce2d8a0908a5726ed940f7072d6d5e8c9d3037cea26f73ff92de12e55dbdcf73",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08006B40_6CAD00",
+        "region": "japan_0",
+        "rom_offset": 7122176,
+        "vma": 134245184,
+        "size": 216,
+        "fp": "000e7ddeb6e52ecc2a7b",
+        "digest": "0fccbd546717b588c6dc57e311a91b4eea6a4219e630cbce1e77b6c6763e3fc0",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80011908_12508",
+      "region": "usa",
+      "rom_offset": 75016,
+      "vma": 2147555592,
+      "size": 44,
+      "fp": "5b2c98eeaa3e51507a39",
+      "digest": "5b2c98eeaa3e51507a39e9f5d73535a937e2efd1fe3c6f711977c99d650880f5",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80011494_12094",
+        "region": "japan_0",
+        "rom_offset": 73876,
+        "vma": 2147554452,
+        "size": 44,
+        "fp": "5b2c98eeaa3e51507a39",
+        "digest": "5b2c98eeaa3e51507a39e9f5d73535a937e2efd1fe3c6f711977c99d650880f5",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80002E70_3A70",
+      "region": "usa",
+      "rom_offset": 14960,
+      "vma": 2147495536,
+      "size": 140,
+      "fp": "842ff016ba4ff14fb6a6",
+      "digest": "c559742c19c28403221fb0328f41a68115737da447a237879ab7639c420924e9",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80002E10_3A10",
+        "region": "japan_0",
+        "rom_offset": 14864,
+        "vma": 2147495440,
+        "size": 140,
+        "fp": "842ff016ba4ff14fb6a6",
+        "digest": "f1d0dc27426b6136372b032f682a37bd249fd44a54dec6417012aa6a9165f88c",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80002D84_3984",
+        "region": "japan_0",
+        "rom_offset": 14724,
+        "vma": 2147495300,
+        "size": 140,
+        "fp": "842ff016ba4ff14fb6a6",
+        "digest": "4b9dfe37b441670fe222bdb4e65553bd7a1c21cd4de99d2ed2b8dca3d5673639",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_800239B8_245B8",
+      "region": "usa",
+      "rom_offset": 148920,
+      "vma": 2147629496,
+      "size": 100,
+      "fp": "51cedd78d28f1d9f3bf8",
+      "digest": "822f12ee92482980af03ddfec0eb355483b62c67d58c20ac4c8a7ac8efd5eee3",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80023680_24280",
+        "region": "japan_0",
+        "rom_offset": 148096,
+        "vma": 2147628672,
+        "size": 100,
+        "fp": "51cedd78d28f1d9f3bf8",
+        "digest": "ca26bbc534c914471f3059a63643e71f49f5ce967512cc4f221f13f88d94280b",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08003944_6DD814",
+      "region": "usa",
+      "rom_offset": 7198740,
+      "vma": 134232388,
+      "size": 148,
+      "fp": "713420867340dd1e9c47",
+      "digest": "a1cde2787f734f0ec743c6ddb93b2c2f22e04ec760f499ee43ccb77a94e6bdfd",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003870_6E2000",
+        "region": "japan_0",
+        "rom_offset": 7217152,
+        "vma": 134232176,
+        "size": 148,
+        "fp": "713420867340dd1e9c47",
+        "digest": "779b8b222042c3ae0ea6fdc216ba1407e64f72d96167f9d7cdf2208b646c7066",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08000064_724564",
+      "region": "usa",
+      "rom_offset": 7488868,
+      "vma": 134217828,
+      "size": 128,
+      "fp": "70879c1c8174ebe689cb",
+      "digest": "a31b45942aa2dcb2ed203ad7c92fe5bdfeb6165ea700f20ccdcf58983868080f",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08000064_728984",
+        "region": "japan_0",
+        "rom_offset": 7506308,
+        "vma": 134217828,
+        "size": 128,
+        "fp": "70879c1c8174ebe689cb",
+        "digest": "ce678cabf79835fb49b2c027722e95142e6a77bef79f64fd8e32ee14fdb68b7d",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80037284_37E84",
+      "region": "usa",
+      "rom_offset": 228996,
+      "vma": 2147709572,
+      "size": 100,
+      "fp": "5902e87e74d9c88d5ba9",
+      "digest": "0f0c723f749d0363ff25b7ed800c6b0cec28969c093fac2f2cf2949a71118147",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80036EF4_37AF4",
+        "region": "japan_0",
+        "rom_offset": 228084,
+        "vma": 2147708660,
+        "size": 100,
+        "fp": "5902e87e74d9c88d5ba9",
+        "digest": "6878262b080eb4473799272085eb5206961d4cc0954ffec63ac3d77e0298ccf0",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_08001708_6E56E8",
+      "region": "usa",
+      "rom_offset": 7231208,
+      "vma": 134223624,
+      "size": 132,
+      "fp": "81aa9377930778af9963",
+      "digest": "7d13ada5aa2294126972c6bd797d5cd3c87d8cbbc3e56397dc97361ee34a5bf6",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080016B0_6E9E00",
+        "region": "japan_0",
+        "rom_offset": 7249408,
+        "vma": 134223536,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "0c965265322b3faa5d62b05825d1b7afff727aac557facbf41f76403eb050eca",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08002164_6D5C64",
+        "region": "japan_0",
+        "rom_offset": 7167076,
+        "vma": 134226276,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "893489775dc539f9f8fbc625285b4f47b77d981dee5fabc67c46a0d5ddbc9471",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08002894_6D6394",
+        "region": "japan_0",
+        "rom_offset": 7168916,
+        "vma": 134228116,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "9e30d5d57b415ee28e33d9edc6e1c1ff4b57c68fd1d520f6a416b31c3b5d8e36",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_8003731C_37F1C",
+      "region": "usa",
+      "rom_offset": 229148,
+      "vma": 2147709724,
+      "size": 192,
+      "fp": "67a95aac136c40ef441e",
+      "digest": "723a7aa688cd1e559bf8bff8a1502d3b8a6c955358a06b9649050c9ad566339e",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80036F8C_37B8C",
+        "region": "japan_0",
+        "rom_offset": 228236,
+        "vma": 2147708812,
+        "size": 192,
+        "fp": "67a95aac136c40ef441e",
+        "digest": "6fbbf30f7000e424f2e84b910dcb422e92a1f77dfec7e12169ebaa9c719dfb92",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_08001260_6C9470",
+      "region": "usa",
+      "rom_offset": 7115888,
+      "vma": 134222432,
+      "size": 256,
+      "fp": "11c544fbda8faea95e19",
+      "digest": "9f4e6d3897f6128dd4d8c686b890e076389d80159b545603732d6d9e39311b5a",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08001210_6CDE90",
+        "region": "japan_0",
+        "rom_offset": 7134864,
+        "vma": 134222352,
+        "size": 256,
+        "fp": "11c544fbda8faea95e19",
+        "digest": "e331b45aa3f3088d7563694d3065830d1aec86c3094dd9195e9365896667b938",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_800370E8_37CE8",
+      "region": "usa",
+      "rom_offset": 228584,
+      "vma": 2147709160,
+      "size": 204,
+      "fp": "3071f001f95af8ff8ffb",
+      "digest": "7cf8854e0d24c1e2b8946d874908e504ef2522e8e7f7e861600ae861590286aa",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80036D58_37958",
+        "region": "japan_0",
+        "rom_offset": 227672,
+        "vma": 2147708248,
+        "size": 204,
+        "fp": "3071f001f95af8ff8ffb",
+        "digest": "0833d789d268d074782e85b9d1ae108cc41a1e0f68f6592b658fcabda87a0567",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_80023788_24388",
+      "region": "usa",
+      "rom_offset": 148360,
+      "vma": 2147628936,
+      "size": 104,
+      "fp": "00a07ea93ce4428d12aa",
+      "digest": "94ca59c0fc7d7e3c7b78afc905be8f20f49d4a1338cd822de5ac82dd5b819318",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80023450_24050",
+        "region": "japan_0",
+        "rom_offset": 147536,
+        "vma": 2147628112,
+        "size": 104,
+        "fp": "00a07ea93ce4428d12aa",
+        "digest": "c560140f84a48e12324e63bce6904e8415f82a1efe5870ec604f727134864faf",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_080003FC_71BE7C",
+      "region": "usa",
+      "rom_offset": 7454332,
+      "vma": 134218748,
+      "size": 104,
+      "fp": "9df14a5a50fbf04ffc20",
+      "digest": "b604de9e7863b970e1564a64660d41c410c1e2f455ed0b1fb59899bb1a1beb43",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080003FC_72034C",
+        "region": "japan_0",
+        "rom_offset": 7471948,
+        "vma": 134218748,
+        "size": 104,
+        "fp": "9df14a5a50fbf04ffc20",
+        "digest": "c994facfb07d17f6626d299c1e80bbb5d71bbfc9323f3f333809be46e7a6566e",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_08001294_6D0374",
+      "region": "usa",
+      "rom_offset": 7144308,
+      "vma": 134222484,
+      "size": 128,
+      "fp": "578c23f3dacacded51ce",
+      "digest": "d4e6ff88a690b9220c57578a9d05bd14cf47c2cd2c1679dbc9ea0dcd7f397e98",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08001294_6D4D94",
+        "region": "japan_0",
+        "rom_offset": 7163284,
+        "vma": 134222484,
+        "size": 128,
+        "fp": "578c23f3dacacded51ce",
+        "digest": "587bc69c0eebb85322684b2f2a4b52a6f7f482d6ddedde13f0823c37b8acc0ef",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80037000_37C00",
+      "region": "usa",
+      "rom_offset": 228352,
+      "vma": 2147708928,
+      "size": 96,
+      "fp": "43216c0ebc5fd41b651f",
+      "digest": "02b80a3706e8dd35fc4c8a2463c7a10cad263a5a26cdf6eec038d2004b9c5316",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80036C70_37870",
+        "region": "japan_0",
+        "rom_offset": 227440,
+        "vma": 2147708016,
+        "size": 96,
+        "fp": "43216c0ebc5fd41b651f",
+        "digest": "432fa13dfa30156d7b3a955d99f853e2ff24a0db772205cc3ee8b345bfc8a97e",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_08000948_6E7C58",
+      "region": "usa",
+      "rom_offset": 7240792,
+      "vma": 134220104,
+      "size": 132,
+      "fp": "2d920350142b7d314079",
+      "digest": "501840542246338afc1e9b806d5c6bb8cdb5305dcfdacd73ac3fbebb62bc0629",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08000948_6EC378",
+        "region": "japan_0",
+        "rom_offset": 7259000,
+        "vma": 134220104,
+        "size": 132,
+        "fp": "2d920350142b7d314079",
+        "digest": "ecd7dc63441632bd1d0010d38edbc493b30da7f3a373d394976493eae1f4873b",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08003470_737C00",
+      "region": "usa",
+      "rom_offset": 7568384,
+      "vma": 134231152,
+      "size": 204,
+      "fp": "ae1a4a76a513cf8526d4",
+      "digest": "ba8b7d6e6de7bc637451e9aa6cceb19afe5fc0320048f507618a694188c51b15",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003470_73BFB0",
+        "region": "japan_0",
+        "rom_offset": 7585712,
+        "vma": 134231152,
+        "size": 204,
+        "fp": "ae1a4a76a513cf8526d4",
+        "digest": "966bd31960147bbc470801a5d74cc5a1d7145543c44c85b045acbb0cf24bee6d",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_080013DC_73268C",
+      "region": "usa",
+      "rom_offset": 7546508,
+      "vma": 134222812,
+      "size": 264,
+      "fp": "dd21a626c1e6f0250e71",
+      "digest": "574b8851e817c36a8d8352bf4350fb10667f1b7c894e9842d39475047000099d",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08001590_736A30",
+        "region": "japan_0",
+        "rom_offset": 7563824,
+        "vma": 134223248,
+        "size": 264,
+        "fp": "dd21a626c1e6f0250e71",
+        "digest": "b436d70926525458cd62b46be43337f1b0b8644c34e5841a009e5184df7624f8",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_080036C4_716634",
+      "region": "usa",
+      "rom_offset": 7431732,
+      "vma": 134231748,
+      "size": 172,
+      "fp": "adfe094af47857e7a97b",
+      "digest": "bf85d918f71fdd36c213a8efb92c5aa6c869c0dd418758079a7e347ef3114748",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080036B0_71AB50",
+        "region": "japan_0",
+        "rom_offset": 7449424,
+        "vma": 134231728,
+        "size": 172,
+        "fp": "adfe094af47857e7a97b",
+        "digest": "a118572cc48a1844bb3f6c119f3e935eb80677fe9f3fe07176e199ed64986cb9",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08002944_6D1A24",
+      "region": "usa",
+      "rom_offset": 7150116,
+      "vma": 134228292,
+      "size": 132,
+      "fp": "81aa9377930778af9963",
+      "digest": "6b4dd433828c8c3c8e32e057e0e173a3530e73099230223982e5c06f7a8fc8e3",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_080016B0_6E9E00",
+        "region": "japan_0",
+        "rom_offset": 7249408,
+        "vma": 134223536,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "0c965265322b3faa5d62b05825d1b7afff727aac557facbf41f76403eb050eca",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08002164_6D5C64",
+        "region": "japan_0",
+        "rom_offset": 7167076,
+        "vma": 134226276,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "893489775dc539f9f8fbc625285b4f47b77d981dee5fabc67c46a0d5ddbc9471",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_08002894_6D6394",
+        "region": "japan_0",
+        "rom_offset": 7168916,
+        "vma": 134228116,
+        "size": 132,
+        "fp": "81aa9377930778af9963",
+        "digest": "9e30d5d57b415ee28e33d9edc6e1c1ff4b57c68fd1d520f6a416b31c3b5d8e36",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08003398_737B28",
+      "region": "usa",
+      "rom_offset": 7568168,
+      "vma": 134230936,
+      "size": 204,
+      "fp": "1024bd9fb8e918325c63",
+      "digest": "7ed60ec9e37edf1bf27c00f48ed6346ce754e79da1f3b3c5b498cddd518b5c8b",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08003398_73BED8",
+        "region": "japan_0",
+        "rom_offset": 7585496,
+        "vma": 134230936,
+        "size": 204,
+        "fp": "1024bd9fb8e918325c63",
+        "digest": "d449cb5c71498aa60f1b42117a2ee4cd76593e7f39ac8b79d6d9627ce1855d79",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_800371B4_37DB4",
+      "region": "usa",
+      "rom_offset": 228788,
+      "vma": 2147709364,
+      "size": 208,
+      "fp": "e81d28c6f3ef3f50a754",
+      "digest": "4edaacd378f1a772440c9fe9b83512dbe2790bd93d75b6d295e4b82bec55e042",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80036E24_37A24",
+        "region": "japan_0",
+        "rom_offset": 227876,
+        "vma": 2147708452,
+        "size": 208,
+        "fp": "e81d28c6f3ef3f50a754",
+        "digest": "3e848739b14d94f3428f8e30eba9966ff91c2fbe9852117cbe69325355cbe2fd",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_0800295C_6B1D6C",
+      "region": "usa",
+      "rom_offset": 7019884,
+      "vma": 134228316,
+      "size": 220,
+      "fp": "dd2b9afb3182e05716e7",
+      "digest": "01c8363cf886cf3ea5bda3df371ca8a860fd3dc5f7b17393a625fa19100270e3",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08002948_6B6848",
+        "region": "japan_0",
+        "rom_offset": 7039048,
+        "vma": 134228296,
+        "size": 220,
+        "fp": "dd2b9afb3182e05716e7",
+        "digest": "1d75085c7d32a483a10e68a98ce0445ee618c1e78fb9f16846663cbcf9c80e6e",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_801D0F14_6AE794",
+      "region": "japan_0",
+      "rom_offset": 7006100,
+      "vma": 2149388052,
+      "size": 100,
+      "fp": "077b6004e72c94a3c3e4",
+      "digest": "e8e704f737bdd61ea582daf50f0f7d2a77e2ba2ad7ffb88999b8b1591cc6b8b7",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801CB7E4_6A9CA4",
+        "region": "usa",
+        "rom_offset": 6986916,
+        "vma": 2149365732,
+        "size": 100,
+        "fp": "077b6004e72c94a3c3e4",
+        "digest": "753eb029f4ca873dd283a79678cdaddb922ae7de880658bec26d7dbbb0513ba8",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_801E4B88_5A0B58",
+      "region": "japan_0",
+      "rom_offset": 5901144,
+      "vma": 2149469064,
+      "size": 152,
+      "fp": "9e62834f5c8f9557a257",
+      "digest": "a27b4142f952faa661a915edb01cafe4b587c553f1f4022abd2635940490d099",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801DF8B8_59B7C8",
+        "region": "usa",
+        "rom_offset": 5879752,
+        "vma": 2149447864,
+        "size": 152,
+        "fp": "9e62834f5c8f9557a257",
+        "digest": "bfc835d937f3b2d9d7c78f713f69e5c38932ec47d8385f78ef302926e6f19b7d",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_80023DEC_249EC",
+      "region": "japan_0",
+      "rom_offset": 149996,
+      "vma": 2147630572,
+      "size": 48,
+      "fp": "da55ebfcf1bf88c7e743",
+      "digest": "5eccee631eef558f933aa372badf2ca3d2d637d759790b867520edf964cb272e",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8002412C_24D2C",
+        "region": "usa",
+        "rom_offset": 150828,
+        "vma": 2147631404,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "87fe469701f67f326f049108753f33148ba05c0a40e4e5fb5748d11d3e57a685",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80023EE4_24AE4",
+        "region": "usa",
+        "rom_offset": 150244,
+        "vma": 2147630820,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "d208bd591479542f6e97a28c677e05fd844d9f634f588efe34b488d1d157c2ba",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80024008_24C08",
+        "region": "usa",
+        "rom_offset": 150536,
+        "vma": 2147631112,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "175f28083b15e26a0e22df79ddcada0db9de23646a119d8cb7176543b68f6a13",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_801FBBA8_5B7B78",
+      "region": "japan_0",
+      "rom_offset": 5995384,
+      "vma": 2149563304,
+      "size": 164,
+      "fp": "90965e70e3b7f5845354",
+      "digest": "d0466684d16beff69d93bc13446dff7deae3622f607db513f4cbada85d922dee",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801F6CC4_5B2BD4",
+        "region": "usa",
+        "rom_offset": 5974996,
+        "vma": 2149543108,
+        "size": 164,
+        "fp": "90965e70e3b7f5845354",
+        "digest": "e87401d9898706c3f7b91b94f391f711c95a3f6fa9d0af877392bf9c6fcf3d7e",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_0800515C_6C931C",
+      "region": "japan_0",
+      "rom_offset": 7115548,
+      "vma": 134238556,
+      "size": 160,
+      "fp": "06b828380d5f6fc13fc9",
+      "digest": "2d1acb802232220bea1cc36753cf0ad9b4514d6c881e4fc454458f8c691b9e3f",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08005154_6C48A4",
+        "region": "usa",
+        "rom_offset": 7096484,
+        "vma": 134238548,
+        "size": 160,
+        "fp": "06b828380d5f6fc13fc9",
+        "digest": "5e6423e32644b82f44bec3b366479b9aa9f5cdeedd0787cffb0f25d1eea77ac7",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_80023CC8_248C8",
+      "region": "japan_0",
+      "rom_offset": 149704,
+      "vma": 2147630280,
+      "size": 48,
+      "fp": "da55ebfcf1bf88c7e743",
+      "digest": "e0c54f3f240ec921ae1df45d4abaad88b6d3e4bf79147528ba6c72de8333eb17",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8002412C_24D2C",
+        "region": "usa",
+        "rom_offset": 150828,
+        "vma": 2147631404,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "87fe469701f67f326f049108753f33148ba05c0a40e4e5fb5748d11d3e57a685",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80023EE4_24AE4",
+        "region": "usa",
+        "rom_offset": 150244,
+        "vma": 2147630820,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "d208bd591479542f6e97a28c677e05fd844d9f634f588efe34b488d1d157c2ba",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80024008_24C08",
+        "region": "usa",
+        "rom_offset": 150536,
+        "vma": 2147631112,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "175f28083b15e26a0e22df79ddcada0db9de23646a119d8cb7176543b68f6a13",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_801D0EB0_6AE730",
+      "region": "japan_0",
+      "rom_offset": 7006000,
+      "vma": 2149387952,
+      "size": 100,
+      "fp": "4c2d2d7c2665f746dd3f",
+      "digest": "ee8713770c6aab0d6438b6db3f43e984c7d66c25043fbfe62f6696b9f33d124a",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801CB780_6A9C40",
+        "region": "usa",
+        "rom_offset": 6986816,
+        "vma": 2149365632,
+        "size": 100,
+        "fp": "4c2d2d7c2665f746dd3f",
+        "digest": "1c80342a793e5241e8beda92b67d45abac492162198c0ea172c73402f3389baa",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_801CB71C_6A9BDC",
+        "region": "usa",
+        "rom_offset": 6986716,
+        "vma": 2149365532,
+        "size": 100,
+        "fp": "4c2d2d7c2665f746dd3f",
+        "digest": "d4422065ab49b22bf53f695c66946678f1622f88bd650d278bc4e21203778102",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_80021114_21D14",
+      "region": "japan_0",
+      "rom_offset": 138516,
+      "vma": 2147619092,
+      "size": 160,
+      "fp": "8f120dd90e06937a65c0",
+      "digest": "84ad7adb74e689dd3a1cd5d8defc7fa1c7c12fc10374495078ea2fd1c022ca8f",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80021444_22044",
+        "region": "usa",
+        "rom_offset": 139332,
+        "vma": 2147619908,
+        "size": 160,
+        "fp": "8f120dd90e06937a65c0",
+        "digest": "f25bbad1d7af8406a41029f8ad51f7559e1b6e4c2b2175d2a6a9597bb237f7de",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8003E4F8_3F0F8",
+      "region": "japan_0",
+      "rom_offset": 258296,
+      "vma": 2147738872,
+      "size": 352,
+      "fp": "09955acd8bb395c1907d",
+      "digest": "01c1423e8fb81340461ffede677bc4ba170d4fc5b36e9a08b13f0e9952e5c925",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8003E888_3F488",
+        "region": "usa",
+        "rom_offset": 259208,
+        "vma": 2147739784,
+        "size": 352,
+        "fp": "09955acd8bb395c1907d",
+        "digest": "181ee47138c6c55af060c3e517a458aff6330489c708c9312ceb444442eb28e2",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8003EFE8_3FBE8",
+      "region": "japan_0",
+      "rom_offset": 261096,
+      "vma": 2147741672,
+      "size": 192,
+      "fp": "3bcf3d5499a3d826ffc8",
+      "digest": "a1280f6532ce094a2de5dd4b0961a43386d08fc4a658e880c321d17b0d472ada",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8003F37C_3FF7C",
+        "region": "usa",
+        "rom_offset": 262012,
+        "vma": 2147742588,
+        "size": 192,
+        "fp": "3bcf3d5499a3d826ffc8",
+        "digest": "74867178f34d8d45b1753520e1218d6e6c2307f44937258e95c3828f1cf1efd0",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_801FBC4C_5B7C1C",
+      "region": "japan_0",
+      "rom_offset": 5995548,
+      "vma": 2149563468,
+      "size": 136,
+      "fp": "5e8b4b06c0b0e3704455",
+      "digest": "3de850ac688b1953d787739d21be4b7efd73cd5c5f31807982889cc72a5f72cc",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801F6D68_5B2C78",
+        "region": "usa",
+        "rom_offset": 5975160,
+        "vma": 2149543272,
+        "size": 136,
+        "fp": "5e8b4b06c0b0e3704455",
+        "digest": "2275911624d68eea7a4b656f4c706c1d256b82f233e1cdf446c8c58ad84b60d2",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8000B440_C040",
+      "region": "japan_0",
+      "rom_offset": 49216,
+      "vma": 2147529792,
+      "size": 112,
+      "fp": "51f15fcea552febeaa8a",
+      "digest": "9926ac4e9ddf65f2019008095c5d24eedb764293c738ff4351dee4982a3eb0a4",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8000B5D0_C1D0",
+        "region": "usa",
+        "rom_offset": 49616,
+        "vma": 2147530192,
+        "size": 112,
+        "fp": "51f15fcea552febeaa8a",
+        "digest": "f0f76d230836e795cdeae27645360526bbcd68dfe07e0b01b98ae2ebba0148ec",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_80035F78_36B78",
+      "region": "japan_0",
+      "rom_offset": 224120,
+      "vma": 2147704696,
+      "size": 128,
+      "fp": "4d1a622bee49178f5b9c",
+      "digest": "3a1fb86d8969d30636875ab3510628e07549dd0edd8ee2e90ee1b4f18a4c6c8a",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80036308_36F08",
+        "region": "usa",
+        "rom_offset": 225032,
+        "vma": 2147705608,
+        "size": 128,
+        "fp": "4d1a622bee49178f5b9c",
+        "digest": "9111b1246e8888b7caf8a8b43bd5595a4a9ae6fbf13c9820c26626a6920cb85c",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_800143AC_14FAC",
+      "region": "japan_0",
+      "rom_offset": 85932,
+      "vma": 2147566508,
+      "size": 36,
+      "fp": "13ebee417b870ef1a803",
+      "digest": "67d4e64c0c4dc585a794c2c51f667707b8960bc6a5779a32aac5a10c530e7526",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8001481C_1541C",
+        "region": "usa",
+        "rom_offset": 87068,
+        "vma": 2147567644,
+        "size": 36,
+        "fp": "13ebee417b870ef1a803",
+        "digest": "e2cdfa3d9515c49b1a6d25e93945a019190e3f033ae764a46961227927606794",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8003D77C_3E37C",
+      "region": "japan_0",
+      "rom_offset": 254844,
+      "vma": 2147735420,
+      "size": 224,
+      "fp": "a30fbac11df2c4058038",
+      "digest": "8481a9c83113264350ed3027719710f105f273f3a42652382137d263415ccf0b",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8003DB0C_3E70C",
+        "region": "usa",
+        "rom_offset": 255756,
+        "vma": 2147736332,
+        "size": 224,
+        "fp": "a30fbac11df2c4058038",
+        "digest": "1450de9d6c3659d85557c36b55fa7d529d629a9eb733d781e9b6a869749da823",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8000E910_F510",
+      "region": "japan_0",
+      "rom_offset": 62736,
+      "vma": 2147543312,
+      "size": 180,
+      "fp": "c22764d3e2c225b161c6",
+      "digest": "e38050feaa645bdc885ca8b41cde4b0c9641b512cbc00acb610efee524aa7e42",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8000EB50_F750",
+        "region": "usa",
+        "rom_offset": 63312,
+        "vma": 2147543888,
+        "size": 180,
+        "fp": "c22764d3e2c225b161c6",
+        "digest": "ba59dad46351a30ab57dbafe9afc1d18869fc55e14a8ff2e10f8a06d3ab64760",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8000B6F0_C2F0",
+      "region": "japan_0",
+      "rom_offset": 49904,
+      "vma": 2147530480,
+      "size": 36,
+      "fp": "313ea6b1a2586c09eea4",
+      "digest": "50a9256e16667d59b80f995de5c10914189567236f74c3c02ee7a46864e0f9fc",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8000B880_C480",
+        "region": "usa",
+        "rom_offset": 50304,
+        "vma": 2147530880,
+        "size": 36,
+        "fp": "313ea6b1a2586c09eea4",
+        "digest": "2e2dd818604802bf18b7d7346769012ab7a93494cb5b15622102096f0d2dda17",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_801FDC9C_5B9C6C",
+      "region": "japan_0",
+      "rom_offset": 6003820,
+      "vma": 2149571740,
+      "size": 80,
+      "fp": "20f2288ddd6c096ca136",
+      "digest": "77adf9f6800ac2df851e5f50a7ed50c43736c7a01620b33e7632d1aed33ef53c",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801F8D94_5B4CA4",
+        "region": "usa",
+        "rom_offset": 5983396,
+        "vma": 2149551508,
+        "size": 80,
+        "fp": "20f2288ddd6c096ca136",
+        "digest": "c63b9071058814dfc41808b7d3efcff1febce098514336a87b4a4bf18068056d",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8000E15C_ED5C",
+      "region": "japan_0",
+      "rom_offset": 60764,
+      "vma": 2147541340,
+      "size": 328,
+      "fp": "14b68ff6607f0a96ca75",
+      "digest": "a9e4f643646117960337f9665ea2ba6f3eca811f6e0fa7846a703cbd6ba3ee2b",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8000E39C_EF9C",
+        "region": "usa",
+        "rom_offset": 61340,
+        "vma": 2147541916,
+        "size": 328,
+        "fp": "14b68ff6607f0a96ca75",
+        "digest": "3538f84b01e28177cb1fe7e7727afc8382acd083fc114a95ae11d26d12d16765",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_801FE6DC_5BA6AC",
+      "region": "japan_0",
+      "rom_offset": 6006444,
+      "vma": 2149574364,
+      "size": 136,
+      "fp": "4eeea2bdf99bef14b7e6",
+      "digest": "be225b549297045b88e01b7bbffa07c64079176ff864773dbf6555c00b269251",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801F97D4_5B56E4",
+        "region": "usa",
+        "rom_offset": 5986020,
+        "vma": 2149554132,
+        "size": 136,
+        "fp": "4eeea2bdf99bef14b7e6",
+        "digest": "f6266809ac26ff75f44d5f23cab8c15ae338e6185b88b69ec85bd83dfb7c0b8a",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_08003FAC_6D7AAC",
+      "region": "japan_0",
+      "rom_offset": 7174828,
+      "vma": 134234028,
+      "size": 124,
+      "fp": "b06d0faff96976127a59",
+      "digest": "9a97b6ea23debf33a53f3390a5fe56173de99698e2e1eac3fd308d3edeea7e78",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_0800405C_6D313C",
+        "region": "usa",
+        "rom_offset": 7156028,
+        "vma": 134234204,
+        "size": 124,
+        "fp": "b06d0faff96976127a59",
+        "digest": "801c0c117cd2c066f29dbfb455b385af560deeb94ace7d960728ea77aa858624",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_801D0E4C_6AE6CC",
+      "region": "japan_0",
+      "rom_offset": 7005900,
+      "vma": 2149387852,
+      "size": 100,
+      "fp": "4c2d2d7c2665f746dd3f",
+      "digest": "521f2f2aa7dafbf7c084911d05021f0a10a88704ddaa06cdf6d13d74f77d0ae2",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_801CB780_6A9C40",
+        "region": "usa",
+        "rom_offset": 6986816,
+        "vma": 2149365632,
+        "size": 100,
+        "fp": "4c2d2d7c2665f746dd3f",
+        "digest": "1c80342a793e5241e8beda92b67d45abac492162198c0ea172c73402f3389baa",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_801CB71C_6A9BDC",
+        "region": "usa",
+        "rom_offset": 6986716,
+        "vma": 2149365532,
+        "size": 100,
+        "fp": "4c2d2d7c2665f746dd3f",
+        "digest": "d4422065ab49b22bf53f695c66946678f1622f88bd650d278bc4e21203778102",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_800040A0_4CA0",
+      "region": "japan_0",
+      "rom_offset": 19616,
+      "vma": 2147500192,
+      "size": 112,
+      "fp": "250102175140e7cab970",
+      "digest": "160104116888b2f7903883b09a51862b8912670ec6668cd740925ee3e58947cb",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80004170_4D70",
+        "region": "usa",
+        "rom_offset": 19824,
+        "vma": 2147500400,
+        "size": 112,
+        "fp": "250102175140e7cab970",
+        "digest": "83d8c352f508df8291fdf9c2f1c2c1357ee57b50d833740d60c8879f30cb27d1",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_800211B4_21DB4",
+      "region": "japan_0",
+      "rom_offset": 138676,
+      "vma": 2147619252,
+      "size": 228,
+      "fp": "ef19a284878779eb46d2",
+      "digest": "e84e27bf795310b71004be6f2d0a9a19510e3b9380f45dd99791135b49d7a70e",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_800214E4_220E4",
+        "region": "usa",
+        "rom_offset": 139492,
+        "vma": 2147620068,
+        "size": 228,
+        "fp": "ef19a284878779eb46d2",
+        "digest": "3970c1005a22c92113172424d9c23a1251fe6314a6ab77c09fda95416e66f240",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_80023BA4_247A4",
+      "region": "japan_0",
+      "rom_offset": 149412,
+      "vma": 2147629988,
+      "size": 48,
+      "fp": "da55ebfcf1bf88c7e743",
+      "digest": "6390df5bad521c64bd189607549eb87f89275de603cf3ccf5724f44a3e0d0fe2",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8002412C_24D2C",
+        "region": "usa",
+        "rom_offset": 150828,
+        "vma": 2147631404,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "87fe469701f67f326f049108753f33148ba05c0a40e4e5fb5748d11d3e57a685",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80023EE4_24AE4",
+        "region": "usa",
+        "rom_offset": 150244,
+        "vma": 2147630820,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "d208bd591479542f6e97a28c677e05fd844d9f634f588efe34b488d1d157c2ba",
+        "old_asm": false,
+        "new_asm": false
+      },
+      {
+        "name": "func_80024008_24C08",
+        "region": "usa",
+        "rom_offset": 150536,
+        "vma": 2147631112,
+        "size": 48,
+        "fp": "da55ebfcf1bf88c7e743",
+        "digest": "175f28083b15e26a0e22df79ddcada0db9de23646a119d8cb7176543b68f6a13",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_80226CE0_5E2270",
+      "region": "japan_0",
+      "rom_offset": 6169200,
+      "vma": 2149739744,
+      "size": 64,
+      "fp": "d7335a86eaab85583a26",
+      "digest": "108e4ef8ede5fa8b45159a6ccb8446f0c447cbbd972936eab3ed81fd6e0b702d",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80221F70_5DD440",
+        "region": "usa",
+        "rom_offset": 6149184,
+        "vma": 2149719920,
+        "size": 64,
+        "fp": "d7335a86eaab85583a26",
+        "digest": "dc505a0a5b7fbcfcfa6bd6300d5b022ba6f5b3f0c8012a3607840f443efdae6e",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8003CDEC_3D9EC",
+      "region": "japan_0",
+      "rom_offset": 252396,
+      "vma": 2147732972,
+      "size": 404,
+      "fp": "89e3422548a33ee3faa1",
+      "digest": "d259bc1abe7c70a58432e5df94dd3e28c331d2f05526375ae4076106b914b06d",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8003D17C_3DD7C",
+        "region": "usa",
+        "rom_offset": 253308,
+        "vma": 2147733884,
+        "size": 404,
+        "fp": "89e3422548a33ee3faa1",
+        "digest": "c3aa2935110f7b58321b0ecf43bbc8200b7c262b34d232024d83c5c2b56baa31",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8003E05C_3EC5C",
+      "region": "japan_0",
+      "rom_offset": 257116,
+      "vma": 2147737692,
+      "size": 212,
+      "fp": "c6583560f1830690e8db",
+      "digest": "f965720be82ca6fd6c6673b79b1bf3a9a4490537cbacafd01d76e015732bcd32",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8003E3EC_3EFEC",
+        "region": "usa",
+        "rom_offset": 258028,
+        "vma": 2147738604,
+        "size": 212,
+        "fp": "c6583560f1830690e8db",
+        "digest": "609307e2bb2a75c09b43f8f34b377792c3387644bd04933002552c08dab26fe4",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_800134D0_140D0",
+      "region": "japan_0",
+      "rom_offset": 82128,
+      "vma": 2147562704,
+      "size": 100,
+      "fp": "301280cbfcbf7ab7edd0",
+      "digest": "210b6a3f25f3269a60704b5d975737fbb8b06f05884f7aaa0795e410a4e76287",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_80013940_14540",
+        "region": "usa",
+        "rom_offset": 83264,
+        "vma": 2147563840,
+        "size": 100,
+        "fp": "301280cbfcbf7ab7edd0",
+        "digest": "baefeae9dbd81ff12f9d3dfb8c931e60f7307a1b2a76abcf71ad361b64c22b71",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "HOLD_NOT_RUN"
+  },
+  {
+    "target": {
+      "name": "func_08000CBC_73473C",
+      "region": "japan_0",
+      "rom_offset": 7554876,
+      "vma": 134220988,
+      "size": 132,
+      "fp": "1eccc80635372abef296",
+      "digest": "939d5340735152ea4b1976ae48c2fd16959bddd68839123958aba11d23594631",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_08000CBC_73054C",
+        "region": "usa",
+        "rom_offset": 7537996,
+        "vma": 134220988,
+        "size": 132,
+        "fp": "1eccc80635372abef296",
+        "digest": "d8b60b82bad720f0c1714358419e848a11c7c305400dec6cf3821b020cff7d7c",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  },
+  {
+    "target": {
+      "name": "func_8001F70C_2030C",
+      "region": "japan_0",
+      "rom_offset": 131852,
+      "vma": 2147612428,
+      "size": 68,
+      "fp": "30e1d5b8857ce9a45a9b",
+      "digest": "0bd79310cccf59aa36aace43cff81b4968f37625ade36ce5475e82b373ba5ef4",
+      "old_asm": true,
+      "new_asm": true
+    },
+    "donors": [
+      {
+        "name": "func_8001FA3C_2063C",
+        "region": "usa",
+        "rom_offset": 132668,
+        "vma": 2147613244,
+        "size": 68,
+        "fp": "30e1d5b8857ce9a45a9b",
+        "digest": "d454d358b63af0c95044646d72678980751ca9b2b39e6a4d4815a9fb66e967b7",
+        "old_asm": false,
+        "new_asm": false
+      }
+    ],
+    "new_donors": [],
+    "previous_fingerprint_opportunity": true,
+    "colab_state": "ATTEMPTED_NOT_EXACT"
+  }
+]
