@@ -3,6 +3,10 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 29 November 2026 — movement field original-ROM evidence (research only)
+
+- Authenticated live stable/decomp 08a172362b32db89021443dd84e8986a16f283c1, source archive 15285723711 and exact Git tree; both expanded ROM SHA-1s match. Independently paired task/object pointer slots, working/resolved scratch vectors, C+B0 feedback and mode-dependent magnitude stores, direction sentinel and clamp/additive/application anchors. Added 16 research-only reciprocal fixed-address records, no runtime read or write permission. See `decomp/research/movement_field_evidence_20261129/README.md`. No native IDO attempt, matching-C promotion or count change. Runtime overlay/lifecycle and live branch execution still unverified; transfer reviewed metadata separately. Manifest validation and whitespace checks pass; hosted regression required before merge.
+
 ## 28 November 2026 — Colab wave125 publication review
 
 - Reauthenticated exact live `stable/decomp` base and source tree, and the prior native successor ELF hashes USA `27093e500c0534b645ec430585076de3d7b29950b15eca75beb5b08318018a26`, Japan `53d3be1325129da2bfd975931b733227375b61c39d95233280f789da216591fd`; both expanded ROM SHA-1s exact. No new native compile in this publication-only step. The candidate source hashes remain unchanged. Both registry/integrity checks and six targeted tests PASS.
