@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — collision wall native append planning (research only)
+
+- Original expanded USA/JP SHA-1s rechecked; exact prior PR #316 research/test blob hashes and base archive checksum verified. Original finaliser writes E9/B8 then computes task data length from cursor; proposed append uses segment-zero branch over inline aligned vertices, same-frame viewport/perspective/matrix replay, untextured unlit opaque shade, no depth writes. Both original file 211 blocks yield identical 1,112-byte wall append with illustrative camera addresses and prior cursor usage; estimated slack 67,240 bytes after native terminator. No actual append, patch or render.
+- Added read-only tail-plan collector and bounded display-list graph inspection; full collision-block SHA-256 and viewport lifetime required, unresolved branches/segments/image extents reported, no write authorization. 36 targeted tests passed (9 new); no live emulator in this environment. No new address discoveries, native IDO NOT_RUN, zero G2 delta. Next: real viewport/full resource/list-graph report, resolve storage and state before the first in-game renderer. Source-only; no private captures, derived game bytes or ROMs committed.
+
 ## 30 November 2026 — first live Japanese collision camera projection (research only)
 
 - User-supplied original retail JP console audit passed both stopped collision prefix checks for loader 2/2 (file 211), same graphics bank/generation, unchanged camera matrices and root display-list prefix. 16,752 command bytes used; theoretical remaining 68,368; 67,248 estimated wall packet slack, not exclusive free storage. Private capture and raw matrix values not committed.
