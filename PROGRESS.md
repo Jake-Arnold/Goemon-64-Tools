@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — Pending USA 69 source checkpoint (research only)
+
+- Reauthenticated live stable/decomp `face34b5377bbb31d67d69b1261eb25b94cbc425`, exact source archive ZIP digest `056f90a9221c55ef0301204d08f303ba3de90ae9112f66495efeb63dcc2c10bb` and Git tree `caaf9a14383a7297b90eb379baf08748eff8dbcc`. Checked all 69 candidate and negative source hashes against the previous replay manifest; none is accepted in the current USA canonical inventory. Existing canonical USA 3,533 and Japan 3,547 integrity checks PASS. Fresh original USA baseline rebuilt with pinned upstream and authentic IDO; expanded ROM SHA-1 `6ea0ed71032ce08fc2745f412d84936382197494`, ELF SHA-256 `83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038`. Native canonical predecessor reconstruction is not yet complete at this checkpoint.
+- Preserve the 69 standalone ordinary-O2 pairs (12,600 bytes) from the earlier replay on a topic branch. The previous 70-function pristine integration was exact after 17 guarded data-symbol metadata restorations; this does not establish current canonical G2. Two held candidates remain excluded: `func_8000B51C_C11C` (unresolved ABS FUNC/NOTYPE mismatch), `func_80023788_24388` (mixed C/ASM owner, prior whole-unit replay exact). No verification or acceptance changes, no new promotion claims. The branch is research/staging only until current-base full native G2, strict inventory, integrity and hosted routing/full regression pass.
+
 ## 30 November 2026 — Google Drive source archive mirror
 
 - Add a separate stable-only mirror job to the existing source archive workflow, preserving the GitHub artifact, branch routing, source-only contents and retention. Verify the downloaded ZIP digest and Drive copy; credentials are supplied only through a dedicated repository Actions secret. No PR upload or native source changes.
