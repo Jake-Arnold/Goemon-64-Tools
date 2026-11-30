@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — Google Drive source archive mirror
+
+- Add a separate stable-only mirror job to the existing source archive workflow, preserving the GitHub artifact, branch routing, source-only contents and retention. Verify the downloaded ZIP digest and Drive copy; credentials are supplied only through a dedicated repository Actions secret. No PR upload or native source changes.
+- Validation: reviewed pinned workflow and branch policy through GitHub; local full checkout unavailable (shell DNS failure). Hosted branch/CI checks and a configured Drive upload remain required to verify operation. No native proof changes or native compilation. Next: configure the dedicated Drive secret and dispatch the stable workflow.
+
 ## 28 November 2026 — Colab wave125 publication review
 
 - Reauthenticated exact live `stable/decomp` base and source tree, and the prior native successor ELF hashes USA `27093e500c0534b645ec430585076de3d7b29950b15eca75beb5b08318018a26`, Japan `53d3be1325129da2bfd975931b733227375b61c39d95233280f789da216591fd`; both expanded ROM SHA-1s exact. No new native compile in this publication-only step. The candidate source hashes remain unchanged. Both registry/integrity checks and six targeted tests PASS.
