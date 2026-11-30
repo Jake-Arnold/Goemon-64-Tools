@@ -1,3 +1,8 @@
+## 30 November 2026 — Google Drive source archive mirror
+
+- Add a separate stable-only mirror job to the existing source archive workflow, preserving GitHub publication, source-only contents, branch routing and retention. Verify the downloaded ZIP digest and Drive copy; credentials are supplied through a dedicated repository Actions secret. No PR uploads and no toolkit runtime changes or version bump.
+- Validation: reviewed pinned workflow and branch policy through GitHub; local full checkout unavailable (shell DNS failure). Hosted checks and a configured Drive upload remain unverified. Next: configure the dedicated Drive secret and dispatch the stable workflow.
+
 ## 26 November 2026 — native Mini Ebisumaru grant (v0.11.89)
 
 ## 26 November 2026 — v0.11.90 unified Frame Inspector
