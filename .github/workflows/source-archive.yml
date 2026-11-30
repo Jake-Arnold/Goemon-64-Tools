@@ -16,6 +16,9 @@ jobs:
   archive:
     if: github.event_name == 'pull_request' || github.ref == 'refs/heads/stable/toolkit' || github.ref == 'refs/heads/stable/decomp'
     runs-on: ubuntu-latest
+    outputs:
+      artifact-id: ${{ steps.publish.outputs.artifact-id }}
+      artifact-digest: ${{ steps.publish.outputs.artifact-digest }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,6 +37,7 @@ jobs:
           printf '%s\n' "$GITHUB_SHA" > COMMIT.txt
           sha256sum source.tar.gz > SHA256SUMS
       - name: Publish SHA-pinned source
+        id: publish
         if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
@@ -42,3 +46,68 @@ jobs:
           if-no-files-found: error
           compression-level: 0
           retention-days: 30
+
+  mirror-drive:
+    name: Mirror source ZIP to Google Drive
+    needs: archive
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/stable/toolkit' || github.ref == 'refs/heads/stable/decomp')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Check Drive configuration
+        id: config
+        env:
+          DRIVE_CONFIG: ${{ secrets.GOEMON_DRIVE_RCLONE_CONFIG }}
+        run: |
+          if [ -n "$DRIVE_CONFIG" ]; then
+            echo 'configured=true' >> "$GITHUB_OUTPUT"
+          else
+            echo '::warning::Google Drive mirror skipped: GOEMON_DRIVE_RCLONE_CONFIG is not configured.'
+            echo 'Google Drive mirror skipped: repository secret is not configured.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Install rclone
+        if: steps.config.outputs.configured == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends rclone
+      - name: Copy and verify the published artifact ZIP
+        if: steps.config.outputs.configured == 'true'
+        shell: bash
+        env:
+          DRIVE_CONFIG: ${{ secrets.GOEMON_DRIVE_RCLONE_CONFIG }}
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.archive.outputs.artifact-id }}
+          ARTIFACT_DIGEST: ${{ needs.archive.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          umask 077
+          work="$(mktemp -d "$RUNNER_TEMP/goemon-drive.XXXXXXXX")"
+          trap 'rm -rf "$work"' EXIT
+          printf '%s\n' "$DRIVE_CONFIG" > "$work/rclone.conf"
+          unset DRIVE_CONFIG
+          mkdir "$work/zip"
+          branch="${GITHUB_REF_NAME//\//-}"
+          name="goemon-source-$branch-$GITHUB_SHA.zip"
+          digest="${ARTIFACT_DIGEST#sha256:}"
+          [[ "$ARTIFACT_ID" =~ ^[0-9]+$ && "$digest" =~ ^[a-fA-F0-9]{64}$ ]]
+          curl --fail --silent --show-error --location --retry 3 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H 'Accept: application/vnd.github+json' \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID/zip" \
+            --output "$work/zip/$name"
+          unset GH_TOKEN
+          printf '%s  %s\n' "$digest" "$work/zip/$name" | sha256sum --check
+          unzip -tq "$work/zip/$name"
+          remote="goemon:Goemon source archives/$branch"
+          rclone --config "$work/rclone.conf" copyto "$work/zip/$name" "$remote/$name" --checksum
+          rclone --config "$work/rclone.conf" check "$work/zip" "$remote" --one-way
+          printf 'Verified Google Drive mirror: %s/%s\n' "$remote" "$name" >> "$GITHUB_STEP_SUMMARY"
+      - name: Report mirror failure
+        if: failure()
+        run: |
+          echo '::warning::Google Drive mirror failed; the GitHub artifact is still available.'
+          echo 'Google Drive mirror failed; retry the workflow after resolving the error.' >> "$GITHUB_STEP_SUMMARY"
