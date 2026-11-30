@@ -58,6 +58,31 @@ class LiveMovementTests(unittest.TestCase):
             m[address]=1
             self.assertEqual(sample_movement(lambda a,w:m.get(a),region)['values'],{})
 
+    def test_native_movement_preserves_input_and_skips_load_callbacks(self):
+        from practice.native_state_control import LOAD_COMPLETE
+        region='japan';m,_,_,_=self.setup_memory(region)
+        class Core:
+            def read_word(self,a,w):return m.get(a)
+            def polls(self):return 1
+        with patch.dict(OVERLAYS,{region:self.overlay}):
+            i=Inspector([],region);i.core=Core();i.state_changed(RUNNING)
+            i.input=dict(buttons=0,x=80,y=0);i.frame(1)
+            sample=i.report()['movement']
+            self.assertEqual(sample['requested_input'],i.input)
+            self.assertEqual(sample['input_mode'],'scripted')
+            i.physical_mode=True;i.frame(2)
+            sample=i.report()['movement']
+            self.assertEqual(sample['input_mode'],'physical')
+            self.assertIsNone(sample['requested_input'])
+            i.state_job_expected=LOAD_COMPLETE
+            with patch('practice.mupen_native.sample_movement') as sampler:
+                i.frame(3)
+                sampler.assert_not_called()
+            self.assertIsNone(i.report()['movement'])
+            i.state_job_expected=None;i.movement_epoch+=1;i.frame(4)
+            self.assertEqual(i.report()['movement']['epoch'],1)
+            self.assertEqual(i.report()['rows'],[])
+
     def test_identity_change_during_read_and_disconnect(self):
         region='usa';m,t,o,c=self.setup_memory(region); n=0
         def read(a,w):
@@ -78,6 +103,19 @@ class LiveMovementTests(unittest.TestCase):
 
 
 class MonitorCaptureTests(unittest.TestCase):
+    def test_capture_epoch_and_session_break_repeated_serial(self):
+        from practice.live_movement_ui import MonitorCapture
+        c=MonitorCapture('native');c.start(0)
+        r=dict(region='japan',serial=3,epoch=0,session_generation=1,
+               input_mode='scripted',requested_input=dict(buttons=0,x=80,y=0),
+               values={'movement_limit':2.8})
+        c.observe(r,'baseline',0.1);c.observe(r,'baseline',0.2)
+        c.observe(dict(r,epoch=1),'baseline',0.3)
+        c.observe(dict(r,epoch=1,session_generation=2),'baseline',0.4)
+        rows=c.report()['rows']
+        self.assertEqual([row['repeated_serial'] for row in rows],[False,True,False,False])
+        self.assertEqual(rows[0]['requested_input']['x'],80)
+
     def test_capture_preserves_limit_gaps_and_serials(self):
         from practice.live_movement_ui import MonitorCapture
         c = MonitorCapture('attached polling')

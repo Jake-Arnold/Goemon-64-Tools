@@ -51,6 +51,8 @@ esac
   tests.test_mupen_native \
   tests.test_movement_diagnostics \
   tests.test_live_movement \
+  tests.test_native_trace_wire \
+  tests.test_native_state_control \
   tests.test_scripted_trace \
   tests.test_new_address_research \
   tests.test_japan_pid_restart_watch \

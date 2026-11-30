@@ -1,5 +1,18 @@
 # Movement Inspector: live monitor, capture analysis and original-code research handoff
 
+## v0.11.97 integrated native controller and movement
+
+The native Inspector retains **Play with controller**, 64 typed watches,
+F5/F7 managed states and trace recovery from #277. Its **Movement Inspector**
+button opens the same live recording UI without starting a normal trace.
+Native snapshots include a session generation and a load epoch; a managed
+load clears the prior snapshot, skips intermediate callbacks and resumes only
+at a subsequent callback. Do not bridge a displacement calculation across
+epoch/session changes or gaps. Native requested scripted input is included,
+but it is not proof of consumption; physical stick input is not measured
+by this monitor. External recompilation captures retain the original polling
+route and do not acquire frame or load identity from the native inspector.
+
 ## v0.11.93 direct live capture
 
 For the Japanese recompilation or any working attached-memory monitor, open
@@ -52,7 +65,7 @@ them as below. Names are an interchange contract, not an address catalogue or
 proof of identity. Existing manual watches still work. This stage does NOT
 resolve a player task, validate the active overlay, or auto-install new watches.
 Do not enter experimental scratch watches without independent live overlay
-validation. Stable native capacity is 24 watches; #277 proposes 64. PJ64 has
+validation. Integrated native capacity is 64 watches. PJ64 has
 12 fixed-address watches. No changes to capture schema or backend lifecycle.
 
 | Group | Capture names |

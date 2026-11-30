@@ -34,9 +34,13 @@ class MonitorCapture:
         previous = self.rows[-1] if self.rows else None
         serial = report.get('serial')
         repeated = bool(previous and serial is not None and previous['serial'] == serial
-                        and previous['region'] == report.get('region') and values)
+                        and previous['region'] == report.get('region')
+                        and previous['epoch'] == report.get('epoch')
+                        and previous['session_generation'] == report.get('session_generation') and values)
         self.rows.append(dict(sample=len(self.rows), elapsed_seconds=now-self.started,
                               region=report.get('region'), serial=serial, phase=phase,
+                              epoch=report.get('epoch'), session_generation=report.get('session_generation'),
+                              input_mode=report.get('input_mode'), requested_input=report.get('requested_input'),
                               status=report.get('status', 'Unavailable'),
                               repeated_serial=repeated, values=values))
         if len(self.rows) >= MAX_CAPTURE_SAMPLES:
@@ -45,7 +49,7 @@ class MonitorCapture:
     def report(self):
         return dict(schema='goemon-live-movement-v1', toolkit_version=DISPLAY_VERSION,
                     boundary=self.boundary, sampling='wall-clock monitor polling; not engine updates',
-                    notes='Phase is manually annotated; movement_limit is not a direct stick measurement. Missing values and repeated serials are retained.',
+                    notes='Phase is manually annotated; movement_limit is not a direct stick measurement. Missing values and repeated serials are retained. Native session/epoch changes break continuity; requested scripted input is not proof of game consumption. Physical input is not recorded here.',
                     rows=self.rows)
 
 
@@ -126,10 +130,12 @@ def open_live_movement(parent, source, capture_source, *, boundary):
         if capture.active:
             capture.observe(report, phase.get(), time.monotonic())
             capture_status.set(f"{'Recording' if capture.active else 'Capture full — save JSON'} — {len(capture.rows)} samples")
-        identity = tuple(values.get(k) for k in ('scene', 'character', 'task', 'object', 'context'))
-        if not values or identity != last_identity or report.get('serial', 0) < (last_serial or 0): history.clear()
+        identity = (report.get('region'), report.get('session_generation'), report.get('epoch'),
+                    *(values.get(k) for k in ('scene', 'character', 'task', 'object', 'context')))
         serial = report.get('serial')
-        if values and (serial is None or serial != last_serial):
+        reset = not values or identity != last_identity or (serial is not None and last_serial is not None and serial < last_serial)
+        if reset: history.clear()
+        if values and (reset or serial is None or serial != last_serial):
             history.append(tuple(values.get(k) for k in prominent)); del history[:-120]
         last_identity, last_serial = identity, serial
         for k in KEYS: tree.item(k, values=(k, fmt(k, values.get(k))))
