@@ -1,4 +1,11 @@
-# Movement Inspector: capture analysis and original-code research handoff
+# Movement Inspector: live monitor, capture analysis and original-code research handoff
+
+## v0.11.92 live monitor (experimental)
+
+Open **Movement Inspector** in the native Frame Inspector while the game runs. The live monitor is the default and requires no watches, recording or stepping. The verified native ROM session samples at core callbacks and refreshes the UI roughly five times a second when not recording. The attached-memory route in the PJ64 panel uses the existing selected-ROM attachment and is unsynchronised polling, not the PJ64 script itself. Current native magnitude (mode-dependent), horizontal movement, movement limit, vertical movement, raw fields and a rolling graph are shown. Capture analysis remains available separately.
+
+Every sample validates normal gameplay, scene/character, two original file_11 entry SHA-256 fingerprints (64 bytes each), reciprocal task/object slots, task object/character, context bounds and callback within the original overlay text; it repeats identity checks after sampling. Callback range/fingerprint checks do not independently prove every action callback identity. Missing or mismatching samples clear the values; no writes, freezes, scratch reads or instruction tracing. Native exact ROM hash is checked on launch; external attachment relies on the existing selected-ROM verification and matching overlay fingerprints, not independent running-ROM hashing. No per-update displacement is claimed. Four reviewed pointer-slot records imported via the existing manifest importer from research PR #311; still reference-only for generic memory tools. Live monitor is a separately guarded consumer. No live emulator verification yet.
+
 
 ## What v0.11.91 implements
 

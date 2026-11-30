@@ -19,6 +19,7 @@ import threading
 import time
 
 from practice.address_registry import guest_address
+from practice.live_movement import sample_movement
 from practice.game_versions import identify_rom
 from practice.entrances import canonical_rom
 from practice.pj64_frame_control import controller_input, parse_inputs
@@ -256,14 +257,20 @@ class Inspector:
         self.rows=[]; self.recording=False; self.stepping=False; self.error=''; self.last=None
         self.finished=False; self.operation=threading.Lock()
         self.unlock_pending=False; self.unlock_result=None; self.unlock_error=None
+        self.movement=None
 
     def state_changed(self,value):
-        with self.cv: self.state=value; self.cv.notify_all()
+        with self.cv:
+            self.state=value
+            if value == STOPPED: self.movement=None
+            self.cv.notify_all()
 
     def frame(self,index):
         with self.cv:
             try:
                 self.serial+=1
+                if callable(getattr(self.core, 'read_word', None)):
+                    self.movement=dict(sample_movement(self.core.read_word, self.region), serial=self.serial)
                 if self.unlock_pending:
                     self.unlock_pending=False
                     try:
@@ -278,6 +285,7 @@ class Inspector:
                     else: self.recording=False; self.error='Trace limit reached; export and clear before continuing'
             except Exception as exc:
                 self.error=f'Frame capture failed: {exc}'
+                self.movement=None
             self.cv.notify_all()
 
     def wait(self,predicate,timeout=10):
@@ -298,7 +306,7 @@ class Inspector:
         with self.cv:
             return dict(region=self.region,boundary='core-frame',input_semantics='last requested input; not proof of game consumption',watches=self.watches,rows=list(self.rows),last=self.last,
                         state=self.state,serial=self.serial,recording=self.recording,error=self.error,
-                        mini_unlock=self.unlock_result,
+                        mini_unlock=self.unlock_result, movement=self.movement,
                         capabilities=dict(frame_advance=True,scripted_p1=True,typed_reads=True,live_watches=True,pointer_watches=True,logic_updates=False,breakpoints=False,ram_writes=False,mini_unlock=self.region=='japan' and getattr(self.core,'core_version',None)==0x020600,savestate_control=False,core_debugger=bool(getattr(self.core,'debugger',False))))
 
     def control(self,q):

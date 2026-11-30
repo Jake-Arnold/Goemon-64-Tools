@@ -1,0 +1,100 @@
+"""Synthetic read-only movement monitor tests (no retail code or game RAM)."""
+import hashlib
+import struct
+import unittest
+from unittest.mock import patch
+
+from practice.address_registry import guest_address
+from practice.live_movement import FIELDS, OVERLAYS, sample_movement
+from practice.mupen_native import Inspector, RUNNING, STOPPED
+
+
+class LiveMovementTests(unittest.TestCase):
+    def setup_memory(self, region):
+        memory = {}
+        def static(name, width, value):
+            memory[guest_address(f'crosswalk:{region}:static:{name}', region=region, width=width)] = value
+        static('engine_state', 1, 0x0D); static('loading_word', 4, 0)
+        static('scene_phase', 1, 1); static('scene_transition', 1, 0)
+        static('current_scene', 2, 0x12); static('character_index', 4, 1)
+        task, obj, ctx = 0x80160000, 0x80160200, 0x80160400
+        start, end, sigs = OVERLAYS[region]
+        fake = b'\x12\x34\x56\x78' * 16
+        self.overlay = (start, end, tuple((addr, hashlib.sha256(fake).hexdigest()) for addr, _ in sigs))
+        for addr, _ in sigs:
+            for i in range(0, 64, 4): memory[addr+i] = 0x12345678
+        for name, value in [('task', task), ('object', obj)]:
+            memory[guest_address(f'research:movement_{region}_{name}_slot_20261129', region=region, width=4)] = value
+        memory.update({task+0x18:obj, task+0x60:1, task+0x5C:ctx, task+0x0C:start, start:1})
+        roots = {'T':task, 'O':obj, 'C':ctx}
+        for _, (root, off, kind) in FIELDS.items(): memory[roots[root]+off] = 0
+        def f(addr, value): memory[addr] = int.from_bytes(struct.pack('>f', value), 'big')
+        f(task+0x68, 3); f(task+0x70, 4); f(task+0x6C, -12)
+        f(ctx+0xB0, -12); f(task+0xE4, 10); memory[task+0x94] = 1024
+        return memory, task, obj, ctx
+
+    def test_both_regions_and_mode_dependent_values(self):
+        for region in ('usa','japan'):
+            with self.subTest(region=region):
+                m, _, _, _ = self.setup_memory(region)
+                with patch.dict(OVERLAYS, {region:self.overlay}):
+                    values = sample_movement(lambda a,w:m.get(a),region)['values']
+                self.assertEqual(values['native_magnitude'], -12)
+                self.assertEqual(values['horizontal_movement'], 5)
+                self.assertEqual(values['movement_3d'], 13)
+                self.assertEqual(values['limit_percent'], 50)
+                self.assertIsNone(values['direction_degrees'])
+
+    def test_guards_and_nonfinite(self):
+        region = 'japan'; m,t,o,c = self.setup_memory(region)
+        with patch.dict(OVERLAYS,{region:self.overlay}):
+            for address, bad in [(t+0x18, o+4), (t+0x60, 2), (t+0x5C, 0), (t+0x0C, 0x80000000), (self.overlay[2][0][0], 0)]:
+                old=m[address]; m[address]=bad
+                self.assertEqual(sample_movement(lambda a,w:m.get(a),region)['values'],{})
+                m[address]=old
+            m[c+0xB0]=0x7FC00000
+            self.assertIsNone(sample_movement(lambda a,w:m.get(a),region)['values']['native_magnitude'])
+            address=guest_address('crosswalk:japan:static:loading_word',region=region,width=4)
+            m[address]=1
+            self.assertEqual(sample_movement(lambda a,w:m.get(a),region)['values'],{})
+
+    def test_identity_change_during_read_and_disconnect(self):
+        region='usa';m,t,o,c=self.setup_memory(region); n=0
+        def read(a,w):
+            nonlocal n
+            if a==t+0x60:
+                n+=1
+                if n>1:return 2
+            return m.get(a)
+        with patch.dict(OVERLAYS,{region:self.overlay}):
+            self.assertEqual(sample_movement(read,region)['values'],{})
+            class Core:
+                def read_word(self,a,w):return m.get(a)
+                def polls(self):return 1
+            i=Inspector([],region);i.core=Core();i.state_changed(RUNNING);i.frame(1)
+            self.assertEqual(i.report()['movement']['values']['horizontal_movement'],5)
+            self.assertEqual(i.report()['rows'],[])
+            i.state_changed(STOPPED);self.assertIsNone(i.report()['movement'])
+
+
+class LiveMonitorUiTests(unittest.TestCase):
+    def test_live_without_capture_and_unavailable_clears(self):
+        import tkinter as tk
+        from tkinter import ttk
+        from practice.live_movement_ui import open_live_movement
+        try: root=tk.Tk()
+        except tk.TclError as exc:self.skipTest(str(exc))
+        try:
+            root.withdraw()
+            report={'region':'japan','status':'Ready','values':{'native_magnitude':3.5,'horizontal_movement':2.5}}
+            win=open_live_movement(root,lambda:report,lambda:None,boundary='Synthetic poll')
+            tree=next(w for f in win.winfo_children() for w in f.winfo_children() if isinstance(w,ttk.Treeview))
+            self.assertEqual(tree.item('native_magnitude','values')[1],'3.5')
+            report['values']={}
+            root.after(230,root.quit);root.mainloop()
+            self.assertEqual(tree.item('native_magnitude','values')[1],'—')
+            win.destroy();root.update()
+        finally:root.destroy()
+
+
+if __name__=='__main__':unittest.main()

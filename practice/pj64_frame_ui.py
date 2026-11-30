@@ -5,7 +5,8 @@ import secrets
 import threading
 import tkinter as tk
 from tkinter import filedialog, ttk, messagebox
-from practice.movement_diagnostics_ui import open_movement_inspector
+from practice.live_movement import attached_movement
+from practice.live_movement_ui import open_live_movement
 from pathlib import Path
 
 from practice.pj64_frame_control import BUTTONS, controller_input, export_script, parse_inputs, request, trace_rows, export_trace, append_trace, parse_watches, parse_trap, TRACE_COLUMNS, TRACE_METADATA
@@ -62,7 +63,7 @@ class PJ64FrameUiMixin:
         row=ttk.Frame(page); row.pack(fill='x')
         ttk.Button(row,style='Inspector.TButton',text='Export trace CSV/JSON',command=self._frame_save_trace).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Compare saved JSON',command=self._frame_compare_trace).pack(side='left')
-        ttk.Button(row,style='Inspector.TButton',text='Movement Inspector',command=lambda:open_movement_inspector(self.root, self._frame_display_trace)).pack(side='left')
+        ttk.Button(row,style='Inspector.TButton',text='Movement Inspector',command=lambda:open_live_movement(self.root, lambda:attached_movement(self), self._frame_display_trace, boundary='Attached RAM polling (not frame-synchronised)')).pack(side='left')
         self.frame_reference=None
         self.frame_comparison=tk.StringVar(value='Latest batch; comparison off')
         ttk.Label(page,textvariable=self.frame_comparison).pack(anchor='w')
