@@ -77,7 +77,66 @@ class LiveMovementTests(unittest.TestCase):
             i.state_changed(STOPPED);self.assertIsNone(i.report()['movement'])
 
 
+class MonitorCaptureTests(unittest.TestCase):
+    def test_capture_preserves_limit_gaps_and_serials(self):
+        from practice.live_movement_ui import MonitorCapture
+        c = MonitorCapture('attached polling')
+        c.start(10)
+        r = {'region':'japan','serial':1,'values':{'movement_limit':1.4,'horizontal_movement':1.6}}
+        c.observe(r,'baseline',10.1)
+        r['values']['movement_limit']=2.8
+        c.observe(r,'wall contact',10.2)
+        c.observe({'status':'unavailable'},'exit',10.3)
+        c.active=False
+        c.observe(r,'exit',10.4)
+        rows=c.report()['rows']
+        self.assertEqual(len(rows),3)
+        self.assertAlmostEqual(rows[0]['elapsed_seconds'],0.1)
+        self.assertEqual(rows[0]['values']['movement_limit'],1.4)
+        self.assertEqual(rows[1]['values']['movement_limit'],2.8)
+        self.assertTrue(rows[1]['repeated_serial'])
+        self.assertEqual(rows[2]['values'],{})
+        self.assertFalse(rows[2]['repeated_serial'])
+        self.assertEqual(rows[1]['phase'],'wall contact')
+        c.start(20)
+        self.assertEqual(c.rows,[])
+        with patch('practice.live_movement_ui.MAX_CAPTURE_SAMPLES',2):
+            c.observe({},'unmarked',20.1)
+            c.observe({},'unmarked',20.2)
+            c.observe({},'unmarked',20.3)
+        self.assertFalse(c.active)
+        self.assertEqual(len(c.rows),2)
+
+
 class LiveMonitorUiTests(unittest.TestCase):
+    def test_direct_capture_export_without_frame_inspector(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        import tkinter as tk
+        from tkinter import ttk
+        from practice.live_movement_ui import open_live_movement
+        try: root=tk.Tk()
+        except tk.TclError as exc:self.skipTest(str(exc))
+        try:
+            root.withdraw()
+            report={'region':'japan','status':'Ready','values':{'movement_limit':2.8,'horizontal_movement':3.19643}}
+            win=open_live_movement(root,lambda:report,lambda:None,boundary='Attached polling')
+            buttons={w.cget('text'):w for f in win.winfo_children() for w in f.winfo_children() if isinstance(w,ttk.Button)}
+            buttons['Start capture'].invoke()
+            root.after(230,root.quit);root.mainloop()
+            buttons['Stop capture'].invoke()
+            with tempfile.TemporaryDirectory() as tmp:
+                path=Path(tmp)/'capture.json'
+                with patch('practice.live_movement_ui.filedialog.asksaveasfilename',return_value=str(path)):
+                    buttons['Save capture JSON'].invoke()
+                saved=json.loads(path.read_text())
+                self.assertEqual(saved['schema'],'goemon-live-movement-v1')
+                self.assertEqual(saved['rows'][0]['values']['movement_limit'],2.8)
+                self.assertEqual(saved['rows'][0]['values']['horizontal_movement'],3.19643)
+            win.destroy();root.update()
+        finally:root.destroy()
+
     def test_live_without_capture_and_unavailable_clears(self):
         import tkinter as tk
         from tkinter import ttk

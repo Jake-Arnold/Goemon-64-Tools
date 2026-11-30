@@ -1,5 +1,29 @@
 # Movement Inspector: live monitor, capture analysis and original-code research handoff
 
+## v0.11.93 direct live capture
+
+For the Japanese recompilation or any working attached-memory monitor, open
+Movement Inspector and press **Start capture**, play normally, press **Stop
+capture**, then **Save capture JSON**. No Frame Inspector recording, bridge or
+manual watches are required. The optional phase selector labels subsequent
+samples; it does not control the game. Save the resulting JSON locally. This
+new format (`goemon-live-movement-v1`) contains complete monitor values, elapsed
+monotonic wall-clock seconds, regional identity, status, optional native serial
+and repeated-serial flags. It is separate from the older Frame Inspector JSON
+format and can be analysed externally. Sampling is nominally 100 ms while
+recording, not frame synchronous; the limit is 6000 observations, including
+unavailable samples. Never treat a polling gap or repeated serial as a native
+update or calculate verified displacement across loads.
+
+User live observation on JP recompilation v0.2.26-test.13: native magnitude
+and horizontal movement both 3.19643, movement limit 2.8, vertical movement
+zero during wall running. The user also reports the limit decreases at partial
+stick input and reaches 2.8 at full input. Treat E4 as a variable movement
+limit, not a direct stick measurement. The screenshot supports a 14.16% excess
+relative to the observed limit, not an instruction-stage explanation or proven
+world displacement. Compare baseline/contact/exit at similar observed E4 values;
+measure full and partial stick separately. Capture feature not live tested yet.
+
 ## v0.11.92 live monitor (experimental)
 
 Open **Movement Inspector** in the native Frame Inspector while the game runs. The live monitor is the default and requires no watches, recording or stepping. The verified native ROM session samples at core callbacks and refreshes the UI roughly five times a second when not recording. The attached-memory route in the PJ64 panel uses the existing selected-ROM attachment and is unsynchronised polling, not the PJ64 script itself. Current native magnitude (mode-dependent), horizontal movement, movement limit, vertical movement, raw fields and a rolling graph are shown. Capture analysis remains available separately.
