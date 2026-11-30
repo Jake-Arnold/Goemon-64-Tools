@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — original-ROM live graphics collector (research only)
+
+- New standalone Mupen64Plus 2.6.0 console debugger collector, uses two original execution-breakpoint PCs, strict bounded stopped reads, retail and original instruction signature checks, loader selection 2/2, collision prefix evidence and same-bank camera/final audit. Decodes candidate 16.16 matrices into scoped JSON, no raw RAM dump or guest writes. No new address discoveries; existing documented references reused.
+- Authenticated stable archive 15387113013 (92dd6ed6, exact base tree), prior PR #316 source/test blob hashes verified; privately regenerated both expanded ROMs and verified retail/expanded hashes, instruction and file 211 prefix signatures. Five new tests, 21 targeted tests passed; simulated Pexpect PTY transport passed. Promotion integrity and batch registry passed. Previous PR head hosted full CI and routing passed. Shell DNS blocked; no Mupen executable in this environment, no live gameplay or injection proof. Next: collect a real camera/final report on user Linux machine, verify projection and exclusive graphics memory, then wall-only hook. Native IDO NOT_RUN, zero G2 delta.
+
 ## 30 November 2026 — collision overlay graphics-bank and camera audit (research only)
 
 - Independently traced original USA/JP double-buffer graphics allocation, submission generation, matrix arena and candidate F3DEX camera setup. First matrix cursor initialised at bank+0x14C80, not the 0x1D6D8 bank stride; no proof of exclusive free command tail. Existing system pointer registry IDs reused. Eight additional reciprocal reference-only addresses.

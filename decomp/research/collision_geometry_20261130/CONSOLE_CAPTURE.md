@@ -1,0 +1,25 @@
+# Original-ROM live graphics capture — 30 November 2026
+
+Status: research-only, host-tested collector; no actual Mupen gameplay run in this environment, no ROM patch, no native matching-C attempt. Stable base 92dd6ed674e464ad4fd8df5e17d0501c20c5f3fe; authenticated archive 15387113013, exact source tree d60bfc1ba05f81d2592024fb6d6a806642d48563. Prior PR #316 source/test blobs match cb96be57198e0ce2fbb4e27442a6cf0b3f44503c. Both private expanded ROMs independently regenerated to expected SHA-1s; retail SHA-1s and all three per-region 32-byte code-signature hashes checked. Both file 211 plane/tree 64-byte prefix hashes agree across regions. No new guest address discoveries: uses previously documented slots/offsets and original code anchors. No automatic writes, ROMs, raw RAM dumps, or extracted assets committed.
+
+## Usage on Linux
+
+Requires Python 3.10+, pexpect (`python -m pip install pexpect`), Mupen64Plus 2.6.0 console frontend, suitable video/input/RSP/audio plugins, and core compiled with `DEBUGGER=1`. Use a backed-up or separate emulator configuration/save directory; the dedicated process is closed after capture or failure, and ordinary game saving is not disabled. The program never attaches to the recompilation or a running emulator. Original normalized 16 MiB big-endian retail ROM only, not expanded ROM or patched ROM. No new emulator dependency in ROM-free regression tests.
+
+From the extracted source package root:
+
+```sh
+python -m decomp.research.collision_geometry_20261130.console_capture /path/to/japan.z64 --out camera-audit.json
+```
+
+If the installed core lacks debugger support, point `--corelib` at a compatible debugger-enabled core. Upstream 2.6.0 source uses `make -C projects/unix DEBUGGER=1` and outputs `projects/unix/libmupen64plus.so.2.0.0` on Linux. Install its documented build dependencies separately; no binary supplied here. Optional `--configdir` and `--plugindir` select the dedicated configuration and plugin paths. The collector runs `--debug --emumode 0 --nosaveoptions`. A game window should open; play to the previously recorded wall-running location, then press Enter in the terminal. Do not load savestates, change scenes, reset or use cheats during the stopped capture. Return only camera-audit.json for analysis; do not upload a RAM dump or ROM. The script exits with an error rather than generating a successful report if no valid pair is found in 60 stops.
+
+Protocol checked against upstream 2.6.0 `mupen64plus-ui-console/src/debugger.c`, `mupen64plus-core/src/device/r4300/pure_interp.c` and `src/debugger/dbg_debugger.c`; see https://mupen64plus.org/wiki/index.php/UIConsoleUsage. Uses the actual stop callback and a separate PC read, handles prompt/callback ordering, installs two execution-only breakpoints, reads bounded 32-bit guest words and checks strict response sizes. No guest write commands. The earlier debugger-less native toolkit is unchanged. Unexpected output, missing debug support, timeouts, unsupported plugins or wrong scene can stop the experiment; no claim of live compatibility until tested.
+
+## Evidence boundary
+
+Checks exact retail ROM SHA-1, three original 32-byte code signatures, loader group/index 2/2, graphics-bank index/generation and allocation bounds. Uses private sparse scratch memory for the stopped command prefix and four matrices; preserves candidate matrix lifetime and compares original command prefix. Tests the transient selected collision table pointers against 64-byte prefix hashes and expected separation; reports a mismatch independently instead of claiming permanent root identity. The JSON includes decoded 16.16 candidate matrices in row-major storage order, PC observations, prefix-match booleans, and estimated packet slack; no raw RAM file. Matrix/viewport interpretation and exclusive command-tail ownership still require live validation. A positive fit estimate is not authorization to inject. The collector does not draw anything.
+
+## Validation
+
+`python -m unittest decomp.test_collision_geometry decomp.test_collision_render_pack decomp.test_collision_frame_audit decomp.test_collision_console_capture -v`: 21 tests passed (five new). Includes both regions/banks, callback/prompt ordering and inconsistent PC rejection, wrong scene, changed code, generation change, transient table mismatch, fixed-point decoding, malformed memory responses and invalid read bounds. Real Pexpect PTY transport exercised against a locally simulated console subprocess (pass; not an emulator). `python -m decomp.promotion_integrity --validate` and `python -m decomp.batch_registry` passed on the authenticated stable snapshot with prior research sources. The required live check remains blocked by absent debugger-capable emulator executable and unavailable shell network in this environment. Next: obtain a real same-bank camera/final report from the original game, project the recovered wall using those matrices, and verify frame memory/state before the first wall-only injection. Native IDO NOT_RUN; no G2 delta.
