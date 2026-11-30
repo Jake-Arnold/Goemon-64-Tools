@@ -3,6 +3,13 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — collision geometry decoder and loader mapping (research only)
+
+- Authenticated live stable/decomp face34b5377bbb31d67d69b1261eb25b94cbc425 source archive and exact tree, original expanded USA/JP hashes; shell GitHub DNS unavailable. Decode original 20-byte planes, 6-byte tree records and signed group bounds; correct scanner file labels to canonical one-based IDs. Original loader directly resolves 371 selectors in each region, 363 non-null, 205 distinct blocks, all decoded. 340 non-null pairs byte-identical. Source-only decoder, OBJ export and capture geometry check in `decomp/research/collision_geometry_20261130/`.
+- Original file 211 selector 2/2 plane 323 Z=-322 matches 40/40 projected above-limit points from private JP capture; 7.005..7.065 clearance. No other linked block matches, Z=-315 negative control none. Same block byte-identical USA/JP. 14 paired reference-only registry entries; no new runtime permission. Six synthetic tests passed; both ROM loader exports and private controls passed. No native IDO or G2 promotion; no ROM, private capture or extracted asset committed. Next: live selector/lifetime validation, exact boundary semantics and bounded native display-list hook; playable patch not implemented. Full hosted regression required before merge.
+
+- Publication refresh: authenticated stable/decomp 92dd6ed674e464ad4fd8df5e17d0501c20c5f3fe, source archive 15387113013, exact tree d60bfc1ba05f81d2592024fb6d6a806642d48563. Re-expanded both original ROMs with pinned input tools, exact expected SHA-1s; all six targeted collision tests, promotion integrity and batch registry pass against refreshed base. USA69 successor proof/ownership untouched; no native C attempt. Direct git fetch DNS blocked; use verified archive and connector for publication.
+
 ## 30 November 2026 — USA pending replay +69 (current-base full native G2)
 
 - Fresh SHA-pinned source archive and exact tracked tree authenticated at stable/decomp `face34b5377bbb31d67d69b1261eb25b94cbc425`. Full historical predecessor and all 15 USA-bearing registered batches rebuilt with pinned upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` and authentic IDO 5.3; predecessor 3,533 C / 259,708 B, exact expanded ROM and ELF `27093e500c0534b645ec430585076de3d7b29950b15eca75beb5b08318018a26`. Direct git transport unavailable (DNS); connector archive and exact Git-tree hashes used instead.
