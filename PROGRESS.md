@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — collision overlay graphics-bank and camera audit (research only)
+
+- Independently traced original USA/JP double-buffer graphics allocation, submission generation, matrix arena and candidate F3DEX camera setup. First matrix cursor initialised at bank+0x14C80, not the 0x1D6D8 bank stride; no proof of exclusive free command tail. Existing system pointer registry IDs reused. Eight additional reciprocal reference-only addresses.
+- Source-only read-only two-snapshot audit checks original code signatures, bank bounds/generation, root command prefix and candidate matrix lifetime, estimates wall packet fit without authorizing writes. Six new synthetic tests and ten prior tests passed (16 total) on authenticated base snapshot and exact prior research source blobs. Both expanded ROM hashes rechecked. No emulator executable/live observation, no native IDO attempt or G2 delta, no ROM patch. Next: debugger observations at candidate camera and normal prefinaliser, validate actual world transform and exclusive storage before first wall rendering. No raw snapshots or game assets committed.
+
 ## 30 November 2026 — first collision render packet (research only)
 
 - Original graphics evidence independently checked: USA F3DEX 1.23, JP 1.21; paired display-list cursor and finaliser identified in original MIPS. Four additional reciprocal reference-only metadata records. No runtime hook or native build. Source-only F3DEX geometry packer emits bounded vertex batches, explicit relocations and signed-s16 rounded triangles; rejects invalid coordinates, oversize and bad relocations.
