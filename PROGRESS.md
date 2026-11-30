@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — first collision render packet (research only)
+
+- Original graphics evidence independently checked: USA F3DEX 1.23, JP 1.21; paired display-list cursor and finaliser identified in original MIPS. Four additional reciprocal reference-only metadata records. No runtime hook or native build. Source-only F3DEX geometry packer emits bounded vertex batches, explicit relocations and signed-s16 rounded triangles; rejects invalid coordinates, oversize and bad relocations.
+- 10 targeted tests passed; exact same USA/JP file 211 wall packet (17 triangles, 816 vertex bytes, 160 command bytes), full block 2430 triangles and 138032 bytes. Both ROMs authenticated; no extracted game data committed. Next: verify world matrices, graphics-state setup, segment bindings, frame bank allocation/lifetime and then a wall-only live rendering test. Full hosted regression required before merge.
+
 ## 30 November 2026 — collision geometry decoder and loader mapping (research only)
 
 - Authenticated live stable/decomp face34b5377bbb31d67d69b1261eb25b94cbc425 source archive and exact tree, original expanded USA/JP hashes; shell GitHub DNS unavailable. Decode original 20-byte planes, 6-byte tree records and signed group bounds; correct scanner file labels to canonical one-based IDs. Original loader directly resolves 371 selectors in each region, 363 non-null, 205 distinct blocks, all decoded. 340 non-null pairs byte-identical. Source-only decoder, OBJ export and capture geometry check in `decomp/research/collision_geometry_20261130/`.
