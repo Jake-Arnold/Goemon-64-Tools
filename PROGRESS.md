@@ -3,6 +3,10 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — temporary USA69 report transport (not a promotion branch)
+
+- Local current-base G2 for all 69 USA candidates passed. This disposable branch only regenerates the canonical JSON projection from the measured proof and uploads the exact locally verified public report Git blob; it is never merged. No ROMs, binaries or private inputs are transferred. The existing full PR CI and branch routing gates remain mandatory.
+
 ## 30 November 2026 — Pending USA 69 source checkpoint (research only)
 
 - Reauthenticated live stable/decomp `face34b5377bbb31d67d69b1261eb25b94cbc425`, exact source archive ZIP digest `056f90a9221c55ef0301204d08f303ba3de90ae9112f66495efeb63dcc2c10bb` and Git tree `caaf9a14383a7297b90eb379baf08748eff8dbcc`. Checked all 69 candidate and negative source hashes against the previous replay manifest; none is accepted in the current USA canonical inventory. Existing canonical USA 3,533 and Japan 3,547 integrity checks PASS. Fresh original USA baseline rebuilt with pinned upstream and authentic IDO; expanded ROM SHA-1 `6ea0ed71032ce08fc2745f412d84936382197494`, ELF SHA-256 `83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038`. Native canonical predecessor reconstruction is not yet complete at this checkpoint.

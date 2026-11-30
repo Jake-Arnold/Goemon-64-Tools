@@ -1,0 +1,51 @@
+name: Temporary USA69 verified report transport
+on:
+  push:
+    branches: [decomp/usa69-report-transport-20261130]
+permissions:
+  contents: write
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reproduce exact locally verified canonical projection
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install -r requirements.txt
+          "$RUNNER_TEMP/venv/bin/python" - <<'PY'
+          import json
+          from pathlib import Path
+          from decomp.batch_registry import usa_documents
+          combined, inventory = usa_documents()
+          p = Path("decomp/results")
+          (p / "combined.json").write_text(json.dumps(combined, separators=(",", ":")) + "\n")
+          assert (p / "inventory.json").read_text() == json.dumps(inventory, indent=2) + "\n"
+          PY
+          test "$(git hash-object decomp/results/combined.json)" = a44af6a0466727bc34d9950a0c45bcdb7935b032
+          test "$(git hash-object decomp/results/inventory.json)" = 1f8059f47b3e19ad0bd8bd572360cdd6923875b8
+          test "$(git hash-object decomp/results/usa_pending_replay_usa69_g2_20261130.json)" = 798967db5d07798a09ffb1bd1a016cdd8a0292d2
+          "$RUNNER_TEMP/venv/bin/python" -m decomp.promotion_integrity --validate
+          "$RUNNER_TEMP/venv/bin/python" -m decomp.batch_registry
+      - name: Upload only the exact public JSON Git blob
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/$GITHUB_REPOSITORY/git/ref/heads/stable/decomp --jq .object.sha)" = face34b5377bbb31d67d69b1261eb25b94cbc425
+          test "$(gh api repos/$GITHUB_REPOSITORY/git/ref/heads/decomp/pending-usa69-native-replay --jq .object.sha)" = d096d0da49ae29d183e4963eb5b26b7119615dbc
+          python3 - <<'PY' > "$RUNNER_TEMP/blob.json"
+          import base64, json
+          from pathlib import Path
+          print(json.dumps({"content":base64.b64encode(Path("decomp/results/combined.json").read_bytes()).decode("ascii"),"encoding":"base64"}))
+          PY
+          result=$(gh api --method POST repos/$GITHUB_REPOSITORY/git/blobs --input "$RUNNER_TEMP/blob.json" --jq .sha)
+          test "$result" = a44af6a0466727bc34d9950a0c45bcdb7935b032
+          echo "Verified public report blob: $result"
