@@ -145,7 +145,7 @@ def root_dependencies(ram,bank,tail_start,tail_end):
         last_root_color_image=image,exclusive_tail_proven=False)
 
 
-def inspect_pair(console,region,limit=60):
+def capture_plan(console,region,limit=60):
     camera_pc,final_pc=a.PROFILES[region][3:5]
     console.add_breakpoint(camera_pc);console.add_breakpoint(final_pc)
     camera=None;reason='no matching scene'
@@ -172,15 +172,19 @@ def inspect_pair(console,region,limit=60):
                 payload,plan=make_plan(bank,cmds,v,g,rel)
                 deps=root_dependencies(final[0],bank,bank.cursor,bank.cursor+len(payload)+16)
                 graph=list_graph.inspect(console.read,bank.start,bank.cursor,bank.cursor,bank.cursor+len(payload)+16)
-                return dict(schema='goemon-wall-tail-plan-v1',region=region,loader_selection=[2,2],
+                report=dict(schema='goemon-wall-tail-plan-v1',region=region,loader_selection=[2,2],
                     full_collision_block_match=True,viewport_scale=list(viewport[:4]),viewport_translate=list(viewport[4:]),
                     same_bank_audit=audit,geometry=stats,plan=plan,root_dependencies=deps,display_list_graph=graph,
                     caveat='Offline plan only; no guest writes, no proven nested-list tail ownership or RSP/RDP state restoration')
+                return report,bank,payload
             elif pc==final_pc:camera=None
             else:raise RuntimeError('unexpected breakpoint PC')
         except ValueError as exc:camera=None;reason=str(exc)
     raise RuntimeError('no valid tail plan: '+reason)
 
+
+def inspect_pair(console,region,limit=60):
+    return capture_plan(console,region,limit)[0]
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('rom',type=Path);p.add_argument('--out',type=Path,required=True)

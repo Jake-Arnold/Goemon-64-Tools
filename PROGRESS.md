@@ -3,6 +3,12 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — live JP display-list traversal and RDP image-range audit (research only)
+
+- User-supplied live JP tail audit confirmed original file 211's complete collision block, same-frame camera/viewport and graphics prefix. Traversed 7,506 supported commands, 205 display-list calls, 86 distinct entries. No explicit overlapping reference found, but image extents and exclusive allocation were unresolved. 17 triangles, 1,120-byte aligned append, 67,232-byte estimated slack. No raw capture or dynamic addresses committed.
+- Added conservative read-only RDP texture-load and color/depth image-range estimates, alignment margin, final color/scissor summary and explicit unresolved/overlap reporting. 42 read-only targeted Python tests passed (six new), including nested texture overlap. Estimates are not hardware DMA or exclusive allocation proof. The normal collector remains read-only.
+- Separately prepared an opt-in disposable one-frame local prototype, five further mock tests passed (47 total locally). No actual guest write or rendered frame observed in this environment. Runtime-write code is not included in this decomp PR; requires separate toolkit-specific review before integration. No native IDO attempt, no G2 delta, no new address discovery. Next: fresh live image audit, strictly guarded local test if accepted, independent screenshot verification, state restoration and allocator proof before persistent ROM mod.
+
 ## 30 November 2026 — collision wall native append planning (research only)
 
 - Original expanded USA/JP SHA-1s rechecked; exact prior PR #316 research/test blob hashes and base archive checksum verified. Original finaliser writes E9/B8 then computes task data length from cursor; proposed append uses segment-zero branch over inline aligned vertices, same-frame viewport/perspective/matrix replay, untextured unlit opaque shade, no depth writes. Both original file 211 blocks yield identical 1,112-byte wall append with illustrative camera addresses and prior cursor usage; estimated slack 67,240 bytes after native terminator. No actual append, patch or render.

@@ -6,6 +6,7 @@ image extents, unsupported commands and segment state never grant write access.
 from __future__ import annotations
 import struct
 from . import frame_audit as a
+from .rdp_extent import ImageAudit
 
 RAM=0x400000
 
@@ -16,6 +17,7 @@ def inspect(read, root_start, root_end, tail_start, tail_end, budget=16000):
     if not 1<=budget<=16000:raise ValueError('invalid graph budget')
     segments={}; cached={}; overlaps=set(); unknown=set(); images=set(); opcounts={}; calls=0
     count=0; active=set(); distinct=set(); complete=True
+    image_audit=ImageAudit(tail_start,tail_end)
     def mark(kind):unknown.add(kind)
     def read_cmd(pc):
         a.guest_offset(pc,8,RAM)
@@ -68,12 +70,13 @@ def inspect(read, root_start, root_end, tail_start, tail_end, budget=16000):
                     length=64 if op==1 else x&0xffff if op==3 else ((x>>10)&63)*16
                     span(resolve(y),length,'matrix/viewport/vertex DMA')
                 elif op in (0xfd,0xfe,0xff):
-                    addr=resolve(y);images.add(op);mark('unresolved texture/framebuffer extent')
+                    addr=resolve(y);images.add(op);image_audit.image(op,x,addr)
                     if addr is not None and tail_start<=addr<tail_end:overlaps.add('image base')
                 elif op in (0xb0,0xbe,0xaf):
                     # Cannot determine conditional result or effects of new ucode.
                     mark('conditional control or ucode load');complete=False;return
                 elif op in (0xe4,0xe5):
+                    image_audit.command(x,y)
                     # Texture rectangles consume two following immediate words.
                     # Do not treat those data words as independent commands.
                     if count+2>budget:mark('command budget exhausted');complete=False;return
@@ -82,12 +85,15 @@ def inspect(read, root_start, root_end, tail_start, tail_end, budget=16000):
                         if pc%8 or not 0x80000000<=pc<=0x803ffff8:mark('invalid rectangle span');complete=False;return
                         span(pc,8,'rectangle command');read_cmd(pc);pc+=8;count+=1
                 elif op in (0,0xb1,0xb2,0xb3,0xb4,0xb5,0xb6,0xb7,0xb9,0xba,0xbb,0xbc,0xbd,0xbf) or 0xe6<=op<=0xfc:
-                    pass
+                    image_audit.command(x,y)
                 else:mark('unsupported opcode');complete=False;return
             if limit is None:mark('unterminated nested list');complete=False
         finally:active.remove(entry)
     walk(root_start,root_end)
+    extent=image_audit.report()
+    if extent['unresolved']:mark('unresolved texture/framebuffer extent')
+    overlaps.update(extent['overlaps'])
     return dict(commands_inspected=count,display_list_calls=calls,distinct_list_entries=len(distinct),
                 traversal_complete=complete,unresolved_categories=sorted(unknown),
                 explicit_overlap_categories=sorted(overlaps),image_command_types=[hex(x) for x in sorted(images)],
-                exclusive_tail_proven=False)
+                image_extent_audit=extent,exclusive_tail_proven=False)
