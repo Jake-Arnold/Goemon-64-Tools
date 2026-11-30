@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.90 — Unified Frame Inspector
+# Goemon Speedrun Tools v0.11.91 — Movement capture analysis
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.91 — Movement capture analysis (experimental)
+
+Open **Movement Inspector** from either Frame Inspector backend to analyse the current recording or an existing JSON export. It adds movement magnitude/limit comparisons, sample displacement, angular calibration, X/Z plots, manual wall-tangent projection and JSON/CSV/TSV export without new game-memory reads or writes. Manual watch names and captured pointer equality do not establish live player identity; raw sample differences are explicitly unverified, not native updates. Automatic player resolution, overlay scratch watches and instruction tracing are not enabled. See [Movement diagnostics](docs/MOVEMENT_DIAGNOSTICS.md).
 
 ## v0.11.90 — Unified Frame Inspector
 

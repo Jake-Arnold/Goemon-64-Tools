@@ -11,6 +11,7 @@ import threading
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 
+from practice.movement_diagnostics_ui import open_movement_inspector
 from practice.mupen_native import PREFIX, write_trace
 
 JP_CONTROLLER_WATCHES = '\n'.join(f'{name} {kind} @research:controller_japan_{name}' for name,kind in (
@@ -106,6 +107,7 @@ class NativeFrameUi:
         ttk.Button(row,style='Inspector.TButton',text='Run timeline',command=self.step).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Export CSV / JSON',command=self.export).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Compare JSON',command=self.compare).pack(side='left')
+        ttk.Button(row,style='Inspector.TButton',text='Movement Inspector',command=lambda:open_movement_inspector(self.root, lambda:self.report)).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Clear comparison',command=self.clear_compare).pack(side='left')
         edit=ttk.Frame(body);edit.pack(fill='x');edit.columnconfigure(0,weight=1);edit.columnconfigure(1,weight=1)
         ttk.Label(edit,text='Watches: name type address / root->hex offset (s16 supported)').grid(row=0,column=0,sticky='w')
