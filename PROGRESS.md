@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 30 November 2026 — first live Japanese collision camera projection (research only)
+
+- User-supplied original retail JP console audit passed both stopped collision prefix checks for loader 2/2 (file 211), same graphics bank/generation, unchanged camera matrices and root display-list prefix. 16,752 command bytes used; theoretical remaining 68,368; 67,248 estimated wall packet slack, not exclusive free storage. Private capture and raw matrix values not committed.
+- Both expanded original ROM hashes rechecked. Offline homogeneous clipping of the 17 rounded plane-323 wall triangles through the captured candidate camera transform finds 11 nonzero-area partially clipped triangles, none fully inside. Mathematical projection only; no screenshot alignment, actual viewport/depth state or live drawing proof. Source-only projector and six new tests; 27 targeted collision tests passed. Fixed startup non-UTF-8 Pexpect decoding, strict protocol checks unchanged. No native IDO attempt, G2 delta, new addresses or ROM patch. Next: verify actual viewport/world graphics state and exclusive allocation before bounded native wall rendering.
+
 ## 30 November 2026 — original-ROM live graphics collector (research only)
 
 - New standalone Mupen64Plus 2.6.0 console debugger collector, uses two original execution-breakpoint PCs, strict bounded stopped reads, retail and original instruction signature checks, loader selection 2/2, collision prefix evidence and same-bank camera/final audit. Decodes candidate 16.16 matrices into scoped JSON, no raw RAM dump or guest writes. No new address discoveries; existing documented references reused.

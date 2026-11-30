@@ -191,7 +191,7 @@ def main():
     for name in ('corelib','configdir','plugindir'):
         value=getattr(args,name)
         if value:argv.extend(['--'+name,value])
-    child=pexpect.spawn(args.emulator,argv+[str(args.rom.resolve())],encoding='utf-8',echo=False,timeout=30)
+    child=pexpect.spawn(args.emulator,argv+[str(args.rom.resolve())],encoding='utf-8',codec_errors='replace',echo=False,timeout=30)
     console=Console(child)
     try:
         console.wait_stop();console.play()
