@@ -2700,6 +2700,50 @@
         "proof": "results/usa_pending_replay_usa69_g2_20261130.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "exec_batch17_30",
+      "namespace": "exb017",
+      "base_commit": "92dd6ed6",
+      "research_dir": "research/exec_batch17_20261201",
+      "usa": {
+        "added": 20,
+        "bytes": 2800,
+        "manifest_sha256": "71448642d127e3f4498962a322f4cd7a3287f12bbddfb78cbd168115ccd21a01",
+        "prior_elf_sha256": "fc6808c0c331bb7bb27861a85f4832c697bdb159bbb1be359de1cd0977b4eb9f",
+        "elf_sha256": "5062535ce81b5aad9421360e0827d48fd03654886f5fe6fd137ada0d4b78d05a",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb017/func_80007D40_8940.c.o",
+            "D_801529D8_1535D8"
+          ],
+          [
+            "build/usa/src/exb017/func_801E5274_5A1184.c.o",
+            "D_8015C5E3"
+          ],
+          [
+            "build/usa/src/exb017/func_801F1AF8_61CED8.c.o",
+            "D_3AE16"
+          ]
+        ],
+        "proof": "results/usa_exec_batch17_30_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 10,
+        "bytes": 1260,
+        "manifest_sha256": "1f8cb4c1b9cfe5f66f67921616f567b8795560bde6b88a71cd67f7594b1b412d",
+        "prior_elf_sha256": "53d3be1325129da2bfd975931b733227375b61c39d95233280f789da216591fd",
+        "elf_sha256": "2e3c4a9ef33149afd9c34482e74bd24dd624d4a6a7faa198a7a9975b60e0f045",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb017/func_801F7228_621CA8.c.o",
+            "D_3AE16"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch17_30_g2_20261126.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {
