@@ -1,0 +1,31 @@
+#include "m2c_types.h"
+
+extern u8 func_801E2188_59E158[];
+extern u8 D_08000BD4_742234[];
+extern u8 D_08000BD8_742238[];
+extern u8 D_08000BDC_74223C[];
+extern u8 D_80201514_5BD4E4[];
+
+void func_080000DC_74173C(void *arg0, s32 arg1) {
+    void *temp_v0;
+    u8 temp_v0_2;
+
+    temp_v0 = M2C_FIELD(arg0, void **, 0x84);
+    if ((*(f32 *)D_08000BD4_742234 <= M2C_FIELD(temp_v0, f32 *, 8)) &&
+        (M2C_FIELD(temp_v0, f32 *, 8) <= *(f32 *)D_08000BD8_742238) &&
+        (*(f32 *)D_08000BDC_74223C <= M2C_FIELD(temp_v0, f32 *, 0x10)) &&
+        (M2C_FIELD(temp_v0, f32 *, 0x10) <= -245.0f)) {
+        temp_v0_2 = M2C_FIELD(*(void **)D_80201514_5BD4E4, u8 *, 0xCC);
+        if ((temp_v0_2 == 0x14) || (temp_v0_2 == 0x15)) {
+            M2C_FIELD(arg0, u16 *, 0x8A)++;
+            if (M2C_FIELD(arg0, u16 *, 0x8A) == 0xB4) {
+                ((void (*)(s32, void *))func_801E2188_59E158)(0x28, arg0);
+                M2C_FIELD(arg0, u16 *, 0x8A) = 0;
+            }
+        } else {
+            M2C_FIELD(arg0, u16 *, 0x8A) = 0;
+        }
+    } else {
+        M2C_FIELD(arg0, u16 *, 0x8A) = 0;
+    }
+}
