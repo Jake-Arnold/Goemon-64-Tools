@@ -3,6 +3,10 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 1 December 2026 — Gameplay interaction semantic research (metadata only)
+
+- Added [gameplay interaction notes](docs/GAMEPLAY_INTERACTION_RESEARCH_20261201.md): probable Dogo Hot Springs timed HP recovery (pending Batch #19), likely automatic rice-ball recovery (merged Batch #17), and follow-up actor/waypoint/event/durability leads. Pinned source links, evidence and negative-control plans distinguish observed code from unverified scene/action identities. No source, proof, canonical counts, or toolkit permissions changed. Native/runtime tests not run; review and hosted CI pending.
+
 ## 1 December 2026 — Swarm Wave 17 6× Neon Low Batch #18 (`exec_batch18_51`, USA +31 / Japan +20)
 
 - Authenticated live `stable/decomp@82f78b85` (after PR #317 / Batch #17 passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).
