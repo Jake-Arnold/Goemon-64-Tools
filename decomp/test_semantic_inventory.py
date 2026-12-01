@@ -78,6 +78,39 @@ class SemanticInventoryTests(unittest.TestCase):
         row = self.index['japan_0', 'func_80023AB0_246B0']
         self.assertEqual(row['semantic_alias'], 'set_flag_bank_a')
 
+    def test_gameplay_transfer(self):
+        from decomp.semantic_gameplay import GROUPS, NOTE
+        import hashlib
+        self.assertEqual(sum(len(members) for _, members in GROUPS), 12)
+        note = (si.ROOT / NOTE).read_bytes()
+        self.assertEqual(hashlib.sha1(b'blob ' + str(len(note)).encode() + b'\0' + note).hexdigest(),
+                         'ae7c0d3b0f7bcdc5ebf35f6f018522732e1035bf')
+        for _, members in GROUPS:
+            for region, name, owner, size, sha, calls, callbacks in members:
+                row = self.index[region, name]
+                self.assertEqual((row['owner'], row['size'], row['source']['sha256']), (owner, size, sha))
+                self.assertEqual(row['behavior_confidence'], 'Confirmed')
+                self.assertIn(NOTE, row['evidence'])
+                self.assertTrue(set(calls) <= set(row['callees']))
+                self.assertEqual(row['installed_callbacks'], list(callbacks))
+                self.assertFalse(set(callbacks) & set(row['callees']))
+        hot = self.index['usa', 'func_080000DC_73D4AC']
+        self.assertEqual(hot['role_confidence'], 'Confirmed')
+        self.assertEqual(hot['gameplay_role_confidence'], 'High')
+        self.assertIn('+40', hot['behavior'])
+        self.assertEqual(hot['counterpart']['name'], 'func_080000DC_74173C')
+        rice = self.index['usa', 'func_801E5274_5A1184']
+        self.assertIn('No separate zero-HP predicate', rice['behavior'])
+        self.assertIsNone(rice['counterpart'])
+        self.assertEqual(self.index['japan_0', 'func_80224ED8_5E0468']['role_confidence'], 'Medium')
+
+    def test_gameplay_rejects_stale_source(self):
+        from decomp.semantic_gameplay import refine_gameplay
+        index = copy.deepcopy(self.index)
+        index['usa', 'func_801DCD48_598C58']['source']['sha256'] = '0' * 64
+        with self.assertRaisesRegex(ValueError, 'Stale gameplay evidence'):
+            refine_gameplay(index, si.ROOT, None)
+
     def test_unknown_is_not_promoted_by_complex_syntax(self):
         self.assertEqual(si.classify_body('if (x) { f(); }', 'usa')[0], 'Unknown')
         self.assertEqual(si.classify_body('return 3;', 'usa')[0], 'Medium')

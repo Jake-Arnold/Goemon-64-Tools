@@ -2,18 +2,22 @@
 
 > **Historical archives:** Full prior continuation logs are preserved verbatim in [CONTINUE_HISTORY_20261126.md](CONTINUE_HISTORY_20261126.md) (91 KB) and [CONTINUE_HISTORY_20261121.md](CONTINUE_HISTORY_20261121.md) (167 KB).
 
-## Current Canonical State (`stable/decomp` after Batch #14 `exec_batch14_40`)
+## Batch #20 (`exec_batch20_84`, full local native G2; hosted CI required before merge)
+
+This candidate promotes USA +52 / +8,556 B and Japan +32 / +5,272 B (+84 / +13,828 B total, 100% standard `-O2`) from `stable/decomp@7b5f8f82` via combined Swarm Waves 20 + 21 (`12× fresh gemini-4-neon-low`, 53/107 direct USA hits minus 1 held `MIXED_C_OWNER` case `func_80036448_37048` in `src/object_flags.c`) plus zero-token Japan mirroring — pushing USA to `3,766` C (`3,779` incl. 13 upstream = `51.23%`, `<3,600` ASM) and Japan to `3,650` C. The current source-tree counts below become canonical once the topic PR merges after full hosted CI and branch routing.
+
+## Current source-tree state (`exec_batch20_84`; canonical after required PR merge)
 
 | Region | Reconstructed C | Matching Bytes | Remaining ASM | Total Positive ELF FUNCs | Expanded 32 MiB SHA-1 | Retail 16 MiB SHA-1 | Semantic Relocs | Stable Globals |
 | --- | ---: | ---: | ---: | ---: | --- | --- | ---: | ---: |
-| **USA** | **3,529** *(+13 upstream = 3,542)* | **259,300** | **3,834** | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
-| **Japan (`japan_0`)** | **3,393** | **240,424** | **3,983** | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
+| **USA** | **3,766** *(+13 upstream = 3,779)* | **297,500** | **3,597** | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
+| **Japan (`japan_0`)** | **3,650** | **277,636** | **3,726** | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
 
 - **Pinned upstream:** `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`
 - **Authentic compiler:** SGI IDO 5.3 `cc` SHA-256 `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`
-- **Current canonical ELF SHA-256s:**
-  - USA 3,529: `35e66b1fbcac6bfbed677f4f4b220ee8e006332eaa476c72a590b43af8c105e9`
-  - Japan 3,393: `dd315530109d5597f36696fe39cabcd02ee78c135dad60ef26845a70962bc059`
+- **Current source-tree successor ELF SHA-256s:**
+  - USA 3,766: `3d5c57fd679321ae340d9bba54bd532dae6acdb179c990dd186c3a93aeb389b6`
+  - Japan 3,650: `6cf04fb5e3af1b28fedb5b8f3cf417806bf63dd2298345d99a8c949a36179835`
 
 ## Unified Data-Driven Promotion Workflow (All Future Batches)
 
@@ -33,7 +37,7 @@ All promotions after `promo36_promotion` use the single declarative batch regist
 
 ## Next High-Value Targets
 
-- **Ready open research PR:** **#266** (2 JP transition functions, 280 B, clean named relocations).
+- **Pending replay residual:** 69 USA standard standalone candidates passed full canonical G2 in this successor. Two USA standard cases remain ASM: `func_8000B51C_C11C` (ABS FUNC/NOTYPE) and `func_80023788_24388` (mixed C/ASM owner). Twenty special-flag candidates (both regions) and seventeen other relocation/ownership blockers remain research-only; Japan's 33 standard candidates were promoted in #309.
 - **Shadow/dual-reference research PRs:** **#283** (6 float-pool warp helpers, 712 B), **#267** (2 JP controller handlers, 632 B), **#279** residual (2 exit decoders, 896 B).
 - **Near-miss executor queue:** 77 compact 2.5–3.5 KB task packets (38 USA + 39 JP, <=6 differing words) exported by `scripts/harvest_zero_token.py`.
 - **Cross-region multi-function donors:** ~32 remaining USA->JP fingerprint-matched pairs that only need header/extern resolution.

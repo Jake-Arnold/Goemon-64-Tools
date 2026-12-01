@@ -2507,6 +2507,551 @@
         "proof": "results/japan_0_exec_batch14_40_g2_20261126.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "pending_replay_jp33",
+      "namespace": "pendingjp33",
+      "base_commit": "997dc92c69ef8170a14eae4b4086a78aca6f0dd8",
+      "research_dir": "research/pending_native_replay_20261127",
+      "japan_0": {
+        "added": 33,
+        "bytes": 6096,
+        "manifest_sha256": "5e889210f6c07bcbdb14c4182f9652005e33a83fa2fe438ebcfddfed6ea7221c",
+        "prior_elf_sha256": "dd315530109d5597f36696fe39cabcd02ee78c135dad60ef26845a70962bc059",
+        "elf_sha256": "fe1e4143bac0d8fbcfc4eaba208957080c1c9f4f879d99616c32caefa7f8cca9",
+        "guarded_abs": [],
+        "proof": "results/japan_0_pending_replay_jp33_g2_20261128.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "colab_donor_wave125",
+      "namespace": "colabwave125",
+      "base_commit": "4b95994e8c33f03acd7c68fe630f1627a646e399",
+      "research_dir": "research/colab_donor_wave125_20261128",
+      "usa": {
+        "added": 4,
+        "bytes": 408,
+        "manifest_sha256": "ebfabe5c33ca773afd30a9df38ba7d2ec052c832f91bf438d886ff32992d1c98",
+        "prior_elf_sha256": "35e66b1fbcac6bfbed677f4f4b220ee8e006332eaa476c72a590b43af8c105e9",
+        "elf_sha256": "27093e500c0534b645ec430585076de3d7b29950b15eca75beb5b08318018a26",
+        "guarded_abs": [],
+        "proof": "results/usa_colab_donor_wave125_g2_20261128.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 121,
+        "bytes": 15224,
+        "manifest_sha256": "74e720eee70e098e1b942f1af537c066c3f82ee973917a7795a7655f452815f9",
+        "prior_elf_sha256": "fe1e4143bac0d8fbcfc4eaba208957080c1c9f4f879d99616c32caefa7f8cca9",
+        "elf_sha256": "53d3be1325129da2bfd975931b733227375b61c39d95233280f789da216591fd",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/colabwave125/func_801D0CBC_58CC8C.c.o",
+            "D_3ADDF"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801D0CF0_5FB770.c.o",
+            "D_3ADDF"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801E05E8_60B068.c.o",
+            "D_3B07C"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801FC9AC_5B897C.c.o",
+            "D_3AFE0"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_801FFC9C_5BBC6C.c.o",
+            "D_3AE23"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_80212090_699790.c.o",
+            "D_3ADD2"
+          ],
+          [
+            "build/japan_0/src/colabwave125/func_802120D0_67B7C0.c.o",
+            "D_3ADB2"
+          ]
+        ],
+        "proof": "results/japan_0_colab_donor_wave125_g2_20261128.json",
+        "sdk_flags": {
+          "func_8003CB94_3D794": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_801D0CBC_58CC8C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_801D0CF0_5FB770": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_801FFC9C_5BBC6C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pending_replay_usa69",
+      "namespace": "pendingusa69",
+      "base_commit": "face34b5377bbb31d67d69b1261eb25b94cbc425",
+      "research_dir": "research/pending_usa_replay_20261130",
+      "usa": {
+        "added": 69,
+        "bytes": 12600,
+        "manifest_sha256": "414375e7c48e0d4d6df7d6078db3a8d00bec24e7bea00aa22543b975d1ffc3a1",
+        "prior_elf_sha256": "27093e500c0534b645ec430585076de3d7b29950b15eca75beb5b08318018a26",
+        "elf_sha256": "fc6808c0c331bb7bb27861a85f4832c697bdb159bbb1be359de1cd0977b4eb9f",
+        "guarded_abs": [
+          [
+            "build/usa/src/pendingusa69/func_80002040_2C40.c.o",
+            "D_3ADD4"
+          ],
+          [
+            "build/usa/src/pendingusa69/func_801CB5D0_5874E0.c.o",
+            "D_8020C860_5C8770"
+          ]
+        ],
+        "proof": "results/usa_pending_replay_usa69_g2_20261130.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "exec_batch17_30",
+      "namespace": "exb017",
+      "base_commit": "92dd6ed6",
+      "research_dir": "research/exec_batch17_20261201",
+      "usa": {
+        "added": 20,
+        "bytes": 2800,
+        "manifest_sha256": "71448642d127e3f4498962a322f4cd7a3287f12bbddfb78cbd168115ccd21a01",
+        "prior_elf_sha256": "fc6808c0c331bb7bb27861a85f4832c697bdb159bbb1be359de1cd0977b4eb9f",
+        "elf_sha256": "5062535ce81b5aad9421360e0827d48fd03654886f5fe6fd137ada0d4b78d05a",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb017/func_80007D40_8940.c.o",
+            "D_801529D8_1535D8"
+          ],
+          [
+            "build/usa/src/exb017/func_801E5274_5A1184.c.o",
+            "D_8015C5E3"
+          ],
+          [
+            "build/usa/src/exb017/func_801F1AF8_61CED8.c.o",
+            "D_3AE16"
+          ]
+        ],
+        "proof": "results/usa_exec_batch17_30_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 10,
+        "bytes": 1260,
+        "manifest_sha256": "1f8cb4c1b9cfe5f66f67921616f567b8795560bde6b88a71cd67f7594b1b412d",
+        "prior_elf_sha256": "53d3be1325129da2bfd975931b733227375b61c39d95233280f789da216591fd",
+        "elf_sha256": "2e3c4a9ef33149afd9c34482e74bd24dd624d4a6a7faa198a7a9975b60e0f045",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb017/func_801F7228_621CA8.c.o",
+            "D_3AE16"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch17_30_g2_20261126.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "exec_batch18_51",
+      "namespace": "exb018",
+      "base_commit": "82f78b85",
+      "research_dir": "research/exec_batch18_20261201",
+      "usa": {
+        "added": 31,
+        "bytes": 4824,
+        "manifest_sha256": "91676fe8370c3300e71789b13c741b68a28a3d498d245a1b7d806e1b2ddacef1",
+        "prior_elf_sha256": "5062535ce81b5aad9421360e0827d48fd03654886f5fe6fd137ada0d4b78d05a",
+        "elf_sha256": "398168419e1abac0aba51cba5a95d8292e59ba5de23d517280bce36bcf8f02dc",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb018/func_08001EAC_6B514C.c.o",
+            "D_8015CDB8"
+          ],
+          [
+            "build/usa/src/exb018/func_80005900_6500.c.o",
+            "D_801673A4_167FA4"
+          ],
+          [
+            "build/usa/src/exb018/func_80005900_6500.c.o",
+            "D_801673AC_167FAC"
+          ],
+          [
+            "build/usa/src/exb018/func_80005900_6500.c.o",
+            "D_801673B0_167FB0"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_8014FA54_150654"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_80150014_150C14"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_8016DAC4_16E6C4"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_8016DADA_16E6DA"
+          ],
+          [
+            "build/usa/src/exb018/func_80035DFC_369FC.c.o",
+            "D_8016DAD8_16E6D8"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB870_6A9D30.c.o",
+            "D_801671F0_167DF0"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB870_6A9D30.c.o",
+            "D_80167390"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB8F4_6A9DB4.c.o",
+            "D_801671F0_167DF0"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB8F4_6A9DB4.c.o",
+            "D_80167390"
+          ],
+          [
+            "build/usa/src/exb018/func_801CD028_65FED8.c.o",
+            "D_801E9914_67C7C4"
+          ],
+          [
+            "build/usa/src/exb018/func_801CD028_65FED8.c.o",
+            "D_801E9930_67C7E0"
+          ],
+          [
+            "build/usa/src/exb018/func_801CD028_65FED8.c.o",
+            "D_801E9938_67C7E8"
+          ],
+          [
+            "build/usa/src/exb018/func_801E1B60_59DA70.c.o",
+            "D_3AE22"
+          ],
+          [
+            "build/usa/src/exb018/func_801E1B60_59DA70.c.o",
+            "D_800C7AE3"
+          ],
+          [
+            "build/usa/src/exb018/func_801EEA6C_619E4C.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/exb018/func_801FABF8_625FD8.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/exb018/func_80208440_633820.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/exb018/func_802095E8_6349C8.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof": "results/usa_exec_batch18_51_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 20,
+        "bytes": 3216,
+        "manifest_sha256": "b95d1fdd29b1ab8ee7238598c89520e1b6edf2da02fa8c21a34dc2f7d6e0f228",
+        "prior_elf_sha256": "2e3c4a9ef33149afd9c34482e74bd24dd624d4a6a7faa198a7a9975b60e0f045",
+        "elf_sha256": "4404595626dcc892a984155ee2a16f8cfc3965627d9aac5384c5c25ccc23e11b",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb018/func_801F419C_61EC1C.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/japan_0/src/exb018/func_8020DB70_6385F0.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/japan_0/src/exb018/func_8020ED18_639798.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch18_51_g2_20261126.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "exec_batch19_102",
+      "namespace": "exb019",
+      "base_commit": "1262e0d3",
+      "research_dir": "research/exec_batch19_20261201",
+      "usa": {
+        "added": 61,
+        "bytes": 9012,
+        "manifest_sha256": "572192f35b0ea635fda6ace8d4042ec5adbd97451178f57d2d6d8c1b28688be1",
+        "prior_elf_sha256": "398168419e1abac0aba51cba5a95d8292e59ba5de23d517280bce36bcf8f02dc",
+        "elf_sha256": "202d5f0fdf13a6ad1a4df3955a329fd868488ac7bb8edb1b915d81f83e10ee49",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb019/func_080017D4_7028D4.c.o",
+            "D_8015CDB6"
+          ],
+          [
+            "build/usa/src/exb019/func_08002918_6B5BB8.c.o",
+            "D_3ADCE"
+          ],
+          [
+            "build/usa/src/exb019/func_080051F4_6C4944.c.o",
+            "D_3ADCE"
+          ],
+          [
+            "build/usa/src/exb019/func_80005984_6584.c.o",
+            "D_801673A0_167FA0"
+          ],
+          [
+            "build/usa/src/exb019/func_80005984_6584.c.o",
+            "D_801673A8_167FA8"
+          ],
+          [
+            "build/usa/src/exb019/func_80005984_6584.c.o",
+            "D_801673B0_167FB0"
+          ],
+          [
+            "build/usa/src/exb019/func_80035BF8_367F8.c.o",
+            "D_8014F9B8_1505B8"
+          ],
+          [
+            "build/usa/src/exb019/func_80035BF8_367F8.c.o",
+            "D_8016DAC8_16E6C8"
+          ],
+          [
+            "build/usa/src/exb019/func_80035BF8_367F8.c.o",
+            "D_8016DADC_16E6DC"
+          ],
+          [
+            "build/usa/src/exb019/func_80035C7C_3687C.c.o",
+            "D_800C8578_C9178"
+          ],
+          [
+            "build/usa/src/exb019/func_80035C7C_3687C.c.o",
+            "D_8016DACC_16E6CC"
+          ],
+          [
+            "build/usa/src/exb019/func_80035C7C_3687C.c.o",
+            "D_8016DADE_16E6DE"
+          ],
+          [
+            "build/usa/src/exb019/func_80035D00_36900.c.o",
+            "D_800C8578_C9178"
+          ],
+          [
+            "build/usa/src/exb019/func_80035D00_36900.c.o",
+            "D_8016DAD4_16E6D4"
+          ],
+          [
+            "build/usa/src/exb019/func_80035D00_36900.c.o",
+            "D_8016DAE2_16E6E2"
+          ],
+          [
+            "build/usa/src/exb019/func_80035EEC_36AEC.c.o",
+            "D_8016DAD8_16E6D8"
+          ],
+          [
+            "build/usa/src/exb019/func_801DBF20_607300.c.o",
+            "D_800AA80"
+          ],
+          [
+            "build/usa/src/exb019/func_80212660_671610.c.o",
+            "D_80217F28_676ED8"
+          ],
+          [
+            "build/usa/src/exb019/func_80212660_671610.c.o",
+            "D_80217F2C_676EDC"
+          ],
+          [
+            "build/usa/src/exb019/func_80212660_671610.c.o",
+            "D_80217F94_676F44"
+          ]
+        ],
+        "proof": "results/usa_exec_batch19_102_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 41,
+        "bytes": 6144,
+        "manifest_sha256": "fd60d937075fdc34cf1eb5274da3657a2a4eb3b8b190d5dcf1c3a0a5d5bf9e08",
+        "prior_elf_sha256": "4404595626dcc892a984155ee2a16f8cfc3965627d9aac5384c5c25ccc23e11b",
+        "elf_sha256": "96a4433a81f9071e81f8bb3dc3c42f7fef52fbac70a7fc3dcd5750a189b201eb",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb019/func_080051FC_6C93BC.c.o",
+            "D_3ADCE"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch19_102_g2_20261126.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "exec_batch20_84",
+      "namespace": "exb020",
+      "base_commit": "7b5f8f82",
+      "research_dir": "research/exec_batch20_20261201",
+      "usa": {
+        "added": 52,
+        "bytes": 8556,
+        "manifest_sha256": "6b9489cf67e0591869face6c28c5501ce22f37cb81c2d29dbbfce4b600d38e2a",
+        "prior_elf_sha256": "202d5f0fdf13a6ad1a4df3955a329fd868488ac7bb8edb1b915d81f83e10ee49",
+        "elf_sha256": "3d5c57fd679321ae340d9bba54bd532dae6acdb179c990dd186c3a93aeb389b6",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb020/func_08002EB4_703FB4.c.o",
+            "D_8015CDC0"
+          ],
+          [
+            "build/usa/src/exb020/func_801CBC40_587B50.c.o",
+            "D_8020D220_5C9130"
+          ],
+          [
+            "build/usa/src/exb020/func_801CBC40_587B50.c.o",
+            "D_8020D260_5C9170"
+          ],
+          [
+            "build/usa/src/exb020/func_801CBC40_587B50.c.o",
+            "D_C2D90"
+          ],
+          [
+            "build/usa/src/exb020/func_801F4B6C_5B0A7C.c.o",
+            "D_800C7DB4"
+          ],
+          [
+            "build/usa/src/exb020/func_8021454C_69BF4C.c.o",
+            "D_80175A0"
+          ],
+          [
+            "build/usa/src/exb020/func_802148F8_6738A8.c.o",
+            "D_8013110"
+          ]
+        ],
+        "proof": "results/usa_exec_batch20_84_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 32,
+        "bytes": 5272,
+        "manifest_sha256": "cfa2fa2160eb0dbe8b6649209e88d4d9dd698cd51377b04e47c92b49675d90cb",
+        "prior_elf_sha256": "96a4433a81f9071e81f8bb3dc3c42f7fef52fbac70a7fc3dcd5750a189b201eb",
+        "elf_sha256": "6cf04fb5e3af1b28fedb5b8f3cf417806bf63dd2298345d99a8c949a36179835",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb020/func_801D1370_58D340.c.o",
+            "D_C2D90"
+          ],
+          [
+            "build/japan_0/src/exb020/func_80219344_6A0A44.c.o",
+            "D_80175A0"
+          ],
+          [
+            "build/japan_0/src/exb020/func_802196D8_678548.c.o",
+            "D_8013110"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch20_84_g2_20261126.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {

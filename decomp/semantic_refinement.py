@@ -143,6 +143,8 @@ def refine(index, root):
         if row['name'] in SDK and row['source'] and row['review_method'] != 'manual':
             sub,op = SDK[row['name']]
             add(row['region'],row['name'],'sdk_'+sub,row['name'],op,'library','Confirmed')
+    from .semantic_gameplay import refine_gameplay
+    refine_gameplay(index, root, add)
     # Dependency leads are not classifications of their callers. No propagation of gameplay aliases.
     for row in index.values():
         row['behavior_confidence'] = row['confidence']

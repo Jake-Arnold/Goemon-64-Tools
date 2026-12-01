@@ -1,0 +1,20 @@
+{
+  "usa": {
+    "old_target_count": 47,
+    "projected_target_count": 47,
+    "new_fingerprint_opportunities": 0,
+    "targets_with_new_donor": 0,
+    "outside_colab_targets": 0,
+    "new_donor_outside_colab": 0,
+    "new_opportunity_outside_colab": 0
+  },
+  "japan_0": {
+    "old_target_count": 92,
+    "projected_target_count": 31,
+    "new_fingerprint_opportunities": 0,
+    "targets_with_new_donor": 0,
+    "outside_colab_targets": 0,
+    "new_donor_outside_colab": 0,
+    "new_opportunity_outside_colab": 0
+  }
+}
