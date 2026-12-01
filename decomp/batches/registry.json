@@ -2984,6 +2984,74 @@
         "proof": "results/japan_0_exec_batch19_102_g2_20261126.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "exec_batch20_84",
+      "namespace": "exb020",
+      "base_commit": "7b5f8f82",
+      "research_dir": "research/exec_batch20_20261201",
+      "usa": {
+        "added": 52,
+        "bytes": 8556,
+        "manifest_sha256": "6b9489cf67e0591869face6c28c5501ce22f37cb81c2d29dbbfce4b600d38e2a",
+        "prior_elf_sha256": "202d5f0fdf13a6ad1a4df3955a329fd868488ac7bb8edb1b915d81f83e10ee49",
+        "elf_sha256": "3d5c57fd679321ae340d9bba54bd532dae6acdb179c990dd186c3a93aeb389b6",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb020/func_08002EB4_703FB4.c.o",
+            "D_8015CDC0"
+          ],
+          [
+            "build/usa/src/exb020/func_801CBC40_587B50.c.o",
+            "D_8020D220_5C9130"
+          ],
+          [
+            "build/usa/src/exb020/func_801CBC40_587B50.c.o",
+            "D_8020D260_5C9170"
+          ],
+          [
+            "build/usa/src/exb020/func_801CBC40_587B50.c.o",
+            "D_C2D90"
+          ],
+          [
+            "build/usa/src/exb020/func_801F4B6C_5B0A7C.c.o",
+            "D_800C7DB4"
+          ],
+          [
+            "build/usa/src/exb020/func_8021454C_69BF4C.c.o",
+            "D_80175A0"
+          ],
+          [
+            "build/usa/src/exb020/func_802148F8_6738A8.c.o",
+            "D_8013110"
+          ]
+        ],
+        "proof": "results/usa_exec_batch20_84_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 32,
+        "bytes": 5272,
+        "manifest_sha256": "cfa2fa2160eb0dbe8b6649209e88d4d9dd698cd51377b04e47c92b49675d90cb",
+        "prior_elf_sha256": "96a4433a81f9071e81f8bb3dc3c42f7fef52fbac70a7fc3dcd5750a189b201eb",
+        "elf_sha256": "6cf04fb5e3af1b28fedb5b8f3cf417806bf63dd2298345d99a8c949a36179835",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb020/func_801D1370_58D340.c.o",
+            "D_C2D90"
+          ],
+          [
+            "build/japan_0/src/exb020/func_80219344_6A0A44.c.o",
+            "D_80175A0"
+          ],
+          [
+            "build/japan_0/src/exb020/func_802196D8_678548.c.o",
+            "D_8013110"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch20_84_g2_20261126.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {
