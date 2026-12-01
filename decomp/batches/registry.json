@@ -2744,6 +2744,134 @@
         "proof": "results/japan_0_exec_batch17_30_g2_20261126.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "exec_batch18_51",
+      "namespace": "exb018",
+      "base_commit": "82f78b85",
+      "research_dir": "research/exec_batch18_20261201",
+      "usa": {
+        "added": 31,
+        "bytes": 4824,
+        "manifest_sha256": "91676fe8370c3300e71789b13c741b68a28a3d498d245a1b7d806e1b2ddacef1",
+        "prior_elf_sha256": "5062535ce81b5aad9421360e0827d48fd03654886f5fe6fd137ada0d4b78d05a",
+        "elf_sha256": "398168419e1abac0aba51cba5a95d8292e59ba5de23d517280bce36bcf8f02dc",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb018/func_08001EAC_6B514C.c.o",
+            "D_8015CDB8"
+          ],
+          [
+            "build/usa/src/exb018/func_80005900_6500.c.o",
+            "D_801673A4_167FA4"
+          ],
+          [
+            "build/usa/src/exb018/func_80005900_6500.c.o",
+            "D_801673AC_167FAC"
+          ],
+          [
+            "build/usa/src/exb018/func_80005900_6500.c.o",
+            "D_801673B0_167FB0"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_8014FA54_150654"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_80150014_150C14"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_8016DAC4_16E6C4"
+          ],
+          [
+            "build/usa/src/exb018/func_80035B88_36788.c.o",
+            "D_8016DADA_16E6DA"
+          ],
+          [
+            "build/usa/src/exb018/func_80035DFC_369FC.c.o",
+            "D_8016DAD8_16E6D8"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB870_6A9D30.c.o",
+            "D_801671F0_167DF0"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB870_6A9D30.c.o",
+            "D_80167390"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB8F4_6A9DB4.c.o",
+            "D_801671F0_167DF0"
+          ],
+          [
+            "build/usa/src/exb018/func_801CB8F4_6A9DB4.c.o",
+            "D_80167390"
+          ],
+          [
+            "build/usa/src/exb018/func_801CD028_65FED8.c.o",
+            "D_801E9914_67C7C4"
+          ],
+          [
+            "build/usa/src/exb018/func_801CD028_65FED8.c.o",
+            "D_801E9930_67C7E0"
+          ],
+          [
+            "build/usa/src/exb018/func_801CD028_65FED8.c.o",
+            "D_801E9938_67C7E8"
+          ],
+          [
+            "build/usa/src/exb018/func_801E1B60_59DA70.c.o",
+            "D_3AE22"
+          ],
+          [
+            "build/usa/src/exb018/func_801E1B60_59DA70.c.o",
+            "D_800C7AE3"
+          ],
+          [
+            "build/usa/src/exb018/func_801EEA6C_619E4C.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/exb018/func_801FABF8_625FD8.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/exb018/func_80208440_633820.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/exb018/func_802095E8_6349C8.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof": "results/usa_exec_batch18_51_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 20,
+        "bytes": 3216,
+        "manifest_sha256": "b95d1fdd29b1ab8ee7238598c89520e1b6edf2da02fa8c21a34dc2f7d6e0f228",
+        "prior_elf_sha256": "2e3c4a9ef33149afd9c34482e74bd24dd624d4a6a7faa198a7a9975b60e0f045",
+        "elf_sha256": "4404595626dcc892a984155ee2a16f8cfc3965627d9aac5384c5c25ccc23e11b",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb018/func_801F419C_61EC1C.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/japan_0/src/exb018/func_8020DB70_6385F0.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/japan_0/src/exb018/func_8020ED18_639798.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch18_51_g2_20261126.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {
