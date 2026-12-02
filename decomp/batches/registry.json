@@ -3116,6 +3116,139 @@
         "proof": "results/japan_0_exec_batch21_18_g2_20261126.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "exec_batch22_50",
+      "namespace": "exb022",
+      "base_commit": "a7e58fd0",
+      "research_dir": "research/exec_batch22_20261202",
+      "usa": {
+        "added": 29,
+        "bytes": 5512,
+        "manifest_sha256": "099312d65a03e87644cf35f8b759fa30e6985cca388b0828634cb852d27f135a",
+        "prior_elf_sha256": "87c24ba7fc78a6be5e33b181fdbc13b4a90e06cd05fe5af1ca7e3e19cc560171",
+        "elf_sha256": "96feafa03a39bd77c8ed76fabfd0697a617ed206229a8971618affedc626e293",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb022/func_800232EC_23EEC.c.o",
+            "D_80168A08_169608"
+          ],
+          [
+            "build/usa/src/exb022/func_800232EC_23EEC.c.o",
+            "D_80168A78_169678"
+          ],
+          [
+            "build/usa/src/exb022/func_8003AE04_3BA04.c.o",
+            "D_801C1728_1C2328"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C09CC_1C15CC"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C0A68_1C1668"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C1728_1C2328"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C172C_1C232C"
+          ],
+          [
+            "build/usa/src/exb022/func_801D7B74_593A84.c.o",
+            "D_8020D1EE_5C90FE"
+          ]
+        ],
+        "proof": "results/usa_exec_batch22_50_g2_20261126.json",
+        "sdk_flags": {
+          "func_8003AE04_3BA04": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003CD84_3D984": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      },
+      "japan_0": {
+        "added": 21,
+        "bytes": 3688,
+        "manifest_sha256": "b52c7f70349aad1f79e5ba77636979f26528838252205501b79c5cdafe82b18e",
+        "prior_elf_sha256": "b647c990b4f7640c23868edbba13c806820e1741d41b9b03c867a586c73b4a14",
+        "elf_sha256": "7da61858455a3f506a8ee9c882ed7efe5d804739623e76483cdda999f21908ac",
+        "guarded_abs": [],
+        "proof": "results/japan_0_exec_batch22_50_g2_20261126.json",
+        "sdk_flags": {
+          "func_8003AA74_3B674": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      }
     }
   ],
   "frozen_usa_before_registry": {
