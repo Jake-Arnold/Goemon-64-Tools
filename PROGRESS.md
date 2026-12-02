@@ -5,6 +5,8 @@
 
 ## 2 December 2026 — USA 22798 and Japan 22468 solved
 
+PR #326 merged at `5f8c1576` after both required checks passed. The tested and merged trees agree, and the verified post-merge source archive contains the canonical registry and both G2 proofs. [Publication receipt](decomp/research/usa_skybox_22798_20261202/publication.json)
+
 - Located klorfmorf’s accepted `src/sys/gbg.c` body under the VMA-only name. Its unconditional source-coordinate conversions and integer screen-edge expression structure yielded 415/415 original words and four semantic relocations in both ROMs. The retained source uses the earlier local candidate’s naming and SDK constants. A named fixed-S/T control still missed at the frame.
 - The stock UOPT listing now distinguishes the packed tile word assigned to `t1` in the earlier candidate from its uncolored counterpart in the match. All 11-function text-owner, native G2, 32/16 MiB ROM, complete ELF/relocation/global and strict inventory comparisons passed. The promotion includes only the requested renderer in each region. [Final C and native evidence](decomp/research/usa_skybox_22798_20261202/README.md) · [Promotion PR](https://github.com/Jake-Arnold/Goemon-64-Tools/pull/326)
 

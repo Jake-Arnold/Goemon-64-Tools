@@ -1,6 +1,6 @@
 # USA skybox tile display-list reconstruction
 
-**Matched in USA and Japan-0.** The [retained C source](sources/skybox_tile.c) reproduces all 415 original instructions and four semantic relocations in both regions. Both complete original text owners and both full native G2 builds passed. The earlier experiments below are historical. [Final measurements](match.json) · [Canonical promotion #326](https://github.com/Jake-Arnold/Goemon-64-Tools/pull/326)
+**Promoted to stable/decomp in USA and Japan-0.** The [retained C source](sources/skybox_tile.c) reproduces all 415 original instructions and four semantic relocations in both regions. Both complete original text owners and both full native G2 builds passed. The earlier experiments below are historical. [Final measurements](match.json) · [Canonical promotion #326](https://github.com/Jake-Arnold/Goemon-64-Tools/pull/326) · [Merge, CI and source-archive verification](publication.json)
 
 ## Source and compiler finding
 
@@ -12,7 +12,7 @@ The stock optimizer listing identifies the shared packed word and its two packet
 
 Each regional positive passed byte-exact expanded and recompressed retail ROM comparisons, all 7,376 ELF function identities, complete semantic relocations, stable globals and strict ownership/inventory. A negative that wraps at equality emits twenty packets where the original emits ten. The adjacent renderer is outside the promotion.
 
-## Ownership and history
+## Pre-promotion ownership and history
 
 | Region | Original function | ROM offset / VMA | Original owner | Batch #23 text object |
 | --- | --- | --- | --- | --- |

@@ -1,0 +1,38 @@
+{
+  "status": "PUBLISHED_REMOTE_VERIFIED",
+  "branch": "stable/decomp",
+  "pr": 326,
+  "merge_sha": "5f8c15761f4f621f1dfed076d62c9541ee5ba8a3",
+  "merged_at": "2026-12-02T20:35:51Z",
+  "base_sha": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+  "promotion_head_sha": "e15cce387981c58f1c7b0e87e2b633ae5282c136",
+  "tested_merge_ref_sha": "d77b50fa889f01620e15bbd038399aa1947ae03e",
+  "merged_tree_equals_tested_tree": true,
+  "native_g2": {
+    "usa": "PASS",
+    "japan_0": "PASS"
+  },
+  "target_bytes_per_region": 1660,
+  "canonical_counts": {
+    "usa": 3833,
+    "japan_0": 3702
+  },
+  "local_full_rom_free_suite": "PASS",
+  "hosted": {
+    "regression_job": "https://github.com/Jake-Arnold/Goemon-64-Tools/actions/runs/46963422495/job/143757545642",
+    "regression_conclusion": "success",
+    "routing_job": "https://github.com/Jake-Arnold/Goemon-64-Tools/actions/runs/46963422619/job/143757545922",
+    "routing_conclusion": "success"
+  },
+  "source_archive": {
+    "run_id": 46965101002,
+    "artifact_id": 15650506477,
+    "commit_and_checksum_verified": true,
+    "source_tar_sha256": "5e91f262cd333fda1b28e71f77a5ef18cedac44633952644990f16b40044bdbf"
+  },
+  "separate_batch_24": {
+    "pr": 325,
+    "state_at_skybox_merge": "OPEN",
+    "head_at_skybox_merge": "90f69fba9bf7d45eeba450df1f8aa10f1983e601"
+  }
+}
