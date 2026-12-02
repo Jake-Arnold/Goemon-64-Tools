@@ -2,22 +2,22 @@
 
 > **Historical archives:** Full prior continuation logs are preserved verbatim in [CONTINUE_HISTORY_20261126.md](CONTINUE_HISTORY_20261126.md) (91 KB) and [CONTINUE_HISTORY_20261121.md](CONTINUE_HISTORY_20261121.md) (167 KB).
 
-## Batch #20 (`exec_batch20_84`, full local native G2; hosted CI required before merge)
+## Batch #21 (`exec_batch21_18`, full local native G2; hosted CI required before merge)
 
-This candidate promotes USA +52 / +8,556 B and Japan +32 / +5,272 B (+84 / +13,828 B total, 100% standard `-O2`) from `stable/decomp@7b5f8f82` via combined Swarm Waves 20 + 21 (`12× fresh gemini-4-neon-low`, 53/107 direct USA hits minus 1 held `MIXED_C_OWNER` case `func_80036448_37048` in `src/object_flags.c`) plus zero-token Japan mirroring — pushing USA to `3,766` C (`3,779` incl. 13 upstream = `51.23%`, `<3,600` ASM) and Japan to `3,650` C. The current source-tree counts below become canonical once the topic PR merges after full hosted CI and branch routing.
+This candidate promotes USA +14 / +2,900 B and Japan +4 / +800 B (+18 / +3,700 B total; 17 standard `-O2` + 1 individually proven `-O2 -g3` `func_80039E9C_3AA9C` rejecting default `-O2`) from `stable/decomp@0b17b96f` via Swarm Wave 22 (`6× fresh gemini-4-neon-low`) plus zero-token Japan mirroring — pushing **USA past 300 KB (`300,400 B`, `3,780` C / `3,793` incl. 13 upstream)** and Japan to `3,654` C. The current source-tree counts below become canonical once the topic PR merges after full hosted CI and branch routing.
 
-## Current source-tree state (`exec_batch20_84`; canonical after required PR merge)
+## Current source-tree state (`exec_batch21_18`; canonical after required PR merge)
 
 | Region | Reconstructed C | Matching Bytes | Remaining ASM | Total Positive ELF FUNCs | Expanded 32 MiB SHA-1 | Retail 16 MiB SHA-1 | Semantic Relocs | Stable Globals |
 | --- | ---: | ---: | ---: | ---: | --- | --- | ---: | ---: |
-| **USA** | **3,766** *(+13 upstream = 3,779)* | **297,500** | **3,597** | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
-| **Japan (`japan_0`)** | **3,650** | **277,636** | **3,726** | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
+| **USA** | **3,780** *(+13 upstream = 3,793)* | **300,400** | **3,583** | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
+| **Japan (`japan_0`)** | **3,654** | **278,436** | **3,722** | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
 
 - **Pinned upstream:** `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`
 - **Authentic compiler:** SGI IDO 5.3 `cc` SHA-256 `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`
 - **Current source-tree successor ELF SHA-256s:**
-  - USA 3,766: `3d5c57fd679321ae340d9bba54bd532dae6acdb179c990dd186c3a93aeb389b6`
-  - Japan 3,650: `6cf04fb5e3af1b28fedb5b8f3cf417806bf63dd2298345d99a8c949a36179835`
+  - USA 3,780: `87c24ba7fc78a6be5e33b181fdbc13b4a90e06cd05fe5af1ca7e3e19cc560171`
+  - Japan 3,654: `b647c990b4f7640c23868edbba13c806820e1741d41b9b03c867a586c73b4a14`
 
 ## Unified Data-Driven Promotion Workflow (All Future Batches)
 
