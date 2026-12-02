@@ -1,0 +1,24 @@
+#include "m2c_types.h"
+
+typedef struct {
+    u16 unk0;
+    u8 pad2[10];
+} S_1080C_Inner;
+
+typedef struct {
+    u8 pad0[4];
+    s16 unk4;
+    S_1080C_Inner *unk8;
+} S_1080C;
+
+extern u8 D_80167EF8_168AF8[];
+
+s32 func_8001080C_1140C(s32 arg0, s32 arg1) {
+    S_1080C *temp_v1 = &((S_1080C *)D_80167EF8_168AF8)[arg0];
+
+    if (arg1 >= temp_v1->unk4) {
+        return -1;
+    }
+    temp_v1->unk8[arg1].unk0 |= 0x2000;
+    return arg1;
+}
