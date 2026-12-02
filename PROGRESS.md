@@ -3,6 +3,12 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 2 December 2026 — USA skybox 22798 doubled-X follow-up
+
+- Reconfirmed Batch #23 at `aca1342f`. Stock IDO generator tracing reproduced ordinary native output and showed that the initial candidate shares the full screen-X subtraction before assembler scheduling.
+- Naming the doubled source coordinate recovered both tile-size packet-pointer stack homes. The selected source still has a 26-word exact prefix, 42/415 same-offset words and four exact semantic relocations. Ordered agreement increased from 149 to 151 words. The shared fixed-point control reached 1,660 bytes with a 192-byte frame and shifted arm boundaries.
+- Both source shapes reproduced their measurements in Japan and passed the Unicorn MIPS display-list comparison for 648 inputs per comparison (7,128 traces across both originals and all regional candidates). The full host ROM-free suite passed. `FAILED_NATIVE`, with native G2 unattempted. Resume with the extra packet pointer lifetimes across the SDK macro expansions. [Follow-up evidence](decomp/research/usa_skybox_22798_20261202/followup.json)
+
 ## 2 December 2026 — USA skybox tile renderer 22798
 
 - Refreshed Batch #23 at `aca1342f` and audited 72 open decomp PR heads. USA `func_80021B98_22798` is assembly-owned by `promo195_003_000.s.o` (original `221D0.s`). Japan's `func_80021868_22468` is also assembly-owned. The originals agree on 413/415 words, with only display-list cursor LO16 immediates differing.

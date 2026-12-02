@@ -18,7 +18,11 @@ USA = "func_80021B98_22798"
 JAPAN = "func_80021868_22468"
 USA_CURSOR = "D_8015C5CC_15D1CC"
 JP_CURSOR = "g_display_list_head_ptr"
-USA_VARIANTS = ("baseline", "fixed_point", "integer_locals", "integer_y", "edge_subtraction")
+LIFETIME_VARIANTS = ("integer_y", "doubled_x", "shared_fixed_x")
+REGION_VARIANTS = {
+    "usa": ("baseline", "fixed_point", "integer_locals", *LIFETIME_VARIANTS, "edge_subtraction"),
+    "japan_0": LIFETIME_VARIANTS,
+}
 CFLAGS = ("-c -G 0 -non_shared -Xfullwarn -Xcpluscomm -Iinclude -Ilibultra/include "
           "-Ilibultra/include/PR -Isrc -I. -Wab,-r4300_mul -woff 649,838,712 "
           "-D_LANGUAGE_C -D_FINALROM -DF3DEX_GBI -D__sgi -DNDEBUG -O2 -mips2").split()
@@ -127,7 +131,20 @@ def lcs_length(expected, actual):
     return previous[-1]
 
 
-def compare(root, scratch, region, variant, expected_code, expected_relocs):
+def replay_with_trace(root, scratch, source, trace_path, name, vma, cursor, address, code, emitted):
+    diagnostic = source.with_suffix(".diagnostic.o")
+    with trace_path.open("w") as log:
+        subprocess.run(["tools/ido-5.3/cc", *CFLAGS, "-v", "-Wc,-d", "-o", diagnostic, source],
+                       cwd=root, stdout=log, stderr=subprocess.STDOUT, check=True)
+    diagnostic_elf = Elf32(diagnostic.read_bytes())
+    linked = link(root, scratch, diagnostic, name, vma, cursor, address)
+    if (linked.code(linked.function(name)) != code
+            or relocations(diagnostic_elf, name) != relocations(emitted, name)
+            or rel_immediates(diagnostic_elf, name) != rel_immediates(emitted, name)):
+        raise ValueError("IDO trace options changed compilation")
+
+
+def compare(root, scratch, region, variant, expected_code, expected_relocs, trace_path=None):
     name, cursor, _, vma, address, *_ = REFERENCE[region]
     candidate = (HERE / "sources" / (variant + ".c")).read_bytes()
     if region == "japan_0":
@@ -139,7 +156,8 @@ def compare(root, scratch, region, variant, expected_code, expected_relocs):
     emitted = Elf32(obj.read_bytes())
     actual_relocs = relocations(emitted, name)
     actual = link(root, scratch, obj, name, vma, cursor, address)
-    original, generated = words(expected_code), words(actual.code(actual.function(name)))
+    code = actual.code(actual.function(name))
+    original, generated = words(expected_code), words(code)
     first = next((i for i, pair in enumerate(zip(original, generated)) if pair[0] != pair[1]),
                  min(len(original), len(generated)))
     all_match = first == len(original) == len(generated)
@@ -150,7 +168,7 @@ def compare(root, scratch, region, variant, expected_code, expected_relocs):
     )
     report = {
         "variant": variant, "source_sha256": sha(candidate), "generated_bytes": len(generated) * 4,
-        "generated_code_sha256": sha(actual.code(actual.function(name))),
+        "generated_code_sha256": sha(code),
         "same_offset_words": sum(a == b for a, b in zip(original, generated)),
         "ordered_equal_words": lcs_length(original, generated),
         "prefix_words": first,
@@ -168,13 +186,18 @@ def compare(root, scratch, region, variant, expected_code, expected_relocs):
         },
         "native_exact": all_match and semantic_equal,
     }
-    return actual.code(actual.function(name)), report
+    if trace_path is not None:
+        replay_with_trace(root, scratch, source, trace_path, name, vma, cursor, address, code, emitted)
+        report["trace_reproduces_native_code_and_relocations"] = True
+    return code, report
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pinned_checkout", type=Path)
     parser.add_argument("--output", type=Path, required=True, help="new private evidence directory")
+    parser.add_argument("--trace-lifetimes", action="store_true",
+                        help="verify stock IDO generator diagnostics against ordinary native output")
     args = parser.parse_args()
     root = args.pinned_checkout.resolve()
     if run("git", "rev-parse", "HEAD", cwd=root) != PIN:
@@ -187,14 +210,17 @@ def main():
     with TemporaryDirectory() as work:
         scratch = Path(work)
         originals = {}
-        for region, variants in (("usa", USA_VARIANTS), ("japan_0", ("integer_y",))):
+        for region, variants in REGION_VARIANTS.items():
             expected, expected_relocs, region_report = reference(root, scratch, region)
             originals[region] = words(expected)
             report["regions"][region] = region_report
             (args.output / f"{region}-original.bin").write_bytes(expected)
             region_report["variants"] = []
             for variant in variants:
-                code, result = compare(root, scratch, region, variant, expected, expected_relocs)
+                trace_path = None
+                if args.trace_lifetimes and variant in LIFETIME_VARIANTS:
+                    trace_path = args.output / f"{region}-{variant}.ugen.log"
+                code, result = compare(root, scratch, region, variant, expected, expected_relocs, trace_path)
                 (args.output / f"{region}-{variant}.bin").write_bytes(code)
                 region_report["variants"].append(result)
 

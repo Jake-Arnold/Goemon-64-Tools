@@ -1,6 +1,6 @@
 # USA skybox tile display-list reconstruction
 
-**Status `FAILED_NATIVE` / research only.** The best source is [integer_y.c](sources/integer_y.c). It emits the same display-list words and cursor advances on the tested inputs. The IDO machine code differs. Both functions remain assembly-owned.
+**Status `FAILED_NATIVE` / research only.** The best current source is [doubled_x.c](sources/doubled_x.c). It emits the same display-list words and cursor advances on the tested inputs. The IDO machine code differs. Both functions remain assembly-owned.
 
 ## Ownership and history
 
@@ -24,7 +24,7 @@ The repeated sequence is an eight-byte `Gfx` packet stream. A load, advance by e
 - The original retains width in `s1` and the packed bottom source coordinate in `s0`. Source X reuses `a0` after the texture pointer moves into its incoming stack slot. `v1` is the cursor's address and `v0` is the packet pointer. On the split arm, the original spills the first set-tile word, the doubled integer source X, and the masked rectangle fields. The ten-packet arm computes its own texture and rectangle fields and shares the epilogue.
 - The Japanese ROM agrees on 413 of 415 literal words. The two differing words are the LO16 instructions at `+0x58` and `+0x74`. Both regions use four relocations, including HI16 pairs whose high halves encode the same value. The fixed four-byte big-endian cursor slots are `0x8015C5CC` and `0x80161DBC`. This pairing comes from the independently decoded instructions and symbols. The pointed-to display-list storage varies.
 
-## Native experiments
+## Initial native experiments
 
 Both retail inputs were expanded from their authenticated 16 MiB files with pinned upstream Rommy. The expanded SHA-1 values were confirmed before extracting the function bytes. Fresh Splat output from upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` supplied the symbolic assembly. An independent GNU assembler/linker pass reproduced each ROM extent and recovered all four named relocations with zero implicit addends. The two canonical ELF files independently agree at the original VMAs. All source variants used the pinned IDO 5.3 and production `-O2 -mips2` flags. See [evidence.json](evidence.json) for exact flags, input and source digests, and per-attempt differences.
 
@@ -40,7 +40,26 @@ Ordered equal words measure a longest common subsequence. The first variant had 
 
 All 12 bytes of the size deficit are in the wrapped arm. With each arm aligned to its own entry, the wrapped arm has 15 same-offset words out of 247 and the ordinary arm has 16 out of 136. The four epilogue words are exact. Both binaries contain 31 static loads and 30 static stores through the cursor slot.
 
-The first difference in the retained version is `bc1fl` at USA ROM `0x22800` (`+0x68`). It targets `+0x440` instead of `+0x44C`. The next mismatch at `+0xA4` is the temporary register receiving `648 - (s32)sourceX`. The original spills the first tile word at `+0xC4` and reloads it for the render tile. IDO keeps it in `t1` in the current source. The original also spills and reloads doubled source X at `+0x1CC` before forming the split edge. The candidate keeps the common screen-X subtraction result. Changing only the parenthesization of the two edge expressions produces identical linked code. The useful next native hypothesis is to recover the source-level lifetime of those two values across the first SDK load/rectangle pair. The present run stopped after the bounded variant pass.
+The first difference in the retained version is `bc1fl` at USA ROM `0x22800` (`+0x68`). It targets `+0x440` instead of `+0x44C`. The next mismatch at `+0xA4` is the temporary register receiving `648 - (s32)sourceX`. The original spills the first tile word at `+0xC4` and reloads it for the render tile. IDO keeps it in `t1` in the current source. The original also spills and reloads doubled source X at `+0x1CC` before forming the split edge. The candidate keeps the common screen-X subtraction result. Changing only the parenthesization of the two edge expressions produces identical linked code. The useful next native hypothesis is to recover the source-level lifetime of those two values across the first SDK load/rectangle pair. The first pass preserved that baseline.
+
+## Follow-up — doubled source X lifetime
+
+I replayed the retained source with IDO's stock generator trace enabled (`-v -Wc,-d`). The trace build and the ordinary build produce identical instructions and relocation records. By generator emission, the compiler already computes `screenX - ((s32)sourceX << 1)` once. It saves the subtraction result and reloads it before the second rectangle. The original saves doubled source X itself and subtracts it twice. The divergence precedes assembler scheduling.
+
+| USA candidate | Bytes | Frame bytes | Exact prefix, words | Equal at same offset / 415 | Ordered equal words / 415 | Wrap branch destination |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Original | 1,660 | 184 | 415 | 415 | 415 | `+0x44C` |
+| [Previous baseline](sources/integer_y.c) | 1,648 | 184 | 26 | 42 | 149 | `+0x440` |
+| [Named doubled X](sources/doubled_x.c) | 1,648 | 184 | 26 | 42 | **151** | `+0x440` |
+| [Shared screen and texture fixed point](sources/shared_fixed_x.c) | **1,660** | 192 | 0 | 51 | 146 | `+0x444` |
+
+- Naming doubled source X immediately before the first rectangle changes exactly 20 instruction words. Each moves an existing stack access four bytes lower. The `gDPSetTileSize` packet pointer slots now agree with the original at `sp+0x94` and `sp+0x6C`, although the stores remain scheduled at different positions. The generator still shares the whole subtraction, and the first differing word is still the branch at `+0x68`. I kept this candidate for the common prefix and closer stack layout.
+- Reusing the doubled local for the second rectangle's fractional texture origin makes the doubled value live through that packet. This reproduces the total size by leaving the wrapped arm eight bytes short and growing the ordinary arm by eight bytes. It also adds eight bytes to the frame, so it differs from the first instruction. All three additional instructions compared with the named-X variant are stack loads. Each arm reloads destination X from its incoming slot a second time, as the original does. The ordinary arm also reloads a spilled pipe-sync packet pointer. That arm has identical source text in both variants. In the stock generator trace the new variant still reuses the screen-X subtraction. It preserves four semantic relocations.
+- Both follow-ups give the same measurements in the Japanese symbol-only replay. Each passes the MIPS display-list comparison across 648 inputs. The captures include the original display-list cursor write sequence and restore checks. See [followup.json](followup.json) for source hashes, individual metrics, and relocation records.
+
+Tracing the cursor-store program counters shows the first two wrapped packets advance at identical offsets (`+0x88`, `+0xB0`). The third packet, load sync, advances at `+0xE8` in the original and `+0xE0` in all three candidates. The first rectangle advance is already twelve bytes early in the named-X candidate. The early mismatch therefore warrants examining the lifetime of the first set-tile word independently of the second rectangle.
+
+The bounded follow-up leaves both regions at `FAILED_NATIVE`. The next hypothesis is that the original SDK expansion scopes generated packet pointer lifetimes differently. The current named-X candidate spills an extra `v0` packet pointer in the wrapped arm and another two in the ordinary arm. Keeping the doubled-X value live through texture S failed to close that gap.
 
 ## Reproduce
 
@@ -56,10 +75,10 @@ done
 From the source-kit root, or from the Goemon-64-Tools repository root using this directory as the script prefix, run the commands below. The included `decomp/probe.py` supplies the read-only ELF parser and linker-script helper. GNU MIPS cross-binutils must be on PATH. Use a fresh private output directory because it will contain generated instructions.
 
 ```bash
-PYTHONPATH=. python3 replay.py /path/to/pinned-mnsg --output /tmp/skybox-replay
-PYTHONPATH=. uv run --with unicorn==2.1.4 python check_behavior.py /tmp/skybox-replay
+PYTHONPATH=. python3 replay.py /path/to/pinned-mnsg --trace-lifetimes --output /tmp/skybox-replay
+PYTHONPATH=. uv run --with unicorn==2.1.4 python check_behavior.py /tmp/skybox-replay --cursor-sites
 ```
 
-The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and six compiled candidates agree on output bytes and cursor writes, for 4,536 comparisons. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. Whole-unit replacement and complete native G2 were not run because no isolated candidate is instruction-exact.
+The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and ten regional compiled candidates agree on output bytes and cursor writes, for 7,128 comparisons. The optional trace writes private generator logs and verifies that diagnostic compilation preserves normal linked instructions and relocation records. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. Whole-unit replacement and complete native G2 were not run because no isolated candidate is instruction-exact.
 
 Historical recomp revision inspected: `13de708eea9cd9315b8a94bfad968f971d527b61`.

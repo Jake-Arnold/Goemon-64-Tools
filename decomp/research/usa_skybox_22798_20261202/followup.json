@@ -1,0 +1,665 @@
+{
+  "upstream": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "ido_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "compiler_flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "regions": {
+    "usa": {
+      "rom_offset": 141208,
+      "vma": 2147621784,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+      "region_retail_sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+      "region_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+      "splat_source_sha256": "be5342623a3c05f7edfe81d189933c13d7235e4dc1ace1c89debc4174819b84f",
+      "relocations": [
+        [
+          60,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          88,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          112,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          116,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "integer_y",
+          "source_sha256": "25edf5efb44ff215d96de8a80512933b4c07986ec007f087b05bb957837e24b4",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "417ae38cc41e6df3a630b648e6589de27595e0e88a56c8680e766022d7b49e2a",
+          "same_offset_words": 42,
+          "ordered_equal_words": 149,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "branch displacement",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "doubled_x",
+          "source_sha256": "252c44fe2671274e5326145335d11b2b190069ce34e2c2159ab2ade362b6d449",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "71ea6233a5281bb7b192b41773b7820e3a902bd8c0db383a2a535f5e7bb2a62b",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "branch displacement",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "shared_fixed_x",
+          "source_sha256": "6ff99ce828403b117ab83fe201d2abd04e61e76e0dc08c93c8468c0d2e7a429a",
+          "generated_bytes": 1660,
+          "generated_code_sha256": "73348acf4a611f472dfeac4112345a62afd89a2e3381d5f84e1883477778288b",
+          "same_offset_words": 51,
+          "ordered_equal_words": 146,
+          "prefix_words": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "original_word": "27bdff48",
+            "generated_word": "27bdff40"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "ABI/stack",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        }
+      ]
+    },
+    "japan_0": {
+      "rom_offset": 140392,
+      "vma": 2147620968,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+      "region_retail_sha1": "9843ee979b5f6c80f5eda85df0baed9ae7c4e73b",
+      "region_expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+      "splat_source_sha256": "a8cf39236c21ce9848ad0051aa3b6d947e8bec0338b1fec9fbe09e1251fd570b",
+      "relocations": [
+        [
+          60,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          88,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          112,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          116,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "integer_y",
+          "source_sha256": "99512eaa29c8b83c2e9c5930444227deb9e62dad8d221947a620bf85db4899d4",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "8840b341c750be5a877a325edea6627e3bf38d9d9c265e6ca2743f3e186ba6cb",
+          "same_offset_words": 42,
+          "ordered_equal_words": 149,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "branch displacement",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "doubled_x",
+          "source_sha256": "d63d57748ad0e77a88422966cb91244d72b36b8859a647fe087a8d87ca300f2c",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "71d5ba7a35373e7e4e5957347cbf7617603390767db613be9224297d56a827c0",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "branch displacement",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "shared_fixed_x",
+          "source_sha256": "b6e8dfc786c49a560d8c601361dbfd41c06ba448e58d51eed4f7a7abef883ff5",
+          "generated_bytes": 1660,
+          "generated_code_sha256": "ca7d4097fe6507489959c8706ea88fd7cae452e56f95ca725bd5edfe652c6c51",
+          "same_offset_words": 51,
+          "ordered_equal_words": 146,
+          "prefix_words": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "original_word": "27bdff48",
+            "generated_word": "27bdff40"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "ABI/stack",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        }
+      ]
+    }
+  },
+  "cross_region_different_word_offsets": [
+    88,
+    116
+  ],
+  "base_sha": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+  "prior_research_sha": "4c6219d293f290c59238b3cf7bc8cd3e7df7aa04",
+  "status": "FAILED_NATIVE",
+  "best_variant": "doubled_x",
+  "trace_flags": [
+    "-v",
+    "-Wc,-d"
+  ],
+  "source_controls": {
+    "integer_y": "Unchanged previous baseline",
+    "doubled_x": "Use a named local for doubled source X in the two screen-edge expressions",
+    "shared_fixed_x": "Use that same local in the second rectangle texture-S expression"
+  },
+  "usa_control_flow": {
+    "original": {
+      "frame_bytes": 184,
+      "bc1fl_offset": 104,
+      "bc1fl_target": 1100,
+      "join_target": 1644
+    },
+    "integer_y": {
+      "frame_bytes": 184,
+      "bc1fl_offset": 104,
+      "bc1fl_target": 1088,
+      "join_target": 1632
+    },
+    "doubled_x": {
+      "frame_bytes": 184,
+      "bc1fl_offset": 104,
+      "bc1fl_target": 1088,
+      "join_target": 1632
+    },
+    "shared_fixed_x": {
+      "frame_bytes": 192,
+      "bc1fl_offset": 104,
+      "bc1fl_target": 1092,
+      "join_target": 1644
+    }
+  },
+  "doubled_x_changes_from_integer_y": {
+    "different_words": 20,
+    "all_differences": "Stack-relative memory access immediates decrease by four",
+    "original_tile_size_packet_pointer_slots": [
+      148,
+      108
+    ],
+    "integer_y_tile_size_packet_pointer_slots": [
+      152,
+      112
+    ],
+    "doubled_x_tile_size_packet_pointer_slots": [
+      148,
+      108
+    ]
+  },
+  "semantic_tests": {
+    "status": "PASS",
+    "engine": "Unicorn 2.1.4 MIPS32",
+    "inputs": 648,
+    "ordinary": 432,
+    "wrapped": 216,
+    "comparisons": 7128
+  },
+  "native_g2": "NOT_RUN",
+  "native_reproduction_commands": [
+    "PYTHONPATH=. python3 decomp/research/usa_skybox_22798_20261202/replay.py <pinned-mnsg> --trace-lifetimes --output <new-private-output>",
+    "PYTHONPATH=. uv run --with unicorn==2.1.4 python decomp/research/usa_skybox_22798_20261202/check_behavior.py <new-private-output> --cursor-sites"
+  ],
+  "usa_cursor_store_locations": {
+    "sample_source_x": [
+      32.75,
+      639.75
+    ],
+    "source_y": 12.25,
+    "width": 164,
+    "height": 12,
+    "screen_x": 17,
+    "screen_y": 35,
+    "function_relative_byte_offsets": {
+      "original": {
+        "ordinary": [
+          1112,
+          1152,
+          1212,
+          1240,
+          1348,
+          1376,
+          1412,
+          1452,
+          1580,
+          1628
+        ],
+        "wrapped": [
+          136,
+          176,
+          232,
+          260,
+          344,
+          372,
+          404,
+          476,
+          588,
+          648,
+          680,
+          724,
+          764,
+          792,
+          848,
+          876,
+          900,
+          944,
+          1028,
+          1076
+        ]
+      },
+      "integer_y": {
+        "ordinary": [
+          1100,
+          1152,
+          1196,
+          1224,
+          1332,
+          1364,
+          1412,
+          1460,
+          1568,
+          1616
+        ],
+        "wrapped": [
+          136,
+          176,
+          224,
+          256,
+          340,
+          368,
+          400,
+          464,
+          576,
+          636,
+          668,
+          708,
+          756,
+          784,
+          840,
+          868,
+          892,
+          932,
+          1016,
+          1064
+        ]
+      },
+      "doubled_x": {
+        "ordinary": [
+          1100,
+          1152,
+          1196,
+          1224,
+          1332,
+          1364,
+          1412,
+          1460,
+          1568,
+          1616
+        ],
+        "wrapped": [
+          136,
+          176,
+          224,
+          256,
+          340,
+          368,
+          400,
+          464,
+          576,
+          636,
+          668,
+          708,
+          756,
+          784,
+          840,
+          868,
+          892,
+          932,
+          1016,
+          1064
+        ]
+      },
+      "shared_fixed_x": {
+        "ordinary": [
+          1104,
+          1156,
+          1200,
+          1228,
+          1336,
+          1380,
+          1424,
+          1468,
+          1580,
+          1628
+        ],
+        "wrapped": [
+          136,
+          176,
+          224,
+          256,
+          340,
+          368,
+          400,
+          460,
+          580,
+          640,
+          672,
+          712,
+          756,
+          784,
+          840,
+          868,
+          892,
+          932,
+          1020,
+          1068
+        ]
+      }
+    }
+  },
+  "usa_stack_load_counts": {
+    "original": {
+      "wrapped": 14,
+      "ordinary": 8,
+      "screen_x_per_arm": [
+        2,
+        2
+      ]
+    },
+    "doubled_x": {
+      "wrapped": 12,
+      "ordinary": 7,
+      "screen_x_per_arm": [
+        1,
+        1
+      ]
+    },
+    "shared_fixed_x": {
+      "wrapped": 13,
+      "ordinary": 9,
+      "screen_x_per_arm": [
+        2,
+        2
+      ],
+      "added_ordinary_local_reload_offset": 1348
+    }
+  },
+  "open_pr_heads_checked": 72,
+  "open_pr_heads_changed_since_initial_audit": 0,
+  "rom_free_ci": {
+    "status": "PASS",
+    "command": "CC='gcc -no-pie' ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1 python3 -m decomp.local_ci"
+  }
+}
