@@ -1,0 +1,505 @@
+{
+  "upstream": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "ido_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "compiler_flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "regions": {
+    "usa": {
+      "rom_offset": 141208,
+      "vma": 2147621784,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+      "region_retail_sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+      "region_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+      "splat_source_sha256": "be5342623a3c05f7edfe81d189933c13d7235e4dc1ace1c89debc4174819b84f",
+      "relocations": [
+        [
+          60,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          88,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          112,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          116,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "baseline",
+          "source_sha256": "4549a508a5cc9a39faad4c6a3661fa82bd36be0545fbb650c926cadf628fc028",
+          "generated_bytes": 1652,
+          "generated_code_sha256": "0e7ae2dc698f9957f8ea122fdfe3f93a76e664141555a6f5dc3ab0a468a231eb",
+          "same_offset_words": 62,
+          "ordered_equal_words": 141,
+          "prefix_words": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "original_word": "27bdff48",
+            "generated_word": "27bdff50"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+          "first_mismatch_class": "ABI/stack",
+          "quirk_ledger_entry_ids": []
+        },
+        {
+          "variant": "fixed_point",
+          "source_sha256": "f8e2b8a82bcc37595daaecf3eaaa7fb352de9909f468ccabc713408c75177cdf",
+          "generated_bytes": 1644,
+          "generated_code_sha256": "683e3ce9ff3b761d199d39e1673a1da00b80cf86c9302494d1b9c9bb49990528",
+          "same_offset_words": 39,
+          "ordered_equal_words": 145,
+          "prefix_words": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "original_word": "27bdff48",
+            "generated_word": "27bdff50"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+          "first_mismatch_class": "ABI/stack",
+          "quirk_ledger_entry_ids": []
+        },
+        {
+          "variant": "integer_locals",
+          "source_sha256": "ec506760835c0b73399bec48a0387f17de58670301a5ba0e17f4a4c369e2313e",
+          "generated_bytes": 1688,
+          "generated_code_sha256": "6c023e25c976dc960514a49f8225814402cf8b0b5285c00e3168355d4e85da17",
+          "same_offset_words": 27,
+          "ordered_equal_words": 134,
+          "prefix_words": 1,
+          "first_mismatch": {
+            "offset": 4,
+            "original_word": "afb1000c",
+            "generated_word": "afb00004"
+          },
+          "relocations": [
+            [
+              108,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              112,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              84,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": false,
+          "first_relocation_mismatch": {
+            "expected_only": [
+              [
+                88,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                112,
+                5,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                116,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ]
+            ],
+            "generated_only": [
+              [
+                84,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                108,
+                5,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                112,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ]
+            ]
+          },
+          "native_exact": false,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "register allocation",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "integer_y",
+          "source_sha256": "25edf5efb44ff215d96de8a80512933b4c07986ec007f087b05bb957837e24b4",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "417ae38cc41e6df3a630b648e6589de27595e0e88a56c8680e766022d7b49e2a",
+          "same_offset_words": 42,
+          "ordered_equal_words": 149,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "branch/delay slot",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "edge_subtraction",
+          "source_sha256": "aada649a5f85477d525da95d0d820b7c48cefcf46157335430ef21d91996e720",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "417ae38cc41e6df3a630b648e6589de27595e0e88a56c8680e766022d7b49e2a",
+          "same_offset_words": 42,
+          "ordered_equal_words": 149,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+          "first_mismatch_class": "branch/delay slot",
+          "quirk_ledger_entry_ids": []
+        }
+      ]
+    },
+    "japan_0": {
+      "rom_offset": 140392,
+      "vma": 2147620968,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+      "region_retail_sha1": "9843ee979b5f6c80f5eda85df0baed9ae7c4e73b",
+      "region_expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+      "splat_source_sha256": "a8cf39236c21ce9848ad0051aa3b6d947e8bec0338b1fec9fbe09e1251fd570b",
+      "relocations": [
+        [
+          60,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          88,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          112,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          116,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "integer_y",
+          "source_sha256": "99512eaa29c8b83c2e9c5930444227deb9e62dad8d221947a620bf85db4899d4",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "8840b341c750be5a877a325edea6627e3bf38d9d9c265e6ca2743f3e186ba6cb",
+          "same_offset_words": 42,
+          "ordered_equal_words": 149,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "branch/delay slot",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        }
+      ]
+    }
+  },
+  "cross_region_different_word_offsets": [
+    88,
+    116
+  ],
+  "base_sha": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+  "status": "FAILED_NATIVE",
+  "best_variant": "integer_y",
+  "source_archive_run": 46849623940,
+  "open_stable_decomp_pr_heads_checked": 72,
+  "whole_unit_proof": "NOT_RUN",
+  "native_g2": "NOT_RUN",
+  "semantic_tests": {
+    "status": "PASS",
+    "engine": "Unicorn 2.1.4 MIPS32",
+    "inputs": 648,
+    "ordinary": 432,
+    "wrapped": 216,
+    "comparisons": 4536
+  },
+  "ido_version": "SGI IDO 5.3, pinned upstream static recompilation",
+  "assembly_flags": [
+    "-EB",
+    "-mtune=vr4300",
+    "-march=vr4300",
+    "-mabi=32",
+    "-Iinclude",
+    "-I."
+  ],
+  "canonical_elf_sha256": {
+    "usa": "b2095d21d9d64019597cf7f31aa694488524f42b7a625f10cdcf2adeab786521",
+    "japan_0": "fcd78eac3ab1b84eb75cfe4d354a2bc56484711b737534c622a89e94071a41fd"
+  },
+  "native_reproduction_commands": [
+    "PYTHONPATH=. python3 decomp/research/usa_skybox_22798_20261202/replay.py <pinned-mnsg> --output <new-private-output>",
+    "PYTHONPATH=. uv run --with unicorn==2.1.4 python decomp/research/usa_skybox_22798_20261202/check_behavior.py <new-private-output>"
+  ],
+  "best_variant_block_comparison": [
+    {
+      "block": "prologue",
+      "original_words": 28,
+      "generated_words": 28,
+      "same_offset_words": 27,
+      "ordered_equal_words": 27
+    },
+    {
+      "block": "wrapped",
+      "original_words": 247,
+      "generated_words": 244,
+      "same_offset_words": 15,
+      "ordered_equal_words": 79
+    },
+    {
+      "block": "ordinary",
+      "original_words": 136,
+      "generated_words": 136,
+      "same_offset_words": 16,
+      "ordered_equal_words": 39
+    },
+    {
+      "block": "epilogue",
+      "original_words": 4,
+      "generated_words": 4,
+      "same_offset_words": 4,
+      "ordered_equal_words": 4
+    }
+  ],
+  "rom_free_ci": {
+    "host": "PASS",
+    "host_command": "CC='gcc -no-pie' ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1 python3 -m decomp.local_ci",
+    "local_actions_container": "SETUP_FAILED_MISSING_GCC",
+    "canonical_promotion_integrity": "PASS",
+    "canonical_batch_registry": "PASS"
+  }
+}

@@ -3,6 +3,12 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 2 December 2026 — USA skybox tile renderer 22798
+
+- Refreshed Batch #23 at `aca1342f` and audited 72 open decomp PR heads. USA `func_80021B98_22798` is assembly-owned by `promo195_003_000.s.o` (original `221D0.s`). Japan's `func_80021868_22468` is also assembly-owned. The originals agree on 413/415 words, with only display-list cursor LO16 immediates differing.
+- Reconstructed the three SDK tile/rectangle expansions with authentic IDO 5.3 and independently assembled original relocations. Best C is 1,648 of 1,660 bytes, with a 26-word exact prefix, 42/415 same-offset words, and 4/4 semantic relocations. First mismatch is the wrap-branch target. The Unicorn MIPS fixture passed 648 inputs per comparison across both original functions and six compiled variants. Full host ROM-free `decomp.local_ci`, promotion integrity and batch registry checks passed. The Local CI container stopped in setup because its image lacks GCC.
+- Status `FAILED_NATIVE` (research only). Whole-unit and G2 stages were not run. Resume by tracing the duplicated set-tile word and doubled source-X spill across the first tile emission. See the [candidate, replay and evidence](decomp/research/usa_skybox_22798_20261202/README.md).
+
 ## 2 December 2026 — Combined Waves 25 + 26 6× Neon Low Batch #23 (`exec_batch23_49`, USA +23 / Japan +26 — Japan >3,700 C & BOTH REGIONS >50%!)
 
 - Authenticated live `stable/decomp@cbb558bf` (after PR #323 / Batch #22 passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).

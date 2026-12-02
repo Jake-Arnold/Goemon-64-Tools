@@ -1,0 +1,35 @@
+#include "common.h"
+
+extern Gfx *D_8015C5CC_15D1CC;
+
+void func_80021B98_22798(u8 *texture, f32 sourceX, f32 sourceY, s32 width,
+                         s32 height, s32 screenX, s32 screenY)
+{
+    if (640.0f < (sourceX + width) - 2.0f - 1.0f) {
+        gDPLoadTextureTile(D_8015C5CC_15D1CC++, texture, G_IM_FMT_CI, G_IM_SIZ_8b, 640, 0,
+                          (s32)sourceX, (s32)sourceY, 640, (s32)sourceY + height - 1,
+                          0, G_TX_CLAMP, G_TX_CLAMP, G_TX_NOMASK, G_TX_NOMASK, G_TX_NOLOD, G_TX_NOLOD);
+        gSPTextureRectangle(D_8015C5CC_15D1CC++, screenX * 4, screenY * 4,
+                            (screenX + (640 - (s32)sourceX) * 2 - 1) * 4,
+                            (screenY + height * 2 - 1) * 4, G_TX_RENDERTILE,
+                            (s32)(sourceX * 32.0f), (s32)(sourceY * 32.0f), 512, 512);
+
+        gDPLoadTextureTile(D_8015C5CC_15D1CC++, texture, G_IM_FMT_CI, G_IM_SIZ_8b, 640, 0,
+                          0, (s32)sourceY, (s32)sourceX + width - 641, (s32)sourceY + height - 1,
+                          0, G_TX_WRAP, G_TX_CLAMP, G_TX_NOMASK, G_TX_NOMASK, G_TX_NOLOD, G_TX_NOLOD);
+        gSPTextureRectangle(D_8015C5CC_15D1CC++,
+                            (screenX + (640 - (s32)sourceX) * 2 - 2) * 4, screenY * 4,
+                            (screenX + width * 2 - 1) * 4,
+                            (screenY + height * 2 - 1) * 4, G_TX_RENDERTILE,
+                            (s32)(sourceX * 32.0f) - (s32)sourceX * 32,
+                            (s32)(sourceY * 32.0f), 512, 512);
+    } else {
+        gDPLoadTextureTile(D_8015C5CC_15D1CC++, texture, G_IM_FMT_CI, G_IM_SIZ_8b, 640, 0,
+                          (s32)sourceX, (s32)sourceY, (s32)sourceX + width - 1, (s32)sourceY + height - 1,
+                          0, G_TX_CLAMP, G_TX_CLAMP, G_TX_NOMASK, G_TX_NOMASK, G_TX_NOLOD, G_TX_NOLOD);
+        gSPTextureRectangle(D_8015C5CC_15D1CC++, screenX * 4, screenY * 4,
+                            (screenX + width * 2 - 1) * 4,
+                            (screenY + height * 2 - 1) * 4, G_TX_RENDERTILE,
+                            (s32)(sourceX * 32.0f), (s32)(sourceY * 32.0f), 512, 512);
+    }
+}
