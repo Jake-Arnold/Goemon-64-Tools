@@ -3,6 +3,12 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 2 December 2026 — Skybox tile renderer, USA and Japan-0
+
+- Promoted the requested USA `func_80021B98_22798` and its Japanese counterpart from the Batch #23 predecessor. Both produce 415/415 original native instructions and all four cursor relocations. The source credits klorfmorf’s upstream `sys/gbg.c` reconstruction.
+- Both native G2 trials passed the full expanded and recompressed retail ROMs, ELF identities, complete semantic relocations, stable globals, strict ownership/inventory and altered-source negative. Each adds one C function and 1,660 bytes. The nearby tile donor stays outside this batch.
+- The hosted ROM-free regression and branch routing gates apply to the promotion PR. Later promotions should pin the resulting stable ELF/manifest before replay. [Proof and sources](decomp/research/skybox_tile_promotion_20261202/README.md)
+
 ## 2 December 2026 — Combined Waves 25 + 26 6× Neon Low Batch #23 (`exec_batch23_49`, USA +23 / Japan +26 — Japan >3,700 C & BOTH REGIONS >50%!)
 
 - Authenticated live `stable/decomp@cbb558bf` (after PR #323 / Batch #22 passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).

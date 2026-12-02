@@ -1,0 +1,41 @@
+{
+  "region": "japan_0",
+  "native_report_agrees": true,
+  "canonical_name_set_exact": true,
+  "identified": 7376,
+  "accepted_project_C": 3702,
+  "current_unmarked": 3702,
+  "remaining_assembly": 3674,
+  "target": "func_80021868_22468",
+  "vma": 2147620968,
+  "code_sha256": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+  "semantic_target_relocations": [
+    [
+      60,
+      5,
+      "g_display_list_head_ptr",
+      null
+    ],
+    [
+      88,
+      6,
+      "g_display_list_head_ptr",
+      null
+    ],
+    [
+      112,
+      5,
+      "g_display_list_head_ptr",
+      null
+    ],
+    [
+      116,
+      6,
+      "g_display_list_head_ptr",
+      null
+    ]
+  ],
+  "strict_inventory_sha256": "870042376ce8230db5dd7e660196b2e54246ae433c2909b1087c9f49d70ebfef",
+  "predecessor_elf_sha256": "fcd78eac3ab1b84eb75cfe4d354a2bc56484711b737534c622a89e94071a41fd",
+  "successor_elf_sha256": "cc092df86eee438108a1b0a0ef0fa55c8db07abb08785567ffa37dffdc7b4000"
+}
