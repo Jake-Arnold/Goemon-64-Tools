@@ -1,0 +1,41 @@
+{
+  "region": "usa",
+  "native_report_agrees": true,
+  "canonical_name_set_exact": true,
+  "identified": 7376,
+  "accepted_project_C": 3833,
+  "current_unmarked": 3846,
+  "remaining_assembly": 3530,
+  "target": "func_80021B98_22798",
+  "vma": 2147621784,
+  "code_sha256": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+  "semantic_target_relocations": [
+    [
+      60,
+      5,
+      "D_8015C5CC_15D1CC",
+      null
+    ],
+    [
+      88,
+      6,
+      "D_8015C5CC_15D1CC",
+      null
+    ],
+    [
+      112,
+      5,
+      "D_8015C5CC_15D1CC",
+      null
+    ],
+    [
+      116,
+      6,
+      "D_8015C5CC_15D1CC",
+      null
+    ]
+  ],
+  "strict_inventory_sha256": "70d0756fe329cdec936163ad930249a87f2d0cc348811a149dae677c56c9b5b1",
+  "predecessor_elf_sha256": "b2095d21d9d64019597cf7f31aa694488524f42b7a625f10cdcf2adeab786521",
+  "successor_elf_sha256": "93535e289f8f990c18c9a891fe8a1eb99dd0328a24bb93d547d5ee5906d69b0f"
+}

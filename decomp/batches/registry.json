@@ -3342,6 +3342,32 @@
           ]
         }
       }
+    },
+    {
+      "id": "skybox_tile_22798",
+      "namespace": "skyboxtile",
+      "base_commit": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+      "research_dir": "research/skybox_tile_promotion_20261202",
+      "usa": {
+        "added": 1,
+        "bytes": 1660,
+        "manifest_sha256": "f6bda7bac814d21f202cc0120cecf972dbd9528c5df74d211bbcdf550929581f",
+        "prior_elf_sha256": "b2095d21d9d64019597cf7f31aa694488524f42b7a625f10cdcf2adeab786521",
+        "elf_sha256": "93535e289f8f990c18c9a891fe8a1eb99dd0328a24bb93d547d5ee5906d69b0f",
+        "guarded_abs": [],
+        "proof": "results/usa_skybox_tile_22798_g2_20261202.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 1660,
+        "manifest_sha256": "23b332ed1e46392d126ed6d78ef95d0ad0e1af49717173b92c509d3d444e825f",
+        "prior_elf_sha256": "fcd78eac3ab1b84eb75cfe4d354a2bc56484711b737534c622a89e94071a41fd",
+        "elf_sha256": "cc092df86eee438108a1b0a0ef0fa55c8db07abb08785567ffa37dffdc7b4000",
+        "guarded_abs": [],
+        "proof": "results/japan_0_skybox_tile_22798_g2_20261202.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {

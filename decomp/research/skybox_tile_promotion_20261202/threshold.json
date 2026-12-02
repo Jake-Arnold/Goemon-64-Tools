@@ -1,0 +1,106 @@
+{
+  "usa": {
+    "source": {
+      "source_sha256": "592fcb33f56cd11ee5f462c7174b51842caab640a35687b1c70b40ee4933656e",
+      "code_sha256": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+      "first_difference": null,
+      "packets": [
+        {
+          "x": 478.75,
+          "expected_packets": 10,
+          "observed_packets": 10,
+          "equivalent": true
+        },
+        {
+          "x": 479.0,
+          "expected_packets": 10,
+          "observed_packets": 10,
+          "equivalent": true
+        },
+        {
+          "x": 479.25,
+          "expected_packets": 20,
+          "observed_packets": 20,
+          "equivalent": true
+        }
+      ]
+    },
+    "negative_source": {
+      "source_sha256": "fdb7a63b41ae7d9386b27bf1d95597d056ee664e8f9f5e4f89d2891ea5bd3587",
+      "code_sha256": "ca37c0d78fd72feb489df35b21d7eb9b7d52f83b4fd12e6bc0d571f0565ef650",
+      "first_difference": 12,
+      "packets": [
+        {
+          "x": 478.75,
+          "expected_packets": 10,
+          "observed_packets": 10,
+          "equivalent": true
+        },
+        {
+          "x": 479.0,
+          "expected_packets": 10,
+          "observed_packets": 20,
+          "equivalent": false
+        },
+        {
+          "x": 479.25,
+          "expected_packets": 20,
+          "observed_packets": 20,
+          "equivalent": true
+        }
+      ]
+    }
+  },
+  "japan_0": {
+    "source": {
+      "source_sha256": "d2d288d0af3b4e0498d1f8da2f0dddce21925f57191a4145dfbfffc65a91143b",
+      "code_sha256": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+      "first_difference": null,
+      "packets": [
+        {
+          "x": 478.75,
+          "expected_packets": 10,
+          "observed_packets": 10,
+          "equivalent": true
+        },
+        {
+          "x": 479.0,
+          "expected_packets": 10,
+          "observed_packets": 10,
+          "equivalent": true
+        },
+        {
+          "x": 479.25,
+          "expected_packets": 20,
+          "observed_packets": 20,
+          "equivalent": true
+        }
+      ]
+    },
+    "negative_source": {
+      "source_sha256": "1786686a8161a04ac19a26653a07c00167b18edc83b7bca3d1a94873baf7815d",
+      "code_sha256": "1806546754b96353db5323b35ef75b1b81c3fcf04a3d2a5ac74a54056eec1f2c",
+      "first_difference": 12,
+      "packets": [
+        {
+          "x": 478.75,
+          "expected_packets": 10,
+          "observed_packets": 10,
+          "equivalent": true
+        },
+        {
+          "x": 479.0,
+          "expected_packets": 10,
+          "observed_packets": 20,
+          "equivalent": false
+        },
+        {
+          "x": 479.25,
+          "expected_packets": 20,
+          "observed_packets": 20,
+          "equivalent": true
+        }
+      ]
+    }
+  }
+}
