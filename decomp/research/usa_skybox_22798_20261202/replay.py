@@ -18,7 +18,10 @@ USA = "func_80021B98_22798"
 JAPAN = "func_80021868_22468"
 USA_CURSOR = "D_8015C5CC_15D1CC"
 JP_CURSOR = "g_display_list_head_ptr"
-LIFETIME_VARIANTS = ("integer_y", "doubled_x", "shared_fixed_x", "screen_unsigned", "shared_tile_y")
+LIFETIME_VARIANTS = (
+    "integer_y", "doubled_x", "shared_fixed_x", "screen_unsigned", "shared_tile_y",
+    "inclusive_bottom", "wrapped_commands",
+)
 REGION_VARIANTS = {
     "usa": ("baseline", "fixed_point", "integer_locals", *LIFETIME_VARIANTS, "edge_subtraction"),
     "japan_0": LIFETIME_VARIANTS,

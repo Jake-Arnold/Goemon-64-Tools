@@ -1,0 +1,682 @@
+{
+  "upstream": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "ido_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "compiler_flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "regions": {
+    "usa": {
+      "rom_offset": 141208,
+      "vma": 2147621784,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+      "region_retail_sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+      "region_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+      "splat_source_sha256": "be5342623a3c05f7edfe81d189933c13d7235e4dc1ace1c89debc4174819b84f",
+      "relocations": [
+        [
+          60,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          88,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          112,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          116,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "screen_unsigned",
+          "source_sha256": "f4fd022b5aa8cf8aea11abd646cf7033e9637f2207b1e03f9e6efb17170062b8",
+          "generated_bytes": 1656,
+          "generated_code_sha256": "cf5e4eeea8cd4a5b6ccd5b8e67c9a8bc0199a13e9c52a06d555c41e6da423e30",
+          "same_offset_words": 41,
+          "ordered_equal_words": 145,
+          "prefix_words": 17,
+          "first_mismatch": {
+            "offset": 68,
+            "original_word": "3c0efd48",
+            "generated_word": "3c19fd48"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true
+        },
+        {
+          "variant": "inclusive_bottom",
+          "source_sha256": "524dc6d80ffd6929f0ee514b69583950b2e6a500bc142214de9aa92b4bb3b123",
+          "generated_bytes": 1676,
+          "generated_code_sha256": "564f13d72d5d962e12c183ce493e4c807b66649b48f6c50690b80dd3b5b95814",
+          "same_offset_words": 22,
+          "ordered_equal_words": 128,
+          "prefix_words": 1,
+          "first_mismatch": {
+            "offset": 4,
+            "original_word": "afb1000c",
+            "generated_word": "afb00004"
+          },
+          "relocations": [
+            [
+              104,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              108,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              56,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              76,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": false,
+          "first_relocation_mismatch": {
+            "expected_only": [
+              [
+                60,
+                5,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                88,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                112,
+                5,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                116,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ]
+            ],
+            "generated_only": [
+              [
+                56,
+                5,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                76,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                104,
+                5,
+                "D_8015C5CC_15D1CC",
+                null
+              ],
+              [
+                108,
+                6,
+                "D_8015C5CC_15D1CC",
+                null
+              ]
+            ]
+          },
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "saved register allocation",
+          "ledger_entry": "VM436 local declaration and stack homes"
+        },
+        {
+          "variant": "wrapped_commands",
+          "source_sha256": "f891fc5f793302a8669e48b2adafcca11a6e4953e6cd4188cc8f8e28557d2972",
+          "generated_bytes": 1656,
+          "generated_code_sha256": "3a223be32bd2fcecd49ca18ff7d58418b2d74c79bea5f337c24985bb2940bb68",
+          "same_offset_words": 41,
+          "ordered_equal_words": 145,
+          "prefix_words": 17,
+          "first_mismatch": {
+            "offset": 68,
+            "original_word": "3c0efd48",
+            "generated_word": "3c19fd48"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "temporary register",
+          "ledger_entry": "IDO 5.3 source-line boundary changes MIPS instruction scheduling"
+        }
+      ],
+      "split_vs_compound": {
+        "changed_word_offsets": [
+          700,
+          708,
+          712,
+          716
+        ],
+        "generator_emit_records": 430,
+        "all_emit_records_identical": true,
+        "same_instruction_multiset": true
+      }
+    },
+    "japan_0": {
+      "rom_offset": 140392,
+      "vma": 2147620968,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+      "region_retail_sha1": "9843ee979b5f6c80f5eda85df0baed9ae7c4e73b",
+      "region_expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+      "splat_source_sha256": "a8cf39236c21ce9848ad0051aa3b6d947e8bec0338b1fec9fbe09e1251fd570b",
+      "relocations": [
+        [
+          60,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          88,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          112,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          116,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "screen_unsigned",
+          "source_sha256": "6332f5849dddbf1514f256742d0e1dfb9fe6b52563f72682d193c7e8646e270c",
+          "generated_bytes": 1656,
+          "generated_code_sha256": "5eadbe4db271ddd5618078f23c379ee9bff7cbd4ba6185a2a3d108d4443816a2",
+          "same_offset_words": 41,
+          "ordered_equal_words": 145,
+          "prefix_words": 17,
+          "first_mismatch": {
+            "offset": 68,
+            "original_word": "3c0efd48",
+            "generated_word": "3c19fd48"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true
+        },
+        {
+          "variant": "inclusive_bottom",
+          "source_sha256": "692ef69f8a3f879a0b6733755a9f75886db4014fbe54a61d2f05f7d7f61e4567",
+          "generated_bytes": 1676,
+          "generated_code_sha256": "38e012cc27ceaddfd53631fe091b1e8f9077883f9987849cb29a64b0c7673c06",
+          "same_offset_words": 22,
+          "ordered_equal_words": 128,
+          "prefix_words": 1,
+          "first_mismatch": {
+            "offset": 4,
+            "original_word": "afb1000c",
+            "generated_word": "afb00004"
+          },
+          "relocations": [
+            [
+              104,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              108,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              56,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              76,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": false,
+          "first_relocation_mismatch": {
+            "expected_only": [
+              [
+                60,
+                5,
+                "g_display_list_head_ptr",
+                null
+              ],
+              [
+                88,
+                6,
+                "g_display_list_head_ptr",
+                null
+              ],
+              [
+                112,
+                5,
+                "g_display_list_head_ptr",
+                null
+              ],
+              [
+                116,
+                6,
+                "g_display_list_head_ptr",
+                null
+              ]
+            ],
+            "generated_only": [
+              [
+                56,
+                5,
+                "g_display_list_head_ptr",
+                null
+              ],
+              [
+                76,
+                6,
+                "g_display_list_head_ptr",
+                null
+              ],
+              [
+                104,
+                5,
+                "g_display_list_head_ptr",
+                null
+              ],
+              [
+                108,
+                6,
+                "g_display_list_head_ptr",
+                null
+              ]
+            ]
+          },
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "saved register allocation",
+          "ledger_entry": "VM436 local declaration and stack homes"
+        },
+        {
+          "variant": "wrapped_commands",
+          "source_sha256": "ca020e72774a98b432efc406c86946da16809587be82720b3a4c74e13cbe5582",
+          "generated_bytes": 1656,
+          "generated_code_sha256": "d4ebc85b6ababa6368b74f74dabaeb5aff248d1eec08ebe51fcf40c609ad56e2",
+          "same_offset_words": 41,
+          "ordered_equal_words": 145,
+          "prefix_words": 17,
+          "first_mismatch": {
+            "offset": 68,
+            "original_word": "3c0efd48",
+            "generated_word": "3c19fd48"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "temporary register",
+          "ledger_entry": "IDO 5.3 source-line boundary changes MIPS instruction scheduling"
+        }
+      ],
+      "split_vs_compound": {
+        "changed_word_offsets": [
+          700,
+          708,
+          712,
+          716
+        ],
+        "generator_emit_records": 430,
+        "all_emit_records_identical": true,
+        "same_instruction_multiset": true
+      }
+    }
+  },
+  "cross_region_different_word_offsets": [
+    88,
+    116
+  ],
+  "base_sha": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+  "prior_research_sha": "f1aae642c464ae601e0d8819399dba8661d9d979",
+  "status": "FAILED_NATIVE",
+  "model": "gpt-6.2-astra",
+  "selected_candidate": "doubled_x",
+  "open_pr_heads_checked": 73,
+  "open_pr_heads_changed_since_previous_audit": 0,
+  "stock_mixed_owner": {
+    "usa": {
+      "reference": {
+        "text_outside_original_target_range_equal": true,
+        "target_size": 1660,
+        "target_sha256": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": true,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 10,
+        "same_neighbor_bodies": 10
+      },
+      "donor_only": {
+        "text_outside_original_target_range_equal": true,
+        "target_size": 1660,
+        "target_sha256": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": true,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 10,
+        "same_neighbor_bodies": 10
+      },
+      "doubled_x": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1648,
+        "target_sha256": "71ea6233a5281bb7b192b41773b7820e3a902bd8c0db383a2a535f5e7bb2a62b",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      },
+      "screen_unsigned": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1656,
+        "target_sha256": "cf5e4eeea8cd4a5b6ccd5b8e67c9a8bc0199a13e9c52a06d555c41e6da423e30",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      },
+      "shared_fixed_x": {
+        "text_outside_original_target_range_equal": true,
+        "target_size": 1660,
+        "target_sha256": "73348acf4a611f472dfeac4112345a62afd89a2e3381d5f84e1883477778288b",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 10,
+        "same_neighbor_bodies": 10
+      },
+      "inclusive_bottom": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1676,
+        "target_sha256": "564f13d72d5d962e12c183ce493e4c807b66649b48f6c50690b80dd3b5b95814",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": false,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      },
+      "wrapped_commands": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1656,
+        "target_sha256": "3a223be32bd2fcecd49ca18ff7d58418b2d74c79bea5f337c24985bb2940bb68",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      }
+    },
+    "japan_0": {
+      "reference": {
+        "text_outside_original_target_range_equal": true,
+        "target_size": 1660,
+        "target_sha256": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": true,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 10,
+        "same_neighbor_bodies": 10
+      },
+      "donor_only": {
+        "text_outside_original_target_range_equal": true,
+        "target_size": 1660,
+        "target_sha256": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": true,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 10,
+        "same_neighbor_bodies": 10
+      },
+      "doubled_x": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1648,
+        "target_sha256": "71d5ba7a35373e7e4e5957347cbf7617603390767db613be9224297d56a827c0",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      },
+      "screen_unsigned": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1656,
+        "target_sha256": "5eadbe4db271ddd5618078f23c379ee9bff7cbd4ba6185a2a3d108d4443816a2",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      },
+      "shared_fixed_x": {
+        "text_outside_original_target_range_equal": true,
+        "target_size": 1660,
+        "target_sha256": "ca7d4097fe6507489959c8706ea88fd7cae452e56f95ca725bd5edfe652c6c51",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 10,
+        "same_neighbor_bodies": 10
+      },
+      "inclusive_bottom": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1676,
+        "target_sha256": "38e012cc27ceaddfd53631fe091b1e8f9077883f9987849cb29a64b0c7673c06",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": false,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      },
+      "wrapped_commands": {
+        "text_outside_original_target_range_equal": false,
+        "target_size": 1656,
+        "target_sha256": "d4ebc85b6ababa6368b74f74dabaeb5aff248d1eec08ebe51fcf40c609ad56e2",
+        "target_equal_to_isolated": true,
+        "whole_text_equal_to_rom": false,
+        "target_relocation_records_equal": true,
+        "same_neighbor_vmas": 4,
+        "same_neighbor_bodies": 5
+      }
+    }
+  },
+  "native_g2": "NOT_RUN",
+  "behavior": {
+    "engine": "Unicorn 2.1.4",
+    "inputs_per_comparison": 648,
+    "comparisons": 12312,
+    "status": "PASS"
+  },
+  "rom_free_ci": {
+    "status": "PASS",
+    "command": "CC='gcc -no-pie' ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1 python3 -m decomp.local_ci"
+  },
+  "source_kit_replay": "Target metrics, mixed-owner results and behavior log independently reproduced from the source bundle."
+}

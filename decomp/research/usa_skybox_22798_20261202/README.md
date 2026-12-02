@@ -88,6 +88,22 @@ The nearby USA function `func_80022500_23100` and Japan-0 function `func_800221D
 
 The donor is an isolated match. It was used to interpret the target and remains research evidence pending a separate native G2 promotion.
 
+## Astra retry — tile bounds, SDK expansion and original text owner
+
+The USA target remains assembly-owned. Both regional ROMs give the same results for the new controls. [Measurements](astra_pass.json)
+
+| Source | Bytes | Prefix, words | Equal at original offsets / 415 | Ordered equal words / 415 | Matching semantic relocation sites / 4 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Unsigned-coordinate baseline | 1,656 | 17 | 41 | 145 | 4 |
+| [Inclusive bottom row](sources/inclusive_bottom.c) | 1,676 | 1 | 22 | 128 | 0 |
+| [Explicit wrapped SDK commands](sources/wrapped_commands.c) | 1,656 | 17 | 41 | 145 | 4 |
+
+- The inclusive-bottom control stores the inclusive last texture row in a C local and uses the source-Y cast at the upper edge. This pulls the wrapped Y conversion forward from `+0xD4` to `+0x94`. The completed first tile word still occupies a register (`t2`). All four cursor relocation sites move, and the saved-width register differs at `+0x04`.
+- The command-expansion control spells out the seven SDK operations for each wrapped tile. It keeps the outer lexical scopes, pitch and bounds arithmetic, and ordinary arm. All 430 stock UGEN `emit_` records agree with the unsigned baseline. Only four final word positions change, all within the second wrapped tile setup at `+0x2BC..+0x2CC`. The instructions permute a shift and stores. The first tile word still occupies `t1` through the render-tile write.
+- The original uses `a3` only to receive width and never uses `t1` in its final instructions. The unsigned candidate reuses both. The next register-allocation question is which overlapping compiler temporaries account for the two registers during the first load. The two new source controls did not improve the first mismatch.
+
+**Original text-owner check.** The stock asm-processor built all eleven functions in original order. USA fragments came directly from the original `221D0.s` split, Japan fragments from the pinned `main_21EA0.c` pragmas. The all-assembly control and the control with only the exact SDK donor in C reproduced the complete owner text from each authenticated ROM. For five candidate sources, compiling the target and donor together with the other nine functions in assembly reproduced the target's isolated bytes at its original VMA. The 1,660-byte shared-fixed-X control preserved every byte outside the target and every neighboring function address. The 1,656-byte unsigned control moved six successors four bytes early. This measures text layout in the original unit. The target still fails the native instruction gate.
+
 ## Reproduce
 
 Use a clean checkout at the upstream pin above, with the authenticated private retail inputs in `config/usa/baserom.z64` and `config/japan_0/baserom.z64`. Run the following from that checkout.
@@ -105,8 +121,9 @@ From the source-kit root, or from the Goemon-64-Tools repository root using this
 PYTHONPATH=. python3 replay.py /path/to/pinned-mnsg --trace-lifetimes --output /tmp/skybox-replay
 PYTHONPATH=. uv run --with unicorn==2.1.4 python check_behavior.py /tmp/skybox-replay --cursor-sites
 PYTHONPATH=. python3 verify_donor.py /path/to/pinned-mnsg /tmp/skybox-donor
+PYTHONPATH=. python3 verify_owner.py /path/to/pinned-mnsg /tmp/skybox-replay /tmp/skybox-owner /path/to/usa/mnsg.elf /path/to/japan_0/mnsg.elf
 ```
 
-The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and fourteen regional compiled candidates agree on output bytes and cursor writes, for 9,720 comparisons. The optional trace writes private generator logs and verifies that diagnostic compilation preserves normal linked instructions and relocation records. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. Whole-unit replacement and complete native G2 were not run because no isolated candidate is instruction-exact.
+The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and eighteen regional compiled candidates agree on output bytes and cursor writes, for 12,312 comparisons. The optional trace writes private generator logs and verifies that diagnostic compilation preserves normal linked instructions and relocation records. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. The mixed-owner verifier uses the supplied regional ELFs to resolve external symbols and checks its complete reference text against the ROM. Full native G2 requires an instruction-exact target.
 
 Historical recomp revision inspected: `13de708eea9cd9315b8a94bfad968f971d527b61`.

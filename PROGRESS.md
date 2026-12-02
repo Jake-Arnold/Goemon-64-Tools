@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 2 December 2026 — USA skybox 22798 Astra retry
+
+- Tested the first set-tile spill using an inclusive bottom-row local and explicit wrapped SDK packet calls. Neither improved the retained source. The new endpoint control moved all four relocations. The explicit packet version changed four scheduled words later in the function, with the same 430 UGEN emit records as its unsigned baseline.
+- Built original-layout eleven-function owners for both regions. The all-ASM and donor-only controls reproduced all original text. Five target candidates reproduced their isolated bytes at the original VMA inside the mixed owner. The exact-size control preserved all ten neighbors and every original byte outside the target. The MIPS output/cursor comparisons passed for all candidates (12,312 comparisons), and the full host ROM-free suite passed. Status `FAILED_NATIVE`. Next investigate the competing temporaries at the first set-tile word. [Native evidence and reproducer](decomp/research/usa_skybox_22798_20261202/README.md)
+
 ## 2 December 2026 — USA skybox 22798 Ultra pass
 
 - Reconfirmed `stable/decomp@aca1342f` and audited pending Batch #24 (PR #325) for target overlap. Using unsigned destination coordinates keeps the original 184-byte frame, preserves all four semantic relocations, reaches 1,656 bytes and moves the wrapped arm to within one instruction of its original extent. It recovers both separate edge subtractions but diverges at `+0x44`. The prior signed source retains the best exact prefix. Sharing the integer Y declaration only shifts 17 stack accesses. `FAILED_NATIVE`.
