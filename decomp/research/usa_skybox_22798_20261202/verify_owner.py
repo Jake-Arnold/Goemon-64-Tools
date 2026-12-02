@@ -8,7 +8,7 @@ from decomp.probe import Elf32, linker_script
 from replay import ASFLAGS, CFLAGS, HERE, IDO_SHA256, PIN, REFERENCE, relocations, rel_immediates, run, sha
 
 CASES = ("reference", "donor_only", "doubled_x", "screen_unsigned", "shared_fixed_x",
-         "inclusive_bottom", "wrapped_commands")
+         "inclusive_bottom", "wrapped_commands", "skybox_tile")
 DONORS = {"usa": "func_80022500_23100", "japan_0": "func_800221D0_22DD0"}
 
 
@@ -87,7 +87,7 @@ def verify(root, private, replay_dir, region, regional_elf):
         original_text = reference.payload(reference.function(target).section)
         if original_text != rom[first_offset:first_offset + len(original_text)]:
             raise ValueError("Original owner text fails ROM")
-        if case in ("reference", "donor_only"):
+        if case in ("reference", "donor_only", "skybox_tile"):
             if text != original_text or len(same_address) != len(other):
                 raise ValueError("Original-address owner positive control failed")
         replay_name = "original" if case in ("reference", "donor_only") else case

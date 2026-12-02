@@ -20,7 +20,7 @@ USA_CURSOR = "D_8015C5CC_15D1CC"
 JP_CURSOR = "g_display_list_head_ptr"
 LIFETIME_VARIANTS = (
     "integer_y", "doubled_x", "shared_fixed_x", "screen_unsigned", "shared_tile_y",
-    "inclusive_bottom", "wrapped_commands",
+    "inclusive_bottom", "wrapped_commands", "rectangle_st", "skybox_tile",
 )
 REGION_VARIANTS = {
     "usa": ("baseline", "fixed_point", "integer_locals", *LIFETIME_VARIANTS, "edge_subtraction"),
@@ -225,6 +225,8 @@ def main():
                     trace_path = args.output / f"{region}-{variant}.ugen.log"
                 code, result = compare(root, scratch, region, variant, expected, expected_relocs, trace_path)
                 (args.output / f"{region}-{variant}.bin").write_bytes(code)
+                if variant == "skybox_tile" and not result["native_exact"]:
+                    raise ValueError(f"{region} accepted upstream-source replay differs")
                 region_report["variants"].append(result)
 
     differences = [i * 4 for i, pair in enumerate(zip(originals["usa"], originals["japan_0"]))

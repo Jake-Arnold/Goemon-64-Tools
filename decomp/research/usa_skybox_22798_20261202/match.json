@@ -1,0 +1,538 @@
+{
+  "upstream": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "ido_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "compiler_flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "regions": {
+    "usa": {
+      "rom_offset": 141208,
+      "vma": 2147621784,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+      "region_retail_sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+      "region_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+      "splat_source_sha256": "be5342623a3c05f7edfe81d189933c13d7235e4dc1ace1c89debc4174819b84f",
+      "relocations": [
+        [
+          60,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          88,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          112,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          116,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "doubled_x",
+          "source_sha256": "252c44fe2671274e5326145335d11b2b190069ce34e2c2159ab2ade362b6d449",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "71ea6233a5281bb7b192b41773b7820e3a902bd8c0db383a2a535f5e7bb2a62b",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true
+        },
+        {
+          "variant": "rectangle_st",
+          "source_sha256": "f5adf7c663948ce77d299aef27c0fc27752745c70ff14858b0c33ccc1bc966e1",
+          "generated_bytes": 1664,
+          "generated_code_sha256": "1516b2bbbd10bcce87e4603a3a3963ffa500f58eed607258bb0e468c3bf99b69",
+          "same_offset_words": 46,
+          "ordered_equal_words": 138,
+          "prefix_words": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "original_word": "27bdff48",
+            "generated_word": "27bdff40"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "stack frame",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "skybox_tile",
+          "source_sha256": "592fcb33f56cd11ee5f462c7174b51842caab640a35687b1c70b40ee4933656e",
+          "generated_bytes": 1660,
+          "generated_code_sha256": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+          "same_offset_words": 415,
+          "ordered_equal_words": 415,
+          "prefix_words": 415,
+          "first_mismatch": null,
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": true,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+          "first_mismatch_class": null,
+          "quirk_ledger_entry_ids": []
+        }
+      ]
+    },
+    "japan_0": {
+      "rom_offset": 140392,
+      "vma": 2147620968,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+      "region_retail_sha1": "9843ee979b5f6c80f5eda85df0baed9ae7c4e73b",
+      "region_expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+      "splat_source_sha256": "a8cf39236c21ce9848ad0051aa3b6d947e8bec0338b1fec9fbe09e1251fd570b",
+      "relocations": [
+        [
+          60,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          88,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          112,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          116,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "doubled_x",
+          "source_sha256": "d63d57748ad0e77a88422966cb91244d72b36b8859a647fe087a8d87ca300f2c",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "71d5ba7a35373e7e4e5957347cbf7617603390767db613be9224297d56a827c0",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true
+        },
+        {
+          "variant": "rectangle_st",
+          "source_sha256": "3474abe81d7d024e24aee958bef0dc51fb6135c4c22e7daf5891e49cdce4e083",
+          "generated_bytes": 1664,
+          "generated_code_sha256": "0219f1bfd75bb0ede562e810e7aefbc70b8ae5ae1666075874cd32f3d10bca8a",
+          "same_offset_words": 46,
+          "ordered_equal_words": 138,
+          "prefix_words": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "original_word": "27bdff48",
+            "generated_word": "27bdff40"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "first_mismatch_class": "stack frame",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        },
+        {
+          "variant": "skybox_tile",
+          "source_sha256": "d2d288d0af3b4e0498d1f8da2f0dddce21925f57191a4145dfbfffc65a91143b",
+          "generated_bytes": 1660,
+          "generated_code_sha256": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+          "same_offset_words": 415,
+          "ordered_equal_words": 415,
+          "prefix_words": 415,
+          "first_mismatch": null,
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": true,
+          "trace_reproduces_native_code_and_relocations": true,
+          "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+          "first_mismatch_class": null,
+          "quirk_ledger_entry_ids": []
+        }
+      ]
+    }
+  },
+  "cross_region_different_word_offsets": [
+    88,
+    116
+  ],
+  "status": "PASSED_G2_LOCAL",
+  "source": "sources/skybox_tile.c",
+  "source_authority": "klorfmorf/mnsg@1501fc06273c4e576eb591ba3b35f63d1ad220f4:src/sys/gbg.c",
+  "canonical_base": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+  "promotion_pr": 326,
+  "promotion_head": "e15cce387981c58f1c7b0e87e2b633ae5282c136",
+  "peer_replay": "Literal upstream body with regional names also matched 415/415 in both regions.",
+  "allocator_listings": {
+    "doubled_x": {
+      "expression": 36,
+      "packet_stores": 2,
+      "decision": "assigned (constrained) 8",
+      "listing_exit_code": 6,
+      "optimized_ucode_sha256": "2abf26016fe4df8ed2138d99192d6c0f59e7e791a46f72c7044892842e70ded8"
+    },
+    "skybox_tile": {
+      "expression": 397,
+      "packet_stores": 2,
+      "decision": "not colored, not splittable",
+      "listing_exit_code": 6,
+      "optimized_ucode_sha256": "38cbcd154167595365942979e40749d0c35d4fddd739a0ed70a0ce42c4bf3faa"
+    }
+  },
+  "unit": {
+    "usa": {
+      "text_outside_original_target_range_equal": true,
+      "target_size": 1660,
+      "target_sha256": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+      "target_equal_to_isolated": true,
+      "whole_text_equal_to_rom": true,
+      "target_relocation_records_equal": true,
+      "same_neighbor_vmas": 10,
+      "same_neighbor_bodies": 10
+    },
+    "japan_0": {
+      "text_outside_original_target_range_equal": true,
+      "target_size": 1660,
+      "target_sha256": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+      "target_equal_to_isolated": true,
+      "whole_text_equal_to_rom": true,
+      "target_relocation_records_equal": true,
+      "same_neighbor_vmas": 10,
+      "same_neighbor_bodies": 10
+    }
+  },
+  "behavioral_tests": {
+    "inputs": 648,
+    "ordinary": 432,
+    "wrapped": 216,
+    "all_regional_comparisons": 14904
+  },
+  "g2": {
+    "usa": {
+      "status": "PASSED_G2_LOCAL",
+      "candidate_elf_sha256": "93535e289f8f990c18c9a891fe8a1eb99dd0328a24bb93d547d5ee5906d69b0f",
+      "function_identity_exact": true,
+      "function_identities": 7376,
+      "semantic_relocations_exact": true,
+      "semantic_relocations_after": 82080,
+      "globals_exact": true,
+      "stable_globals": 26714,
+      "ownership_exact": true,
+      "expanded_rom_exact": true,
+      "expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+      "retail_exact": true,
+      "retail_sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+      "native": [
+        {
+          "name": "func_80021B98_22798",
+          "offset": 141208,
+          "size": 1660,
+          "source_sha256": "592fcb33f56cd11ee5f462c7174b51842caab640a35687b1c70b40ee4933656e",
+          "outcome": "NO_NEW_COMPILER_FINDING",
+          "prior_research_outcome": "NO_NEW_COMPILER_FINDING",
+          "native_exact": true,
+          "negative_rejected": true,
+          "flags": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2"
+          ]
+        }
+      ]
+    },
+    "japan_0": {
+      "status": "PASSED_G2_LOCAL",
+      "candidate_elf_sha256": "cc092df86eee438108a1b0a0ef0fa55c8db07abb08785567ffa37dffdc7b4000",
+      "function_identity_exact": true,
+      "function_identities": 7376,
+      "semantic_relocations_exact": true,
+      "semantic_relocations_after": 80652,
+      "globals_exact": true,
+      "stable_globals": 26393,
+      "ownership_exact": true,
+      "expanded_rom_exact": true,
+      "expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+      "retail_exact": true,
+      "retail_sha1": "9843ee979b5f6c80f5eda85df0baed9ae7c4e73b",
+      "native": [
+        {
+          "name": "func_80021868_22468",
+          "offset": 140392,
+          "size": 1660,
+          "source_sha256": "d2d288d0af3b4e0498d1f8da2f0dddce21925f57191a4145dfbfffc65a91143b",
+          "outcome": "NO_NEW_COMPILER_FINDING",
+          "prior_research_outcome": "NO_NEW_COMPILER_FINDING",
+          "native_exact": true,
+          "negative_rejected": true,
+          "flags": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2"
+          ]
+        }
+      ]
+    }
+  }
+}

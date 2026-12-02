@@ -3243,7 +3243,7 @@
       "code_size": 1660,
       "owner": "221D0.s",
       "evidence": "Both ROM slices match independently linked original assembly and differ only at the two cursor LO16 sites.",
-      "context": "Main executable skybox tile renderer. Status FAILED_NATIVE.",
+      "context": "Main executable skybox tile renderer. Full native G2 passed on the Batch #23 predecessor.",
       "mips_refs": [
         "func_80021B98_22798"
       ],
@@ -3305,7 +3305,7 @@
       "code_size": 1660,
       "owner": "main_21EA0",
       "evidence": "Both ROM slices match independently linked original assembly and differ only at the two cursor LO16 sites.",
-      "context": "Main executable skybox tile renderer. Status FAILED_NATIVE.",
+      "context": "Main executable skybox tile renderer. Full native G2 passed on the Batch #23 predecessor.",
       "mips_refs": [
         "func_80021868_22468"
       ],

@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 2 December 2026 — USA 22798 and Japan 22468 solved
+
+- Located klorfmorf’s accepted `src/sys/gbg.c` body under the VMA-only name. Its unconditional source-coordinate conversions and integer screen-edge expression structure yielded 415/415 original words and four semantic relocations in both ROMs. The retained source uses the earlier local candidate’s naming and SDK constants. A named fixed-S/T control still missed at the frame.
+- The stock UOPT listing now distinguishes the packed tile word assigned to `t1` in the earlier candidate from its uncolored counterpart in the match. All 11-function text-owner, native G2, 32/16 MiB ROM, complete ELF/relocation/global and strict inventory comparisons passed. The promotion includes only the requested renderer in each region. [Final C and native evidence](decomp/research/usa_skybox_22798_20261202/README.md) · [Promotion PR](https://github.com/Jake-Arnold/Goemon-64-Tools/pull/326)
+
 ## 2 December 2026 — USA skybox 22798 Astra retry
 
 - Tested the first set-tile spill using an inclusive bottom-row local and explicit wrapped SDK packet calls. Neither improved the retained source. The new endpoint control moved all four relocations. The explicit packet version changed four scheduled words later in the function, with the same 430 UGEN emit records as its unsigned baseline.

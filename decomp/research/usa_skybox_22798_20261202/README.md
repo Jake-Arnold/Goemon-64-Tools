@@ -1,6 +1,16 @@
 # USA skybox tile display-list reconstruction
 
-**Status `FAILED_NATIVE` / research only.** The best current source is [doubled_x.c](sources/doubled_x.c). It emits the same display-list words and cursor advances on the tested inputs. The IDO machine code differs. Both functions remain assembly-owned.
+**Matched in USA and Japan-0.** The [retained C source](sources/skybox_tile.c) reproduces all 415 original instructions and four semantic relocations in both regions. Both complete original text owners and both full native G2 builds passed. The earlier experiments below are historical. [Final measurements](match.json) · [Canonical promotion #326](https://github.com/Jake-Arnold/Goemon-64-Tools/pull/326)
+
+## Source and compiler finding
+
+The newer upstream tree uses the name `func_80021B98`, without the ROM-offset suffix. On November 27, klorfmorf committed a corrected C body and removed the `NON_MATCHING` guard and assembly fallback. Replaying that source at the older toolchain pin matched both ROMs. The retained C adapts the earlier local tile-renderer source to the upstream structure with its two integer source coordinates initialized before the wrap test, signed integer destinations, and original rectangle arithmetic. [Accepted upstream source](https://github.com/klorfmorf/mnsg/blob/1501fc06273c4e576eb591ba3b35f63d1ad220f4/src/sys/gbg.c#L168-L191) · [Upstream change](https://github.com/klorfmorf/mnsg/commit/1501fc06273c4e576eb591ba3b35f63d1ad220f4)
+
+The retail instructions perform the conversions inside the branches even though the C assignments precede the condition. Both source placement and integer expression shape were recovered together. The ordinary IDO build gives an exact 184-byte frame, the branch to `+0x44C`, and the packed tile-word spill to `sp+0x30`. The additional [fixed-coordinate control](sources/rectangle_st.c) named the two 10.5 texture coordinates at the first rectangle. Its 192-byte frame differs from the first instruction.
+
+The stock optimizer listing identifies the shared packed word and its two packet consumers. In the old signed candidate UOPT assigns the expression color 8, which becomes `t1`. In the exact C UOPT reports the expression uncolored and unsplittable. The read-only diagnostic compares the preserved frontend, symbol and optimized Ucode files against ordinary compilation, as well as the ordinary linked code against the native replay. The pinned runtime aborts formatting the final floating-point statistics of the diagnostic listing after producing identical optimized Ucode. Only ordinary successful compiles supply matching and G2 proof. [IDO listing option reference](https://github.com/n64decomp/oot/blob/master/docs/guides/-O2%20decompilation%20%28for%20IDO%205.3%29.md)
+
+Each regional positive passed byte-exact expanded and recompressed retail ROM comparisons, all 7,376 ELF function identities, complete semantic relocations, stable globals and strict ownership/inventory. A negative that wraps at equality emits twenty packets where the original emits ten. The adjacent renderer is outside the promotion.
 
 ## Ownership and history
 
@@ -120,10 +130,11 @@ From the source-kit root, or from the Goemon-64-Tools repository root using this
 ```bash
 PYTHONPATH=. python3 replay.py /path/to/pinned-mnsg --trace-lifetimes --output /tmp/skybox-replay
 PYTHONPATH=. uv run --with unicorn==2.1.4 python check_behavior.py /tmp/skybox-replay --cursor-sites
+PYTHONPATH=. python3 inspect_allocation.py /path/to/pinned-mnsg /tmp/skybox-replay /tmp/skybox-private-listings
 PYTHONPATH=. python3 verify_donor.py /path/to/pinned-mnsg /tmp/skybox-donor
 PYTHONPATH=. python3 verify_owner.py /path/to/pinned-mnsg /tmp/skybox-replay /tmp/skybox-owner /path/to/usa/mnsg.elf /path/to/japan_0/mnsg.elf
 ```
 
-The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and eighteen regional compiled candidates agree on output bytes and cursor writes, for 12,312 comparisons. The optional trace writes private generator logs and verifies that diagnostic compilation preserves normal linked instructions and relocation records. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. The mixed-owner verifier uses the supplied regional ELFs to resolve external symbols and checks its complete reference text against the ROM. Full native G2 requires an instruction-exact target.
+The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and twenty-two regional compiled candidates agree on output bytes and cursor writes, for 14,904 comparisons. The optional trace writes private generator logs and verifies that diagnostic compilation preserves normal linked instructions and relocation records. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. The mixed-owner verifier uses the supplied regional ELFs to resolve external symbols and checks its complete reference text against the ROM. Full native G2 requires an instruction-exact target.
 
 Historical recomp revision inspected: `13de708eea9cd9315b8a94bfad968f971d527b61`.
