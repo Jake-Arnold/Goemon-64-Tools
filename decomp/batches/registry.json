@@ -3249,6 +3249,99 @@
           ]
         }
       }
+    },
+    {
+      "id": "exec_batch23_49",
+      "namespace": "exb023",
+      "base_commit": "cbb558bf",
+      "research_dir": "research/exec_batch23_20261202",
+      "usa": {
+        "added": 23,
+        "bytes": 2448,
+        "manifest_sha256": "6fbb9656b3dfef515a04dd3a6f30202f9f96f5809b92642eaa9fc45392b00579",
+        "prior_elf_sha256": "96feafa03a39bd77c8ed76fabfd0697a617ed206229a8971618affedc626e293",
+        "elf_sha256": "b2095d21d9d64019597cf7f31aa694488524f42b7a625f10cdcf2adeab786521",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb023/func_8001080C_1140C.c.o",
+            "D_80167EF8_168AF8"
+          ],
+          [
+            "build/usa/src/exb023/func_80010864_11464.c.o",
+            "D_80167EF8_168AF8"
+          ],
+          [
+            "build/usa/src/exb023/func_80037C20_38820.c.o",
+            "D_8016DAF0_16E6F0"
+          ],
+          [
+            "build/usa/src/exb023/func_80037C20_38820.c.o",
+            "D_8016DAF8_16E6F8"
+          ],
+          [
+            "build/usa/src/exb023/func_801CE068_63CEB8.c.o",
+            "D_3ADF4"
+          ],
+          [
+            "build/usa/src/exb023/func_801D31B4_666064.c.o",
+            "D_801E9970_67C820"
+          ],
+          [
+            "build/usa/src/exb023/func_801E794C_5A385C.c.o",
+            "D_800C7DB4"
+          ],
+          [
+            "build/usa/src/exb023/func_80222344_5DD814.c.o",
+            "D_80209984"
+          ]
+        ],
+        "proof": "results/usa_exec_batch23_49_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 26,
+        "bytes": 2772,
+        "manifest_sha256": "fa638ff644abb988267008b98ba94220e169815a1597de19138c8e6b04918bff",
+        "prior_elf_sha256": "7da61858455a3f506a8ee9c882ed7efe5d804739623e76483cdda999f21908ac",
+        "elf_sha256": "fcd78eac3ab1b84eb75cfe4d354a2bc56484711b737534c622a89e94071a41fd",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb023/func_8001F70C_2030C.c.o",
+            "D_3ADDF"
+          ],
+          [
+            "build/japan_0/src/exb023/func_801D3798_641C88.c.o",
+            "D_3ADF4"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch23_49_g2_20261126.json",
+        "sdk_flags": {
+          "func_8001F70C_2030C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      }
     }
   ],
   "frozen_usa_before_registry": {
