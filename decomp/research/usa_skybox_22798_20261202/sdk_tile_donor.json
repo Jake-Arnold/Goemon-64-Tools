@@ -1,0 +1,122 @@
+{
+  "usa": {
+    "expected_size": 1396,
+    "actual_size": 1396,
+    "byte_differences": 0,
+    "word_differences": 0,
+    "word_mismatch_offsets": [],
+    "first_mismatch_offset": null,
+    "expected_sha256": "f5e33ff0013ce0f982f2599f716db3f82f6059d0b0c046f013d8ca608cb29863",
+    "actual_sha256": "f5e33ff0013ce0f982f2599f716db3f82f6059d0b0c046f013d8ca608cb29863",
+    "source_sha256": "6db0b5ebf093a78b1a124f6aba00294974dd967ff989c115b4452254c2877d66",
+    "function": "func_80022500_23100",
+    "original_rom_offset": 143616,
+    "original_vma": 2147624192,
+    "frame_bytes": 136,
+    "relocations": [
+      [
+        92,
+        5,
+        "D_8015C5CC_15D1CC",
+        null,
+        0
+      ],
+      [
+        96,
+        6,
+        "D_8015C5CC_15D1CC",
+        null,
+        0
+      ],
+      [
+        476,
+        5,
+        "D_8015C5CC_15D1CC",
+        null,
+        0
+      ],
+      [
+        480,
+        6,
+        "D_8015C5CC_15D1CC",
+        null,
+        0
+      ],
+      [
+        856,
+        5,
+        "D_8015C5CC_15D1CC",
+        null,
+        0
+      ],
+      [
+        860,
+        6,
+        "D_8015C5CC_15D1CC",
+        null,
+        0
+      ]
+    ],
+    "relocations_match": true
+  },
+  "japan_0": {
+    "expected_size": 1396,
+    "actual_size": 1396,
+    "byte_differences": 0,
+    "word_differences": 0,
+    "word_mismatch_offsets": [],
+    "first_mismatch_offset": null,
+    "expected_sha256": "97f4c4c39588d7c82b03e12c3f8b809f6292115bbd719bd8e8ae414dbb2089c1",
+    "actual_sha256": "97f4c4c39588d7c82b03e12c3f8b809f6292115bbd719bd8e8ae414dbb2089c1",
+    "source_sha256": "922f875e41788e32c216bdf4d41fc7f889c94570549af81b6c56d64980325f0b",
+    "function": "func_800221D0_22DD0",
+    "original_rom_offset": 142800,
+    "original_vma": 2147623376,
+    "frame_bytes": 136,
+    "relocations": [
+      [
+        92,
+        5,
+        "g_display_list_head_ptr",
+        null,
+        0
+      ],
+      [
+        96,
+        6,
+        "g_display_list_head_ptr",
+        null,
+        0
+      ],
+      [
+        476,
+        5,
+        "g_display_list_head_ptr",
+        null,
+        0
+      ],
+      [
+        480,
+        6,
+        "g_display_list_head_ptr",
+        null,
+        0
+      ],
+      [
+        856,
+        5,
+        "g_display_list_head_ptr",
+        null,
+        0
+      ],
+      [
+        860,
+        6,
+        "g_display_list_head_ptr",
+        null,
+        0
+      ]
+    ],
+    "relocations_match": true
+  }
+}

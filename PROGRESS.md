@@ -3,6 +3,12 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 2 December 2026 — USA skybox 22798 Ultra pass
+
+- Reconfirmed `stable/decomp@aca1342f` and audited pending Batch #24 (PR #325) for target overlap. Using unsigned destination coordinates keeps the original 184-byte frame, preserves all four semantic relocations, reaches 1,656 bytes and moves the wrapped arm to within one instruction of its original extent. It recovers both separate edge subtractions but diverges at `+0x44`. The prior signed source retains the best exact prefix. Sharing the integer Y declaration only shifts 17 stack accesses. `FAILED_NATIVE`.
+- The original USA and Japan targets and fourteen regional candidate builds agree on 648 inputs per comparison (9,720 display-list traces). The full host ROM-free suite passed. Independently matched the neighboring stock SDK tile renderer in USA and Japan at 1,396/1,396 bytes and 6/6 ordered HI16/LO16 relocations each. This donor confirms the packed-word spill as codegen from ordinary macros. It remains an isolated proof.
+- Native G2 was unattempted. The original first texture-load packed-word lifetime remains a distinct target from the now-recovered separate screen-X subtractions. [Ultra evidence and source](decomp/research/usa_skybox_22798_20261202/README.md)
+
 ## 2 December 2026 — USA skybox 22798 doubled-X follow-up
 
 - Reconfirmed Batch #23 at `aca1342f`. Stock IDO generator tracing reproduced ordinary native output and showed that the initial candidate shares the full screen-X subtraction before assembler scheduling.

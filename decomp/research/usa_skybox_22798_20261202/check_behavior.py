@@ -11,7 +11,7 @@ from unicorn.mips_const import (
     UC_MIPS_REG_PC, UC_MIPS_REG_RA, UC_MIPS_REG_SP,
 )
 
-from replay import REFERENCE, REGION_VARIANTS
+from replay import LIFETIME_VARIANTS, REFERENCE, REGION_VARIANTS
 
 RETURN_PC = 0x80001000
 STACK_TOP = 0x80010000
@@ -103,7 +103,7 @@ def main():
     print(f"{sum(cases.values())} inputs per comparison, {cases[10]} ordinary and {cases[20]} wrapped; "
           f"{sum(cases.values()) * (len(emitters) - 1)} equivalent display-list traces")
     if args.cursor_sites:
-        for variant in ("original", "integer_y", "doubled_x", "shared_fixed_x"):
+        for variant in ("original", *LIFETIME_VARIANTS):
             code = (scratch / f"usa-{variant}.bin").read_bytes()
             emitter = Emitter(code, "usa", capture_cursor_sites=True)
             for source_x in (32.75, 639.75):

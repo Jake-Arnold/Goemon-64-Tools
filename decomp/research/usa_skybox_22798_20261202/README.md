@@ -61,6 +61,33 @@ Tracing the cursor-store program counters shows the first two wrapped packets ad
 
 The bounded follow-up leaves both regions at `FAILED_NATIVE`. The next hypothesis is that the original SDK expansion scopes generated packet pointer lifetimes differently. The current named-X candidate spills an extra `v0` packet pointer in the wrapped arm and another two in the ordinary arm. Keeping the doubled-X value live through texture S failed to close that gap.
 
+## Ultra pass — coordinate types and lexical homes
+
+The archived recomp signature uses unsigned destination X/Y, while the retained native candidate takes signed coordinates. The Ultra pass tested that type difference against the independently authenticated references. It also tested sharing the original branch-local integer Y conversions without moving either conversion across the conditional. See [native measurements](ultra_pass.json).
+
+| USA candidate | Bytes | Frame bytes | Exact prefix, words | Equal at same offset / 415 | Ordered equal words / 415 | Wrap branch |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Original | 1,660 | 184 | 415 | 415 | 415 | `+0x44C` |
+| [Retained named doubled X](sources/doubled_x.c) | 1,648 | 184 | 26 | 42 | 151 | `+0x440` |
+| [Unsigned destination coordinates](sources/screen_unsigned.c) | 1,656 | 184 | 17 | 41 | 145 | `+0x448` |
+| [Shared declaration of integer Y](sources/shared_tile_y.c) | 1,648 | 184 | 26 | 42 | 151 | `+0x440` |
+
+- The unsigned variant carries doubled source X itself through the split and subtracts it twice, as the original does. It spills doubled X to `sp+0x24`, compared with the original's `sp+0x14`. The wrap target is now one instruction early, with the original frame and all four semantic relocations. The join still differs. IDO restores `s0` in its delay slot, while the ROM finishes the last graphics packet there. Its earlier `+0x44` mismatch selects `t9` instead of `t6` for the second texture-image constant. The first set-tile word still stays in a register. The signed named-X candidate remains the best exact-prefix candidate.
+- Sharing the Y declaration changes exactly 17 existing stack load/store operands by four bytes, with identical opcodes, registers and scheduling. It did not recover the original packed tile-word spill. This is a source-scope control, independent of the coordinate type change.
+- Both regions repeat the same native measurements for each source. Stock generator diagnostics reproduce the ordinary linked bytes, relocation records and implicit addends. Neither source reaches isolated instruction equality. No target candidate reached whole-unit or native G2 verification.
+
+Pending Batch #24 (PR #325) contains no overlapping target address. Both target regions remain ASM-owned.
+
+## Independently matched SDK donor
+
+The nearby USA function `func_80022500_23100` and Japan-0 function `func_800221D0_22DD0` each compile to all **1,396 original bytes**, the original **136-byte frame**, and **six ordered HI16/LO16 relocations with zero implicit addends** using stock SDK macros and production IDO flags. The earlier 18 November USA M2C probe reached 1,392 bytes and first differed at byte `+0x3`. The archived probe records the failure score. Its generated source was unavailable. [Donor C](sources/sdk_tile_donor.c) · [Isolated reference evidence](sdk_tile_donor.json)
+
+- The donor loads a descriptor's unsigned flags at `+0x0E`, signed texture stride at `+0x10`, and texture pointer at `+0x38`. The SDK tile macros discard the image-height argument. The refined source leaves the intervening fields opaque and passes zero for that unused argument.
+- The donor's 8-bit arm spills the complete set-tile word to `sp+0x10` at `+0x264` and reloads it at `+0x318`. It writes packet word 1 before word 0, as the target does for its first load in each branch. The donor's constant 16-bit arm also has a pipe-sync packet-pointer save without a corresponding reload. Both patterns occur with unmodified GBI expansions. They establish register allocation effects that the target's C needs to reproduce.
+- Joining token-identical macro invocations or flattening the donor body kept its exact output. Hoisting the inclusive right and bottom bounds into shared locals grew its frame to 152 bytes and its extent to 1,408 bytes, and moved the cursor relocation sites. These are source-shape controls on this donor. They leave the target's macro hypothesis open and do not establish a general IDO scheduling rule.
+
+The donor is an isolated match. It was used to interpret the target and remains research evidence pending a separate native G2 promotion.
+
 ## Reproduce
 
 Use a clean checkout at the upstream pin above, with the authenticated private retail inputs in `config/usa/baserom.z64` and `config/japan_0/baserom.z64`. Run the following from that checkout.
@@ -77,8 +104,9 @@ From the source-kit root, or from the Goemon-64-Tools repository root using this
 ```bash
 PYTHONPATH=. python3 replay.py /path/to/pinned-mnsg --trace-lifetimes --output /tmp/skybox-replay
 PYTHONPATH=. uv run --with unicorn==2.1.4 python check_behavior.py /tmp/skybox-replay --cursor-sites
+PYTHONPATH=. python3 verify_donor.py /path/to/pinned-mnsg /tmp/skybox-donor
 ```
 
-The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and ten regional compiled candidates agree on output bytes and cursor writes, for 7,128 comparisons. The optional trace writes private generator logs and verifies that diagnostic compilation preserves normal linked instructions and relocation records. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. Whole-unit replacement and complete native G2 were not run because no isolated candidate is instruction-exact.
+The behavioral check covers 648 inputs per comparison (432 ordinary, 216 wrapped), including fractional source coordinates and both sides of the wrap threshold. Both originals and fourteen regional compiled candidates agree on output bytes and cursor writes, for 9,720 comparisons. The optional trace writes private generator logs and verifies that diagnostic compilation preserves normal linked instructions and relocation records. Return PC, stack restoration, and guard bytes were checked. This is a MIPS execution fixture. Whole-unit replacement and complete native G2 were not run because no isolated candidate is instruction-exact.
 
 Historical recomp revision inspected: `13de708eea9cd9315b8a94bfad968f971d527b61`.

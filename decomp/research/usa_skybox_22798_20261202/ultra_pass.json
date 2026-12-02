@@ -1,0 +1,563 @@
+{
+  "upstream": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "ido_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "compiler_flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "regions": {
+    "usa": {
+      "rom_offset": 141208,
+      "vma": 2147621784,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "846e33987e535b320aed26eeac40b7cb1181a1193d29159c2ce8ff107d42fec8",
+      "region_retail_sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+      "region_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+      "splat_source_sha256": "be5342623a3c05f7edfe81d189933c13d7235e4dc1ace1c89debc4174819b84f",
+      "relocations": [
+        [
+          60,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          88,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          112,
+          5,
+          "D_8015C5CC_15D1CC",
+          null
+        ],
+        [
+          116,
+          6,
+          "D_8015C5CC_15D1CC",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "doubled_x",
+          "source_sha256": "252c44fe2671274e5326145335d11b2b190069ce34e2c2159ab2ade362b6d449",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "71ea6233a5281bb7b192b41773b7820e3a902bd8c0db383a2a535f5e7bb2a62b",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true
+        },
+        {
+          "variant": "screen_unsigned",
+          "source_sha256": "f4fd022b5aa8cf8aea11abd646cf7033e9637f2207b1e03f9e6efb17170062b8",
+          "generated_bytes": 1656,
+          "generated_code_sha256": "cf5e4eeea8cd4a5b6ccd5b8e67c9a8bc0199a13e9c52a06d555c41e6da423e30",
+          "same_offset_words": 41,
+          "ordered_equal_words": 145,
+          "prefix_words": 17,
+          "first_mismatch": {
+            "offset": 68,
+            "original_word": "3c0efd48",
+            "generated_word": "3c19fd48"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "temporary register",
+          "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+          "quirk_ledger_entry_ids": []
+        },
+        {
+          "variant": "shared_tile_y",
+          "source_sha256": "8c42fa7d7474ede7201a55167ab2a2a3d6b7ea36bd00f775ff15454c9ad0db8a",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "36dbc993f40c44eb294274a368255b8f7c5295b4eef11d2dcd2e65508c5b3335",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              116,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              60,
+              5,
+              "D_8015C5CC_15D1CC",
+              null
+            ],
+            [
+              88,
+              6,
+              "D_8015C5CC_15D1CC",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "branch displacement",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        }
+      ]
+    },
+    "japan_0": {
+      "rom_offset": 140392,
+      "vma": 2147620968,
+      "original_bytes": 1660,
+      "rom_sha256_for_function": "4ca4edc318b0ceb15e6eb56817d8b7fce81be3233c5ae19010307bf6e3ba2aff",
+      "region_retail_sha1": "9843ee979b5f6c80f5eda85df0baed9ae7c4e73b",
+      "region_expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+      "splat_source_sha256": "a8cf39236c21ce9848ad0051aa3b6d947e8bec0338b1fec9fbe09e1251fd570b",
+      "relocations": [
+        [
+          60,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          88,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          112,
+          5,
+          "g_display_list_head_ptr",
+          null
+        ],
+        [
+          116,
+          6,
+          "g_display_list_head_ptr",
+          null
+        ]
+      ],
+      "variants": [
+        {
+          "variant": "doubled_x",
+          "source_sha256": "d63d57748ad0e77a88422966cb91244d72b36b8859a647fe087a8d87ca300f2c",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "71d5ba7a35373e7e4e5957347cbf7617603390767db613be9224297d56a827c0",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true
+        },
+        {
+          "variant": "screen_unsigned",
+          "source_sha256": "6332f5849dddbf1514f256742d0e1dfb9fe6b52563f72682d193c7e8646e270c",
+          "generated_bytes": 1656,
+          "generated_code_sha256": "5eadbe4db271ddd5618078f23c379ee9bff7cbd4ba6185a2a3d108d4443816a2",
+          "same_offset_words": 41,
+          "ordered_equal_words": 145,
+          "prefix_words": 17,
+          "first_mismatch": {
+            "offset": 68,
+            "original_word": "3c0efd48",
+            "generated_word": "3c19fd48"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "temporary register",
+          "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+          "quirk_ledger_entry_ids": []
+        },
+        {
+          "variant": "shared_tile_y",
+          "source_sha256": "5dcc0b84bb166a9fe4a30f6146489a59fb0824b321e3ac2df11a83e495477305",
+          "generated_bytes": 1648,
+          "generated_code_sha256": "64315c29e4e8be1f2de518386ea9fff756847ccd82488bf66747c34d8702456c",
+          "same_offset_words": 42,
+          "ordered_equal_words": 151,
+          "prefix_words": 26,
+          "first_mismatch": {
+            "offset": 104,
+            "original_word": "450200f8",
+            "generated_word": "450200f5"
+          },
+          "relocations": [
+            [
+              112,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              116,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              60,
+              5,
+              "g_display_list_head_ptr",
+              null
+            ],
+            [
+              88,
+              6,
+              "g_display_list_head_ptr",
+              null
+            ]
+          ],
+          "raw_relocation_order_equal": false,
+          "semantic_relocations_equal": true,
+          "first_relocation_mismatch": null,
+          "native_exact": false,
+          "trace_reproduces_native_code_and_relocations": true,
+          "first_mismatch_class": "branch displacement",
+          "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+          "quirk_ledger_entry_ids": [
+            "VM436 local declaration and stack homes"
+          ]
+        }
+      ]
+    }
+  },
+  "cross_region_different_word_offsets": [
+    88,
+    116
+  ],
+  "base_sha": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+  "prior_research_sha": "3358bd7174a61bc0b1bc57ab2db975801b68bd4a",
+  "pending_pr_checked": {
+    "number": 325,
+    "head_sha": "90f69fba9bf7d45eeba450df1f8aa10f1983e601",
+    "target_overlap": false
+  },
+  "native_target_research_model": "gpt-6.2-astra, ultra",
+  "status": "FAILED_NATIVE",
+  "target_native_g2": "NOT_RUN",
+  "best_prefix_variant": "doubled_x",
+  "closest_wrap_branch_variant": "screen_unsigned",
+  "usa_control_flow": {
+    "original": {
+      "frame_bytes": 184,
+      "wrap_branch_target": 1100,
+      "join_branch_offset": 1088,
+      "join_target": 1644,
+      "join_delay_slot_word": "ac580004"
+    },
+    "doubled_x": {
+      "frame_bytes": 184,
+      "wrap_branch_target": 1088,
+      "join_branch_offset": 1076,
+      "join_target": 1632,
+      "join_delay_slot_word": "ac4f0004"
+    },
+    "screen_unsigned": {
+      "frame_bytes": 184,
+      "wrap_branch_target": 1096,
+      "join_branch_offset": 1084,
+      "join_target": 1644,
+      "join_delay_slot_word": "8fb00008"
+    },
+    "shared_tile_y": {
+      "frame_bytes": 184,
+      "wrap_branch_target": 1088,
+      "join_branch_offset": 1076,
+      "join_target": 1632,
+      "join_delay_slot_word": "ac4f0004"
+    }
+  },
+  "shared_y_changed_stack_accesses": {
+    "offsets": [
+      548,
+      608,
+      612,
+      712,
+      716,
+      816,
+      904,
+      948,
+      968,
+      980,
+      1024,
+      1032,
+      1308,
+      1336,
+      1368,
+      1376,
+      1424
+    ],
+    "immediate_delta": 4
+  },
+  "source_controls": {
+    "screen_unsigned": "Change both screen coordinate parameters from s32 to u32.",
+    "shared_tile_y": "Keep signed coordinates and replace the two branch-scoped tileY declarations with one function-scope declaration, assigned separately in each arm."
+  },
+  "semantic_tests": {
+    "status": "PASS",
+    "engine": "Unicorn 2.1.4 MIPS32",
+    "inputs": 648,
+    "ordinary": 432,
+    "wrapped": 216,
+    "comparisons": 9720
+  },
+  "donor": {
+    "status": "ISOLATED_EXACT",
+    "native_g2": "NOT_RUN",
+    "regions": "sdk_tile_donor.json",
+    "initial_control_baseline_source_sha256": "2cc799dd43a9a0a5246a75c5a8adf6fd46ffea89fcf73c87c7794a2260fba4b3",
+    "controls": {
+      "flat_calls": {
+        "usa": {
+          "source_sha256": "1d39580df086dc56cd8e90f96925f7f6f965ca4fee8fbab12d97727f99028ad9",
+          "actual_sha256": "f5e33ff0013ce0f982f2599f716db3f82f6059d0b0c046f013d8ca608cb29863",
+          "actual_size": 1396,
+          "frame_bytes": 136,
+          "first_mismatch_offset": null,
+          "relocations_match": true
+        },
+        "japan_0": {
+          "source_sha256": "e48833abc66331077a386b3ce95906b24aac756eff336a03116ff3ecdccdc0e4",
+          "actual_sha256": "97f4c4c39588d7c82b03e12c3f8b809f6292115bbd719bd8e8ae414dbb2089c1",
+          "actual_size": 1396,
+          "frame_bytes": 136,
+          "first_mismatch_offset": null,
+          "relocations_match": true
+        }
+      },
+      "flat_body": {
+        "usa": {
+          "source_sha256": "99ac5bf422e612d3bf11bac60a4d4f14c008a2785f95db52d1268eee3408b8b5",
+          "actual_sha256": "f5e33ff0013ce0f982f2599f716db3f82f6059d0b0c046f013d8ca608cb29863",
+          "actual_size": 1396,
+          "frame_bytes": 136,
+          "first_mismatch_offset": null,
+          "relocations_match": true
+        },
+        "japan_0": {
+          "source_sha256": "a6940f5c0c1191420a3b87e6b8bf1d79193ec9c39c9d298337088db5a23a8855",
+          "actual_sha256": "97f4c4c39588d7c82b03e12c3f8b809f6292115bbd719bd8e8ae414dbb2089c1",
+          "actual_size": 1396,
+          "frame_bytes": 136,
+          "first_mismatch_offset": null,
+          "relocations_match": true
+        }
+      },
+      "separate_bounds": {
+        "usa": {
+          "source_sha256": "116c2aaf5432773f7a65355027d661710e0b09dde1023c6faf6ced534648c640",
+          "actual_sha256": "ded3fcabc71cfc85997e38fe1b0ae90986d63562ecc7fead7f7623464bff381a",
+          "actual_size": 1408,
+          "frame_bytes": 152,
+          "first_mismatch_offset": 0,
+          "relocations_match": false
+        },
+        "japan_0": {
+          "source_sha256": "1a218d681795a3c70274f54b5d5c2a2f23e6f6f2e1e23013156d30a3e224bf6c",
+          "actual_sha256": "3f179722f9abc9316839cc866b3fd7e607ada08daea585426f6610a6258029f8",
+          "actual_size": 1408,
+          "frame_bytes": 152,
+          "first_mismatch_offset": 0,
+          "relocations_match": false
+        }
+      },
+      "volatile_cursor": {
+        "usa": {
+          "source_sha256": "9c063e40e90c3551b316737c348cb3396f339331c181d2fcef5d6b2e276104ab",
+          "actual_sha256": "62f766040f6aec074618fbb4a649640e06fef515a1fcb1ef893d0b94949e1aa3",
+          "actual_size": 1368,
+          "frame_bytes": 16,
+          "first_mismatch_offset": 0,
+          "relocations_match": false
+        },
+        "japan_0": {
+          "source_sha256": "7c30451a2984ed8b91f9a969edb986e1d639ca2ed401a1451f9416bbc39131c7",
+          "actual_sha256": "bd644316e882326fd7c1d8dd42001998c4f2994656dec3f72489d0cb8f885f5f",
+          "actual_size": 1368,
+          "frame_bytes": 16,
+          "first_mismatch_offset": 0,
+          "relocations_match": false
+        }
+      }
+    }
+  },
+  "native_reproduction_commands": [
+    "PYTHONPATH=. python3 decomp/research/usa_skybox_22798_20261202/replay.py <pinned-mnsg> --trace-lifetimes --output <new-private-output>",
+    "PYTHONPATH=. uv run --with unicorn==2.1.4 python decomp/research/usa_skybox_22798_20261202/check_behavior.py <new-private-output> --cursor-sites",
+    "PYTHONPATH=. python3 decomp/research/usa_skybox_22798_20261202/verify_donor.py <pinned-mnsg> <new-private-donor-output>"
+  ],
+  "rom_free_ci": {
+    "status": "PASS",
+    "command": "CC='gcc -no-pie' ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1 python3 -m decomp.local_ci"
+  },
+  "source_kit_replay": {
+    "target_native": "PASS",
+    "target_behavior": "PASS",
+    "sdk_donor": "PASS"
+  }
+}
