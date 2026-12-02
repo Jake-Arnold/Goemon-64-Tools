@@ -1,0 +1,282 @@
+[
+  {
+    "region": "usa",
+    "name": "func_80021740_22340",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "d991dbb471c9b98ffc5cb098e856f607fa73ab8f4d55a95f216d12d6d2f814c5",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "eff868cae1b5a66637769ea935925f3e2de19a0e463bb89b36cfcf833132bde9",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80021894_22494",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "44b1641c0524f6a15b18a3df2c85760c3bd3f73a54d6aaaf73c556ee4fa27781",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "125f037e8fbe5b11204a4adde2b332ffd112ba412ca045cf37ef4688aafcdab4",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80022214_22E14",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "d00eabdbba43b61241490e15d14775400af97649708ae3190109e57cfe63207a",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "d5367ded366be24a72c9429ed93ae929dc774e55af326fef14fe1d82b12cf419",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80022348_22F48",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "94cc7b82f70f09ed8d39915778a37fe493fc4dbc5741ac0f4088ae3dafcdf1a7",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "da85f5ecf174c048aa37616b4c8a4edd83b338c324d398dbe614bb7742d3c2e1",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80022500_23100",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "76f0c1fae2350aee2f0b4621aa3d42dcbd04016ea9b135c600a6e9f38a28cb79",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "bf8e06fb10ef89a11ae43dbdd439d69f329042ebffdd32b7c34d59ef3259d88d",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80022A74_23674",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "41134b0561320c91f9a2eccf1124f1a48040e7f7f90677708c8b6326b4b26485",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "d418b6c1a3de4f088df64a10e5c9caf27c72220bf6ade3994047adefd5796bf6",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80022EC0_23AC0",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "dffb5c679d0c176a11a9a4f2fdfcfef2a5099a86e63027c40f60f014f78f5378",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "a76d774bfe467c29ecbdab5149764783e44a7243cb310535f5e5faf48633899c",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80021410_22010",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "8b1bc2aa04fcb5dc0236e32a7425199ec0dfc76892b32fb3a60df7c55a298850",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "9e4fbfda9dae12139a3da2c8506a041c802c18439ddc5c4bc7e0bca53c7acd83",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80021564_22164",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "0ca67a6f4027218fabe724658ec69d9f3048dce146f61ae9a270cbfd29a3af22",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "0d8e90a2f68d0b56af678b8a5ce5397512ac67d6963d411e1179b0e5413b69ab",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80021EE4_22AE4",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "01c080f03e8dd1c9a4c3f628dba2f0c1a4a2aa58f665fa037c4c83df47f28c8b",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "da32eaf24d9274d9259b284ea0cea6a56dd4ab9406e4c570855b484e8e17df82",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80022018_22C18",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "0d14b7934c5169c64a03ed6ed8d0efe51c3d58f1ffbe6913c6113cf2ea653e9c",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "dee69ae31abfa6d54361396310f5b9a7f85373b33600eda3fae40ba271a698e2",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_800221D0_22DD0",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "ecca13568184bcb729ce30436d30db17219173058e80d2ebd7f31849d51138d2",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "61dcce10fcf8dec54bc9ab462e2b271b2efd84dea68455e4ef2ae95351aba2dc",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80022744_23344",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "9c87d8e132471f146dd19bf3ffdff09af97618685c2b40939ecc2ca1190d301b",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "5146c63c8e92ad611c153fa37ecdbeb151a37a0ab1d85200a8d5e83a19056cd2",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80022B90_23790",
+    "attempts": [
+      {
+        "variant": "positive",
+        "registry_exact": true,
+        "source_sha256": "00bf46ef417ebdb865c02b6f73157ee2e5a0f300c8e279335aea4fb3e532f493",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      },
+      {
+        "variant": "negative",
+        "registry_exact": false,
+        "source_sha256": "e3015efffd6ed92d636968ea2ea2fdd2533682fd7171ccf549217123ab57d616",
+        "ledger_sha256": "e69fb9a7e92099ef406d827d2ed55aa743907b51f64a2c162d338faefb1be083",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+      }
+    ]
+  }
+]

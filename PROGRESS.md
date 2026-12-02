@@ -3,6 +3,11 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 2 December 2026 — Skybox background wave 2 (research only; no activation)
+
+- Preserved seven native-exact background-rendering functions per region (14 total, 9,904 bytes) with exact source hashes, 14 positive native object checks and 14 altered-source negative rejections. Prior independent original owner and pristine-ROM proofs passed; canonical regional G2 against the current accepted predecessor remains outstanding.
+- No change to accepted C counts or registry. Initialization remains ASM. [Source-only research checkpoint](decomp/research/skybox_background_wave2_20261202/README.md)
+
 ## 2 December 2026 — Skybox tile renderer, USA and Japan-0
 
 - Promoted the requested USA `func_80021B98_22798` and its Japanese counterpart from the Batch #23 predecessor. Both produce 415/415 original native instructions and all four cursor relocations. The source credits klorfmorf’s upstream `sys/gbg.c` reconstruction.
