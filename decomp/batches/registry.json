@@ -3445,6 +3445,67 @@
         "proof": "results/japan_0_skybox_background_wave2_g2_20261203.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "astra_sweep_usa26_20261203",
+      "namespace": "aswusa26",
+      "base_commit": "b204caf86da578c3f55f98cd7e9f46fadf973f2f",
+      "research_dir": "research/astra_sweep_usa26_20261203",
+      "usa": {
+        "added": 26,
+        "bytes": 3032,
+        "manifest_sha256": "ec0c6d419ca2b1ebee5d0814ef4fc1f11a5433d4c144e9b538115b4a07c10b17",
+        "prior_elf_sha256": "a5071d9afc5ea362da692d5dc9cfe617ced2adc03ed7ef30fc2305c4040eccaa",
+        "elf_sha256": "c14e497cac4e976257988ba10c6675a70b32da5df39263769afb5411f78a4fbe",
+        "guarded_abs": [],
+        "proof": "results/usa_astra_sweep_usa26_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "astra_sweep_usa3mixed_20261203",
+      "namespace": "aswfile3",
+      "base_commit": "b204caf86da578c3f55f98cd7e9f46fadf973f2f",
+      "research_dir": "research/astra_sweep_usa3mixed_20261203",
+      "usa": {
+        "added": 3,
+        "bytes": 240,
+        "manifest_sha256": "ad29a3ed93f58607b1ff70378f14aa5b97967809d0d78243e653cecc82245ef4",
+        "prior_elf_sha256": "c14e497cac4e976257988ba10c6675a70b32da5df39263769afb5411f78a4fbe",
+        "elf_sha256": "745180aa0ba7ca3d053c3a92dfffb65b0084ba3a7b5b22974f5c9af6d2fbb52b",
+        "guarded_abs": [],
+        "proof": "results/usa_astra_sweep_usa3mixed_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "astra_sweep_jp137_20261203",
+      "namespace": "aswjp137",
+      "base_commit": "b204caf86da578c3f55f98cd7e9f46fadf973f2f",
+      "research_dir": "research/astra_sweep_jp137_20261203",
+      "japan_0": {
+        "added": 137,
+        "bytes": 20528,
+        "manifest_sha256": "4b447482143ceca18ce6d259038509138ff024be618c752939f648d8d7fc722f",
+        "prior_elf_sha256": "e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e",
+        "elf_sha256": "9e5ea04d6c28d93e77ee9a89acfb3257ce54b48aaec6d7d6caf7a05b3ddd1dc8",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/aswjp137/func_080028B4_6BA634.c.o",
+            "D_3ADCE"
+          ],
+          [
+            "build/japan_0/src/aswjp137/func_801E1640_60C0C0.c.o",
+            "D_800AAA0"
+          ],
+          [
+            "build/japan_0/src/aswjp137/func_80200328_62ADA8.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof": "results/japan_0_astra_sweep_jp137_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {

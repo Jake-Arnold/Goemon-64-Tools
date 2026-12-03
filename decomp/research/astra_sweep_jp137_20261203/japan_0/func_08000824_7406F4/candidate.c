@@ -1,0 +1,1 @@
+typedef struct {int q,count,end,key;unsigned char a,b,c,d,e,f;} T; typedef struct {char pad[0x5c]; T t;} S;extern char func_80012F90_13B90;void func_08000824_7406F4(S*s,int b) {T*t=&s->t;if (t->end==-1)return; if(t->count>=t->end){((int (*)()) &func_80012F90_13B90)(t->key,t->d,t->e,t->f);t->count=0;} else {((int (*)()) &func_80012F90_13B90)(t->key,t->a,t->b,t->c);t->count++;}}
