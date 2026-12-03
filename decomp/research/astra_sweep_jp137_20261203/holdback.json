@@ -1,0 +1,40 @@
+{
+  "region": "japan_0",
+  "status": "RETAINED_ASM",
+  "name": "func_080002E0_6B13B0",
+  "original_rom_offset": "0x6B13B0",
+  "original_bytes": 144,
+  "vma": "0x080002E0",
+  "code_sha256": "8f6ba057c7863f6227fe08fd7a58644b56dbbf1e3031d2c46446f566a96074fd",
+  "internal_label": ".L08000360_6B1430",
+  "internal_offset": "0x80",
+  "symbol_type": "NOTYPE GLOBAL",
+  "predecessor_elf_sha256": "e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e",
+  "successor_elf_sha256": "9e5ea04d6c28d93e77ee9a89acfb3257ce54b48aaec6d7d6caf7a05b3ddd1dc8",
+  "before_and_after_ASM_marker": true,
+  "candidate_manifest_excludes_function": true,
+  "identical_original_references_before_and_after": [
+    {
+      "section": ".rel.file_14",
+      "site": "0x801DE3D4",
+      "type": "R_MIPS_HI16",
+      "target_value": "0x08000360",
+      "target": ".L08000360_6B1430"
+    },
+    {
+      "section": ".rel.file_14",
+      "site": "0x801DE3E0",
+      "type": "R_MIPS_LO16",
+      "target_value": "0x08000360",
+      "target": ".L08000360_6B1430"
+    },
+    {
+      "section": ".rel.file_24",
+      "site": "0x08000340",
+      "type": "R_MIPS_PC16",
+      "target_value": "0x08000360",
+      "target": ".L08000360_6B1430"
+    }
+  ],
+  "reason": "Two named references from file_14 retain an interior entry point in file_24. A third named PC-relative reference occurs within the owner. Neither replacing the entry label with a bare address nor isolated object text equality proves this full ELF relationship."
+}

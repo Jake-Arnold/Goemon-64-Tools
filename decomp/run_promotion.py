@@ -127,7 +127,10 @@ def run_single_region_trial(
         d["stage"] = "owner_integration"
         _write_json(report, d)
 
-        doc = stage_with_prefix(co, region, candidates=resolved_rows, namespace=namespace)
+        from decomp import file_table_mixed3
+        file_table = namespace == file_table_mixed3.NAMESPACE
+        doc = (file_table_mixed3.staged(co, region, resolved_rows) if file_table else
+               stage_with_prefix(co, region, candidates=resolved_rows, namespace=namespace))
         d["blocked"] = doc["blocked"]
         d["staged"] = len(doc["functions"])
         d["fragments"] = len(doc["fragments"])
@@ -208,6 +211,11 @@ def run_single_region_trial(
         if d["errors"] or any("error" in x for x in d["native"]):
             raise ValueError("Native object or retained ASM fragment gate failed")
 
+        if file_table:
+            d["mixed_file_table"] = file_table_mixed3.apply_owner(co, w, uv, jobs, doc)
+            # Standalone probes are never linked. The active linked object is the
+            # original mixed owner, so only that object may supply ABS provenance.
+            doc = {**doc, "functions": [{**f, "staged_path": file_table_mixed3.OWNER} for f in doc["functions"]]}
         finish(region, co, base, w, uv, jobs, d, doc)
         d.update(
             base_commit=base_commit,

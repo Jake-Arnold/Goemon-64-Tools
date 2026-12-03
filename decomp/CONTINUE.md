@@ -2,6 +2,21 @@
 
 > **Historical archives:** Full prior continuation logs are preserved verbatim in [CONTINUE_HISTORY_20261126.md](CONTINUE_HISTORY_20261126.md) (91 KB) and [CONTINUE_HISTORY_20261121.md](CONTINUE_HISTORY_20261121.md) (167 KB).
 
+## 3 December 2026: native sweep promotion
+
+Full native G2 against `stable/decomp@b204caf86da5`. Scoped batches and receipts:
+
+- [usa: 26 C functions, 3,032 bytes](results/usa_astra_sweep_usa26_20261203_g2_20261203.json) (`astra_sweep_usa26_20261203`).
+- [usa: 3 C functions, 240 bytes](results/usa_astra_sweep_usa3mixed_20261203_g2_20261203.json) (`astra_sweep_usa3mixed_20261203`).
+- [japan_0: 137 C functions, 20,528 bytes](results/japan_0_astra_sweep_jp137_20261203_g2_20261203.json) (`astra_sweep_jp137_20261203`).
+
+Canonical successor totals:
+
+- USA: 3,894 reconstructed C, 322,408 original bytes, 3,469 remaining ASM. ELF SHA-256 `745180aa0ba7ca3d053c3a92dfffb65b0084ba3a7b5b22974f5c9af6d2fbb52b`.
+- Japan-0: 3,865 reconstructed C, 315,008 original bytes, 3,511 remaining ASM. ELF SHA-256 `9e5ea04d6c28d93e77ee9a89acfb3257ce54b48aaec6d7d6caf7a05b3ddd1dc8`.
+
+Full expanded and recompressed retail images match the supplied originals. All 7,376 FUNC identities, absolute VMAs, semantic relocation multisets, stable globals, and exact new marker removals were checked. Japan 0x6B13B0 stays ASM. No ROM, prior ASM, compiler, or executable is distributed. No emulator gameplay claim.
+
 ## Skybox background wave 2 (`skybox_background_wave2`)
 
 The fourteen original-address background dispatch, panorama, clip, wrap, general texture tile and render-state functions passed full native G2 on `stable/decomp@34e05cff` (after Batch #24). Seven C functions and 4,952 bytes added per region; all altered-source negatives rejected. The initialization functions remain ASM. Existing viewport/wrap/tile promotions are not double-counted. [Source attribution, controls and proof](research/skybox_background_wave2_20261202/README.md)

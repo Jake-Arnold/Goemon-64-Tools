@@ -209,6 +209,10 @@ def validate_native_proof(
 ) -> dict:
     cfg = batch[region]
     fs = batch_rows(batch, region, root)
+    if batch["namespace"] == "aswfile3":
+        from . import file_table_mixed3
+        need(region == "usa", "mixed file table is USA-only")
+        file_table_mixed3.validate_evidence(fs, proof.get("mixed_file_table"))
     byname = {f["name"]: f for f in fs}
     old = len(prior_names)
     n = cfg["added"]
