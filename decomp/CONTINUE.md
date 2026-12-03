@@ -2,19 +2,19 @@
 
 > **Historical archives:** Full prior continuation logs are preserved verbatim in [CONTINUE_HISTORY_20261126.md](CONTINUE_HISTORY_20261126.md) (91 KB) and [CONTINUE_HISTORY_20261121.md](CONTINUE_HISTORY_20261121.md) (167 KB).
 
-## Skybox tile renderer (`skybox_tile_22798`)
+## Skybox background wave 2 (`skybox_background_wave2`)
 
-The USA and Japan-0 skybox tile functions each passed native G2 at their original addresses on the Batch #23 predecessor. Each adds one reconstructed C function and 1,660 bytes. [Source attribution, controls and proof](research/skybox_tile_promotion_20261202/README.md)
+The fourteen original-address background dispatch, panorama, clip, wrap, general texture tile and render-state functions passed full native G2 on `stable/decomp@34e05cff` (after Batch #24). Seven C functions and 4,952 bytes added per region; all altered-source negatives rejected. The initialization functions remain ASM. Existing viewport/wrap/tile promotions are not double-counted. [Source attribution, controls and proof](research/skybox_background_wave2_20261202/README.md)
 
 | Region | Reconstructed C | Matching bytes | Remaining ASM | Positive ELF FUNCs | Expanded SHA-1 | Retail SHA-1 | Semantic relocations | Stable globals |
 | --- | ---: | ---: | ---: | ---: | --- | --- | ---: | ---: |
-| USA | 3,833 (+13 upstream = 3,846) | 310,020 | 3,530 | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
-| Japan-0 | 3,702 | 286,556 | 3,674 | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
+| USA | 3,865 (+13 upstream = 3,878) | 319,136 | 3,498 | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
+| Japan-0 | 3,728 | 294,480 | 3,648 | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
 
 Pinned upstream is `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`. The IDO 5.3 driver SHA-256 is `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`.
 
-- USA successor ELF SHA-256 `93535e289f8f990c18c9a891fe8a1eb99dd0328a24bb93d547d5ee5906d69b0f`
-- Japan-0 successor ELF SHA-256 `cc092df86eee438108a1b0a0ef0fa55c8db07abb08785567ffa37dffdc7b4000`
+- USA successor ELF SHA-256 `a5071d9afc5ea362da692d5dc9cfe617ced2adc03ed7ef30fc2305c4040eccaa`
+- Japan-0 successor ELF SHA-256 `e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e`
 
 ## Unified Data-Driven Promotion Workflow (All Future Batches)
 

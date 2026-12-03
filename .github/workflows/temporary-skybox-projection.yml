@@ -1,0 +1,41 @@
+name: Temporary skybox proof projection transport
+on:
+  push:
+    branches: [decomp/skybox-background-wave2]
+    paths: [.github/workflows/temporary-skybox-projection.yml]
+permissions:
+  contents: write
+jobs:
+  project:
+    if: github.ref == 'refs/heads/decomp/skybox-background-wave2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Materialize exact locally verified projection
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^2)" = "34e05cff37d9735d3ba397bb532b577fec9ea681"
+          test "$(git hash-object decomp/batches/registry.json)" = c5f2ea1f0e44f6cc47fbf64dc4dbbb1eebb93798
+          test "$(git hash-object decomp/results/usa_skybox_background_wave2_g2_20261203.json)" = 99d67679c5f9e2b030235851c06ea795cc07c4dd
+          test "$(git hash-object decomp/results/japan_0_skybox_background_wave2_g2_20261203.json)" = 941a029282a0e14069042e7f63b9d504b7408b8a
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from decomp.batch_registry import usa_documents
+          report, inv = usa_documents()
+          assert inv == json.loads(Path('decomp/results/inventory.json').read_text())
+          Path('decomp/results/combined.json').write_text(json.dumps(report, separators=(',', ':')) + '\n')
+          PY
+          test "$(git hash-object decomp/results/combined.json)" = a3dc2d371bf8c737d03bb39e822ca335f4f758de
+          python3 -m decomp.promotion_integrity --validate
+          python3 -m decomp.batch_registry
+          test "$(git diff --name-only)" = decomp/results/combined.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add decomp/results/combined.json
+          git commit -m "Materialize byte-identical verified skybox proof projection"
+          git push origin HEAD:refs/heads/decomp/skybox-background-wave2

@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 683,
-    "accepted_original_C": 3702,
-    "accepted_original_bytes": 286556,
-    "asm_remaining": 3674,
+    "new_original_C": 709,
+    "accepted_original_C": 3728,
+    "accepted_original_bytes": 294480,
+    "asm_remaining": 3648,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1381,7 +1381,9 @@
       "exec_batch21_18",
       "exec_batch22_50",
       "exec_batch23_49",
-      "skybox_tile_22798"
+      "skybox_tile_22798",
+      "exec_batch24_44",
+      "skybox_background_wave2"
     ]
   }
 }
