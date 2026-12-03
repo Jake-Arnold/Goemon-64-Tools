@@ -3,6 +3,12 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 3 December 2026 — Skybox background wave 2 (`skybox_background_wave2`, USA +7 / Japan-0 +7)
+
+- Authenticated `stable/decomp@34e05cff` after Batch #24 merged, SHA-pinned source artifact 15702615012, pinned original upstream and SGI IDO 5.3. Reconstructed both canonical predecessors to their exact recorded ELF hashes; no ownership overlap with Batch #24. Earlier isolated and complete original-owner/pristine-ROM checks passed; the initial G2 on 5f8c1576 was superseded by a fresh native G2 on the new base.
+- Both regional `decomp.run_promotion --activate` trials passed all 14 native positive and 14 altered-source negative checks, full expanded and recompressed retail ROM equality, 7,376 ELF function identities, semantic relocations (USA 82,080 / Japan 80,652), stable globals (26,714 / 26,393), exact ownership and strict inventory. Seven functions and 4,952 bytes added per region. No new compiler finding; no additional guarded undefined-ABS restorations. Existing USA inline-label metadata restoration retained. Initialization remains ASM; previously accepted viewport/wrap/tile routines not counted twice.
+- Candidate totals: USA 3,865 reconstructed C / 319,136 B / 3,498 ASM (3,878 C including 13 upstream); Japan-0 3,728 C / 294,480 B / 3,648 ASM. `decomp.promotion_integrity --validate` and `decomp.batch_registry` PASS (26 registered batches). Hosted full ROM-free regression and branch routing required before merge. [Source provenance and proof](decomp/research/skybox_background_wave2_20261202/README.md).
+
 ## 3 December 2026 — Combined Waves 27 + 28 6× Neon Low Batch #24 (`exec_batch24_44`, USA +25 / Japan +19 — USA 3,858 C & >314 KB!)
 
 - Authenticated live `stable/decomp@5f8c1576` (after PR #326 / `skybox_tile_22798` passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).

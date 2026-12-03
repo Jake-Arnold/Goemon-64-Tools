@@ -3419,6 +3419,32 @@
         "proof": "results/japan_0_exec_batch24_44_g2_20261126.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "skybox_background_wave2",
+      "namespace": "skyboxbg2",
+      "base_commit": "34e05cff37d9735d3ba397bb532b577fec9ea681",
+      "research_dir": "research/skybox_background_wave2_20261202",
+      "usa": {
+        "added": 7,
+        "bytes": 4952,
+        "manifest_sha256": "60595ebd47b7ac7ba9f6f952aff8363a3cda962a7591207760a7932d55a21785",
+        "prior_elf_sha256": "4c5e3c3d292002dc5b9ccedc3278ae4411ac228437658bb98a86bb04c2e7e0a0",
+        "elf_sha256": "a5071d9afc5ea362da692d5dc9cfe617ced2adc03ed7ef30fc2305c4040eccaa",
+        "guarded_abs": [],
+        "proof": "results/usa_skybox_background_wave2_g2_20261203.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 7,
+        "bytes": 4952,
+        "manifest_sha256": "cb8132f52c04695d50c7b30faf6ddf55bf06aa7bf8523623d682bbd78acf7371",
+        "prior_elf_sha256": "3cede887957b25c75f41c65765f205ed7a43d0f18e526ea94d481f6b14d09489",
+        "elf_sha256": "e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e",
+        "guarded_abs": [],
+        "proof": "results/japan_0_skybox_background_wave2_g2_20261203.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {

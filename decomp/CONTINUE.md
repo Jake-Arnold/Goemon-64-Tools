@@ -2,19 +2,19 @@
 
 > **Historical archives:** Full prior continuation logs are preserved verbatim in [CONTINUE_HISTORY_20261126.md](CONTINUE_HISTORY_20261126.md) (91 KB) and [CONTINUE_HISTORY_20261121.md](CONTINUE_HISTORY_20261121.md) (167 KB).
 
-## Batch #24 (`exec_batch24_44`, full local native G2 on `stable/decomp@5f8c1576`; hosted CI required before merge)
+## Skybox background wave 2 (`skybox_background_wave2`)
 
-This candidate promotes USA +25 / +4,164 B and Japan +19 / +2,972 B (+44 / +7,136 B total; 100% standard `-O2`, combining Swarm Wave 27 single-`jr` Japan + Wave 28 large single-`jr` USA with bidirectional zero-token mirroring) on top of `stable/decomp@5f8c1576` (`skybox_tile_22798`) — pushing **USA to `3,858` C (`314,184 B`, `3,505` ASM; `3,871 / 7,376 = 52.48%` incl. 13 upstream)** and **Japan to `3,721` C (`289,528 B`, `3,655` ASM; `50.45%`)**.
+The fourteen original-address background dispatch, panorama, clip, wrap, general texture tile and render-state functions passed full native G2 on `stable/decomp@34e05cff` (after Batch #24). Seven C functions and 4,952 bytes added per region; all altered-source negatives rejected. The initialization functions remain ASM. Existing viewport/wrap/tile promotions are not double-counted. [Source attribution, controls and proof](research/skybox_background_wave2_20261202/README.md)
 
 | Region | Reconstructed C | Matching bytes | Remaining ASM | Positive ELF FUNCs | Expanded SHA-1 | Retail SHA-1 | Semantic relocations | Stable globals |
 | --- | ---: | ---: | ---: | ---: | --- | --- | ---: | ---: |
-| USA | 3,858 (+13 upstream = 3,871) | 314,184 | 3,505 | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
-| Japan-0 | 3,721 | 289,528 | 3,655 | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
+| USA | 3,865 (+13 upstream = 3,878) | 319,136 | 3,498 | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
+| Japan-0 | 3,728 | 294,480 | 3,648 | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
 
 Pinned upstream is `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`. The IDO 5.3 driver SHA-256 is `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`.
 
-- USA successor ELF SHA-256 `4c5e3c3d292002dc5b9ccedc3278ae4411ac228437658bb98a86bb04c2e7e0a0`
-- Japan-0 successor ELF SHA-256 `3cede887957b25c75f41c65765f205ed7a43d0f18e526ea94d481f6b14d09489`
+- USA successor ELF SHA-256 `a5071d9afc5ea362da692d5dc9cfe617ced2adc03ed7ef30fc2305c4040eccaa`
+- Japan-0 successor ELF SHA-256 `e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e`
 
 ## Unified Data-Driven Promotion Workflow (All Future Batches)
 
