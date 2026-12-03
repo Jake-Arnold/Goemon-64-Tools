@@ -1,0 +1,2 @@
+#include "m2c_types.h"
+void func_801DB510_649A00(u8 *arg0,s32 arg1){s32 value;value=M2C_FIELD(arg0, s32 *, 0xA8); M2C_FIELD(arg0, f32 *, 0x60) += (f32)value / 1000.0f; value += M2C_FIELD(arg0, s32 *, 0xAC);if ((value<0 ? -value : value) >=800.0){M2C_FIELD(arg0, s8 *, 0x9C)=0;M2C_FIELD(arg0, s16 *, 0xA2)=29;}M2C_FIELD(arg0, s32 *, 0xA8)=value;}
