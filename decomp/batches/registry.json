@@ -3911,6 +3911,118 @@
           ]
         }
       }
+    },
+    {
+      "id": "astra_sweep2_1000_20261203",
+      "namespace": "astra_sweep2k",
+      "base_commit": "effb8aa668db0b047e34bb99e4e3c3c5eb48d366",
+      "research_dir": "research/astra_sweep2_1000_20261203",
+      "usa": {
+        "added": 31,
+        "bytes": 6956,
+        "manifest_sha256": "04987adf0e28a3cfd477b64aec43269fbdb4f603e25da7225aa5ca3cbe484c57",
+        "prior_elf_sha256": "4dddf65dfb2fd629c4e74d9b107b64db5bba043da3a88b592e925dbdc0f043bf",
+        "elf_sha256": "e5f284c53c80e62ad8a7e9c543a2b14f426912f2797c547045113c7a91c8281c",
+        "guarded_abs": [
+          [
+            "build/usa/src/astra_sweep2k/func_08000000_6C8210.c.o",
+            "D_8015CD30"
+          ]
+        ],
+        "proof": "results/usa_astra_sweep2_1000_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 224,
+        "bytes": 41696,
+        "manifest_sha256": "2da40d57e5fb1e097060dbd41bbfe04724055a0b7c6e372ed98a6cc0950fa940",
+        "prior_elf_sha256": "3b50dc2f826655c2865d7bd3fb8451872454098bd0dbcd2ebd4e314108efd4f0",
+        "elf_sha256": "3474203900d0ee026047cbb0a0d9d1a846a952ff3ed0f4a49ff512109e320d43",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/astra_sweep2k/func_0800029C_714E2C.c.o",
+            "D_3AE23"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_080002FC_71B6BC.c.o",
+            "D_CF89C"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000434_7120A4.c.o",
+            "D_CF898"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000434_7120A4.c.o",
+            "D_CF899"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000720_6D8B20.c.o",
+            "D_8004B10"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000AE4_6E9234.c.o",
+            "D_8005520"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000AE4_6E9234.c.o",
+            "D_8007520"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08003384_6FAF14.c.o",
+            "D_CF898"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08003384_6FAF14.c.o",
+            "D_CF899"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_80006200_6E00.c.o",
+            "D_80000300"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801DA314_604D94.c.o",
+            "D_3ADB2"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801E67C0_611240.c.o",
+            "D_800B7B0"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AE29"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE0"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE4"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE6"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE8"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFEA"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_80216B60_680250.c.o",
+            "D_3ADCA"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_80216B60_680250.c.o",
+            "D_3AE1C"
+          ]
+        ],
+        "proof": "results/japan_0_astra_sweep2_1000_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {

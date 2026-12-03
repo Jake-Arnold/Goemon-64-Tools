@@ -1,0 +1,2 @@
+#include "m2c_types.h"
+void *func_801EDDF0_5A9DC0(void *a,u8 id){void *owner=M2C_FIELD(a,void**,0xDC); u16 limit=M2C_FIELD(a,u16*,0x20); void *p=M2C_FIELD(owner,void**,0);while (p) { if (limit > M2C_FIELD(p,u16*,0x20)) break; if (id==M2C_FIELD(p,u8*,0x64)) return p; p=M2C_FIELD(p,void**,0); }return 0;}

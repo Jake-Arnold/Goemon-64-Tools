@@ -3,6 +3,21 @@
 > **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
 > Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
 
+## 3 December 2026: second 1,000-target native matching sweep
+
+Full original native G2 from `stable/decomp@effb8aa668db`: **255 of 255** isolated exact matches passed production verification.
+
+| Region | New functions | New original bytes | Candidate total C | Original C bytes | Remaining ASM |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| usa | 31 | 6,956 | 4,013 | 344,316 | 3,350 |
+| japan_0 | 224 | 41,696 | 4,342 | 405,360 | 3,034 |
+
+Both complete 32 MiB expanded images and 16 MiB recompressed retail ROMs are byte-exact. The original 7,376 positive-size ELF function identities, named relocations, stable globals and original overlays remain exact in each region. Every promoted candidate has its own compiled changed-behaviour control; all were rejected. No new compiler workaround, game asset data, or gameplay claim is introduced.
+
+Hosted full ROM-free regression and branch routing must pass on the exact PR merge revision before publication. Until then the listed totals are local candidate counts.
+
+[Sources, exact predecessor pins and replay proof](decomp/research/astra_sweep2_1000_20261203/README.md)
+
 ## 3 December 2026: 1,000-target native matching sweep promotion
 
 Full native G2 against `stable/decomp@b8e2f96e703a`; 341 of 344 isolated matches passed complete combined production verification.

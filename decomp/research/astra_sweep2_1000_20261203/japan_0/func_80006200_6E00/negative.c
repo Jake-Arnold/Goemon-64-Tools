@@ -1,0 +1,3 @@
+#include "m2c_types.h"
+extern u32 osGetCount(void);extern s32 osRecvMesg(void *,void *,s32);extern s32 D_80000300; extern void func_800062E0_6EE0(f32);
+void func_80006200_6E00(u8 *q){u32 start,stop; u32 delta; f64 freq,ticks;if(M2C_FIELD(q,s32 *,8)>=M2C_FIELD(q,s32 *,16))osRecvMesg(q,0,1);osRecvMesg(q,0,1);start=osGetCount();osRecvMesg(q,0,1);stop=osGetCount();freq=(D_80000300!=0 ? 50.0 : 60.0);ticks=(u32)(stop-start);func_800062E0_6EE0((f32)(freq*ticks));}

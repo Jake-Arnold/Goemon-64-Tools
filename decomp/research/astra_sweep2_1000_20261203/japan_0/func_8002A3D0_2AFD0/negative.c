@@ -1,0 +1,2 @@
+#include "m2c_types.h"
+void func_8002C654_2D254(u32,f32,f32,f32,f32,f32,f32,f32); void func_8002A3D0_2AFD0(u32 arg0, f32 arg1, f32 arg2, f32 arg3, u16 arg4){func_8002C654_2D254(arg0,arg1,arg2,arg3,0.0f,-0.5f,0.0f,(f32)arg4);}
