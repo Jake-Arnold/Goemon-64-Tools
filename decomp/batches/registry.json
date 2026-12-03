@@ -3368,6 +3368,57 @@
         "proof": "results/japan_0_skybox_tile_22798_g2_20261202.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "exec_batch24_44",
+      "namespace": "exb024",
+      "base_commit": "5f8c15761f4f621f1dfed076d62c9541ee5ba8a3",
+      "research_dir": "research/exec_batch24_20261202",
+      "usa": {
+        "added": 25,
+        "bytes": 4164,
+        "manifest_sha256": "608fa2c2536aeb0d7fa038e42615d4b341a863492d79aff8f102f53bd81a30b5",
+        "prior_elf_sha256": "93535e289f8f990c18c9a891fe8a1eb99dd0328a24bb93d547d5ee5906d69b0f",
+        "elf_sha256": "4c5e3c3d292002dc5b9ccedc3278ae4411ac228437658bb98a86bb04c2e7e0a0",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb024/func_8003C3C0_3CFC0.c.o",
+            "D_801C1728_1C2328"
+          ],
+          [
+            "build/usa/src/exb024/func_801F64E8_5B23F8.c.o",
+            "D_800C7DB2"
+          ],
+          [
+            "build/usa/src/exb024/func_801F64E8_5B23F8.c.o",
+            "D_8015C604"
+          ],
+          [
+            "build/usa/src/exb024/func_801F64E8_5B23F8.c.o",
+            "D_8015C6AC"
+          ],
+          [
+            "build/usa/src/exb024/func_802133B4_67CD94.c.o",
+            "D_8022F1C0_698BA0"
+          ],
+          [
+            "build/usa/src/exb024/func_802133B4_67CD94.c.o",
+            "D_8022F1C4_698BA4"
+          ]
+        ],
+        "proof": "results/usa_exec_batch24_44_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 19,
+        "bytes": 2972,
+        "manifest_sha256": "3dfc567ad11ff9777f228b98fbd287215dd4c98ea1f2f5d67fa19aa7e7913776",
+        "prior_elf_sha256": "cc092df86eee438108a1b0a0ef0fa55c8db07abb08785567ffa37dffdc7b4000",
+        "elf_sha256": "3cede887957b25c75f41c65765f205ed7a43d0f18e526ea94d481f6b14d09489",
+        "guarded_abs": [],
+        "proof": "results/japan_0_exec_batch24_44_g2_20261126.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {

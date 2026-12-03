@@ -424,3 +424,8 @@ Prior replay reproduced the existing guarded data-symbol ABS restoration on 17 i
 ## 2 December 2026 — Skybox tile coordinate conversion and G2
 
 `NO_NEW_COMPILER_FINDING` for the exact USA 22798 / Japan-0 22468 source. The credited upstream reconstruction assigns both integer source coordinates before the wrap condition. IDO schedules the conversions in each arm and spills the first packed tile word. The complete source, including its integer edge expressions, generated all 415 instructions and the four semantic relocations in both regional builds. The negative uses an inclusive threshold and fails native comparison. No general allocation rule is inferred from these coupled source differences. [Proof and source provenance](research/skybox_tile_promotion_20261202/README.md)
+
+## 2026-12-03 — Unified batch registry Batch #24 (`exec_batch24_44`, USA +25 / JP +19, Combined Swarm Waves 27 + 28 6× Neon Low)
+
+- Base `stable/decomp@5f8c1576` (after `skybox_tile_22798`), upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`, pinned IDO 5.3. All 44 original-address C candidates (USA 25 / 4,164 B; Japan 19 / 2,972 B) and all 44 altered-source negative controls passed full native G2 verification via `decomp.run_promotion`. All 44 match under standard `-O2` (zero nonstandard flag overrides).
+- Existing guarded undefined-ABS symbol-type metadata restoration reproduced (`EXISTING_QUIRK_REPRODUCED`, 1 `st_info` byte per symbol, code and relocations unchanged) on 6 USA records (0 Japan). All 44 individual source compilations record `NO_NEW_COMPILER_FINDING`. Dated proofs: `decomp/results/usa_exec_batch24_44_g2_20261126.json`, `decomp/results/japan_0_exec_batch24_44_g2_20261126.json`.
