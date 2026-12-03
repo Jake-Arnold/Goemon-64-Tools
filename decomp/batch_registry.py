@@ -213,6 +213,10 @@ def validate_native_proof(
         from . import file_table_mixed3
         need(region == "usa", "mixed file table is USA-only")
         file_table_mixed3.validate_evidence(fs, proof.get("mixed_file_table"))
+    if batch["namespace"] == "prreturn1":
+        from . import return_zero_mixed1
+        need(region == "usa", "mixed return_zero is USA-only")
+        return_zero_mixed1.validate_evidence(fs, proof.get("mixed_return_zero"))
     byname = {f["name"]: f for f in fs}
     old = len(prior_names)
     n = cfg["added"]

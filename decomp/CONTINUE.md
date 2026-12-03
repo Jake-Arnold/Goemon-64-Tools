@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 3 December 2026: open-PR consolidation, USA Controller Pak free-space query
+
+One new USA function from PR #299 passed complete native G2 in its original mixed owner, including a changed-divisor control. USA: **4,014 C / 344,420 original bytes / 3,349 ASM**; Japan unchanged at **4,342 C / 405,360 original bytes / 3,034 ASM**. Original expanded/retail ROMs, all function identities, complete named relocations, stable globals and strict inventory verified. C11C stays ASM. No new acceptance exception. [Source, limitations and replay proofs](research/pr_consolidation_20261203/README.md). Publication requires hosted regression and branch routing at the exact merge revision.
+
 > **Historical archives:** Full prior continuation logs are preserved verbatim in [CONTINUE_HISTORY_20261126.md](CONTINUE_HISTORY_20261126.md) (91 KB) and [CONTINUE_HISTORY_20261121.md](CONTINUE_HISTORY_20261121.md) (167 KB).
 
 ## 3 December 2026: second 1,000-target native matching sweep

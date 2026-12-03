@@ -4023,6 +4023,22 @@
         "proof": "results/japan_0_astra_sweep2_1000_20261203_g2_20261203.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "pr_consolidation_20261203",
+      "namespace": "prreturn1",
+      "base_commit": "d623c8872fd7b515c0a6d0a2875f8ef1b3b5d457",
+      "research_dir": "research/pr_consolidation_20261203",
+      "usa": {
+        "added": 1,
+        "bytes": 104,
+        "manifest_sha256": "0f43824967d75e23408624ad4c71c761961d86c27cc9544bba425f2034b3ab55",
+        "prior_elf_sha256": "e5f284c53c80e62ad8a7e9c543a2b14f426912f2797c547045113c7a91c8281c",
+        "elf_sha256": "9af3dea518f2b03642fe2f878f6c9d6d01a13bf4d19035ab02887d9d13377d50",
+        "guarded_abs": [],
+        "proof": "results/usa_pr_consolidation_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {
