@@ -1,0 +1,26 @@
+typedef struct {short x,y,z;
+} V;
+extern V *D_8015CD88;
+typedef struct {char p[0xc0];
+V *ptr;
+char q[4];
+V pos;
+char r[0xee-0xce];
+short state;
+} Obj;
+extern void *D_801FC604_5B8514;
+extern Obj *func_80223E9C_5DF36C(void*,int,int);
+extern void func_80034ED4_35AD4(),func_80224E20_5E02F0(),func_80035020_35C20();
+void func_80225AB4_5E0F84(void *o,void *r){Obj *p;
+V *v;
+p=func_80223E9C_5DF36C(D_801FC604_5B8514,0,0);
+if(!p){func_80034ED4_35AD4();
+return;
+}p->state=1;
+func_80224E20_5E02F0(p);
+ p->ptr=D_8015CD88;
+p->pos.x=p->ptr->x;
+p->pos.y=p->ptr->y;
+p->pos.z=p->ptr->z;
+func_80035020_35C20();
+}
