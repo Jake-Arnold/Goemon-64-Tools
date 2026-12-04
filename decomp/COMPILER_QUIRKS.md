@@ -443,3 +443,15 @@ Japan `func_801FE6DC_5BA6AC`: `NO_NEW_COMPILER_FINDING`. A simple name mapping c
 EXISTING_QUIRK_REPRODUCED under pinned stock IDO 5.3 (-O2 -mips2, no -Olimit override) for original USA 0x677378 / VMA 0x8020D998 (17,348 bytes) and Japan-0 0x67BE78 / VMA 0x80212788 (17,336 bytes). First relocation-class difference is an original Splat synthetic field offset; original named form and independent original-Splat shadow both retain full ROM exactness. Shadow numerical expressions at 10 proven synthetic immediate sites, 50 local pool text references, and 48 local jump-table words produce precisely the complete native record multiset (+98, -60; no difference outside owned text and 336-byte pool per region). Authenticated original data-prefix/suffix bytes, all retained data relocations, each pool symbol and its original extent preserved.
 
 USA additionally reproduces the previously guarded three one-byte ABS/NOTYPE metadata restorations; source bytes, raw payloads, relocation sections and ROM bytes unchanged. Independent controls change C behaviour at +0x435C, table target, table addend, pool literal and synthetic immediate. All ten fail exact proof as expected. See [source, exact flag/hash receipts, and replay](research/cutscene17k_20261204/README.md). No general compiler rule or comparator suppression is introduced.
+
+### Texture-loader mixed unit: original ABS/NOTYPE metadata (2026-12-04)
+
+The USA `92F0.c` owner keeps every text byte, all 156 named relocations, and
+its original function identities when the native texture body replaces A148.
+Native IDO promotes six named undefined symbols in this body to OBJECT; the
+recompiled owner reproduces the existing D_8014FA54 case as well. The only
+permitted restoration is the existing link-time ABS metadata guard, backed by
+the exact original and predecessor linked NOTYPE identities. No instruction
+or relocation bytes are modified. The independently rebuilt Japan loader keeps
+the ordinary relocation path; only compiler alignment padding is trimmed.
+

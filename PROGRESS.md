@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026: native texture-loader pair
+
+- USA A148 and Japan-0 9FF8: 2,984 original bytes each. Both expanded and retail ROMs, named relocations, stable globals and original ELF function identities verified on the exact #335 predecessor.
+- USA uses the existing 92F0 mixed translation unit; all 8,080 text bytes and 156 named relocations match. Each region rejects a one-constant palette control. The display list behavior is inferred from code, not a gameplay test.
+- Requires full hosted branch routing and ROM-free regression at the exact merge revision. PR #332 and semantic inventory work are separate.
+
 ## 4 December 2026 — Semantic audit of merged PRs #322–335 (metadata only)
 
 - Rechecked stable/decomp `7fff243b04a5928058ff734cf87bedf47d1a4a61`, authenticated source archive 15851970987 and exact Git tree `ecc683329f68bc3f53701cfec80bd1bacba10d4e`; stable hosted regression succeeded. Integrated [semantic follow-up](decomp/semantics/DELTA_REVIEW_20261204.md), the 90 curated regional records, 943 source-pinned structural records, 22 reviewed regional pairs and 68 cutscene phase records. USA 4,015 / 361,768 B, JP 4,344 / 422,832 B; no native ownership or proof change. Prior #320 note preserved byte-for-byte; JP rice-ball recovery counterpart now identified with USA-only action guard. Exact original ZIP source files verified by Git blob identity.
