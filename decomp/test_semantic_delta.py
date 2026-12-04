@@ -25,14 +25,17 @@ class DeltaReviewTests(unittest.TestCase):
             self.assertEqual(sorted(e for p in parts for e in p['numbered_event_calls']),list(range(0x28a,0x297)))
             self.assertEqual(parts[2]['literal_next_states'],[3,10,17,19,22,25,30])
             self.assertEqual(row['role_confidence'],'Confirmed')
-            self.assertIn('timebase unknown',row['unresolved'])
+            self.assertIn('timebase unknown',row['deep_review']['previous_annotation']['unresolved'])
+            self.assertEqual(row['gameplay_role_confidence'],'Confirmed')
 
     def test_rice_ball_pair(self):
         us=self.index['usa','func_801E5274_5A1184']; jp=self.index['japan_0','func_801EA4CC_5A649C']
         self.assertEqual(us['counterpart']['name'],jp['name'])
         self.assertEqual(jp['counterpart']['name'],us['name'])
-        self.assertEqual(jp['gameplay_role_confidence'],'High')
-        self.assertIn('JP does not',jp['unresolved'])
+        self.assertEqual(jp['gameplay_role_confidence'],'Confirmed')
+        self.assertEqual(jp['deep_review']['previous_annotation']['gameplay_role_confidence'],'High')
+        self.assertIn('JP does not',jp['deep_review']['previous_annotation']['unresolved'])
+        self.assertIn('JP has no equivalent local guard',jp['unresolved'])
 
     def test_macro_header_not_definition(self):
         s='#define CALL(x) func_80000000_C00(x)\nvoid func_80000004_C04(int x) {CALL(x);}'

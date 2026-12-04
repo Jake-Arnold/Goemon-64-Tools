@@ -1,0 +1,1995 @@
+[
+  {
+    "region": "usa",
+    "name": "func_801D9D74_595C84",
+    "owner_overlay": "file_11",
+    "vma": 2149424500,
+    "rom_offset": 5856388,
+    "size": 180,
+    "original_sha256": "821ef21ec03b4b10ceb9b7b0387bdf09168f5ef357d2295f9207357853b31216",
+    "alias": "contact_92_93_action20_entry",
+    "behavior": "When either u16 T+96/+98 is 0x92 or 0x93 and other guards pass, enters action-20 initializer using T+94, plays 0x2B3, returns 1. USA rejects current action 0x8E or 0x8F.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Conditional contact reaction; not the branch that proves Ebi wall clipping.",
+    "role_confidence": "High",
+    "unresolved": "JP miniature branch in initializer is real yet unreachable from this particular caller while miniature. Specific material/scene for contact IDs unknown.",
+    "independent_original_counterpart": "func_801DF254_59B224",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/usa/func_801D9D74_595C84/candidate.c",
+      "sha256": "40707810b698f540e8379934f1334e1ff366c242dbfaba24e11e938cdf20238a"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7E18_5A3D28",
+      "func_801DA708_596618",
+      "func_801DA924_596834",
+      "func_80038BC8_397C8"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801D9E9C_595DAC"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF254_59B224"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801DF254_59B224",
+    "owner_overlay": "file_11",
+    "vma": 2149446228,
+    "rom_offset": 5878308,
+    "size": 188,
+    "original_sha256": "b459fb3a036311ed72d8fbb76fc4b5259f0bf47baeaebc7b32809f888d579b9f",
+    "alias": "contact_92_93_action20_entry",
+    "behavior": "Same ID, common action-range and T+D4/30-bit guards, same initializer, sound 0x2B3 and boolean success; Japan rejects the miniature predicate instead of testing 0x8E/8F.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Conditional contact reaction; not the branch that proves Ebi wall clipping.",
+    "role_confidence": "High",
+    "unresolved": "JP miniature branch in initializer is real yet unreachable from this particular caller while miniature. Specific material/scene for contact IDs unknown.",
+    "independent_original_counterpart": "func_801D9D74_595C84",
+    "source": {
+      "path": "research/exec_batch24_20261202/sources/japan_0/func_801DF254_59B224/candidate.c",
+      "sha256": "7c23bda1fa43107b6e3e7e58554a1fedbad20140d754c6488f3462fecf2ccfa0"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ECF40_5A8F10",
+      "func_801ECF10_5A8EE0",
+      "func_801DFBE8_59BBB8",
+      "func_801DFDE4_59BDB4",
+      "func_80038838_39438"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801DF384_59B354"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801D9D74_595C84"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DA924_596834",
+    "owner_overlay": "file_11",
+    "vma": 2149427492,
+    "rom_offset": 5859380,
+    "size": 236,
+    "original_sha256": "85449ba9b0c9724d47ac7fb28eeb724539126371dca63f396b033075858f3388",
+    "alias": "start_contact_profile_action20",
+    "behavior": "Clears T+68/6C/70 and C+0; sets T+E4/E8 and C+4 to 0.96 if character 1 and u16 C+86==0xffff, else 2.4. T+A4 becomes 2.8 or 7 respectively. Saves heading low ten bits into C+2, dispatches 0x20, saves truncated object Y to C+32 and clears C+30.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Height-referenced reaction with mini-dependent profile.",
+    "role_confidence": "High",
+    "unresolved": "JP entry under ID 0x92/93 excludes miniature; do not assert profile execution or that the constants are damage or actual speed.",
+    "independent_original_counterpart": "func_801DFDE4_59BDB4",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/usa/func_801DA924_596834/candidate.c",
+      "sha256": "659a333bc31ae1170866a0d5ebb5e0a9e4509bfedd72bbeb8ff832a50d1ce470"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7DE8_5A3CF8",
+      "func_801E7DE8_5A3CF8",
+      "func_801DACDC_596BEC"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801D9D74_595C84"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": "initialize_player_action20_profile",
+    "previous_review": "manual_refinement",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "usa",
+    "name": "func_801DAA10_596920",
+    "owner_overlay": "file_11",
+    "vma": 2149427728,
+    "rom_offset": 5859616,
+    "size": 200,
+    "original_sha256": "a435a5ac82bfa9dd4a3708f8663a62aaec45422656540da532dfa3931c7a323f",
+    "alias": "start_directional_reaction_24_or_26",
+    "behavior": "Selects C+0=1, clears T resolved XYZ, sets C+4 and T+E4/E8=4.0. abs((s16)(T+94-argument)) >=256 selects 0x26 with opposite low-ten-bit heading; otherwise 0x24, sets bit 0x400 in C+2 and updates facing to argument.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Selects one of two directional reactions. The transition is not ordinary running acceleration.",
+    "role_confidence": "High",
+    "unresolved": "Not shortest circular 10-bit distance: headings 0 and 1023 differ by 1023 here, not 1. Radius, physical speed and hit direction in a live scene unresolved.",
+    "independent_original_counterpart": "func_801DFED0_59BEA0",
+    "source": {
+      "path": "research/exec_batch24_20261202/sources/usa/func_801DAA10_596920/candidate.c",
+      "sha256": "ed67b472fa8c1dd7f109c0f40b00437ae1a1a3194c6b02e2c4f0acc0895bf763"
+    },
+    "direct_named_calls_in_order": [
+      "func_801DACDC_596BEC",
+      "func_801DACDC_596BEC"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801D9E9C_595DAC",
+      "func_801DAAD8_5969E8"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": "initialize_player_directional_action_24_26",
+    "previous_review": "manual_refinement",
+    "owner": "file_11",
+    "counterpart": "func_801DFED0_59BEA0"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801DFED0_59BEA0",
+    "owner_overlay": "file_11",
+    "vma": 2149449424,
+    "rom_offset": 5881504,
+    "size": 200,
+    "original_sha256": "dd6a63eee1cce0e283a3ff80b7d3569ded4cfd3ab9092617e76c8d85de7232e7",
+    "alias": "start_directional_reaction_24_or_26",
+    "behavior": "Selects C+0=1, clears T resolved XYZ, sets C+4 and T+E4/E8=4.0. abs((s16)(T+94-argument)) >=256 selects 0x26 with opposite low-ten-bit heading; otherwise 0x24, sets bit 0x400 in C+2 and updates facing to argument.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Selects one of two directional reactions. The transition is not ordinary running acceleration.",
+    "role_confidence": "High",
+    "unresolved": "Not shortest circular 10-bit distance: headings 0 and 1023 differ by 1023 here, not 1. Radius, physical speed and hit direction in a live scene unresolved.",
+    "independent_original_counterpart": "func_801DAA10_596920",
+    "source": {
+      "path": "research/exec_batch24_20261202/sources/japan_0/func_801DFED0_59BEA0/candidate.c",
+      "sha256": "71932ee7f13280e73a688630a01ed3814f5fe4c00a4db68a792e9028cbea1655"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E019C_59C16C",
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801DF384_59B354",
+      "func_801DFF98_59BF68"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DAA10_596920"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DAAD8_5969E8",
+    "owner_overlay": "file_11",
+    "vma": 2149427928,
+    "rom_offset": 5859816,
+    "size": 84,
+    "original_sha256": "4cdf62c45834c838df7c0f9b184c56445fb75a52f55f4bd4369c10996bf2cbc9",
+    "alias": "select_contact_reaction_by_strength",
+    "behavior": "Strictly greater than 8.0 selects the 4.0 direction-dependent 0x24/26 initializer. Everything else incl equality uses the 1.0 profile which enters 0x1D.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Threshold selects reaction family.",
+    "role_confidence": "High",
+    "unresolved": "The third argument is a selection scalar; its physical units and damage conversion are not established.",
+    "independent_original_counterpart": "func_801DFF98_59BF68",
+    "source": {
+      "path": "research/batch302_20261125/sources/usa/func_801DAAD8_5969E8/candidate.c",
+      "sha256": "ac2b73062cdbb42f5be3bdfd87903b3095210703e1f3293ab4eab6aec8d066e6"
+    },
+    "direct_named_calls_in_order": [
+      "func_801DAA10_596920",
+      "func_801DA84C_59675C"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801D9E9C_595DAC"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DFF98_59BF68"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801DFF98_59BF68",
+    "owner_overlay": "file_11",
+    "vma": 2149449624,
+    "rom_offset": 5881704,
+    "size": 84,
+    "original_sha256": "de134fb11f9d70fa96b1d1e54a21b4448aa5fae7f56039457b129b6d11e0dc9f",
+    "alias": "select_contact_reaction_by_strength",
+    "behavior": "Strictly greater than 8.0 selects the 4.0 direction-dependent 0x24/26 initializer. Everything else incl equality uses the 1.0 profile which enters 0x1D.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Threshold selects reaction family.",
+    "role_confidence": "High",
+    "unresolved": "The third argument is a selection scalar; its physical units and damage conversion are not established.",
+    "independent_original_counterpart": "func_801DAAD8_5969E8",
+    "source": {
+      "path": "research/batch302_20261125/sources/japan_0/func_801DFF98_59BF68/candidate.c",
+      "sha256": "1e0c8948cd8d7cd06d597d2931a05a7df6a3fe2449a5f286edc4c8417585469e"
+    },
+    "direct_named_calls_in_order": [
+      "func_801DFED0_59BEA0",
+      "func_801DFD0C_59BCDC"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801DF384_59B354"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DAAD8_5969E8"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801ECF10_5A8EE0",
+    "owner_overlay": "file_11",
+    "vma": 2149502736,
+    "rom_offset": 5934816,
+    "size": 48,
+    "original_sha256": "6b4d0e3c25761f0b41de46bc9639f125af7dbb006c0a6496a8d4640a7fe17f0b",
+    "alias": "is_miniature_ebisumaru",
+    "behavior": "Reads T+60 as u8; returns true only for character 1 with u16 (T+5C)->86==0xffff. Bodies are identical across regions.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature Ebisumaru identity, corroborated by JP controlled transformation.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801E7DE8_5A3CF8",
+    "source": {
+      "path": "research/crossregion_native34_full_20261123/sources/japan_0/func_801ECF10_5A8EE0.c",
+      "sha256": "84866e16c7e8003610d5a2b3301b000f760a0f918fae5c38ab12eda5a7e9698a"
+    },
+    "direct_named_calls_in_order": [],
+    "incoming_direct_calls_file11": [
+      "func_801DF254_59B224",
+      "func_801DFD0C_59BCDC",
+      "func_801DFDE4_59BDB4",
+      "func_801E1700_59D6D0",
+      "func_801E3950_59F920",
+      "func_801E39A0_59F970",
+      "func_801E3A18_59F9E8",
+      "func_801E3A68_59FA38",
+      "func_801E431C_5A02EC",
+      "func_801E43A4_5A0374",
+      "func_801E4510_5A04E0",
+      "func_801E67F0_5A27C0",
+      "func_801E6ED8_5A2EA8",
+      "func_801E7058_5A3028",
+      "func_801E70B8_5A3088",
+      "func_801E72E8_5A32B8",
+      "func_801E73C8_5A3398",
+      "func_801E74AC_5A347C",
+      "func_801E758C_5A355C",
+      "func_801E76A0_5A3670",
+      "func_801E77B0_5A3780",
+      "func_801E79B4_5A3984",
+      "func_801E8610_5A45E0",
+      "func_801E98A0_5A5870",
+      "func_801EB53C_5A750C"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801ECF40_5A8F10",
+    "owner_overlay": "file_11",
+    "vma": 2149502784,
+    "rom_offset": 5934864,
+    "size": 40,
+    "original_sha256": "23d4df0630aa89a0aa22c3c028f318cc6606e6bb3e240fbef7e5406a7bf7faa7",
+    "alias": "is_contact_reaction_action_range",
+    "behavior": "Returns T+CC in [0x1D,0x27] or equal to 0xB8. Used before contact 0x92/93 action 0x20 entry.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Suppresses re-entry for this action set.",
+    "role_confidence": "High",
+    "unresolved": "Membership does not name every animation or identify 0xB8.",
+    "independent_original_counterpart": "func_801E7E18_5A3D28",
+    "source": {
+      "path": "research/crossregion_native34_full_20261123/sources/japan_0/func_801ECF40_5A8F10.c",
+      "sha256": "16d0afb6ea9addf88541170590f8c823209c061d943495cbc9165265805165fa"
+    },
+    "direct_named_calls_in_order": [],
+    "incoming_direct_calls_file11": [
+      "func_801DF254_59B224",
+      "func_801E15E0_59D5B0",
+      "func_801EB53C_5A750C",
+      "func_801EC50C_5A84DC"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "usa",
+    "name": "func_801DE644_59A554",
+    "owner_overlay": "file_11",
+    "vma": 2149443140,
+    "rom_offset": 5875028,
+    "size": 80,
+    "original_sha256": "ad33a4804acf71a1b94948a88fbb62aede6d5db040cfe57376014337ffb11c7a",
+    "alias": "update_reaction_action_1d",
+    "behavior": "Installed action 0x1d callback. Passes requested next action 0x1e and 0.8 miniature / 2 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801E3950_59F920",
+    "source": {
+      "path": "research/batch302_20261125/sources/usa/func_801DE644_59A554/candidate.c",
+      "sha256": "bac112594b6bcf9323287b431c64f1ca832373d4bffc4780dff7eb1114849be4"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7DE8_5A3CF8",
+      "func_801E3EBC_59FDCC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 29,
+      "rom_offset": 6028052,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E3950_59F920"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3950_59F920",
+    "owner_overlay": "file_11",
+    "vma": 2149464400,
+    "rom_offset": 5896480,
+    "size": 80,
+    "original_sha256": "6849e136b7402315a0f917ec140b9a6cc38049d8ef920767783040546976a0e7",
+    "alias": "update_reaction_action_1d",
+    "behavior": "Installed action 0x1d callback. Passes requested next action 0x1e and 0.8 miniature / 2 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801DE644_59A554",
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass509/c_sources/func_801E3950_59F920.c",
+      "sha256": "8d56a0bfe8e44958cbe32fdccc7519a3deadd33fd52906451e996a9a61e0e4fa"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ECF10_5A8EE0",
+      "func_801E9138_5A5108"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 29,
+      "rom_offset": 6048452,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DE644_59A554"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DE694_59A5A4",
+    "owner_overlay": "file_11",
+    "vma": 2149443220,
+    "rom_offset": 5875108,
+    "size": 80,
+    "original_sha256": "d3d9ba9a98d61344316d576f28bb828122839d0a347b2544d01babc8a4fc7581",
+    "alias": "update_reaction_action_1e",
+    "behavior": "Installed action 0x1e callback. Passes requested next action 0x1f and 0.4 miniature / 1 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801E39A0_59F970",
+    "source": {
+      "path": "research/batch302_20261125/sources/usa/func_801DE694_59A5A4/candidate.c",
+      "sha256": "d6ca37f1029a6f6dc13c74a3bff16039b0e17b718c9bf4d39a5eda2af34c5249"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7DE8_5A3CF8",
+      "func_801E3EBC_59FDCC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 30,
+      "rom_offset": 6028056,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E39A0_59F970"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E39A0_59F970",
+    "owner_overlay": "file_11",
+    "vma": 2149464480,
+    "rom_offset": 5896560,
+    "size": 80,
+    "original_sha256": "92345a11bc55ac7beab584e7eab8180764dbc13165275a6a8f5609456f159b63",
+    "alias": "update_reaction_action_1e",
+    "behavior": "Installed action 0x1e callback. Passes requested next action 0x1f and 0.4 miniature / 1 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801DE694_59A5A4",
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass509/c_sources/func_801E39A0_59F970.c",
+      "sha256": "e545f53dac415cf15d2fa4c59bac7368b6d63cee559d261a572f0b7d10b18fa2"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ECF10_5A8EE0",
+      "func_801E9138_5A5108"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 30,
+      "rom_offset": 6048456,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DE694_59A5A4"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DE70C_59A61C",
+    "owner_overlay": "file_11",
+    "vma": 2149443340,
+    "rom_offset": 5875228,
+    "size": 80,
+    "original_sha256": "2cb2dd76262843dea29f6899dc6a8d9dc02959318dddc68820314721af500191",
+    "alias": "update_reaction_action_20",
+    "behavior": "Installed action 0x20 callback. Passes requested next action 0x21 and 1.6 miniature / 4 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801E3A18_59F9E8",
+    "source": {
+      "path": "research/batch302_20261125/sources/usa/func_801DE70C_59A61C/candidate.c",
+      "sha256": "417198d9ea1ef585b5c4d51c27be121addb25f1e5a338a208eddc1dc7366c2f7"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7DE8_5A3CF8",
+      "func_801E3EBC_59FDCC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 32,
+      "rom_offset": 6028064,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E3A18_59F9E8"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3A18_59F9E8",
+    "owner_overlay": "file_11",
+    "vma": 2149464600,
+    "rom_offset": 5896680,
+    "size": 80,
+    "original_sha256": "ea90a11dc4f3a04ab11b0567688680485a3ed1010247da15e5c168ee99afcf40",
+    "alias": "update_reaction_action_20",
+    "behavior": "Installed action 0x20 callback. Passes requested next action 0x21 and 1.6 miniature / 4 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801DE70C_59A61C",
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass509/c_sources/func_801E3A18_59F9E8.c",
+      "sha256": "b63700702dca53f9a0c9056a8cb8ae041aae79438a48147e3605704bcad07662"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ECF10_5A8EE0",
+      "func_801E9138_5A5108"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 32,
+      "rom_offset": 6048464,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DE70C_59A61C"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DE75C_59A66C",
+    "owner_overlay": "file_11",
+    "vma": 2149443420,
+    "rom_offset": 5875308,
+    "size": 80,
+    "original_sha256": "06cb7516b127a6cd5b48f0879a25e4713131293b1cff5cbf2c2deac58a5f7266",
+    "alias": "update_reaction_action_21",
+    "behavior": "Installed action 0x21 callback. Passes requested next action 0x22 and 0.8 miniature / 2 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801E3A68_59FA38",
+    "source": {
+      "path": "research/batch302_20261125/sources/usa/func_801DE75C_59A66C/candidate.c",
+      "sha256": "d654eedc02a0b0f323a8c73974dbddb87f51e6245b765159c79644baf25eed6f"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7DE8_5A3CF8",
+      "func_801E3EBC_59FDCC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 33,
+      "rom_offset": 6028068,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E3A68_59FA38"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3A68_59FA38",
+    "owner_overlay": "file_11",
+    "vma": 2149464680,
+    "rom_offset": 5896760,
+    "size": 80,
+    "original_sha256": "d2f0343c7c217262f020ff86043513b28d2b290a6a0eb2c3708be60d3bc27d8c",
+    "alias": "update_reaction_action_21",
+    "behavior": "Installed action 0x21 callback. Passes requested next action 0x22 and 0.8 miniature / 2 otherwise to a shared height/recovery helper. That helper conditionally changes action, including idle, falling, or 0x2C when health <=0 and automatic recovery did not succeed.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature changes the vertical step passed through the reaction sequence.",
+    "role_confidence": "High",
+    "unresolved": "The next action is an argument, not an unconditional edge. No distinct impact type or source established.",
+    "independent_original_counterpart": "func_801DE75C_59A66C",
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass509/c_sources/func_801E3A68_59FA38.c",
+      "sha256": "f59b5c2f7aee06ba1a92024cc5e9832f48c4571d4cb672c5fdca80e010144957"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ECF10_5A8EE0",
+      "func_801E9138_5A5108"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 33,
+      "rom_offset": 6048468,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DE75C_59A66C"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DE6E4_59A5F4",
+    "owner_overlay": "file_11",
+    "vma": 2149443300,
+    "rom_offset": 5875188,
+    "size": 40,
+    "original_sha256": "e78c2363726d3b98be5de3ebdf779e11fa41371cc31d17416d8cf2fa387e9885",
+    "alias": "finish_reaction_chain_1f",
+    "behavior": "Installed action 0x1f callback delegates to the reaction helper with next action 0 and parameter 0.0. Identical parameters in two different action slots.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Terminal entry of one of the sibling reaction chains.",
+    "role_confidence": "High",
+    "unresolved": "Parameters are not a guarantee of immediately returning to idle.",
+    "independent_original_counterpart": "func_801E39F0_59F9C0",
+    "source": {
+      "path": "research/promo36_20261125/sources/usa/func_801DE6E4_59A5F4/candidate.c",
+      "sha256": "7c47d49670fc757f247e14939870fd02a1c679b9cd0b5dc7d4160ae6ac2cab44"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E3EBC_59FDCC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 31,
+      "rom_offset": 6028060,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "source_pattern",
+    "owner": "file_11",
+    "counterpart": "func_801E39F0_59F9C0"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E39F0_59F9C0",
+    "owner_overlay": "file_11",
+    "vma": 2149464560,
+    "rom_offset": 5896640,
+    "size": 40,
+    "original_sha256": "1582cd8212d12b11e339fc13419971acce0eac894a20637280ec370fe32bd62b",
+    "alias": "finish_reaction_chain_1f",
+    "behavior": "Installed action 0x1f callback delegates to the reaction helper with next action 0 and parameter 0.0. Identical parameters in two different action slots.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Terminal entry of one of the sibling reaction chains.",
+    "role_confidence": "High",
+    "unresolved": "Parameters are not a guarantee of immediately returning to idle.",
+    "independent_original_counterpart": "func_801DE6E4_59A5F4",
+    "source": {
+      "path": "research/promo36_20261125/sources/japan_0/func_801E39F0_59F9C0/candidate.c",
+      "sha256": "205755408cbbb4a925222ecc26843bd024e86240d94d3cd3fd2a7d89a062e5a5"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E9138_5A5108"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 31,
+      "rom_offset": 6048460,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "source_pattern",
+    "owner": "file_11",
+    "counterpart": "func_801DE6E4_59A5F4"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DE7AC_59A6BC",
+    "owner_overlay": "file_11",
+    "vma": 2149443500,
+    "rom_offset": 5875388,
+    "size": 40,
+    "original_sha256": "e78c2363726d3b98be5de3ebdf779e11fa41371cc31d17416d8cf2fa387e9885",
+    "alias": "finish_reaction_chain_22",
+    "behavior": "Installed action 0x22 callback delegates to the reaction helper with next action 0 and parameter 0.0. Identical parameters in two different action slots.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Terminal entry of one of the sibling reaction chains.",
+    "role_confidence": "High",
+    "unresolved": "Parameters are not a guarantee of immediately returning to idle.",
+    "independent_original_counterpart": "func_801E3AB8_59FA88",
+    "source": {
+      "path": "research/promo36_20261125/sources/usa/func_801DE7AC_59A6BC/candidate.c",
+      "sha256": "a31d9b14d84b8a428250799b8c53d964bc9ee6e741fc84ee17959cd774e1e0db"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E3EBC_59FDCC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 34,
+      "rom_offset": 6028072,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "source_pattern",
+    "owner": "file_11",
+    "counterpart": "func_801E3AB8_59FA88"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3AB8_59FA88",
+    "owner_overlay": "file_11",
+    "vma": 2149464760,
+    "rom_offset": 5896840,
+    "size": 40,
+    "original_sha256": "1582cd8212d12b11e339fc13419971acce0eac894a20637280ec370fe32bd62b",
+    "alias": "finish_reaction_chain_22",
+    "behavior": "Installed action 0x22 callback delegates to the reaction helper with next action 0 and parameter 0.0. Identical parameters in two different action slots.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Terminal entry of one of the sibling reaction chains.",
+    "role_confidence": "High",
+    "unresolved": "Parameters are not a guarantee of immediately returning to idle.",
+    "independent_original_counterpart": "func_801DE7AC_59A6BC",
+    "source": {
+      "path": "research/promo36_20261125/sources/japan_0/func_801E3AB8_59FA88/candidate.c",
+      "sha256": "569c525450ce639087068fc53a77fbad55aca0b07ee1e51a7898d243df01b079"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E9138_5A5108"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 34,
+      "rom_offset": 6048472,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "source_pattern",
+    "owner": "file_11",
+    "counterpart": "func_801DE7AC_59A6BC"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3AE0_59FAB0",
+    "owner_overlay": "file_11",
+    "vma": 2149464800,
+    "rom_offset": 5896880,
+    "size": 132,
+    "original_sha256": "d91c344a841ede2dc7d2392044ce0e44cc6318e29fc576436ae30a3cbfca948d",
+    "alias": "finish_action23_enter42",
+    "behavior": "At frame-count-minus-one clears T+48, sets C+50=C+48 * -1.3, enters 0x42. Otherwise does not advance action.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Animation boundary into the 0x42/43/44/45 loop.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801DE7D4_59A6E4",
+    "source": {
+      "path": "research/astra_sweep2_1000_20261203/japan_0/func_801E3AE0_59FAB0/candidate.c",
+      "sha256": "2a8f8d57e7b9391e27aa65b21ca4740f54a85b875ec220374083d6b8621c9885"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 35,
+      "rom_offset": 6048476,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E8E18_5A4DE8",
+    "owner_overlay": "file_11",
+    "vma": 2149486104,
+    "rom_offset": 5918184,
+    "size": 152,
+    "original_sha256": "1b67f1821963e6f56012f8a77a9457666006f36b6ac60113fb1204890a011f0e",
+    "alias": "step_reaction_strength_from_resolved_delta",
+    "behavior": "Reads squared norm of T+68/6C/70, not E4/E8. If near zero or C+4 <=0 stores zero; otherwise adds supplied signed step to C+4. The sum is not floored until a subsequent call.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Reaction scalar decay; 0x24/26 pass -0.4 and action 0x12 passes -0.6.",
+    "role_confidence": "High",
+    "unresolved": "C+4 is not global drag or resolved speed. This helper does not modify T+68/6C/70.",
+    "independent_original_counterpart": "func_801E3B9C_59FAAC",
+    "source": {
+      "path": "research/astra_sweep2_1000_20261203/japan_0/func_801E8E18_5A4DE8/candidate.c",
+      "sha256": "2a682e5cf0631c3ff6029d24eae48d001fd615bf85cf79f541536ab7564ed801"
+    },
+    "direct_named_calls_in_order": [],
+    "incoming_direct_calls_file11": [
+      "func_801E318C_59F15C",
+      "func_801E3444_59F414",
+      "func_801E3B64_59FB34",
+      "func_801E3C4C_59FC1C",
+      "func_801E92F4_5A52C4",
+      "func_801E94DC_5A54AC",
+      "func_801F94F0_5B54C0"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3D34_59FD04",
+    "owner_overlay": "file_11",
+    "vma": 2149465396,
+    "rom_offset": 5897476,
+    "size": 148,
+    "original_sha256": "f3e95a7c1bea34264f96d824ca30fabc16708dbb9d38b8afbfcfe9eb645a445c",
+    "alias": "settle_directional_action28",
+    "behavior": "Writes E4=0, E8=1 on each callback; returns to idle after the animation boundary, clears C+0 on that path, and calls the update helper.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "One receiver of the positive-HP 0x26 reaction.",
+    "role_confidence": "High",
+    "unresolved": "E8=1 here despite a zero limit; this is not a measured 1 unit/frame walk.",
+    "independent_original_counterpart": "func_801DEA28_59A938",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801E3D34_59FD04/candidate.c",
+      "sha256": "298ecbe268648421abe55bb3008eada95366b6d9270730d5e24ba2c3736616d3"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E019C_59C16C",
+      "func_801ED5A4_5A9574"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 40,
+      "rom_offset": 6048496,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF610_59B520",
+    "owner_overlay": "file_11",
+    "vma": 2149447184,
+    "rom_offset": 5879072,
+    "size": 192,
+    "original_sha256": "9c515d81dc8ee7a78b24f624eed566933bcfe8217e064fa9a345ceeb28bc8ee0",
+    "alias": "action42_leave_still_input_for44",
+    "behavior": "Installed 0x42 handler writes f32 C+50\u22480.86666656. Two early-exit helpers can instead select idle or jump. For ordinary finite processed input, |indexed magnitude|>=0.00001 enters 0x44 (equality included).",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Start input-responsive phase 0x44 from action 0x42.",
+    "role_confidence": "High",
+    "unresolved": "Action 0x44 is NOT the callback that tests this threshold. No specific locomotion (e.g. climbing/swimming) confirmed.",
+    "independent_original_counterpart": "func_801E48E0_5A08B0",
+    "source": {
+      "path": "research/exec_batch21_20261201/sources/usa/func_801DF610_59B520/candidate.c",
+      "sha256": "c53b9fd8169ab67da62cfa7472f29f2dc09849b24a3d4ef37cc74a74c4c6d49c"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7F50_5A3E60",
+      "func_801DF858_59B768",
+      "func_801DF8B8_59B7C8",
+      "func_801DACDC_596BEC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 66,
+      "rom_offset": 6028200,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": "player_action44_input_threshold",
+    "previous_review": "manual_refinement",
+    "owner": "file_11",
+    "counterpart": "func_801E48E0_5A08B0"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E48E0_5A08B0",
+    "owner_overlay": "file_11",
+    "vma": 2149468384,
+    "rom_offset": 5900464,
+    "size": 192,
+    "original_sha256": "e811857bff3959994d84d629f772aa8a757b5055a7505dd97b1545afe43e7fd8",
+    "alias": "action42_leave_still_input_for44",
+    "behavior": "Installed 0x42 handler writes f32 C+50\u22480.86666656. Two early-exit helpers can instead select idle or jump. For ordinary finite processed input, |indexed magnitude|>=0.00001 enters 0x44 (equality included).",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Start input-responsive phase 0x44 from action 0x42.",
+    "role_confidence": "High",
+    "unresolved": "Action 0x44 is NOT the callback that tests this threshold. No specific locomotion (e.g. climbing/swimming) confirmed.",
+    "independent_original_counterpart": "func_801DF610_59B520",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801E48E0_5A08B0/candidate.c",
+      "sha256": "b1a6bf51a8cb6f1c11bc501df8791d35f40152d6b05ee71a2fe979c9dbab206c"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ED058_5A9028",
+      "func_801E4B28_5A0AF8",
+      "func_801E4B88_5A0B58",
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 66,
+      "rom_offset": 6048600,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF610_59B520"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF6D0_59B5E0",
+    "owner_overlay": "file_11",
+    "vma": 2149447376,
+    "rom_offset": 5879264,
+    "size": 120,
+    "original_sha256": "54f886ae9fbedc6d0603771fcfc6f74dd3042996e2addc9e7a3e823229366333",
+    "alias": "action43_cycle_to45",
+    "behavior": "Runs update helpers and checks two exits before requesting 0x45 from animation-transition helper, subject to its gate.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Sibling phase in the 0x42-45 family.",
+    "role_confidence": "High",
+    "unresolved": "The local branch alone does not name the player activity; not an unconditional frame-to-frame 0x45 transition.",
+    "independent_original_counterpart": "func_801E49A0_5A0970",
+    "source": {
+      "path": "research/pending_native51_20261120/sources/native51_003.c",
+      "sha256": "a47f82c5529065fe06b969914d32665f2efd690f7bb9a901d1fd420dbca7c226"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7F50_5A3E60",
+      "func_801DD720_599630",
+      "func_801E31DC_59F0EC",
+      "func_801DF858_59B768",
+      "func_801DF8B8_59B7C8",
+      "func_801E1E70_59DD80",
+      "func_801DAD08_596C18"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 67,
+      "rom_offset": 6028204,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E49A0_5A0970"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E49A0_5A0970",
+    "owner_overlay": "file_11",
+    "vma": 2149468576,
+    "rom_offset": 5900656,
+    "size": 120,
+    "original_sha256": "1417e69667025f2f3a48aec9cbba4731cad24a76a9e57f92b7119bb0be26e6c6",
+    "alias": "action43_cycle_to45",
+    "behavior": "Runs update helpers and checks two exits before requesting 0x45 from animation-transition helper, subject to its gate.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Sibling phase in the 0x42-45 family.",
+    "role_confidence": "High",
+    "unresolved": "The local branch alone does not name the player activity; not an unconditional frame-to-frame 0x45 transition.",
+    "independent_original_counterpart": "func_801DF6D0_59B5E0",
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass509/c_sources/func_801E49A0_5A0970.c",
+      "sha256": "d0315bc59f08015a1b821caf30fe8df0e710cfc45bd468d7aa8ec72ae1c71448"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ED058_5A9028",
+      "func_801E2AD0_59EAA0",
+      "func_801E8424_5A43F4",
+      "func_801E4B28_5A0AF8",
+      "func_801E4B88_5A0B58",
+      "func_801E70B8_5A3088",
+      "func_801E01C8_59C198"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 67,
+      "rom_offset": 6048604,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF6D0_59B5E0"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF748_59B658",
+    "owner_overlay": "file_11",
+    "vma": 2149447496,
+    "rom_offset": 5879384,
+    "size": 152,
+    "original_sha256": "440bc705642cb0130e281eb5d48741a209576430f3f6e617a996f8ff951d198b",
+    "alias": "action44_complete_animation_to43",
+    "behavior": "After update and idle-exit test, compares O+28 with animation-length-minus-one; at boundary enters 0x43. Otherwise checks the gated A-button jump exit.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Completes the input-initiated phase and hands off to 0x43.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801E4A18_5A09E8",
+    "source": {
+      "path": "research/promo367_20261125/sources/usa/func_801DF748_59B658/candidate.c",
+      "sha256": "edfed5f93ae489470518e6f65cdc234306069083b7350943e29b3c19f9456e23"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7F50_5A3E60",
+      "func_801E31DC_59F0EC",
+      "func_801E1E70_59DD80",
+      "func_801DF858_59B768",
+      "func_801DACDC_596BEC",
+      "func_801DF8B8_59B7C8"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 68,
+      "rom_offset": 6028208,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E4A18_5A09E8"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E4A18_5A09E8",
+    "owner_overlay": "file_11",
+    "vma": 2149468696,
+    "rom_offset": 5900776,
+    "size": 152,
+    "original_sha256": "bb037d3afa5880983bc4ea167e94fc996ec6308359c4b9c78f6d03297b7265cf",
+    "alias": "action44_complete_animation_to43",
+    "behavior": "After update and idle-exit test, compares O+28 with animation-length-minus-one; at boundary enters 0x43. Otherwise checks the gated A-button jump exit.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Completes the input-initiated phase and hands off to 0x43.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801DF748_59B658",
+    "source": {
+      "path": "research/promo367_20261125/sources/japan_0/func_801E4A18_5A09E8/candidate.c",
+      "sha256": "ff67b50c465d546ef3231c74de2554a535dd483338cdd9bc60e4d222c2f1ed3a"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ED058_5A9028",
+      "func_801E8424_5A43F4",
+      "func_801E70B8_5A3088",
+      "func_801E4B28_5A0AF8",
+      "func_801E019C_59C16C",
+      "func_801E4B88_5A0B58"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 68,
+      "rom_offset": 6048608,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF748_59B658"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF7E0_59B6F0",
+    "owner_overlay": "file_11",
+    "vma": 2149447648,
+    "rom_offset": 5879536,
+    "size": 120,
+    "original_sha256": "5e03005be72aa2fcc253d6ea69252b6caad85efb4c7d9137d7e62230d9d8e7fd",
+    "alias": "action45_complete_animation_to42",
+    "behavior": "After updates and the idle-exit gate, O+28 <= 0 returns to 0x42; positive O+28 tests the gated jump exit instead. Unlike 0x44, this is the low end of the frame coordinate, not length-minus-one.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Closes the 0x42-45 action loop.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801E4AB0_5A0A80",
+    "source": {
+      "path": "research/batch302_20261125/sources/usa/func_801DF7E0_59B6F0/candidate.c",
+      "sha256": "b50b62ff8dba68977008b36f8638bf48a6435ddb5c621a7b74345667136b235e"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E7F50_5A3E60",
+      "func_801E1E70_59DD80",
+      "func_801DF858_59B768",
+      "func_801DACDC_596BEC",
+      "func_801DF8B8_59B7C8"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 69,
+      "rom_offset": 6028212,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E4AB0_5A0A80"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E4AB0_5A0A80",
+    "owner_overlay": "file_11",
+    "vma": 2149468848,
+    "rom_offset": 5900928,
+    "size": 120,
+    "original_sha256": "d18bed5eb82453224dd0933e0d26ca04fe237118863200f46c4c9491f0a99a83",
+    "alias": "action45_complete_animation_to42",
+    "behavior": "After updates and the idle-exit gate, O+28 <= 0 returns to 0x42; positive O+28 tests the gated jump exit instead. Unlike 0x44, this is the low end of the frame coordinate, not length-minus-one.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Closes the 0x42-45 action loop.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801DF7E0_59B6F0",
+    "source": {
+      "path": "research/batch302_20261125/sources/japan_0/func_801E4AB0_5A0A80/candidate.c",
+      "sha256": "c2374d5db0a8380977b24f2a8d4a2f33cb8a310a1bdda2b0ec2940fae2d0f626"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ED058_5A9028",
+      "func_801E70B8_5A3088",
+      "func_801E4B28_5A0AF8",
+      "func_801E019C_59C16C",
+      "func_801E4B88_5A0B58"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 69,
+      "rom_offset": 6048612,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF7E0_59B6F0"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF858_59B768",
+    "owner_overlay": "file_11",
+    "vma": 2149447768,
+    "rom_offset": 5879656,
+    "size": 96,
+    "original_sha256": "0af1b93bdbb1be7b4ca6336234746af2c1481e09ed0900295077e2f3dc56a9cb",
+    "alias": "exit_action42_family_to_idle",
+    "behavior": "If C+59=0 and T+98 !=0, clears C+50, C+0 and T+E4/E8, dispatches idle and returns 1. Otherwise 0.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "One preempting exit in 0x42/43/44/45.",
+    "role_confidence": "High",
+    "unresolved": "T+98 is not universally a floor boolean: contact-type selectors read distinct numeric values at this same offset.",
+    "independent_original_counterpart": "func_801E4B28_5A0AF8",
+    "source": {
+      "path": "research/promo367_20261125/sources/usa/func_801DF858_59B768/candidate.c",
+      "sha256": "c094b8688d442740e7d6ce64f8df790c9fc6c57042b07dd906702ccac657edb3"
+    },
+    "direct_named_calls_in_order": [
+      "func_801DACDC_596BEC"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801DF610_59B520",
+      "func_801DF6D0_59B5E0",
+      "func_801DF748_59B658",
+      "func_801DF7E0_59B6F0"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E4B28_5A0AF8"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E4B28_5A0AF8",
+    "owner_overlay": "file_11",
+    "vma": 2149468968,
+    "rom_offset": 5901048,
+    "size": 96,
+    "original_sha256": "e9863c619449e5f942117c7416c8d54663b628996b57091e5971bba8ab249778",
+    "alias": "exit_action42_family_to_idle",
+    "behavior": "If C+59=0 and T+98 !=0, clears C+50, C+0 and T+E4/E8, dispatches idle and returns 1. Otherwise 0.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "One preempting exit in 0x42/43/44/45.",
+    "role_confidence": "High",
+    "unresolved": "T+98 is not universally a floor boolean: contact-type selectors read distinct numeric values at this same offset.",
+    "independent_original_counterpart": "func_801DF858_59B768",
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass50/c_sources/func_801E4B28_5A0AF8.c",
+      "sha256": "68b6f0a34f7b63ad66a28e3208874165d625b1c3474ce906ea26fadcbd048dba"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801E48E0_5A08B0",
+      "func_801E49A0_5A0970",
+      "func_801E4A18_5A09E8",
+      "func_801E4AB0_5A0A80"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF858_59B768"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF8B8_59B7C8",
+    "owner_overlay": "file_11",
+    "vma": 2149447864,
+    "rom_offset": 5879752,
+    "size": 152,
+    "original_sha256": "bfc835d937f3b2d9d7c78f713f69e5c38932ec47d8385f78ef302926e6f19b7d",
+    "alias": "exit_action42_family_to_jump",
+    "behavior": "Checks indexed A-button press bit 0x8000, C+59 bit 0x80 and C+18 bit 0 clear. On success clears C+50 and C+0, initializes jump and dispatches 0x17, returns 1; else 0.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Gated jump escape from this action family.",
+    "role_confidence": "High",
+    "unresolved": "C+18 bit 0 cannot be named grounded solely from this branch.",
+    "independent_original_counterpart": "func_801E4B88_5A0B58",
+    "source": {
+      "path": "research/exec_batch9_20261127/sources/usa/func_801DF8B8_59B7C8/candidate.c",
+      "sha256": "f2b0553e7ff3d48ba6817ad447adcb0bec48345198d55d8d80371b4ec6ad429c"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E20A0_59DFB0",
+      "func_801DACDC_596BEC"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801DF610_59B520",
+      "func_801DF6D0_59B5E0",
+      "func_801DF748_59B658",
+      "func_801DF7E0_59B6F0"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E4B88_5A0B58"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E4B88_5A0B58",
+    "owner_overlay": "file_11",
+    "vma": 2149469064,
+    "rom_offset": 5901144,
+    "size": 152,
+    "original_sha256": "a27b4142f952faa661a915edb01cafe4b587c553f1f4022abd2635940490d099",
+    "alias": "exit_action42_family_to_jump",
+    "behavior": "Checks indexed A-button press bit 0x8000, C+59 bit 0x80 and C+18 bit 0 clear. On success clears C+50 and C+0, initializes jump and dispatches 0x17, returns 1; else 0.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Gated jump escape from this action family.",
+    "role_confidence": "High",
+    "unresolved": "C+18 bit 0 cannot be named grounded solely from this branch.",
+    "independent_original_counterpart": "func_801DF8B8_59B7C8",
+    "source": {
+      "path": "research/exec_batch24_20261202/sources/japan_0/func_801E4B88_5A0B58/candidate.c",
+      "sha256": "a76864c011e0dc1d6364f4d35a2694ad3ee78201181a2f46e84553032c1bd0f0"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E72E8_5A32B8",
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801E48E0_5A08B0",
+      "func_801E49A0_5A0970",
+      "func_801E4A18_5A09E8",
+      "func_801E4AB0_5A0A80"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF8B8_59B7C8"
+  },
+  {
+    "region": "usa",
+    "name": "func_801E6A64_5A2974",
+    "owner_overlay": "file_11",
+    "vma": 2149476964,
+    "rom_offset": 5908852,
+    "size": 172,
+    "original_sha256": "81cd372cd0ffd164e5db9c1bb281be9d0b08237429bcb329c77c3289cb601c54",
+    "alias": "rotated_horizontal_geometry_probe",
+    "behavior": "Rotates local (arg3,0,arg2) by object angle triplet, adds world X/Z; replaces Y with O+0xC + arg4 - 6, not rotated Y. Returns whether point-query result equals zero.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Object-relative point clearance test.",
+    "role_confidence": "High",
+    "unresolved": "This is not proof of Ebi/wall collision or identity of the sampled geometry surface.",
+    "independent_original_counterpart": "func_801EBBE8_5A7BB8",
+    "source": {
+      "path": "research/exec_batch22_20261202/sources/usa/func_801E6A64_5A2974/candidate.c",
+      "sha256": "750d98f69b0c62f47291578c26a75588b2c7ea8e2d41cdeaba00ac2560639493"
+    },
+    "direct_named_calls_in_order": [
+      "func_80033898_34498",
+      "func_80029E08_2AA08"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801E674C_5A265C"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": "player_rotated_point_collision_probe",
+    "previous_review": "manual_refinement",
+    "owner": "file_11",
+    "counterpart": "func_801EBBE8_5A7BB8"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801EBBE8_5A7BB8",
+    "owner_overlay": "file_11",
+    "vma": 2149497832,
+    "rom_offset": 5929912,
+    "size": 172,
+    "original_sha256": "0d99e0e9a93b3a9438eb227621e8a981070badf0f832bb8edd29e0681f3e35da",
+    "alias": "rotated_horizontal_geometry_probe",
+    "behavior": "Rotates local (arg3,0,arg2) by object angle triplet, adds world X/Z; replaces Y with O+0xC + arg4 - 6, not rotated Y. Returns whether point-query result equals zero.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Object-relative point clearance test.",
+    "role_confidence": "High",
+    "unresolved": "This is not proof of Ebi/wall collision or identity of the sampled geometry surface.",
+    "independent_original_counterpart": "func_801E6A64_5A2974",
+    "source": {
+      "path": "research/exec_batch22_20261202/sources/japan_0/func_801EBBE8_5A7BB8/candidate.c",
+      "sha256": "e2e2fc474b5d981181114b6064c584ad3ee22e4e6891c1c0fcdd121f5b07c6f1"
+    },
+    "direct_named_calls_in_order": [
+      "func_80033510_34110",
+      "func_80029A88_2A688"
+    ],
+    "incoming_direct_calls_file11": [
+      "func_801EB8D0_5A78A0"
+    ],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E6A64_5A2974"
+  },
+  {
+    "region": "usa",
+    "name": "func_801E794C_5A385C",
+    "owner_overlay": "file_11",
+    "vma": 2149480780,
+    "rom_offset": 5912668,
+    "size": 168,
+    "original_sha256": "d07eb0baa6856045f81ab86706686d59aa1452095efc8a9d0bf25933c79d1eff",
+    "alias": "approach_input_conditioned_context_1c",
+    "behavior": "Given T and nonzero input mask uses indexed 0x18-byte controller record; bit set adds arg4 to C+1C capped at arg2, else subtracts arg4 floored at arg3.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Input-controlled bounded scalar.",
+    "role_confidence": "High",
+    "unresolved": "Distinct C+1C; not T+E4/E8 nor universal acceleration.",
+    "independent_original_counterpart": "func_801ECA74_5A8A44",
+    "source": {
+      "path": "research/exec_batch23_20261202/sources/usa/func_801E794C_5A385C/candidate.c",
+      "sha256": "bbabaadd47a76f10cf58699ae4552df01264e9bde0fd183325263107519a363a"
+    },
+    "direct_named_calls_in_order": [],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": "adjust_input_conditioned_context_float",
+    "previous_review": "manual_refinement",
+    "owner": "file_11",
+    "counterpart": "func_801ECA74_5A8A44"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801ECA74_5A8A44",
+    "owner_overlay": "file_11",
+    "vma": 2149501556,
+    "rom_offset": 5933636,
+    "size": 168,
+    "original_sha256": "6712bdcd048ec5739ca4f220f84a09ac1d53731bff8506d5f6ce69e9ef2aff79",
+    "alias": "approach_input_conditioned_context_1c",
+    "behavior": "Given T and nonzero input mask uses indexed 0x18-byte controller record; bit set adds arg4 to C+1C capped at arg2, else subtracts arg4 floored at arg3.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Input-controlled bounded scalar.",
+    "role_confidence": "High",
+    "unresolved": "Distinct C+1C; not T+E4/E8 nor universal acceleration.",
+    "independent_original_counterpart": "func_801E794C_5A385C",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801ECA74_5A8A44/candidate.c",
+      "sha256": "c3b1bdb917329120c238c91a5aba3b08157c31b21a60f7f31a197d674f0f889b"
+    },
+    "direct_named_calls_in_order": [],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": null,
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E794C_5A385C"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF5A4_59B4B4",
+    "owner_overlay": "file_11",
+    "vma": 2149447076,
+    "rom_offset": 5878964,
+    "size": 108,
+    "original_sha256": "e1d15f0e2e7c182004569a85740ea0fe1c8f39fb08db8f45861fb26befb9ec5e",
+    "alias": "finish_action1b_clear_e8",
+    "behavior": "Sets T+E8=0 and on animation completion dispatches 0 (idle); does not clear E4.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Animation-to-idle action with selective profile reset.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801E4878_5A0848",
+    "source": {
+      "path": "research/exec_batch13_20261127/sources/usa/func_801DF5A4_59B4B4/candidate.c",
+      "sha256": "94dc8277260a12e5e3b50774bb1116b5a2d79c8d6ade2391b084bd31c8028254"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E307C_59EF8C",
+      "func_801DACDC_596BEC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 27,
+      "rom_offset": 6028044,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801E4878_5A0848"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E4878_5A0848",
+    "owner_overlay": "file_11",
+    "vma": 2149468280,
+    "rom_offset": 5900360,
+    "size": 104,
+    "original_sha256": "580fb8fb9d6c0ad0f78b0650f0cf843a6750585daa08b9421d5cf7ed00fbdd71",
+    "alias": "finish_action1b_clear_e8",
+    "behavior": "Sets T+E8=0 and on animation completion dispatches 0 (idle); does not clear E4.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Animation-to-idle action with selective profile reset.",
+    "role_confidence": "High",
+    "unresolved": "No synchronized gameplay capture for this action; local arithmetic is not a measured world speed.",
+    "independent_original_counterpart": "func_801DF5A4_59B4B4",
+    "source": {
+      "path": "research/astra_sweep2_1000_20261203/japan_0/func_801E4878_5A0848/candidate.c",
+      "sha256": "683d07eeedb73c63a7873d8bafb2abb2faf994b3f158c4febe1b7b388563416c"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 27,
+      "rom_offset": 6048444,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801DF5A4_59B4B4"
+  },
+  {
+    "region": "usa",
+    "name": "func_801DF3D8_59B2E8",
+    "owner_overlay": "file_11",
+    "vma": 2149446616,
+    "rom_offset": 5878504,
+    "size": 460,
+    "original_sha256": "fbef101d1aabbab8c18242ae337e374587b6786d58b092f7d9b74bd9f411d9f3",
+    "alias": "landing_retain_cap_on_analog_exit",
+    "behavior": "Eligible non-neutral landing input writes ~0.7 to E8 and enters 0x0D without setting E4. Other branches include fresh jump, 0x13, idle or no transition.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Landing exit implicated in the reproduced JP Ebi Slide.",
+    "role_confidence": "High",
+    "unresolved": "Same code-supported branch in USA is not a USA gameplay reproduction; no collision fault is proved here.",
+    "independent_original_counterpart": "func_801E46AC_5A067C",
+    "source": {
+      "path": "research/ebi_slide9_20261126/sources/func_801DF3D8_59B2E8/candidate.c",
+      "sha256": "d0c5e83f641363684557a75f1d887f5d15bc7906b94ec61f9c6738533b44a2be"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E8390_5A42A0",
+      "func_801E5328_5A1238",
+      "func_801E20A0_59DFB0",
+      "func_801DACDC_596BEC",
+      "func_801E4624_5A0534",
+      "func_801E79F4_5A3904",
+      "func_801DACDC_596BEC",
+      "func_801DACDC_596BEC",
+      "func_801DACDC_596BEC"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 28,
+      "rom_offset": 6028048,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": {
+      "region": "japan_0",
+      "name": "func_801E46AC_5A067C",
+      "evidence": [
+        "research/ebi_slide9_20261126/README.md",
+        "research/ebi_slide9_20261126/usa-candidates.json",
+        "research/ebi_slide9_20261126/japan_0-candidates.json",
+        "research/pending_isolated233_20261120/sources/iso233_240.c",
+        "research/usa_mini_selector_20261123/mini_selector.c"
+      ],
+      "regional_difference": null
+    },
+    "previous_alias": "movement_threshold_transition",
+    "previous_review": "manual",
+    "owner": "file_11",
+    "counterpart": "func_801E46AC_5A067C"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E46AC_5A067C",
+    "owner_overlay": "file_11",
+    "vma": 2149467820,
+    "rom_offset": 5899900,
+    "size": 460,
+    "original_sha256": "4ab3816cf8de7916815e8fcd8085c40f18b5f711c8146123bdae964d8edbe50a",
+    "alias": "landing_retain_cap_on_analog_exit",
+    "behavior": "Eligible non-neutral landing input writes ~0.7 to E8 and enters 0x0D without setting E4. Other branches include fresh jump, 0x13, idle or no transition.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Landing exit implicated in the reproduced JP Ebi Slide.",
+    "role_confidence": "High",
+    "unresolved": "Same code-supported branch in USA is not a USA gameplay reproduction; no collision fault is proved here.",
+    "independent_original_counterpart": "func_801DF3D8_59B2E8",
+    "source": {
+      "path": "research/ebi_slide9_20261126/sources/func_801E46AC_5A067C/candidate.c",
+      "sha256": "e0a921c04751dc245d63f1c628c9b2694199ef51695e9dea422fc5977cf6fe49"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ED490_5A9460",
+      "func_801EA55C_5A652C",
+      "func_801E72E8_5A32B8",
+      "func_801E019C_59C16C",
+      "func_801E98A0_5A5870",
+      "func_801ECB1C_5A8AEC",
+      "func_801E019C_59C16C",
+      "func_801E019C_59C16C",
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 28,
+      "rom_offset": 6048448,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": {
+      "region": "usa",
+      "name": "func_801DF3D8_59B2E8",
+      "evidence": [
+        "research/ebi_slide9_20261126/README.md",
+        "research/ebi_slide9_20261126/usa-candidates.json",
+        "research/ebi_slide9_20261126/japan_0-candidates.json",
+        "research/pending_isolated233_20261120/sources/iso233_240.c",
+        "research/usa_mini_selector_20261123/mini_selector.c"
+      ],
+      "regional_difference": null
+    },
+    "previous_alias": "movement_threshold_transition",
+    "previous_review": "manual",
+    "owner": "file_11",
+    "counterpart": "func_801DF3D8_59B2E8"
+  },
+  {
+    "region": "usa",
+    "name": "func_801F56B8_5B15C8",
+    "owner_overlay": "file_11",
+    "vma": 2149537464,
+    "rom_offset": 5969352,
+    "size": 52,
+    "original_sha256": "a7e26f74697ac23d2c348315c6ab2791a314833f33d0ed66e2dbe60c8ae93998",
+    "alias": "start_miniature_transition_callback",
+    "behavior": "Uses shared transformation helper with different target parameters from 0x8F (20.0,0.025 vs 12.0,0.1). This wrapper does not clear C+86.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature activation side of paired callbacks.",
+    "role_confidence": "High",
+    "unresolved": "Wrapper neither writes scale directly nor establishes elapsed real time.",
+    "independent_original_counterpart": "func_801FA6C8_5B6698",
+    "source": {
+      "path": "research/wave194_20261125/sources/usa/func_801F56B8_5B15C8/candidate.c",
+      "sha256": "3396b553bf7a62fa88aed0202fe4be5b4a7f61244c9a1d0483b1618a3250ad76"
+    },
+    "direct_named_calls_in_order": [
+      "func_801F5734_5B1644"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 142,
+      "rom_offset": 6028504,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "source_pattern",
+    "owner": "file_11",
+    "counterpart": "func_801FA6C8_5B6698"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801FA6C8_5B6698",
+    "owner_overlay": "file_11",
+    "vma": 2149557960,
+    "rom_offset": 5990040,
+    "size": 52,
+    "original_sha256": "80d9508f51a780ccb2fe9c967dcb52a7f05fb7c1b4de910b9b3ea0281bdccb7a",
+    "alias": "start_miniature_transition_callback",
+    "behavior": "Uses shared transformation helper with different target parameters from 0x8F (20.0,0.025 vs 12.0,0.1). This wrapper does not clear C+86.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature activation side of paired callbacks.",
+    "role_confidence": "High",
+    "unresolved": "Wrapper neither writes scale directly nor establishes elapsed real time.",
+    "independent_original_counterpart": "func_801F56B8_5B15C8",
+    "source": {
+      "path": "research/wave194_20261125/sources/japan_0/func_801FA6C8_5B6698/candidate.c",
+      "sha256": "d7d2bfd766dfbe2c190ea245d53386fec61ecc8bf738129518726b332ec0f619"
+    },
+    "direct_named_calls_in_order": [
+      "func_801FA744_5B6714"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 142,
+      "rom_offset": 6048904,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "source_pattern",
+    "owner": "file_11",
+    "counterpart": "func_801F56B8_5B15C8"
+  },
+  {
+    "region": "usa",
+    "name": "func_801F56EC_5B15FC",
+    "owner_overlay": "file_11",
+    "vma": 2149537516,
+    "rom_offset": 5969404,
+    "size": 72,
+    "original_sha256": "bafb30cb2012213d047b1b8399c00fa2eaf0c899e7e0805c4700a87d5a959128",
+    "alias": "finish_miniature_deactivation",
+    "behavior": "Invokes shared transformation helper and clears signed halfword C+86 only on completion; does not itself clear E4 or E8.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature deactivation observed in JP; paired static US behavior.",
+    "role_confidence": "High",
+    "unresolved": "Does not alter a universal collision-enable bit and is not by itself sufficient for Ebi Slide.",
+    "independent_original_counterpart": "func_801FA6FC_5B66CC",
+    "source": {
+      "path": "research/promotion251_20261123/source/usa/func_801F56EC_5B15FC.c",
+      "sha256": "1b65b06093cdeba70847f652adf1ff30e9de251bc5309dfe95af7f458ec6b383"
+    },
+    "direct_named_calls_in_order": [
+      "func_801F5734_5B1644"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 143,
+      "rom_offset": 6028508,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801FA6FC_5B66CC"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801FA6FC_5B66CC",
+    "owner_overlay": "file_11",
+    "vma": 2149558012,
+    "rom_offset": 5990092,
+    "size": 72,
+    "original_sha256": "0436399d12ec8281fdeee7bc0ebb7390c5ded9196fac185590bafe31af3a82f7",
+    "alias": "finish_miniature_deactivation",
+    "behavior": "Invokes shared transformation helper and clears signed halfword C+86 only on completion; does not itself clear E4 or E8.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Miniature deactivation observed in JP; paired static US behavior.",
+    "role_confidence": "High",
+    "unresolved": "Does not alter a universal collision-enable bit and is not by itself sufficient for Ebi Slide.",
+    "independent_original_counterpart": "func_801F56EC_5B15FC",
+    "source": {
+      "path": "research/promotion251_20261123/source/japan_0/func_801FA6FC_5B66CC.c",
+      "sha256": "e350aedc2c12903877ebc9d0487a71f2c5b48cd04279b54220578cc1169ef067"
+    },
+    "direct_named_calls_in_order": [
+      "func_801FA744_5B6714"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 143,
+      "rom_offset": 6048908,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": "func_801F56EC_5B15FC"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3444_59F414",
+    "owner_overlay": "file_11",
+    "vma": 2149463108,
+    "rom_offset": 5895188,
+    "size": 188,
+    "original_sha256": "97131853d1371414bd9ffa3d4bc9f3d3580ec3830e316a534a1e4b7238b92248",
+    "alias": "player_action12_conditional_transition",
+    "behavior": "Jump predicate sends to 0x17, else animation end flips heading by 0x200 modulo 0x400 and returns to idle. Both paths apply -0.6 to the C+4 helper.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Controlled heading reversal on exit.",
+    "role_confidence": "High",
+    "unresolved": "Action number and source transition established; the visible pose/navigation mechanic is not identified.",
+    "independent_original_counterpart": "func_801DE104_59A014",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801E3444_59F414/candidate.c",
+      "sha256": "1bd2647390af1084bb8930335cc189aeb9dcfb65aa3ce8c782f3520fb2dd3dfe"
+    },
+    "direct_named_calls_in_order": [
+      "func_801EA55C_5A652C",
+      "func_801E72E8_5A32B8",
+      "func_801E019C_59C16C",
+      "func_801E019C_59C16C",
+      "func_801E8E18_5A4DE8"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 18,
+      "rom_offset": 6048408,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E3F50_59FF20",
+    "owner_overlay": "file_11",
+    "vma": 2149465936,
+    "rom_offset": 5898016,
+    "size": 156,
+    "original_sha256": "f5212a505ab49b59de4d30fc7f2f5af03616a68bd3854b6f40ab909ded845ca7",
+    "alias": "player_action13_conditional_transition",
+    "behavior": "T+98==0 selects falling action 0x1A, otherwise animation end selects 0x14; always updates another helper.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Support-sensitive entry to 0x14 family.",
+    "role_confidence": "High",
+    "unresolved": "Action number and source transition established; the visible pose/navigation mechanic is not identified.",
+    "independent_original_counterpart": "func_801DEC44_59AB54",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801E3F50_59FF20/candidate.c",
+      "sha256": "88d0a2f79c9f435a8155856161a53dcd41191a56514aea51c98cf6e93888d1ff"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E8538_5A4508",
+      "func_801E013C_59C10C",
+      "func_801E019C_59C16C",
+      "func_801ED4F8_5A94C8"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 19,
+      "rom_offset": 6048412,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E4114_5A00E4",
+    "owner_overlay": "file_11",
+    "vma": 2149466388,
+    "rom_offset": 5898468,
+    "size": 248,
+    "original_sha256": "505b3adf887b573dc60dfaca74d1f09e8f2d2f6bf7952a47cb6e5153dbd5bec7",
+    "alias": "player_action15_conditional_transition",
+    "behavior": "Missing T+98 selects 0x1A. With support, release of held 0x2000 selects 0x16; 0x4000 pressed or C+68==3 calls separate action helper; otherwise may select 0x14.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Support and button gate in 0x14\u201316 sequence.",
+    "role_confidence": "High",
+    "unresolved": "Action number and source transition established; the visible pose/navigation mechanic is not identified.",
+    "independent_original_counterpart": "func_801DEE08_59AD18",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801E4114_5A00E4/candidate.c",
+      "sha256": "16ed1677e31413742f90a817e7898b80deb1446f19e09f72865b8c43bebb7033"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E8538_5A4508",
+      "func_801E013C_59C10C",
+      "func_801E83C0_5A4390",
+      "func_801E019C_59C16C",
+      "func_801E98A0_5A5870",
+      "func_801E7058_5A3028",
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 21,
+      "rom_offset": 6048420,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E420C_5A01DC",
+    "owner_overlay": "file_11",
+    "vma": 2149466636,
+    "rom_offset": 5898716,
+    "size": 176,
+    "original_sha256": "191709dd1e9c6275e0281b839033192ff6693907f129ce5a39a5b9cfa71cc489",
+    "alias": "player_action16_conditional_transition",
+    "behavior": "If T+98 is zero enters 0x1A; otherwise animation end clears C+0 and returns to idle, then executes bounded helper 0x20.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Support-sensitive animation exit.",
+    "role_confidence": "High",
+    "unresolved": "Action number and source transition established; the visible pose/navigation mechanic is not identified.",
+    "independent_original_counterpart": "func_801DEF18_59AE28",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801E420C_5A01DC/candidate.c",
+      "sha256": "109c959d826994a517e7b0bef5429266661fb5deb7f9831cbe72237373b047b6"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E8538_5A4508",
+      "func_801E013C_59C10C",
+      "func_801E019C_59C16C",
+      "func_801E8F80_5A4F50",
+      "func_801ED5A4_5A9574"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 22,
+      "rom_offset": 6048424,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E2FE8_59EFB8",
+    "owner_overlay": "file_11",
+    "vma": 2149461992,
+    "rom_offset": 5894072,
+    "size": 276,
+    "original_sha256": "d3fd1980e51996a42f7812504890c28476312c9355efd21c82b731a286850791",
+    "alias": "player_action3b_conditional_transition",
+    "behavior": "Writes shared +64=1; pressed 0x2000 requests falling 0x1A, while direction predicate or 0x8000 clears both profile fields and requests 0x3C. Japan requires the pressed bit on this particular fall branch; the USA sibling also tests zero T+98.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Input branch diverges into falling or 0x3C with deliberately zero profile.",
+    "role_confidence": "High",
+    "unresolved": "Action number and source transition established; the visible pose/navigation mechanic is not identified.",
+    "independent_original_counterpart": "func_801DDC38_599B48",
+    "source": {
+      "path": "research/astra_sweep1000_20261203/japan_0/func_801E2FE8_59EFB8/candidate.c",
+      "sha256": "99462913b36011e76b0de424d3772dfbacd96d5d91c78755fa83d5bb02022355"
+    },
+    "direct_named_calls_in_order": [
+      "func_801ED7F0_5A97C0",
+      "func_801E8538_5A4508",
+      "func_801E013C_59C10C",
+      "func_801D1B4C_58DB1C",
+      "func_801E8EB0_5A4E80",
+      "func_801E019C_59C16C",
+      "func_801E2A90_59EA60"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 59,
+      "rom_offset": 6048572,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E2F60_59EF30",
+    "owner_overlay": "file_11",
+    "vma": 2149461856,
+    "rom_offset": 5893936,
+    "size": 136,
+    "original_sha256": "cc24ce1c65e94de1d9cc35ec4209aa765ed06350f95bdc05183d899d8706c314",
+    "alias": "player_action3c_conditional_transition",
+    "behavior": "Clears T+30 bit 0, marks shared +64=1; only at animation boundary calls reset helper and requests idle.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Return to idle after 0x3B branch.",
+    "role_confidence": "High",
+    "unresolved": "Action number and source transition established; the visible pose/navigation mechanic is not identified.",
+    "independent_original_counterpart": "func_801DDBB0_599AC0",
+    "source": {
+      "path": "research/astra_sweep2_1000_20261203/japan_0/func_801E2F60_59EF30/candidate.c",
+      "sha256": "9f073173885fd064b7b10517f5ca40202ae2881673f0389f25958048be564da1"
+    },
+    "direct_named_calls_in_order": [
+      "func_801D1B4C_58DB1C",
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 60,
+      "rom_offset": 6048576,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801E2ED8_59EEA8",
+    "owner_overlay": "file_11",
+    "vma": 2149461720,
+    "rom_offset": 5893800,
+    "size": 136,
+    "original_sha256": "481a8940d491907eeb06ef0cd22ae766e9c26bc908e372d4925414d3b8e81698",
+    "alias": "player_action3d_conditional_transition",
+    "behavior": "Clears T+30 bit 0, marks shared +64=1; at animation boundary invokes a different helper from 0x3C and requests 0x3B.",
+    "behavior_confidence": "Confirmed",
+    "gameplay_role": "Entry animation preceding 0x3B.",
+    "role_confidence": "High",
+    "unresolved": "Action number and source transition established; the visible pose/navigation mechanic is not identified.",
+    "independent_original_counterpart": "func_801DDB28_599A38",
+    "source": {
+      "path": "research/astra_sweep2_1000_20261203/japan_0/func_801E2ED8_59EEA8/candidate.c",
+      "sha256": "487b12bb164bf4efe527b57a305441483380d69a30d5322d79e46a7d9cc3855c"
+    },
+    "direct_named_calls_in_order": [
+      "func_801E8568_5A4538",
+      "func_801E019C_59C16C"
+    ],
+    "incoming_direct_calls_file11": [],
+    "action_table_evidence": {
+      "entry": 61,
+      "rom_offset": 6048580,
+      "role": "installed callback; not a direct call from the installer"
+    },
+    "previous_counterpart": null,
+    "previous_alias": null,
+    "previous_review": "unreviewed",
+    "owner": "file_11",
+    "counterpart": null
+  }
+]

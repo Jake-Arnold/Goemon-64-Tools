@@ -97,13 +97,14 @@ class SemanticInventoryTests(unittest.TestCase):
         hot = self.index['usa', 'func_080000DC_73D4AC']
         self.assertEqual(hot['role_confidence'], 'Confirmed')
         self.assertEqual(hot['gameplay_role_confidence'], 'High')
-        self.assertIn('+40', hot['behavior'])
+        self.assertIn('+40', hot['deep_review']['previous_annotation']['behavior'])
+        self.assertIn('adds 40 internal HP units', hot['behavior'])
         self.assertEqual(hot['counterpart']['name'], 'func_080000DC_74173C')
         rice = self.index['usa', 'func_801E5274_5A1184']
-        self.assertIn('No separate zero-HP predicate', rice['behavior'])
+        self.assertIn('No separate zero-HP predicate', rice['deep_review']['previous_annotation']['behavior'])
         self.assertEqual(rice['counterpart']['name'], 'func_801EA4CC_5A649C')
         self.assertEqual(rice['prior_research'], 'https://github.com/Jake-Arnold/Goemon-64-Tools/pull/320')
-        self.assertIn('USA rejects action 0x2D/0x2E', rice['unresolved'])
+        self.assertIn('USA rejects action 0x2D/0x2E', rice['deep_review']['previous_annotation']['unresolved'])
         self.assertEqual(self.index['japan_0', 'func_80224ED8_5E0468']['role_confidence'], 'Medium')
 
     def test_gameplay_rejects_stale_source(self):
