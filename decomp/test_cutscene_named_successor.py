@@ -8,8 +8,14 @@ class NamedSuccessorTests(TestCase):
  def local_trial_fixture(self,region):
   reg = regmod.load_registry()
   scope = review_guard.SCOPE[region]
+  # Authenticate the historical cutscene link independently of later batches.
+  index = next(i for i,batch in enumerate(reg["batches"]) if batch["id"] == review_guard.NAMESPACE)
+  pinned = {**reg, "batches": reg["batches"][:index + 1]}
+  historical = regmod.named_relocation_head(pinned,region)
+  self.assertEqual((historical["elf_sha256"], historical["count"], historical["sha"]),
+                   (scope["after"], *scope["new"]))
+  # Exercise further successors against the real current chain tip.
   head = regmod.named_relocation_head(reg,region)
-  self.assertEqual((head["elf_sha256"], head["count"], head["sha"]), (scope["after"], *scope["new"]))
   proof = {"prior_elf_sha256": head["elf_sha256"], "semantic_relocations_exact": True,
            "semantic_relocations_before": head["count"], "semantic_relocations_after": head["count"],
            "semantic_relocation_sha256": head["sha"], "relocations_added": [], "relocations_removed": []}
