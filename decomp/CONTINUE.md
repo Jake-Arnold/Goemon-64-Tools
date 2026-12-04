@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 4 December 2026 — USA/Japan-0 cutscene controller native G2 candidate
+
+Two exact original File 18 functions from research PR #332: USA func_8020D998_677378 (17,348 B), Japan-0 func_80212788_67BE78 (17,336 B). The unrelated tilemap renderer and its research PR are unchanged. Predicted canonical totals: USA 4,015 C / 361,768 B / 3,348 ASM; Japan-0 4,344 C / 422,832 B / 3,032 ASM.
+
+Exact stock IDO 5.3 object and complete independent original-Splat dual references; original expanded and recompressed retail ROMs match in full. The pinned native and shadow relocation multisets are identical with exactly 60 removed and 98 added vs named predecessor in each region. No changes outside these original text/pool bounds. All 7,376 original function identities, USA 26,714/Japan-0 26,393 stable globals and allocated sections are unchanged; exact one-function ownership change per region. Five compiled wrong-source/shape controls per region rejected. USA only: three authenticated existing ABS NOTYPE restoration bytes, no code/data/relocation edits. The ordinary named comparator remains unchanged for all other batches.
+
+[Sources and reproducible receipts](research/cutscene17k_20261204/README.md). Candidate acceptance requires full hosted regression and branch routing at the exact merge ref; no gameplay claim.
 
 ## 4 December 2026: PR-backlog donor replay, Japan +1 (136 bytes)
 

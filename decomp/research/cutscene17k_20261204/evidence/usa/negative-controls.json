@@ -1,0 +1,34 @@
+{
+  "changed_native_behavior": {
+    "word_offsets": [
+      17244
+    ],
+    "expected_mismatch": true
+  },
+  "mutations": {
+    "wrong_jump_target": {
+      "different_section": ".rodata",
+      "raw_payload_differs": true,
+      "rels_differ": false,
+      "source_sha256": "1b4814731d8f971e5e3722c7733149a2c6c30bd044fbbd7c274da1e539aca901"
+    },
+    "wrong_jump_addend": {
+      "different_section": ".rodata",
+      "raw_payload_differs": true,
+      "rels_differ": false,
+      "source_sha256": "c8977cc3c45445fd451a0cb22e8629284363a9ce9fc7e677481b7c105443dc95"
+    },
+    "wrong_pool_value": {
+      "different_section": ".rodata",
+      "raw_payload_differs": true,
+      "rels_differ": false,
+      "source_sha256": "4ac1c41cd9acced1c41dba6fd26aeab563c3cabd72e8136c79c28e3be4322dc2"
+    },
+    "wrong_literal_offset": {
+      "different_section": ".text",
+      "raw_payload_differs": true,
+      "rels_differ": false,
+      "source_sha256": "fea4f74d3acb7d2ce81798093d4c7a0e43c640d5953e1b552a0c24736af5585c"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "func_80212788_67BE78",
+    "region": "japan_0",
+    "rom_offset": 6798968,
+    "vma": 2149656456,
+    "original_bytes": 17336,
+    "owner": "67B780.s",
+    "section": "file_18",
+    "source": "sources/japan_0/func_80212788_67BE78/candidate.c",
+    "negative_source": "sources/japan_0/func_80212788_67BE78/negative.c",
+    "source_sha256": "7b91bb33a27f2926083c738c92b073b217fe6c272435597b08ce3b65565c1d40",
+    "negative_sha256": "b136c08cfd921f74857781f4751f47fe0361d848701586a3083d71f47344ad7d",
+    "code_sha256": "9b141d0959ebf89dddc6f3a9612f8e73c11dc26ac70aa570b2a039916521ae61",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/cutscene17k_20261204",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED"
+  }
+]
