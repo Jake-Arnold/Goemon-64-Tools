@@ -1,0 +1,1151 @@
+{
+ "canonical_base": "424191253433bf65cb3d42af8121800e68acb26c",
+ "canonical_base_tree": "a9b5ab6bb4848569b53a3c874b3bd92a0d676331",
+ "elf_proofs": {
+  "usa": {
+   "elf_sha256": "9af3dea518f2b03642fe2f878f6c9d6d01a13bf4d19035ab02887d9d13377d50",
+   "proof_path": "decomp/results/inventory.json"
+  },
+  "japan_0": {
+   "elf_sha256": "3474203900d0ee026047cbb0a0d9d1a846a952ff3ed0f4a49ff512109e320d43",
+   "proof_path": "decomp/results/japan_0_astra_sweep2_1000_20261203_g2_20261203.json"
+  }
+ },
+ "archive_policy": "Commit links identify existing original objects and closed PR conversations remain reachable; verify a named exact-tip tag for full ancestry before removing any head. This ledger does not assert a tag, closure, or deletion already happened. No old branch is merged as code.",
+ "continuation": {
+  "best_pr": 246,
+  "latest_pr": 263,
+  "independent_donor_pr": 227,
+  "region": "japan_0",
+  "symbol": "func_80003090_3C90",
+  "status": "ASM / unfinished: 108 of 111 words; 36/36 relocations. Retain #246 and #263; #227 independently tracks incomplete 3658."
+ },
+ "format": "goemon-pr-retirement-appendix-v1",
+ "first_archive_parent_tree": "1a5ea57133b69dabfde9fe218da8be62520a0700",
+ "pull_requests": [
+  {
+   "number": 205,
+   "title": "research(Japan): four C-Right native matches \u2014 REBASE REQUIRED",
+   "kind": "canonically_owned",
+   "head": "7dbaa7ca4031e3c94bc7e8c5c1ccf20b74ab0d53",
+   "head_tree": "385bbc3917ad1bd0cf2911775c6b41d46e244a51",
+   "merge_base": "1ddb1b0941b0f39d4db6b0a3534fc1f230b51e0e",
+   "branch": "decomp/jp-cright-followup-2432",
+   "archive_tag": "archive/branch-retirement-20261204/decomp/jp-cright-followup-2432",
+   "conversation": "https://github.com/Jake-Arnold/Goemon-64-Tools/pull/205",
+   "head_url": "https://github.com/Jake-Arnold/Goemon-64-Tools/tree/7dbaa7ca4031e3c94bc7e8c5c1ccf20b74ab0d53",
+   "outcome": "The four Japanese C-Right targets are C-owned now, so the historical JP2428-only stager is not a current rebase task. Keep its original adapter, tests, per-source verification and 34-file historical proof with the pinned PR; do not install that older regional manifest. Active #174 and #206 remain the separate runtime/allocator investigation. #206 and #209 cite #205 by PR number as related research, not by live branch; that permanent record is retained.",
+   "ownership": [
+    [
+     "japan_0",
+     "func_80004170_4D70",
+     "C"
+    ],
+    [
+     "japan_0",
+     "func_800041AC_4DAC",
+     "C"
+    ],
+    [
+     "japan_0",
+     "func_80013654_14254",
+     "C"
+    ],
+    [
+     "japan_0",
+     "func_80212BD0_5CE160",
+     "C"
+    ]
+   ],
+   "positive_elf_sizes": {
+    "func_80004170_4D70": 60,
+    "func_800041AC_4DAC": 48,
+    "func_80013654_14254": 80,
+    "func_80212BD0_5CE160": 128
+   },
+   "paths": [
+    {
+     "path": "PROGRESS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "6efb590a27f4910d9382b55fd91ddd7007b4b4e9",
+     "head_blob": "15ffa8492667f15cce7a23f58567b3317dbffae1",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/COMPILER_QUIRKS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "411e1325b02ab94aeb4189825a20ece45766d8b9",
+     "head_blob": "01e25645c7b9fe1c3bd0dd10c88d7583c700c01c",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/CONTINUE.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "129c7f70bb8d233e9f42b104a8057d6e62306696",
+     "head_blob": "0476b5d26b8a045b68a252425f3a00977f7d610f",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/japan_cright_followup.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "1355b0c493b79f619a3a442777c27f98db489eb7",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/regions/japan_0_cright_followup_2432.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "776cca1fb64365b11cc0581d647afef008ae9ff2",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/README.md",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "522a2f17b2bc8ec2124474065d1747f99fbe0a9b",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/load_negative.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "39e650a4a6ab993a672b308950fa882499d8a75d",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/manifest.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "49c347bd9e51c088959a52d5f95125f18d53aaab",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/clear_0.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "68e7f82686de2cd7dbcc4d840b3725d538c6a148",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/clear_0.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/clear_1.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "4255f51c4a7ac8da6d7b33229ae50d5f8aef118b",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/clear_1.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/clear_2.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "170ae12f73bd3971993b8bda04cf4cc0e2bd1269",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/clear_2.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/clear_3.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "d6a2726f09cab3ba816b1fdfdb32af1b17fb317a",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/clear_3.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/clear_4.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "e0df5c73d0eb042a8a723953fc438cf3bde01bc4",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/clear_4.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/clear_5.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2bda0fbf361f36d1afd8601d30843ae95362f2d1",
+     "already_at_first_archive_parent": "decomp/research/cright_promotion_checkpoint_20261124/japan_0/func_800041AC_4DAC.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/func_8000339C_3F9C.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "6718b91261a06da641a6069487e242140e4fd167",
+     "already_at_first_archive_parent": "decomp/research/jp_cright_reset16_20261123/source/negative_phase_increment_v1.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/func_80004170_4D70.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "468d6250bc0604f7851461e7c56f7a012dd48cf5",
+     "already_at_first_archive_parent": "decomp/research/jp_cright_reset16_20261123/source/negative_schedule_v1.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/func_800041AC_4DAC.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "e0df5c73d0eb042a8a723953fc438cf3bde01bc4",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/func_800041AC_4DAC.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/func_80013654_14254.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2f078804f33206063b621b761d8c26e092d7f7f6",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/func_80013654_14254.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/func_80212BD0_5CE160.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "8a4c0204d8e726e1a70c826920c4d2e5a5a395de",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/func_80212BD0_5CE160.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/load_0.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2754c4874a21a1e99cb4776708a40510ca66ff6a",
+     "already_at_first_archive_parent": "decomp/research/cright_promotion_checkpoint_20261124/japan_0/func_80013654_14254.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/load_1.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2f078804f33206063b621b761d8c26e092d7f7f6",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/load_1.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/period_0.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "8a4c0204d8e726e1a70c826920c4d2e5a5a395de",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/period_0.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/period_1.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "7ad60d9b574f2a6cbacf4289af2e3a22d038fe3b",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/period_1.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/period_2.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "7c9b1b99e4997cef26e6f65020584fac8ac89c14",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/period_2.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/negative_controls/phase_1.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "637baa28488dfc2a6fced8b47b66119931ea1f18",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/negative_controls/phase_1.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/recover_results.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "62832e4e5cc981d86f87304bf2b6ba5937814880",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/recover_results2.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "c45f97ef8b921092e01d2b7422cc5c5ada578b05",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/recover_results3.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "5d30c62186781240dc37b50834ff496c2a7f0482",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/sources/func_8000339C_3F9C.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "637baa28488dfc2a6fced8b47b66119931ea1f18",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/sources/func_8000339C_3F9C.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/sources/func_80004170_4D70.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "9e44d61bb351adfedd944f31d1a5e505544af111",
+     "already_at_first_archive_parent": "decomp/research/cright_promotion_checkpoint_20261124/japan_0/func_80004170_4D70.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/sources/func_800041AC_4DAC.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2bda0fbf361f36d1afd8601d30843ae95362f2d1",
+     "already_at_first_archive_parent": "decomp/research/cright_promotion_checkpoint_20261124/japan_0/func_800041AC_4DAC.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/sources/func_80013654_14254.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2754c4874a21a1e99cb4776708a40510ca66ff6a",
+     "already_at_first_archive_parent": "decomp/research/cright_promotion_checkpoint_20261124/japan_0/func_80013654_14254.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/sources/func_80212BD0_5CE160.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "350c1e90ccebb21411a7dd2bf74fec63b4dd01d0",
+     "already_at_first_archive_parent": "decomp/research/cright_promotion_checkpoint_20261124/japan_0/func_80212BD0_5CE160.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/tests/host_actual.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "61476a1fdee470f70efda5bc590dfdb8b1163db8",
+     "copy": "sources/pr-205/jp_cright_followup_20261123/tests/host_actual.c"
+    },
+    {
+     "path": "decomp/research/jp_cright_followup_20261123/tests/run_host.sh",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "8d82ded50c534d7bff66af273bdfa2d4e5ea7dc9",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/results/japan_0_2432_cright_followup_g2_20261123.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "cec0f45136e8ad870b617ed4f7486dba2c7d85d5",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/results/japan_0_2432_cright_followup_inventory_20261123.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "60d8387085ac11598ec41610ebccb683798f5acf",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/test_japan_cright_followup.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "b9d3b5385f3cec88f5ae160c0c9502bed70406de",
+     "retention": "original_commit_and_archive_tag"
+    }
+   ]
+  },
+  {
+   "number": 207,
+   "title": "research(USA): F37C literal-pool relocation provenance and controlled negatives",
+   "kind": "canonically_owned",
+   "head": "328ee0fcffafa6ba6d2670c7a10d7f3f69f5d538",
+   "head_tree": "81d433335d996ab88f302a1dfe72c3b9abc8dfc6",
+   "merge_base": "1ddb1b0941b0f39d4db6b0a3534fc1f230b51e0e",
+   "branch": "decomp/script-vm-f37c-reloc-20261123",
+   "archive_tag": "archive/branch-retirement-20261204/decomp/script-vm-f37c-reloc-20261123",
+   "conversation": "https://github.com/Jake-Arnold/Goemon-64-Tools/pull/207",
+   "head_url": "https://github.com/Jake-Arnold/Goemon-64-Tools/tree/328ee0fcffafa6ba6d2670c7a10d7f3f69f5d538",
+   "outcome": "The USA F37C function is now C-owned. This earlier literal-pool study demonstrated that matching 48/48 body words did not by itself preserve the original 19 named relocations, and kept independent altered-word/addend negatives. Neither the earlier 17/19 witness nor its controls become the accepted production implementation. Preserve the historical experiments, including the read-only replay and pool auditor. #203 and its review stay open; the later #208 independent-reference continuity is already recorded in the dated #331 research ledger.",
+   "ownership": [
+    [
+     "usa",
+     "func_8003F37C_3FF7C",
+     "C"
+    ]
+   ],
+   "positive_elf_sizes": {
+    "func_8003F37C_3FF7C": 192
+   },
+   "paths": [
+    {
+     "path": "PROGRESS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "6efb590a27f4910d9382b55fd91ddd7007b4b4e9",
+     "head_blob": "d78c765020cf59172eb93856066e4a28b627c3ff",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/COMPILER_QUIRKS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "411e1325b02ab94aeb4189825a20ece45766d8b9",
+     "head_blob": "fe4f54d4f8de13c8a1ee7c26ba7e52f00807dad8",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/README.md",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "58616326032b97a6656a4ddebadee7967bc20e22",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/audit_pool.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "a70b5d88028c75e86361ef9f7bf8f90c8e5d0e1d",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/evidence/native_probes.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "a9d847dc3ee034f747bbec6148b147b4c01ba9f0",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/evidence/pool_audit.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "4b8b1eb0166ef35b9d63741494c8eab359844112",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/replay.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "34fb8246b006cad7127e7b3addf7fe5861aafe16",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/sources/00_named.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "fc747c940bb59dc2f2127c8741571ae0368f50b0",
+     "already_at_first_archive_parent": "decomp/research/usa_script_vm440_20261123/sources/F37C.c"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/sources/01_literal.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "cec2fecbbf817d76f5c60064028c327775acbff6",
+     "already_at_first_archive_parent": "decomp/research/usa_script_vm440_20261123/sources/literal.c"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/sources/02_named_array.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "eeaeab4892ea14b7ede377d54da07c4e3a4e3970",
+     "copy": "sources/pr-207/usa_script_vm_f37c_reloc_20261123/sources/02_named_array.c"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/sources/03_zero_local.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "e99aa6b7e8bd7f89fe4d51b76ef568f6d897e9da",
+     "copy": "sources/pr-207/usa_script_vm_f37c_reloc_20261123/sources/03_zero_local.c"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/sources/04_both_locals.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "d0b26886ca025b1b150db160486f6bdc3b0f30fc",
+     "copy": "sources/pr-207/usa_script_vm_f37c_reloc_20261123/sources/04_both_locals.c"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/sources/05_named_split_lines.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "95b7174d588adda7af645b99c75cd86f1989d53a",
+     "copy": "sources/pr-207/usa_script_vm_f37c_reloc_20261123/sources/05_named_split_lines.c"
+    },
+    {
+     "path": "decomp/research/usa_script_vm_f37c_reloc_20261123/sources/06_named_const_definition.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "d9b1e4225e02058c5d0cb27e4602fb54996e5f4f",
+     "copy": "sources/pr-207/usa_script_vm_f37c_reloc_20261123/sources/06_named_const_definition.c"
+    }
+   ]
+  },
+  {
+   "number": 256,
+   "title": "research(Japan): exact 2BE0 transition dispatcher, 38-function text owner proof",
+   "kind": "canonically_owned",
+   "head": "b61ba9909ae7f6a3290db8f4cbc3174c9a8d3d0e",
+   "head_tree": "ad2560433443044f4e36f512119c3451069c8d06",
+   "merge_base": "ad5c02dbba2a82ac37e94184c5aa82d53bb5561f",
+   "branch": "decomp/jp-transition-dispatcher-2be0",
+   "archive_tag": "archive/branch-retirement-20261204/decomp/jp-transition-dispatcher-2be0",
+   "conversation": "https://github.com/Jake-Arnold/Goemon-64-Tools/pull/256",
+   "head_url": "https://github.com/Jake-Arnold/Goemon-64-Tools/tree/b61ba9909ae7f6a3290db8f4cbc3174c9a8d3d0e",
+   "outcome": "The 120-byte Japanese 2BE0 dispatcher is C-owned. Its 30/30-word independent numeric-reference match and complete 6,416-byte mixed text-owner experiment remain distinct from the production promotion. Two enclosed-local forms reproduced the original stack frame; keep the 28/30 control. The old 3984/3A10 15/35 experiments are historical; both functions are now C-owned and later positive/negative controls are preserved under #266 below. The independent, still-ASM 3C90 target remains on #246 and #263, including this earlier no-improvement control.",
+   "ownership": [
+    [
+     "japan_0",
+     "func_80001FE0_2BE0",
+     "C"
+    ]
+   ],
+   "positive_elf_sizes": {
+    "func_80001FE0_2BE0": 120
+   },
+   "paths": [
+    {
+     "path": "PROGRESS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "de2b841ea40ffb9f129d6c9d720b0e55808ecd64",
+     "head_blob": "982e257e78240d29de4f3daff6dff904815e1448",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/COMPILER_QUIRKS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "48ed85cf6f2c25e2657a25483fc645cf145cd2aa",
+     "head_blob": "610bde353f8666c061ae1c3511e060128eb8f3ab",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/README.md",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "b006d4f67e2344035a4d2100fd953ad7cee625b5",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/evidence.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "bb92fe7ca1958123d27e8a07836fc78b89b97ac2",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80001FE0_2BE0_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "72471cebe80f979bc0dfda1db6fee10184f8917a",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/negative.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80001FE0_2BE0_local_index.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "802740440c47f91adcd135608c0ec326e0781e98",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80001FE0_2BE0_local_index.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80001FE0_2BE0_outer_struct.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "1771837bd667c42f2065c5b463a7757c9384ac9f",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/candidate.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80001FE0_2BE0_outer_union.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "22534f634d03fab07ae598a853d748f19ff7872e",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80001FE0_2BE0_outer_union.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002D84_3984_byte_grouped.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "b0c990da8dc016d8d90e4e3137d872d1c11a99e0",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002D84_3984_byte_grouped.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002D84_3984_byte_local.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "84f690fe82b35eed9579f236ff8183ead2746d36",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002D84_3984_byte_local.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002D84_3984_byte_mask.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "13bb4a7a2fdffc0ada59a690145cd0c0ce5ded8c",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002D84_3984_byte_mask.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002D84_3984_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "8c5ff48bac37c0afb7bb0a8a8784daea9521428d",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002D84_3984_control.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002D84_3984_ptr_byte.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "d4b69b0d4a98879e0028bceaf275b538339bfbca",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002D84_3984_ptr_byte.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002D84_3984_ptr_local.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "82a6d14738ba283a63680a4fbfe81b01aaa31203",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002D84_3984_ptr_local.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_base_union.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "32ebdabde1817835f3adb5d059b2826dca56a4b2",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_base_union.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_conditional_nested.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "b460a4151d44ada953e0051956eb7ebb3873f413",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_conditional_nested.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "fc484c1144ee9a5ec73aedabd721d85b87d1d799",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_control.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_raw_base.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "f710440dcfce97429fbe63ec6629ef04768204cb",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_raw_base.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_raw_ptr.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "c1e4bb605644c188ee9f3a70aadf4a0a030d0d8d",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_raw_ptr.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_volatile_fields.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "c6dd11b22362523743a05878cdbf327693c7db6d",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80002E10_3A10_volatile_fields.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80003090_3C90_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "304f13ae538feb68f17dfffc25fac431fad98873",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/src/func_80003090_3C90_explicit_mask.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80003090_3C90_countdown_int.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "1eaf4b89797257cdb561409a01d908f8e0cd6872",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80003090_3C90_countdown_int.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80003090_3C90_formal_reload.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "e1f034188e8eb985473d43b2864b1881427a8811",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80003090_3C90_formal_reload.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80003090_3C90_local_byte.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "3f22d0e7109b697f388805c4e87359ccdcd42587",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80003090_3C90_local_byte.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80003090_3C90_local_int.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "fe6485c10dc9694f774a684f9fec7e283e5d8606",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80003090_3C90_local_int.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/func_80003090_3C90_local_pointer.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "964ff19e9b0d59ff2b88c19c113096131d509d4b",
+     "copy": "sources/pr-256/jp_transition_dispatcher_20261125/src/func_80003090_3C90_local_pointer.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_dispatcher_20261125/src/jp_transition.h",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "7111f347a1edfdd04070afbbf691ac043b3c42ba",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/src/jp_transition.h"
+    }
+   ]
+  },
+  {
+   "number": 266,
+   "title": "research(Japan): native-exact 3984/3A10 transition pair (280 bytes)",
+   "kind": "canonically_owned",
+   "head": "6a12c0d4658113fbd0c42a485250f205488153ce",
+   "head_tree": "3a6ab119ebf3ec70d7ee5f05408770113543ff7b",
+   "merge_base": "3669a15a807c77249e85cd177ef2704d5560e5d1",
+   "branch": "decomp/jp-transition-pair-word-local",
+   "archive_tag": "archive/branch-retirement-20261204/decomp/jp-transition-pair-word-local",
+   "conversation": "https://github.com/Jake-Arnold/Goemon-64-Tools/pull/266",
+   "head_url": "https://github.com/Jake-Arnold/Goemon-64-Tools/tree/6a12c0d4658113fbd0c42a485250f205488153ce",
+   "outcome": "Japanese 3984 and 3A10 are both C-owned. Original field typing and a u8-to-s32 local change reproduced register allocation; retain source variants, genuine relocations, the original owner witness and 32 host fixture runs. The bounded 3C90 countdown-width variants did not improve the 108/111 source. Preserve those exact controls and continue any real 3C90 work on #246 and #263. Do not close #227 or the other transition-handler PRs on this basis.",
+   "ownership": [
+    [
+     "japan_0",
+     "func_80002D84_3984",
+     "C"
+    ],
+    [
+     "japan_0",
+     "func_80002E10_3A10",
+     "C"
+    ]
+   ],
+   "positive_elf_sizes": {
+    "func_80002D84_3984": 140,
+    "func_80002E10_3A10": 140
+   },
+   "paths": [
+    {
+     "path": "PROGRESS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "1e50af301d465a8c5e1a1de4d31e5234bbc637f6",
+     "head_blob": "d0af117af491ad34b173bb616c91eaaa62f7a0c8",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/COMPILER_QUIRKS.md",
+     "previous_mode": "100644",
+     "head_mode": "100644",
+     "previous_blob": "5e524a9e7c0e0f0b3d8c859a415097838a7e2158",
+     "head_blob": "f002fc2dba190f445c21983ea8acbb6ed6ca394f",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/README.md",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "4e3656e4aea573331c2cf9bb4fabd0b813daeb06",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/check_owner.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "6ed3b9b93257d8837bbab7135b193a70f1731949",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/diagnostics.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "cc6b1f65f7637b3b8dde28e882afd5f98c07031d",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/diagnostics.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "f4028ec3e1ce016f3f738d91a249a1ab6a0a29ba",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002D84_3984_control.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "b7f5331b3ec6bad3fb729c17654c5c9571d20c70",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002D84_3984_named_fields.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "6cd463d0ea461f40860ad6a0559c025ab90f8cc2",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002D84_3984_named_increment.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2173aaa7ab759a9cbc80ad83602e865d20a9eb12",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002D84_3984_named_mask.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "4cc69ee75507f1c2c200c4cadc579b57ddfd9387",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002D84_3984_named_raw_half.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "95ca8f68599108b397a177c8b5ae24e16bcfc168",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002D84_3984_named_word.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "03703933ac6f5f075563a9f7a9b57db9eb96e927",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002E10_3A10_control.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "eaaec24c296fa99a9900fce0c06d14b4e7280879",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002E10_3A10_named_fields.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "a7ba766fe1700aaaff9aa040582e7e8d771feda8",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80002E10_3A10_named_word.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "b1922db80d06e2abb16d3d614406e5c0ce194b56",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80003090_3C90_control.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "ca35025a8abdb5ae76467d14955aa58d8d758378",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80003090_3C90_count_s16.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "bf9e633e71602e04020348c946fb9c983891f23b",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80003090_3C90_count_s32.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "bf37bdcbb1fabceac5c0832dc77ec021aa901fda",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80003090_3C90_count_u16.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "140560364a39fb5f0abc05f2c9ee430713a30258",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80003090_3C90_count_u32.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "ef45425558fedb36fda3a1b8323f1dd4a0688d90",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80003090_3C90_count_u32_masked.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "527656bd1b4709ef3c7ac32c9fbd88fae1d405a2",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/func_80003090_3C90_direct_control.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "5b12e3e130fa3a1b0b821338cc24af419fed012b",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/host_results.txt",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "ca24682a5bdc3ec04fa8cf477f02385e9b7ad485",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/evidence/owner_summary.json",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "28ad48c8fe9a54bccc33269efc77d55aeb6760d0",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/host/common.h",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "122cc9fc8ee59ccd34fb586ff053f3ee40701fa3",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/host/common.h"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/host/test.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "dab33ef16ea26974f36b2ac829bc3eaca4242741",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/host/test.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/reference_helpers.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "6832f7c573470ee144ae520b4933b61ade1713ae",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/reference_helpers.py"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/replay.py",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "0e9bea48cace6dde55424a66b93c4704f3ca769c",
+     "retention": "original_commit_and_archive_tag"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002D84_3984_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "84f690fe82b35eed9579f236ff8183ead2746d36",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80002D84_3984_control.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_fields.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "0f257cbed4f3d8b799a5616a5f5fe4cf0f3cef16",
+     "already_at_first_archive_parent": "decomp/research/pending_native_replay_20261127/sources/japan_0/func_80002D84_3984/negative.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_increment.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "897c1bb73f44ea04e8f1905ec0615b04ea16684d",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_increment.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_mask.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "fc39907276e39633c41efb5eb38eb125cfe88d2f",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_mask.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_raw_half.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "8ac09a29d0699e72542f0ffec8398bf2b4432a28",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_raw_half.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002D84_3984_named_word.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "96149edeed9f0a66f9c560dc415d96d283ae7708",
+     "already_at_first_archive_parent": "decomp/research/pending_native_replay_20261127/sources/japan_0/func_80002D84_3984/candidate.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002E10_3A10_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "fc484c1144ee9a5ec73aedabd721d85b87d1d799",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80002E10_3A10_control.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002E10_3A10_named_fields.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "f7311a824d9e1349afa01f34136b559edf26af1b",
+     "already_at_first_archive_parent": "decomp/research/pending_native_replay_20261127/sources/japan_0/func_80002E10_3A10/negative.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80002E10_3A10_named_word.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "2be341d4da6043776280a2644606eba528d6f8e9",
+     "already_at_first_archive_parent": "decomp/research/pending_native_replay_20261127/sources/japan_0/func_80002E10_3A10/candidate.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80003090_3C90_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "304f13ae538feb68f17dfffc25fac431fad98873",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/src/func_80003090_3C90_explicit_mask.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_s16.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "b52e7b20c077430f835f4ff5bb6571bca6c669dd",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_s16.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_s32.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "67c219811257ce04d494728c1816ff2bf1f5d6cb",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_s32.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_u16.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "fc381d8dd8522fd0defbb9874c3148137fb63d3a",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_u16.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_u32.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "c4df5c5dd3089e615dd8b4bce7d00038d69020d2",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_u32.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_u32_masked.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "3bfbd51019b76e4e9087e37e8bfd96ff1a171b5a",
+     "copy": "sources/pr-266/jp_transition_pair_word_20261125/src/func_80003090_3C90_count_u32_masked.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/func_80003090_3C90_direct_control.c",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "51bbf20de8b94c3bae252bccfc5ea7b2369b7a60",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/src/func_80003090_3C90_direct.c"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/src/jp_transition.h",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "7111f347a1edfdd04070afbbf691ac043b3c42ba",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/src/jp_transition.h"
+    },
+    {
+     "path": "decomp/research/jp_transition_pair_word_20261125/test_host.sh",
+     "previous_mode": "000000",
+     "head_mode": "100644",
+     "previous_blob": "0000000000000000000000000000000000000000",
+     "head_blob": "5fa4d3c7056cff13145f942a29da1d4f8a948eab",
+     "already_at_first_archive_parent": "decomp/research/jp_dispatcher_20261125/factorial/test_host.sh"
+    }
+   ]
+  }
+ ]
+}

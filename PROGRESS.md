@@ -347,3 +347,17 @@ Full expanded and recompressed retail images match the supplied originals. All 7
 - Independent full `python3 -m decomp.verify` integrated replay exit 0: USA3039, 205,920 bytes, identical canonical comparison/source hashes/retained assembly and pinned candidate ELF; strict original-baseline inventory equals canonical. Replay proof `decomp/results/usa_promo195_integrated_replay_20261125.json`. PR #271 initial hosted regression failed four stale assertions (CI step counts and historical VM fingerprint); corrected tests retain all 72 full and 15 quick checks, use the frozen historical projection, and bind the current proof to the actually replayed verifier hash. Ten targeted tests pass (one private-ROM availability skip). The independent verifier expected-source-set test now includes the 100 Promo195 USA sources and passes; rerun full hosted regression before merge.
 
 ## 2026-11-25 — Japan dispatcher JP2843 native integration candidate
+
+
+## 2026-12-04: consolidate historical PR research without merging candidate code
+
+- Added a dated research index for 12 regionally C-owned function cohorts and 14 superseded Japanese 3C90 experiments. Both original PR histories and discussions remain addressable; record the exact original head in a durable archive tag before removing a branch. Do not retire an active or moved head.
+- The ledger preserves changed modes and blob identities, available original source/controls, and provenance for all 26 heads. It does not re-import binary parts, original ROM/ASM, toolchains or private traces. Japan 3C90 remains unfinished; #246, #263 and the independent 3658 donor in #227 stay active.
+- Source/delta verification is ROM-free and does not replace native G2 or hosted CI. Canonical ownership, manifests, and toolkits are unchanged: zero new matching functions are claimed. See decomp/research/pr_retirement_20261204/.
+
+
+## 2026-12-04: retain four further completed native research cohorts
+
+- Added a source-only appendix for the earlier Japanese four-function C-Right rebase (#205), USA F37C pool study (#207), Japanese 2BE0 dispatcher (#256) and 3984/3A10 pair (#266). Eight regional target rows already have canonical C ownership; this is not a new promotion.
+- Original controls, exact file/delta witnesses and historical proof remain accessible. The live runtime freeze, JP 3C90 and independent 3658/transition research continue separately. Verify the latest heads, merged appendix and original-head archival tags before administrative cleanup.
+- Offline source and history verification: see decomp/research/pr_retirement_20261204/appendix/. Production and toolkit files are unchanged.
