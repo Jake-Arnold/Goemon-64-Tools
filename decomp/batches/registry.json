@@ -4039,6 +4039,22 @@
         "proof": "results/usa_pr_consolidation_20261203_g2_20261203.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "pr_cleanup_japan1",
+      "namespace": "prcleandonor",
+      "base_commit": "424191253433bf65cb3d42af8121800e68acb26c",
+      "research_dir": "research/pr_cleanup_donor_20261204",
+      "japan_0": {
+        "added": 1,
+        "bytes": 136,
+        "manifest_sha256": "67ab6145ceab30a497352cdde4cb9b3e297b9564b8f1a97336a8cf5042956682",
+        "prior_elf_sha256": "3474203900d0ee026047cbb0a0d9d1a846a952ff3ed0f4a49ff512109e320d43",
+        "elf_sha256": "0b050ef56c362a1523777fae986ae203655a726e6e006797f20a104bc3938d86",
+        "guarded_abs": [],
+        "proof": "results/japan_0_pr_cleanup_japan1_g2_20261204.json",
+        "sdk_flags": {}
+      }
     }
   ],
   "frozen_usa_before_registry": {

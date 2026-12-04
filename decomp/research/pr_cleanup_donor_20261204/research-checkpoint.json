@@ -1,0 +1,1326 @@
+{
+  "before": {
+    "USA": 4014,
+    "Japan": 4342,
+    "open_PR_heads_checked": 75,
+    "branches_at_observation": 122,
+    "open_PR_heads_moved_since_previous_audit": 0,
+    "full_previous_sweep_distinct_variants": 383
+  },
+  "historical_short100": {
+    "source_bundle_sha256": "b8733ae1670e0a7345f26744b41c33c25c44f1088247000610dc32cfa9b39226",
+    "unique_regional_functions": 100,
+    "canonical_USA": 72,
+    "canonical_Japan": 28
+  },
+  "pr190": {
+    "source_only_bundle_sha256": "3bba017915902e78f237202bbe0e1e25b637137426c25772c52e964cee31c3bc",
+    "original_583_verified_by_original_region_address_extent_and_ROM_byte_hash": true,
+    "prior_canonical": {
+      "usa": 393,
+      "japan_0": 158
+    },
+    "residual_targets": [
+      {
+        "region": "japan_0",
+        "name": "osAiGetLength",
+        "donor": "osAiGetLength",
+        "vma": "0x80047E50",
+        "rom": "0x48A50",
+        "bytes": 12,
+        "tier": "A_EXACT_UNIQUE",
+        "original_sha256": "7cefba84f102a6e268df8818decafba648ac8c164c1ca2b9febf799b5a559671",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "__osSpGetStatus",
+        "donor": "__osSpGetStatus",
+        "vma": "0x8004C0F0",
+        "rom": "0x4CCF0",
+        "bytes": 12,
+        "tier": "A_EXACT_UNIQUE",
+        "original_sha256": "cdffef6fd78fbd686568fee0acd532ccb940758f852cb83e15e44aba19a741ed",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "__osSpSetStatus",
+        "donor": "__osSpSetStatus",
+        "vma": "0x8004C410",
+        "rom": "0x4D010",
+        "bytes": 12,
+        "tier": "A_EXACT_UNIQUE",
+        "original_sha256": "330eebe5bb4046809fe403996cd6dd002c11b2a46fc3cba6ab4a6dd9611e273b",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_80037470_38070",
+        "donor": "func_800370E0_37CE0",
+        "vma": "0x80037470",
+        "rom": "0x38070",
+        "bytes": 60,
+        "tier": "C_ONE_OPERAND_DIFF_UNIQUE",
+        "original_sha256": "8146bf54fcb2a778451ae4a71348b588e15dac9cd72ac49293de5c261edf1ad5",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_80037284_37E84",
+        "donor": "func_80036EF4_37AF4",
+        "vma": "0x80037284",
+        "rom": "0x37E84",
+        "bytes": 100,
+        "tier": "C_ONE_OPERAND_DIFF_UNIQUE",
+        "original_sha256": "0f0c723f749d0363ff25b7ed800c6b0cec28969c093fac2f2cf2949a71118147",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_801FE6DC_5BA6AC",
+        "donor": "func_801F97D4_5B56E4",
+        "vma": "0x801FE6DC",
+        "rom": "0x5BA6AC",
+        "bytes": 136,
+        "tier": "D_2_TO_4_OPERAND_DIFFS_UNIQUE",
+        "original_sha256": "be225b549297045b88e01b7bbffa07c64079176ff864773dbf6555c00b269251",
+        "disposition": "G2_IN_THIS_BATCH"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_8000B6F0_C2F0",
+        "donor": "func_8000B880_C480",
+        "vma": "0x8000B6F0",
+        "rom": "0xC2F0",
+        "bytes": 36,
+        "tier": "D_2_TO_4_OPERAND_DIFFS_UNIQUE",
+        "original_sha256": "50a9256e16667d59b80f995de5c10914189567236f74c3c02ee7a46864e0f9fc",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_08001610_71EDE0",
+        "donor": "func_080015FC_72328C",
+        "vma": "0x8001610",
+        "rom": "0x71EDE0",
+        "bytes": 96,
+        "tier": "D_2_TO_4_OPERAND_DIFFS_UNIQUE",
+        "original_sha256": "4a61a0ab1f791049d13a39c7332c8a20cba87e2453eb29fc24fb3575aebc9918",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_800211B4_21DB4",
+        "donor": "func_800214E4_220E4",
+        "vma": "0x800211B4",
+        "rom": "0x21DB4",
+        "bytes": 228,
+        "tier": "D_2_TO_4_OPERAND_DIFFS_UNIQUE",
+        "original_sha256": "e84e27bf795310b71004be6f2d0a9a19510e3b9380f45dd99791135b49d7a70e",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_80037000_37C00",
+        "donor": "func_80036C70_37870",
+        "vma": "0x80037000",
+        "rom": "0x37C00",
+        "bytes": 96,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "02b80a3706e8dd35fc4c8a2463c7a10cad263a5a26cdf6eec038d2004b9c5316",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_8003731C_37F1C",
+        "donor": "func_80036F8C_37B8C",
+        "vma": "0x8003731C",
+        "rom": "0x37F1C",
+        "bytes": 192,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "723a7aa688cd1e559bf8bff8a1502d3b8a6c955358a06b9649050c9ad566339e",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_8003D77C_3E37C",
+        "donor": "func_8003DB0C_3E70C",
+        "vma": "0x8003D77C",
+        "rom": "0x3E37C",
+        "bytes": 224,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "8481a9c83113264350ed3027719710f105f273f3a42652382137d263415ccf0b",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_8000E15C_ED5C",
+        "donor": "func_8000E39C_EF9C",
+        "vma": "0x8000E15C",
+        "rom": "0xED5C",
+        "bytes": 328,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "a9e4f643646117960337f9665ea2ba6f3eca811f6e0fa7846a703cbd6ba3ee2b",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_80035F78_36B78",
+        "donor": "func_80036308_36F08",
+        "vma": "0x80035F78",
+        "rom": "0x36B78",
+        "bytes": 128,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "3a1fb86d8969d30636875ab3510628e07549dd0edd8ee2e90ee1b4f18a4c6c8a",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_800370E8_37CE8",
+        "donor": "func_80036D58_37958",
+        "vma": "0x800370E8",
+        "rom": "0x37CE8",
+        "bytes": 204,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "7cf8854e0d24c1e2b8946d874908e504ef2522e8e7f7e861600ae861590286aa",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_800371B4_37DB4",
+        "donor": "func_80036E24_37A24",
+        "vma": "0x800371B4",
+        "rom": "0x37DB4",
+        "bytes": 208,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "4edaacd378f1a772440c9fe9b83512dbe2790bd93d75b6d295e4b82bec55e042",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_800040A0_4CA0",
+        "donor": "func_80004170_4D70",
+        "vma": "0x800040A0",
+        "rom": "0x4CA0",
+        "bytes": 112,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "160104116888b2f7903883b09a51862b8912670ec6668cd740925ee3e58947cb",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_80226CE0_5E2270",
+        "donor": "func_80221F70_5DD440",
+        "vma": "0x80226CE0",
+        "rom": "0x5E2270",
+        "bytes": 64,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "108e4ef8ede5fa8b45159a6ccb8446f0c447cbbd972936eab3ed81fd6e0b702d",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_080026B8_71FE88",
+        "donor": "func_08002664_7242F4",
+        "vma": "0x80026B8",
+        "rom": "0x71FE88",
+        "bytes": 136,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "c12f723c1d36bfc39dcd914a545ed42152faf870c8e99d37232c044cf7463c7d",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_801E6ED8_5A2EA8",
+        "donor": "func_801E1C90_59DBA0",
+        "vma": "0x801E6ED8",
+        "rom": "0x5A2EA8",
+        "bytes": 384,
+        "tier": "E_5_TO_8_DIFFS_UNIQUE",
+        "original_sha256": "e017f327fbb02c75d25999a120454d5b5fdde139e387b58905372deb14be00e1",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_8000B440_C040",
+        "donor": "func_8000B5D0_C1D0",
+        "vma": "0x8000B440",
+        "rom": "0xC040",
+        "bytes": 112,
+        "tier": "F_STRUCTURAL_UNIQUE_MORE_DIFFS",
+        "original_sha256": "9926ac4e9ddf65f2019008095c5d24eedb764293c738ff4351dee4982a3eb0a4",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_80021114_21D14",
+        "donor": "func_80021444_22044",
+        "vma": "0x80021114",
+        "rom": "0x21D14",
+        "bytes": 160,
+        "tier": "F_STRUCTURAL_UNIQUE_MORE_DIFFS",
+        "original_sha256": "84ad7adb74e689dd3a1cd5d8defc7fa1c7c12fc10374495078ea2fd1c022ca8f",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_8003CDEC_3D9EC",
+        "donor": "func_8003D17C_3DD7C",
+        "vma": "0x8003CDEC",
+        "rom": "0x3D9EC",
+        "bytes": 404,
+        "tier": "F_STRUCTURAL_UNIQUE_MORE_DIFFS",
+        "original_sha256": "d259bc1abe7c70a58432e5df94dd3e28c331d2f05526375ae4076106b914b06d",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_8003E05C_3EC5C",
+        "donor": "func_8003E3EC_3EFEC",
+        "vma": "0x8003E05C",
+        "rom": "0x3EC5C",
+        "bytes": 212,
+        "tier": "F_STRUCTURAL_UNIQUE_MORE_DIFFS",
+        "original_sha256": "f965720be82ca6fd6c6673b79b1bf3a9a4490537cbacafd01d76e015732bcd32",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_8003E4F8_3F0F8",
+        "donor": "func_8003E888_3F488",
+        "vma": "0x8003E4F8",
+        "rom": "0x3F0F8",
+        "bytes": 352,
+        "tier": "F_STRUCTURAL_UNIQUE_MORE_DIFFS",
+        "original_sha256": "01c1423e8fb81340461ffede677bc4ba170d4fc5b36e9a08b13f0e9952e5c925",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_80023BA4_247A4",
+        "donor": "func_80023EE4_24AE4",
+        "vma": "0x80023BA4",
+        "rom": "0x247A4",
+        "bytes": 48,
+        "tier": "G_STRUCTURAL_AMBIGUOUS",
+        "original_sha256": "6390df5bad521c64bd189607549eb87f89275de603cf3ccf5724f44a3e0d0fe2",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_80023CC8_248C8",
+        "donor": "func_80024008_24C08",
+        "vma": "0x80023CC8",
+        "rom": "0x248C8",
+        "bytes": 48,
+        "tier": "G_STRUCTURAL_AMBIGUOUS",
+        "original_sha256": "e0c54f3f240ec921ae1df45d4abaad88b6d3e4bf79147528ba6c72de8333eb17",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "japan_0",
+        "name": "func_80023DEC_249EC",
+        "donor": "func_8002412C_24D2C",
+        "vma": "0x80023DEC",
+        "rom": "0x249EC",
+        "bytes": 48,
+        "tier": "G_STRUCTURAL_AMBIGUOUS",
+        "original_sha256": "5eccee631eef558f933aa372badf2ca3d2d637d759790b867520edf964cb272e",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_08000340_71BDC0",
+        "donor": "func_08000340_720290",
+        "vma": "0x8000340",
+        "rom": "0x71BDC0",
+        "bytes": 104,
+        "tier": "G_STRUCTURAL_AMBIGUOUS",
+        "original_sha256": "97f9779d4ed5d136845ff21a1d1c4cd002234f37e17e61ffd4aa44cb53a0307c",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_080003FC_71BE7C",
+        "donor": "func_080003FC_72034C",
+        "vma": "0x80003FC",
+        "rom": "0x71BE7C",
+        "bytes": 104,
+        "tier": "G_STRUCTURAL_AMBIGUOUS",
+        "original_sha256": "b604de9e7863b970e1564a64660d41c410c1e2f455ed0b1fb59899bb1a1beb43",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_08000590_71C010",
+        "donor": "func_08000590_7204E0",
+        "vma": "0x8000590",
+        "rom": "0x71C010",
+        "bytes": 104,
+        "tier": "G_STRUCTURAL_AMBIGUOUS",
+        "original_sha256": "360cab7e0ccdff4f0482720d00e013a62ab681abf610cc312c6905ec8e580eb4",
+        "disposition": "NOT_PROMOTED"
+      },
+      {
+        "region": "usa",
+        "name": "func_0800184C_71D2CC",
+        "donor": "func_08001844_721794",
+        "vma": "0x800184C",
+        "rom": "0x71D2CC",
+        "bytes": 104,
+        "tier": "G_STRUCTURAL_AMBIGUOUS",
+        "original_sha256": "a45e1abe2704497c71b64ebe62e1e5b13e5e114a9255c51067a6d26c9d1814ec",
+        "disposition": "NOT_PROMOTED"
+      }
+    ],
+    "current_standard_porter": {
+      "usa": {
+        "target_region": "usa",
+        "donor_region": "japan_0",
+        "exact_hits": 0,
+        "exact_bytes": 0,
+        "stats": {
+          "pairs_found": 301,
+          "prior_ledger_held": 292,
+          "not_exact": 6,
+          "sym_len_mismatch": 3
+        }
+      },
+      "japan_0": {
+        "target_region": "japan_0",
+        "donor_region": "usa",
+        "exact_hits": 0,
+        "exact_bytes": 0,
+        "stats": {
+          "pairs_found": 93,
+          "compile_fail": 10,
+          "prior_ledger_held": 80,
+          "not_exact": 3
+        }
+      }
+    }
+  },
+  "candidate_name": "func_801FE6DC_5BA6AC",
+  "held_research": {
+    "branch-only-jp-stage-compare": {
+      "target": {
+        "region": "japan_0",
+        "name": "func_80212460_5CD9F0",
+        "vma": 2149655648,
+        "rom_offset": 6085104,
+        "original_bytes": 76,
+        "owner": "asm/japan_0/5CD620.s",
+        "relocation_count": 4
+      },
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "reference": "411d122f82ea77ecd04e59aaab53b8ff713769907e00446bc91dbe79c0481b7e",
+      "first_mismatch_class": "register assignment from two bases; original v1 for system, v0 for table",
+      "ledger": [],
+      "trials": {
+        "baseline": {
+          "source_sha256": "7b54d0340f4595657f2541fe44298d739873d5429ac9fc1a286b6522fc845441",
+          "words": 7,
+          "total_words": 19,
+          "actual_bytes": 76,
+          "named_relocs": true,
+          "first_mismatch": [
+            0,
+            "3c038016",
+            "3c028016"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\nextern u8 *g_system_ptr;\nextern u8 *D_80235FE8_5F1578[];\nint func_80212460_5CD9F0(void) {\n    u8 *p = g_system_ptr + 0x38000;\n    u16 i = *(u16 *)(p + 0x2DF2);\n    u32 current = *(u32 *)(p + 0x303C);\n    if (*(u32 *)(D_80235FE8_5F1578[i] + 0x18) != current) return 1;\n    return 0;\n}\n"
+        },
+        "table_entry_local": {
+          "source_sha256": "88aeb63f9ead386002a142960f95c3663ef5c370e26e2ac1e505f9459964c30e",
+          "words": 9,
+          "total_words": 19,
+          "actual_bytes": 76,
+          "named_relocs": true,
+          "first_mismatch": [
+            0,
+            "3c038016",
+            "3c028016"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\nextern u8 *g_system_ptr;\nextern u8 *D_80235FE8_5F1578[];\nint func_80212460_5CD9F0(void) {\n    u8 *p = g_system_ptr + 0x38000;\n    u8 *row = D_80235FE8_5F1578[*(u16 *)(p + 0x2DF2)];\n    if (*(u32 *)(row + 0x18) != *(u32 *)(p + 0x303C)) return 1;\n    return 0;\n}\n"
+        },
+        "table_first": {
+          "source_sha256": "d3ff8d6d0642a61512dfc1519e70e3869b2ee706c842ed4995a7f69954c94d37",
+          "words": 9,
+          "total_words": 19,
+          "actual_bytes": 76,
+          "named_relocs": true,
+          "first_mismatch": [
+            0,
+            "3c038016",
+            "3c028016"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\nextern u8 *g_system_ptr;\nextern u8 *D_80235FE8_5F1578[];\nint func_80212460_5CD9F0(void) {\n    u8 **table = D_80235FE8_5F1578;\n    u8 *p = g_system_ptr + 0x38000;\n    u8 *row = table[*(u16 *)(p + 0x2DF2)];\n    if (*(u32 *)(row + 0x18) != *(u32 *)(p + 0x303C)) return 1;\n    return 0;\n}\n"
+        },
+        "typed_record": {
+          "source_sha256": "a8a58197402ff298a2cef9be618f0a0dfd3656d523d1e7cfd438fd70765282b3",
+          "words": 9,
+          "total_words": 19,
+          "actual_bytes": 76,
+          "named_relocs": true,
+          "first_mismatch": [
+            0,
+            "3c038016",
+            "3c028016"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8; typedef unsigned short u16; typedef unsigned int u32;\ntypedef struct { u8 pad[0x18]; u32 id; } Row;\ntypedef struct { u8 pad0[0x2df2]; u16 idx; u8 pad1[0x303c-0x2df4]; u32 current; } Page;\nextern u8 *g_system_ptr; extern Row *D_80235FE8_5F1578[];\nint func_80212460_5CD9F0(void) {\n    Page *p = (Page *)(g_system_ptr + 0x38000);\n    Row *row = D_80235FE8_5F1578[p->idx];\n    if (row->id != p->current) return 1;\n    return 0;\n}\n"
+        }
+      },
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE"
+    },
+    "warp-USA": {
+      "target": {
+        "region": "usa",
+        "name": "func_80215230_5D0700",
+        "vma": 2149667376,
+        "rom_offset": 6096640,
+        "original_bytes": 256,
+        "owner": "asm/usa/5C8770.s",
+        "relocation_count": 24
+      },
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "reference": "046aa782450463865fbb88615b9da3cf3bc9e13526f44f046f022d812caf147a",
+      "first_mismatch_class": "register assignment and instruction scheduling: task reload originally precedes system-field address sum; secondary masked comparison has reversed operands",
+      "ledger": [],
+      "trials": {
+        "baseline": {
+          "source_sha256": "a34e7229f92290c8b216444b57e102296a92f769e7fa290ed14569ba528383d5",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *D_8015C5C8_15D1C8;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_801FC60C_5B851C;\nextern Player *D_801FC600_5B8510;\nextern int func_802154FC_5D09CC(void *,void *,u8);\nextern void func_801FB270_5B7180(void),func_80215330_5D0800(Task *),func_802154F0_5D09C0(void),func_8003521C_35E1C(void (*)(void));\nvoid func_80215230_5D0700(Task *task,void *obj) {\n    u8 *system=D_8015C5C8_15D1C8;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_801FC60C_5B851C && func_802154FC_5D09CC(D_801FC60C_5B851C,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_801FC600_5B8510->flags |= 4;\n                func_801FB270_5B7180();\n                *(void **)(D_8015C5C8_15D1C8+(u32)D_CF894)=D_801FC60C_5B851C;\n                func_80215330_5D0800(task);\n                func_8003521C_35E1C(func_802154F0_5D09C0);\n            }\n        } else if((((signed char *)&w)[2]&0xf)==p->kind) {\n            func_80215330_5D0800(task);\n            func_8003521C_35E1C(func_802154F0_5D09C0);\n        }\n    }\n}\n"
+        },
+        "member": {
+          "source_sha256": "ae7afc3c38a24b95be05786c4393bccc6aa20fb1c18686cff90f7d350f7223d2",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *D_8015C5C8_15D1C8;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_801FC60C_5B851C;\nextern Player *D_801FC600_5B8510;\nextern int func_802154FC_5D09CC(void *,void *,u8);\nextern void func_801FB270_5B7180(void),func_80215330_5D0800(Task *),func_802154F0_5D09C0(void),func_8003521C_35E1C(void (*)(void));\nvoid func_80215230_5D0700(Task *task,void *obj) {\n    u8 *system=D_8015C5C8_15D1C8;\n    Partial *p=(Partial *)(system+0xc8000);\n    ExitWord w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w.word=task->exit.word;\n        if(p->kind>=17) {\n            if(D_801FC60C_5B851C && func_802154FC_5D09CC(D_801FC60C_5B851C,obj,w.b[2]&0xf0)==0x7fff) {\n                D_801FC600_5B8510->flags |= 4;\n                func_801FB270_5B7180();\n                *(void **)(D_8015C5C8_15D1C8+(u32)D_CF894)=D_801FC60C_5B851C;\n                func_80215330_5D0800(task);\n                func_8003521C_35E1C(func_802154F0_5D09C0);\n            }\n        } else if((w.b[2]&0xf)==p->kind) {\n            func_80215330_5D0800(task);\n            func_8003521C_35E1C(func_802154F0_5D09C0);\n        }\n    }\n}\n"
+        },
+        "typed_store": {
+          "source_sha256": "6a3bb49635c96f9cde2a138812b1d34c0f36dd43f96b5726be6a2c60ef3aea09",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *D_8015C5C8_15D1C8;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_801FC60C_5B851C;\nextern Player *D_801FC600_5B8510;\nextern int func_802154FC_5D09CC(void *,void *,u8);\nextern void func_801FB270_5B7180(void),func_80215330_5D0800(Task *),func_802154F0_5D09C0(void),func_8003521C_35E1C(void (*)(void));\nvoid func_80215230_5D0700(Task *task,void *obj) {\n    u8 *system=D_8015C5C8_15D1C8;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_801FC60C_5B851C && func_802154FC_5D09CC(D_801FC60C_5B851C,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_801FC600_5B8510->flags |= 4;\n                func_801FB270_5B7180();\n                ((struct { void *object; } *)(D_8015C5C8_15D1C8+(u32)D_CF894))->object=D_801FC60C_5B851C;\n                func_80215330_5D0800(task);\n                func_8003521C_35E1C(func_802154F0_5D09C0);\n            }\n        } else if((((signed char *)&w)[2]&0xf)==p->kind) {\n            func_80215330_5D0800(task);\n            func_8003521C_35E1C(func_802154F0_5D09C0);\n        }\n    }\n}\n"
+        },
+        "store_with_call": {
+          "source_sha256": "37a885c0014fe85754387863222d7050f03e5472967347ac24938a3f8791d16c",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *D_8015C5C8_15D1C8;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_801FC60C_5B851C;\nextern Player *D_801FC600_5B8510;\nextern int func_802154FC_5D09CC(void *,void *,u8);\nextern void func_801FB270_5B7180(void),func_80215330_5D0800(Task *),func_802154F0_5D09C0(void),func_8003521C_35E1C(void (*)(void));\nvoid func_80215230_5D0700(Task *task,void *obj) {\n    u8 *system=D_8015C5C8_15D1C8;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_801FC60C_5B851C && func_802154FC_5D09CC(D_801FC60C_5B851C,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_801FC600_5B8510->flags |= 4;\n                func_801FB270_5B7180();\n                *(void **)(D_8015C5C8_15D1C8+(u32)D_CF894)=D_801FC60C_5B851C; func_80215330_5D0800(task);\n                func_8003521C_35E1C(func_802154F0_5D09C0);\n            }\n        } else if((((signed char *)&w)[2]&0xf)==p->kind) {\n            func_80215330_5D0800(task);\n            func_8003521C_35E1C(func_802154F0_5D09C0);\n        }\n    }\n}\n"
+        },
+        "unsigned_member": {
+          "source_sha256": "ea718264bd778ba6dec94ea20c760e3df474d4692f694af539cad7d52a46bacd",
+          "words": 60,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            76,
+            "83ad001e",
+            "93ad001e"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *D_8015C5C8_15D1C8;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_801FC60C_5B851C;\nextern Player *D_801FC600_5B8510;\nextern int func_802154FC_5D09CC(void *,void *,u8);\nextern void func_801FB270_5B7180(void),func_80215330_5D0800(Task *),func_802154F0_5D09C0(void),func_8003521C_35E1C(void (*)(void));\nvoid func_80215230_5D0700(Task *task,void *obj) {\n    u8 *system=D_8015C5C8_15D1C8;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_801FC60C_5B851C && func_802154FC_5D09CC(D_801FC60C_5B851C,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_801FC600_5B8510->flags |= 4;\n                func_801FB270_5B7180();\n                *(void **)(D_8015C5C8_15D1C8+(u32)D_CF894)=D_801FC60C_5B851C;\n                func_80215330_5D0800(task);\n                func_8003521C_35E1C(func_802154F0_5D09C0);\n            }\n        } else if((((unsigned char *)&w)[2]&0xf)==p->kind) {\n            func_80215330_5D0800(task);\n            func_8003521C_35E1C(func_802154F0_5D09C0);\n        }\n    }\n}\n"
+        }
+      },
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE"
+    },
+    "warp-Japan": {
+      "target": {
+        "region": "japan_0",
+        "name": "func_80219FC0_5D5550",
+        "vma": 2149687232,
+        "rom_offset": 6116688,
+        "original_bytes": 256,
+        "owner": "asm/japan_0/5D5500.s",
+        "relocation_count": 24
+      },
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "reference": "44d1213783ac9b8566a8d1649ae0855b622420567eac1096ad5e7d8ef1013523",
+      "first_mismatch_class": "register assignment and instruction scheduling: task reload originally precedes system-field address sum; secondary masked comparison has reversed operands",
+      "ledger": [],
+      "trials": {
+        "baseline": {
+          "source_sha256": "3e80a33d313a0176c779d535fc262ac2ee89d62f2c743147bd16e193d2585728",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *g_system_ptr;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_8020151C_5BD4EC;\nextern Player *D_80201510_5BD4E0;\nextern int func_8021A28C_5D581C(void *,void *,u8);\nextern void func_80200180_5BC150(void),func_8021A0C0_5D5650(Task *),func_8021A280_5D5810(void),func_80034E8C_35A8C(void (*)(void));\nvoid func_80219FC0_5D5550(Task *task,void *obj) {\n    u8 *system=g_system_ptr;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_8020151C_5BD4EC && func_8021A28C_5D581C(D_8020151C_5BD4EC,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_80201510_5BD4E0->flags |= 4;\n                func_80200180_5BC150();\n                *(void **)(g_system_ptr+(u32)D_CF894)=D_8020151C_5BD4EC;\n                func_8021A0C0_5D5650(task);\n                func_80034E8C_35A8C(func_8021A280_5D5810);\n            }\n        } else if((((signed char *)&w)[2]&0xf)==p->kind) {\n            func_8021A0C0_5D5650(task);\n            func_80034E8C_35A8C(func_8021A280_5D5810);\n        }\n    }\n}\n"
+        },
+        "member": {
+          "source_sha256": "076d57b2db7cf2370e4f71227bebe1b7ef236b2b91c79f8eb86cf90cc3ac3104",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *g_system_ptr;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_8020151C_5BD4EC;\nextern Player *D_80201510_5BD4E0;\nextern int func_8021A28C_5D581C(void *,void *,u8);\nextern void func_80200180_5BC150(void),func_8021A0C0_5D5650(Task *),func_8021A280_5D5810(void),func_80034E8C_35A8C(void (*)(void));\nvoid func_80219FC0_5D5550(Task *task,void *obj) {\n    u8 *system=g_system_ptr;\n    Partial *p=(Partial *)(system+0xc8000);\n    ExitWord w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w.word=task->exit.word;\n        if(p->kind>=17) {\n            if(D_8020151C_5BD4EC && func_8021A28C_5D581C(D_8020151C_5BD4EC,obj,w.b[2]&0xf0)==0x7fff) {\n                D_80201510_5BD4E0->flags |= 4;\n                func_80200180_5BC150();\n                *(void **)(g_system_ptr+(u32)D_CF894)=D_8020151C_5BD4EC;\n                func_8021A0C0_5D5650(task);\n                func_80034E8C_35A8C(func_8021A280_5D5810);\n            }\n        } else if((w.b[2]&0xf)==p->kind) {\n            func_8021A0C0_5D5650(task);\n            func_80034E8C_35A8C(func_8021A280_5D5810);\n        }\n    }\n}\n"
+        },
+        "typed_store": {
+          "source_sha256": "15effdfe8abda5261d5f39ce5ab6581a7f8079c27b01112793ed6e9a7c7c9c6c",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *g_system_ptr;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_8020151C_5BD4EC;\nextern Player *D_80201510_5BD4E0;\nextern int func_8021A28C_5D581C(void *,void *,u8);\nextern void func_80200180_5BC150(void),func_8021A0C0_5D5650(Task *),func_8021A280_5D5810(void),func_80034E8C_35A8C(void (*)(void));\nvoid func_80219FC0_5D5550(Task *task,void *obj) {\n    u8 *system=g_system_ptr;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_8020151C_5BD4EC && func_8021A28C_5D581C(D_8020151C_5BD4EC,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_80201510_5BD4E0->flags |= 4;\n                func_80200180_5BC150();\n                ((struct { void *object; } *)(g_system_ptr+(u32)D_CF894))->object=D_8020151C_5BD4EC;\n                func_8021A0C0_5D5650(task);\n                func_80034E8C_35A8C(func_8021A280_5D5810);\n            }\n        } else if((((signed char *)&w)[2]&0xf)==p->kind) {\n            func_8021A0C0_5D5650(task);\n            func_80034E8C_35A8C(func_8021A280_5D5810);\n        }\n    }\n}\n"
+        },
+        "store_with_call": {
+          "source_sha256": "a45661b1cfee15df15a424a82c655153f2522683c3ba463fac0edb41ff69326b",
+          "words": 61,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            176,
+            "8fa40028",
+            "002c0821"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *g_system_ptr;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_8020151C_5BD4EC;\nextern Player *D_80201510_5BD4E0;\nextern int func_8021A28C_5D581C(void *,void *,u8);\nextern void func_80200180_5BC150(void),func_8021A0C0_5D5650(Task *),func_8021A280_5D5810(void),func_80034E8C_35A8C(void (*)(void));\nvoid func_80219FC0_5D5550(Task *task,void *obj) {\n    u8 *system=g_system_ptr;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_8020151C_5BD4EC && func_8021A28C_5D581C(D_8020151C_5BD4EC,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_80201510_5BD4E0->flags |= 4;\n                func_80200180_5BC150();\n                *(void **)(g_system_ptr+(u32)D_CF894)=D_8020151C_5BD4EC; func_8021A0C0_5D5650(task);\n                func_80034E8C_35A8C(func_8021A280_5D5810);\n            }\n        } else if((((signed char *)&w)[2]&0xf)==p->kind) {\n            func_8021A0C0_5D5650(task);\n            func_80034E8C_35A8C(func_8021A280_5D5810);\n        }\n    }\n}\n"
+        },
+        "unsigned_member": {
+          "source_sha256": "baf4b711b0d4102f1b307b1d6a21c3663fbc785eb66328d57bbbe7644eafb76d",
+          "words": 60,
+          "total_words": 64,
+          "actual_bytes": 256,
+          "named_relocs": true,
+          "first_mismatch": [
+            76,
+            "83ad001e",
+            "93ad001e"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef union {u32 word; signed char b[4];} ExitWord;\ntypedef struct {u8 pad[0xd8]; ExitWord exit;} Task;\ntypedef struct {u8 pad[0x7898];u8 kind;} Partial;\ntypedef struct {u8 pad[0x22];u16 flags;} Player;\nextern u8 *g_system_ptr;\nextern u8 D_3AE29[],D_CF894[];\nextern void *D_8020151C_5BD4EC;\nextern Player *D_80201510_5BD4E0;\nextern int func_8021A28C_5D581C(void *,void *,u8);\nextern void func_80200180_5BC150(void),func_8021A0C0_5D5650(Task *),func_8021A280_5D5810(void),func_80034E8C_35A8C(void (*)(void));\nvoid func_80219FC0_5D5550(Task *task,void *obj) {\n    u8 *system=g_system_ptr;\n    Partial *p=(Partial *)(system+0xc8000);\n    u32 w;\n    if(p->kind && !*(u8 *)(system+(u32)D_3AE29)) {\n        w=task->exit.word;\n        if(p->kind>=17) {\n            if(D_8020151C_5BD4EC && func_8021A28C_5D581C(D_8020151C_5BD4EC,obj,((signed char *)&w)[2]&0xf0)==0x7fff) {\n                D_80201510_5BD4E0->flags |= 4;\n                func_80200180_5BC150();\n                *(void **)(g_system_ptr+(u32)D_CF894)=D_8020151C_5BD4EC;\n                func_8021A0C0_5D5650(task);\n                func_80034E8C_35A8C(func_8021A280_5D5810);\n            }\n        } else if((((unsigned char *)&w)[2]&0xf)==p->kind) {\n            func_8021A0C0_5D5650(task);\n            func_80034E8C_35A8C(func_8021A280_5D5810);\n        }\n    }\n}\n"
+        }
+      },
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE"
+    },
+    "pool-USA": {
+      "target": {
+        "region": "usa",
+        "name": "func_802150E4_5D05B4",
+        "vma": 2149667044,
+        "rom_offset": 6096308,
+        "original_bytes": 128,
+        "owner": "asm/usa/5C8770.s",
+        "relocation_count": 9
+      },
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "reference": "36d2e67e8d4dbbe261115c8ae7e92c1cf19617e355dcfd94849ce1387535f8a7",
+      "first_mismatch_class": "register assignment and load scheduling for external versus local literal pool",
+      "ledger": [],
+      "trials": {
+        "external_scalar": {
+          "source_sha256": "779d1cf112bf52e63eb08e16267b21f76fa4cf24d81a022948049f04c107af43",
+          "words": 14,
+          "total_words": 32,
+          "actual_bytes": 132,
+          "named_relocs": false,
+          "data_payload_sizes": {},
+          "first_mismatch": [
+            48,
+            "c420a124",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nextern float D_8023A124_5F55F4;\nextern void func_802150A0_5D0570(void);\nextern void func_8003521C_35E1C(void (*)(void));\nextern void func_80221B48_5DD018(Task *);\nextern void func_80221C0C_5DD0DC(Task *,int,float,int);\nextern char func_80219E70_5D5340;\nvoid func_802150E4_5D05B4(Task *t,Obj *o) {\n    func_80221B48_5DD018(t);\n    func_80221C0C_5DD0DC(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023A124_5F55F4;\n    ((void (*)(Task *,int,int))&func_80219E70_5D5340)(t,10,0);\n    t->b4=0;\n    func_8003521C_35E1C(func_802150A0_5D0570);\n}\n"
+        },
+        "external_array": {
+          "source_sha256": "35a9ae802254c1dc5abff03d527491a301c821d1f1416bf111aabf72fd8dd540",
+          "words": 30,
+          "total_words": 32,
+          "actual_bytes": 128,
+          "named_relocs": false,
+          "data_payload_sizes": {},
+          "first_mismatch": [
+            48,
+            "c420a124",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nextern const float D_8023A124_5F55F4[1];\nextern void func_802150A0_5D0570(void);\nextern void func_8003521C_35E1C(void (*)(void));\nextern void func_80221B48_5DD018(Task *);\nextern void func_80221C0C_5DD0DC(Task *,int,float,int);\nextern char func_80219E70_5D5340;\nvoid func_802150E4_5D05B4(Task *t,Obj *o) {\n    func_80221B48_5DD018(t);\n    func_80221C0C_5DD0DC(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023A124_5F55F4[0];\n    ((void (*)(Task *,int,int))&func_80219E70_5D5340)(t,10,0);\n    t->b4=0;\n    func_8003521C_35E1C(func_802150A0_5D0570);\n}\n"
+        },
+        "typed_record": {
+          "source_sha256": "a25205ab5d5da22e042b4c921f75c6ed6571ff64128cd9dbb7fb8af594bf31f3",
+          "words": 14,
+          "total_words": 32,
+          "actual_bytes": 132,
+          "named_relocs": false,
+          "data_payload_sizes": {},
+          "first_mismatch": [
+            48,
+            "c420a124",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nextern const struct { float value; } D_8023A124_5F55F4;\nextern void func_802150A0_5D0570(void);\nextern void func_8003521C_35E1C(void (*)(void));\nextern void func_80221B48_5DD018(Task *);\nextern void func_80221C0C_5DD0DC(Task *,int,float,int);\nextern char func_80219E70_5D5340;\nvoid func_802150E4_5D05B4(Task *t,Obj *o) {\n    func_80221B48_5DD018(t);\n    func_80221C0C_5DD0DC(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023A124_5F55F4.value;\n    ((void (*)(Task *,int,int))&func_80219E70_5D5340)(t,10,0);\n    t->b4=0;\n    func_8003521C_35E1C(func_802150A0_5D0570);\n}\n"
+        },
+        "same_unit_const": {
+          "source_sha256": "d0c32d49e8baac4abd5a8409a2f252b4b7a66bf599e7df4b1409be1a79b8442b",
+          "words": 14,
+          "total_words": 32,
+          "actual_bytes": 132,
+          "named_relocs": false,
+          "data_payload_sizes": {
+            ".data": 16
+          },
+          "first_mismatch": [
+            48,
+            "c420a124",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nconst float D_8023A124_5F55F4 = 0.1f;\nextern void func_802150A0_5D0570(void);\nextern void func_8003521C_35E1C(void (*)(void));\nextern void func_80221B48_5DD018(Task *);\nextern void func_80221C0C_5DD0DC(Task *,int,float,int);\nextern char func_80219E70_5D5340;\nvoid func_802150E4_5D05B4(Task *t,Obj *o) {\n    func_80221B48_5DD018(t);\n    func_80221C0C_5DD0DC(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023A124_5F55F4;\n    ((void (*)(Task *,int,int))&func_80219E70_5D5340)(t,10,0);\n    t->b4=0;\n    func_8003521C_35E1C(func_802150A0_5D0570);\n}\n"
+        }
+      },
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE"
+    },
+    "pool-Japan": {
+      "target": {
+        "region": "japan_0",
+        "name": "func_80219E74_5D5404",
+        "vma": 2149686900,
+        "rom_offset": 6116356,
+        "original_bytes": 128,
+        "owner": "asm/japan_0/5D52F0.s",
+        "relocation_count": 9
+      },
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "reference": "683d4d67c8bf4bda17d5aa1ce2df3af39a60c1d4dbb863b8febd9980213ff69c",
+      "first_mismatch_class": "register assignment and load scheduling for external versus local literal pool",
+      "ledger": [],
+      "trials": {
+        "external_scalar": {
+          "source_sha256": "c8ca3e6377f28ade5e24b4175b2ff83ccbd0345535c01cadd41f7267a1d0fce2",
+          "words": 14,
+          "total_words": 32,
+          "actual_bytes": 132,
+          "named_relocs": false,
+          "data_payload_sizes": {},
+          "first_mismatch": [
+            48,
+            "c420ee34",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nextern float D_8023EE34_5FA3C4;\nextern void func_80219E30_5D53C0(void);\nextern void func_80034E8C_35A8C(void (*)(void));\nextern void func_802268B8_5E1E48(Task *);\nextern void func_8022697C_5E1F0C(Task *,int,float,int);\nextern char func_8021EBE0_5DA170;\nvoid func_80219E74_5D5404(Task *t,Obj *o) {\n    func_802268B8_5E1E48(t);\n    func_8022697C_5E1F0C(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023EE34_5FA3C4;\n    ((void (*)(Task *,int,int))&func_8021EBE0_5DA170)(t,10,0);\n    t->b4=0;\n    func_80034E8C_35A8C(func_80219E30_5D53C0);\n}\n"
+        },
+        "external_array": {
+          "source_sha256": "68689a2f4d416d3fd7395923304387df734adcf86085167806f660bb216536aa",
+          "words": 30,
+          "total_words": 32,
+          "actual_bytes": 128,
+          "named_relocs": false,
+          "data_payload_sizes": {},
+          "first_mismatch": [
+            48,
+            "c420ee34",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nextern const float D_8023EE34_5FA3C4[1];\nextern void func_80219E30_5D53C0(void);\nextern void func_80034E8C_35A8C(void (*)(void));\nextern void func_802268B8_5E1E48(Task *);\nextern void func_8022697C_5E1F0C(Task *,int,float,int);\nextern char func_8021EBE0_5DA170;\nvoid func_80219E74_5D5404(Task *t,Obj *o) {\n    func_802268B8_5E1E48(t);\n    func_8022697C_5E1F0C(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023EE34_5FA3C4[0];\n    ((void (*)(Task *,int,int))&func_8021EBE0_5DA170)(t,10,0);\n    t->b4=0;\n    func_80034E8C_35A8C(func_80219E30_5D53C0);\n}\n"
+        },
+        "typed_record": {
+          "source_sha256": "f5ab742dd5ffcb1c134d04a208755152501a82319aeaa70c8feafddddd1fa01e",
+          "words": 14,
+          "total_words": 32,
+          "actual_bytes": 132,
+          "named_relocs": false,
+          "data_payload_sizes": {},
+          "first_mismatch": [
+            48,
+            "c420ee34",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nextern const struct { float value; } D_8023EE34_5FA3C4;\nextern void func_80219E30_5D53C0(void);\nextern void func_80034E8C_35A8C(void (*)(void));\nextern void func_802268B8_5E1E48(Task *);\nextern void func_8022697C_5E1F0C(Task *,int,float,int);\nextern char func_8021EBE0_5DA170;\nvoid func_80219E74_5D5404(Task *t,Obj *o) {\n    func_802268B8_5E1E48(t);\n    func_8022697C_5E1F0C(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023EE34_5FA3C4.value;\n    ((void (*)(Task *,int,int))&func_8021EBE0_5DA170)(t,10,0);\n    t->b4=0;\n    func_80034E8C_35A8C(func_80219E30_5D53C0);\n}\n"
+        },
+        "same_unit_const": {
+          "source_sha256": "c335c0b5e5fdd8cbdaccaa67cf4977c3a70f6b91b01e8dc8c879ddc8e0a83e8c",
+          "words": 14,
+          "total_words": 32,
+          "actual_bytes": 132,
+          "named_relocs": false,
+          "data_payload_sizes": {
+            ".data": 16
+          },
+          "first_mismatch": [
+            48,
+            "c420ee34",
+            "8fa2001c"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0x1c]; float x,y,z; } Obj;\ntypedef struct { u8 pad[0x5e]; u16 id; u32 a,b; u8 pad68[0x4c]; u32 b4; } Task;\nconst float D_8023EE34_5FA3C4 = 0.1f;\nextern void func_80219E30_5D53C0(void);\nextern void func_80034E8C_35A8C(void (*)(void));\nextern void func_802268B8_5E1E48(Task *);\nextern void func_8022697C_5E1F0C(Task *,int,float,int);\nextern char func_8021EBE0_5DA170;\nvoid func_80219E74_5D5404(Task *t,Obj *o) {\n    func_802268B8_5E1E48(t);\n    func_8022697C_5E1F0C(t,0,0.33333334f,1);\n    o->x=o->y=o->z=D_8023EE34_5FA3C4;\n    ((void (*)(Task *,int,int))&func_8021EBE0_5DA170)(t,10,0);\n    t->b4=0;\n    func_80034E8C_35A8C(func_80219E30_5D53C0);\n}\n"
+        }
+      },
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE"
+    },
+    "jp-64-byte-addends": {
+      "target": {
+        "region": "japan_0",
+        "name": "func_80226CE0_5E2270",
+        "vma": 2149739744,
+        "rom_offset": 6169200,
+        "original_bytes": 64,
+        "owner": "asm/japan_0/5E1270.s",
+        "relocation_count": 8
+      },
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "reference": "108e4ef8ede5fa8b45159a6ccb8446f0c447cbbd972936eab3ed81fd6e0b702d",
+      "first_mismatch_class": "register assignment and object typing; original JP references several real fields of g_system but source porter conflates distinct USA linker labels with zero-addend g_system, preventing compilation",
+      "ledger": [],
+      "trials": {
+        "mapped_real_fields": {
+          "source_sha256": "4574c026bbb60c023892cd4ee6c5b85bd11dfa3f980ca11a4d42af8ec84c3b5a",
+          "words": 1,
+          "total_words": 16,
+          "actual_bytes": 60,
+          "named_relocs": false,
+          "first_mismatch": [
+            0,
+            "3c0e8020",
+            "3c02800d"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "#define NULL ((void*)0)\ntypedef unsigned char u8;typedef signed char s8;typedef unsigned short u16;typedef signed short s16;typedef unsigned int u32;typedef signed int s32;typedef unsigned long long u64;typedef signed long long s64;typedef float f32;typedef double f64;\n#include \"research_m2c_macros.h\"\nextern unsigned char g_system[];\nextern void *D_80201514_5BD4E4;\n\nvoid func_80226CE0_5E2270(void) {\n    g_system[0x3AE22] = 1;\n    *M2C_FIELD(D_80201514_5BD4E4, s16 **, 0x5C) = 0;\n    M2C_FIELD(g_system+0x38000, s16 *, 0x30F4) = 0;\n    M2C_FIELD(g_system+0x38000, s16 *, 0x30F2) = 0;\n    M2C_FIELD(g_system+0x38000, s16 *, 0x30F6) = 0;\n    M2C_FIELD(g_system+0x38000, s16 *, 0x30F8) = 0;\n    g_system[0xCF8A2] = 1;\n}\n"
+        },
+        "page_local": {
+          "source_sha256": "7586e7e431340ce90b25bf8538229ebe4cd0a655cecea4268c731774f82934b6",
+          "words": 1,
+          "total_words": 16,
+          "actual_bytes": 60,
+          "named_relocs": false,
+          "first_mismatch": [
+            0,
+            "3c0e8020",
+            "3c02800d"
+          ],
+          "exact": false,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "#define NULL ((void*)0)\ntypedef unsigned char u8;typedef signed char s8;typedef unsigned short u16;typedef signed short s16;typedef unsigned int u32;typedef signed int s32;typedef unsigned long long u64;typedef signed long long s64;typedef float f32;typedef double f64;\n#include \"research_m2c_macros.h\"\nextern unsigned char g_system[];\nextern void *D_80201514_5BD4E4;\n\nvoid func_80226CE0_5E2270(void) {\n    unsigned char *page=(g_system+0x38000);\n    g_system[0x3AE22] = 1;\n    *M2C_FIELD(D_80201514_5BD4E4, s16 **, 0x5C) = 0;\n    M2C_FIELD(page, s16 *, 0x30F4) = 0;\n    M2C_FIELD(page, s16 *, 0x30F2) = 0;\n    M2C_FIELD(page, s16 *, 0x30F6) = 0;\n    M2C_FIELD(page, s16 *, 0x30F8) = 0;\n    g_system[0xCF8A2] = 1;\n}\n"
+        }
+      },
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE"
+    },
+    "osAiGetLength": {
+      "region": "japan_0",
+      "name": "osAiGetLength",
+      "vma": 2147778128,
+      "rom_offset": 297552,
+      "original_bytes": 12,
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "original_sha256": "7cefba84f102a6e268df8818decafba648ac8c164c1ca2b9febf799b5a559671",
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE",
+      "trials": {
+        "named_scalar": {
+          "source_sha256": "109f2db2e9c495c826c3d4bf8b8135b602821ca527a23433a7363b4a831e047d",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0004"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4500004;unsigned int osAiGetLength(void){return D_A4500004;}\n"
+        },
+        "typed_local": {
+          "source_sha256": "733eaee87766a9939ba17d599d9e8a3a065f64ed3e957c797e1fb247c02eb42a",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0004"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4500004;unsigned int osAiGetLength(void){volatile unsigned int *reg = &D_A4500004;return *reg;}\n"
+        },
+        "register_array": {
+          "source_sha256": "e70e82223b5e7ea62953e60994bfa0bef3c1ac90c7be2d428da74996a433a45b",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0004"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4500004[1];unsigned int osAiGetLength(void){return D_A4500004[0];}\n"
+        }
+      }
+    },
+    "__osSpGetStatus": {
+      "region": "japan_0",
+      "name": "__osSpGetStatus",
+      "vma": 2147795184,
+      "rom_offset": 314608,
+      "original_bytes": 12,
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "original_sha256": "cdffef6fd78fbd686568fee0acd532ccb940758f852cb83e15e44aba19a741ed",
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE",
+      "trials": {
+        "named_scalar": {
+          "source_sha256": "2c1edf05f4e780dfa94824715489b8e5e9b1c43728b1c65c786258a3f1f0c231",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0010"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4040010;unsigned int __osSpGetStatus(void){return D_A4040010;}\n"
+        },
+        "typed_local": {
+          "source_sha256": "21a2e548ee7a02837a947dcc7a208c59e135f6ca8121ef537df79852b897dad8",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0010"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4040010;unsigned int __osSpGetStatus(void){volatile unsigned int *reg = &D_A4040010;return *reg;}\n"
+        },
+        "register_array": {
+          "source_sha256": "01f5ef1a9a6b09f6d1e4b70d1f31046ec07a75c73bb92dfe5351d1da8c5cc8d4",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0010"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4040010[1];unsigned int __osSpGetStatus(void){return D_A4040010[0];}\n"
+        }
+      }
+    },
+    "__osSpSetStatus": {
+      "region": "japan_0",
+      "name": "__osSpSetStatus",
+      "vma": 2147795984,
+      "rom_offset": 315408,
+      "original_bytes": 12,
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "original_sha256": "330eebe5bb4046809fe403996cd6dd002c11b2a46fc3cba6ab4a6dd9611e273b",
+      "compiler_quirk_outcome": "EXISTING_QUIRK_NOT_APPLICABLE",
+      "trials": {
+        "named_scalar": {
+          "source_sha256": "b6ce632fce18a27ae88f37ed93356e5a565537c15ccce66775ad6354a2c525f4",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0010"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4040010;void __osSpSetStatus(unsigned int value){D_A4040010=value;}\n"
+        },
+        "typed_local": {
+          "source_sha256": "7f83960d50a2b358940d053b0817ae10d5270525b6221d1ba44de9bedc97e63d",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0010"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4040010;void __osSpSetStatus(unsigned int value){volatile unsigned int *reg = &D_A4040010;*reg=value;}\n"
+        },
+        "register_array": {
+          "source_sha256": "3baf77bcf68d95556115de4a2d31c37d4516bfde6b92bfe5b1570161b9b2f4e2",
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "extent": 16,
+          "first": [
+            4,
+            "03e00008",
+            "25ce0010"
+          ],
+          "match": false,
+          "relocs": false,
+          "original_words_equal": 1,
+          "source": "extern volatile unsigned int D_A4040010[1];void __osSpSetStatus(unsigned int value){D_A4040010[0]=value;}\n"
+        }
+      }
+    }
+  },
+  "promoted_research": {
+    "jp-136-byte-addends": {
+      "target": {
+        "region": "japan_0",
+        "name": "func_801FE6DC_5BA6AC",
+        "vma": 2149574364,
+        "rom_offset": 6006444,
+        "original_bytes": 136,
+        "owner": "asm/japan_0/5B8090.s",
+        "relocation_count": 4
+      },
+      "compiler": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+      "flags": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2"
+      ],
+      "reference": "be225b549297045b88e01b7bbffa07c64079176ff864773dbf6555c00b269251",
+      "first_mismatch_class": "register assignment and object typing; original JP references several real fields of g_system but source porter conflates distinct USA linker labels with zero-addend g_system, preventing compilation",
+      "ledger": [],
+      "trials": {
+        "mapped_real_fields": {
+          "source_sha256": "54af66f96f77e0f4f4d08bb87f34c9cc9d49196490f58ddf6748f03b151f9f78",
+          "words": 34,
+          "total_words": 34,
+          "actual_bytes": 136,
+          "named_relocs": true,
+          "first_mismatch": null,
+          "exact": true,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0xAE40]; u16 mode; u8 pad2[2]; u32 x,y,z; } ROOT;\n\nextern u8 g_system[];\nvoid func_801FE6DC_5BA6AC(void) {\n  ROOT *hdr=(ROOT *)(g_system+0x30000);\n  int i;\n  u8 *p;\n  hdr->mode = 0;\n  hdr->x = 0;\n  hdr->y = 0;\n  hdr->z = 0;\n  for(i = 0; i < 10; ) {\n    p = (u8 *)g_system + i*0x28 + 0x38000;\n    i = (u16)(i+1);\n    *(u16 *)(p+0x2E50) = 0;\n    *(u32 *)(p+0x2E54) = 0;\n    *(u32 *)(p+0x2E5C) = 0;\n    *(u32 *)(p+0x2E64) = 0;\n    *(u32 *)(p+0x2E58) = 0;\n    *(u32 *)(p+0x2E60) = 0;\n    *(u32 *)(p+0x2E68) = 0;\n    *(u32 *)(p+0x2E6C) = 0;\n    *(u32 *)(p+0x2E70) = 0;\n    *(u32 *)(p+0x2E74) = 0;\n  }\n}\n"
+        },
+        "typed_pages": {
+          "source_sha256": "62f48a75bbab2bf3881b1fb730b35a9e5f9547575e2c440946a2170aafcbf289",
+          "words": 34,
+          "total_words": 34,
+          "actual_bytes": 136,
+          "named_relocs": true,
+          "first_mismatch": null,
+          "exact": true,
+          "ledger_sha256": "01232f4210c13827394d2bf718e2845d39de0f2a4471ab9fff3097e17b5f7eca",
+          "source": "typedef unsigned char u8;\ntypedef unsigned short u16;\ntypedef unsigned int u32;\ntypedef struct { u8 pad[0xAE40]; u16 mode; u8 pad2[2]; u32 x,y,z; } ROOT;\n\ntypedef struct { u8 raw[0x10000]; } Page; extern Page g_system[];\nvoid func_801FE6DC_5BA6AC(void) {\n  ROOT *hdr=(ROOT *)(g_system+3);\n  int i;\n  u8 *p;\n  hdr->mode = 0;\n  hdr->x = 0;\n  hdr->y = 0;\n  hdr->z = 0;\n  for(i = 0; i < 10; ) {\n    p = (u8 *)g_system + i*0x28 + 0x38000;\n    i = (u16)(i+1);\n    *(u16 *)(p+0x2E50) = 0;\n    *(u32 *)(p+0x2E54) = 0;\n    *(u32 *)(p+0x2E5C) = 0;\n    *(u32 *)(p+0x2E64) = 0;\n    *(u32 *)(p+0x2E58) = 0;\n    *(u32 *)(p+0x2E60) = 0;\n    *(u32 *)(p+0x2E68) = 0;\n    *(u32 *)(p+0x2E6C) = 0;\n    *(u32 *)(p+0x2E70) = 0;\n    *(u32 *)(p+0x2E74) = 0;\n  }\n}\n"
+        }
+      },
+      "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+    }
+  },
+  "notes": [
+    "No weakened relocation, compiler-flag or function-extent policy. The linked output, not altered metadata, determined eligibility.",
+    "The historical 583-candidate roster is a donor shortlist, not an exhaustive proof that no other functions can be matched. Only the verified entry is registered here.",
+    "The File19 controller and its outstanding checkpoint are independent; no source was changed for it."
+  ]
+}

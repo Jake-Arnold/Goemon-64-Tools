@@ -1,0 +1,43 @@
+[
+  {
+    "region": "japan_0",
+    "name": "func_801FE6DC_5BA6AC",
+    "vma": 2149574364,
+    "rom_offset": 6006444,
+    "original_bytes": 136,
+    "owner": "5B8090.s",
+    "relocation_count": 4,
+    "source": "func_801FE6DC_5BA6AC/candidate.c",
+    "negative_source": "func_801FE6DC_5BA6AC/negative.c",
+    "include_dir": "decomp/research/pr_cleanup_donor_20261204/func_801FE6DC_5BA6AC",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "code_sha256": "be225b549297045b88e01b7bbffa07c64079176ff864773dbf6555c00b269251",
+    "source_sha256": "54af66f96f77e0f4f4d08bb87f34c9cc9d49196490f58ddf6748f03b151f9f78",
+    "negative_sha256": "8575a09ed53907f924ce6ead84ccf98ebd0140e0eeba76331f781c7e4999d580",
+    "headers_sha256": {},
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+  }
+]
