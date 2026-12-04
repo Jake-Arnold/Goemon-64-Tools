@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026: research checkpoint — giant cutscene controller (USA `func_8020D998_677378` + Japan-0 `func_80212788_67BE78`, 34,684 B exact) & BG tilemap renderer (`func_801CC0C4_69ECE4` WIP)
+
+- **Research checkpoint only** (`stable/decomp@42419125`; canonical USA **4,014 C / 344,420 B** and Japan-0 **4,342 C / 405,360 B** unchanged; no canonical promotion claimed).
+- **100% exact native SGI IDO 5.3 (`-O2 -mips2`) `.text` + `.rodata` matches** for the single largest function in both regional ROMs (verified via `verify_cutscene_relocs.py` against pristine 32 MiB expanded ROMs + regional ELFs; both altered-behavior negative controls rejected):
+  - **USA `func_8020D998_677378`** (`676C80.s`, ROM `0x677378`): **17,348 / 17,348 B** (`4,337` insns, `0` diffs, `675` `.rel.text`, SHA-256 `22ae44a5e7dd0b11dbf6304a56b278f9d040942898abfb92622d853ec3b94430`) + **336 / 336 B `.rodata`** (`data/693770.data.s` ROM `0x6940A8`, `48` `.rel.rodata`, SHA-256 `d4cec0f71dfe7fec317609f7f2937f538ddfb06a875deb3ff6f25b2878cc5b42`). Remains research-only until dual-reference `.rodata` carving + literal-offset `D_3AE1C`/`D_3ADCA`/`D_3ADD5` comparator support lands.
+  - **Japan-0 `func_80212788_67BE78`** (`67B780.s`, ROM `0x67BE78`): **17,336 / 17,336 B** (`4,334` insns, `0` diffs, `674` `.rel.text`, SHA-256 `9b141d0959ebf89dddc6f3a9612f8e73c11dc26ac70aa570b2a039916521ae61`) + **336 / 336 B `.rodata`** (`data/698260.data.s` ROM `0x698B98`, `48` `.rel.rodata`, SHA-256 `b8c9134351610b4328a00ca3c8c0bb3aad1fe130c555e08503d71207968566e1`).
+- **USA `func_801CC0C4_69ECE4` WIP** (`69E080.s`, 1,808 B / 452 insns): Clean baseline (`wip_clean.c`) reaches 451/452 insns with all 10 callee-saved registers (`$s0..$s7, $fp, $ra`) exact and exact Case 1/Case 2 `addu $t5` sequences; diagnostic probe (`wip_probe_447ops.c`) reaches 452/452 insns / 447/452 opcodes / 316/452 exact non-stack instructions, isolating the `sll $a1, $s4, 5 -> move $t0, $a1` and 18-word post-`unk_08` stack-gap triggers. [Sources, verifier & proof](decomp/research/cutscene_677378_bg_69ece4_20261204/README.md).
+- Checks run: native IDO 5.3 `verify_cutscene_relocs.py` (USA + Japan-0 positives & negatives) and full ROM-free `python3 -m decomp.local_ci`.
+
 ## 3 December 2026: open-PR consolidation, USA Controller Pak free-space query
 
 One new USA function from PR #299 passed complete native G2 in its original mixed owner, including a changed-divisor control. USA: **4,014 C / 344,420 original bytes / 3,349 ASM**; Japan unchanged at **4,342 C / 405,360 original bytes / 3,034 ASM**. Original expanded/retail ROMs, all function identities, complete named relocations, stable globals and strict inventory verified. C11C stays ASM. No new acceptance exception. [Source, limitations and replay proofs](decomp/research/pr_consolidation_20261203/README.md). Publication requires hosted regression and branch routing at the exact merge revision.
