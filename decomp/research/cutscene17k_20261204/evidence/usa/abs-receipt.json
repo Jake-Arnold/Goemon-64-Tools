@@ -1,0 +1,63 @@
+{
+  "guarded_abs_restorations": [
+    {
+      "symbol": "D_8022B2C0_694CA0",
+      "undefined_size": 4,
+      "st_info_bytes_changed": 1,
+      "code_and_relocations_unchanged": true,
+      "source_object_sha256": "4161d0ac8ebabc7de95ef5d268ff1b2dae6e668064fec73cfc0d37815e9d835a",
+      "original_provenance_object_sha256": "81f99c2ef153dd1fb46f9a0945d945d0f020104d7b0d8080bee9ed0c53c4a167",
+      "compiler_outcome": "EXISTING_QUIRK_REPRODUCED",
+      "expected_linked_tuple": [
+        "8022b2c0",
+        "0",
+        "NOTYPE",
+        "GLOBAL",
+        "DEFAULT",
+        "ABS",
+        "D_8022B2C0_694CA0"
+      ]
+    },
+    {
+      "symbol": "D_8022B2D0_694CB0",
+      "undefined_size": 4,
+      "st_info_bytes_changed": 1,
+      "code_and_relocations_unchanged": true,
+      "source_object_sha256": "81f99c2ef153dd1fb46f9a0945d945d0f020104d7b0d8080bee9ed0c53c4a167",
+      "original_provenance_object_sha256": "6663693407b24745ae0f38e2c29827a6fd9667db979d7aece0bb516b667ddea0",
+      "compiler_outcome": "EXISTING_QUIRK_REPRODUCED",
+      "expected_linked_tuple": [
+        "8022b2d0",
+        "0",
+        "NOTYPE",
+        "GLOBAL",
+        "DEFAULT",
+        "ABS",
+        "D_8022B2D0_694CB0"
+      ]
+    },
+    {
+      "symbol": "D_8022B320_694D00",
+      "undefined_size": 4,
+      "st_info_bytes_changed": 1,
+      "code_and_relocations_unchanged": true,
+      "source_object_sha256": "6663693407b24745ae0f38e2c29827a6fd9667db979d7aece0bb516b667ddea0",
+      "original_provenance_object_sha256": "f2760989b99dccacc648b483ffa7fc2836f0585048ff1d54a461ad47e0696dfe",
+      "compiler_outcome": "EXISTING_QUIRK_REPRODUCED",
+      "expected_linked_tuple": [
+        "8022b320",
+        "0",
+        "NOTYPE",
+        "GLOBAL",
+        "DEFAULT",
+        "ABS",
+        "D_8022B320_694D00"
+      ]
+    }
+  ],
+  "exactly_three_st_info_bytes_only": true,
+  "candidate_text_and_pool_bytes_unchanged": true,
+  "candidate_text_and_pool_relocations_unchanged": true,
+  "original_object_sha256": "4161d0ac8ebabc7de95ef5d268ff1b2dae6e668064fec73cfc0d37815e9d835a",
+  "linked_input_sha256": "f2760989b99dccacc648b483ffa7fc2836f0585048ff1d54a461ad47e0696dfe"
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "func_8020D998_677378",
+    "region": "usa",
+    "rom_offset": 6779768,
+    "vma": 2149636504,
+    "original_bytes": 17348,
+    "owner": "676C80.s",
+    "section": "file_18",
+    "source": "sources/usa/func_8020D998_677378/candidate.c",
+    "negative_source": "sources/usa/func_8020D998_677378/negative.c",
+    "source_sha256": "2d072fabdc2c9a266bb893d217cb56ba4a168db81f7760279b2efca7f2bdbce9",
+    "negative_sha256": "7fe46ee89347dc4d28a3929a087346931c716d207553089db790db5ed50dad5f",
+    "code_sha256": "22ae44a5e7dd0b11dbf6304a56b278f9d040942898abfb92622d853ec3b94430",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/cutscene17k_20261204",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED"
+  }
+]

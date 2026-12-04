@@ -4055,6 +4055,51 @@
         "proof": "results/japan_0_pr_cleanup_japan1_g2_20261204.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "cutscene17k_dual_ref",
+      "namespace": "cutscene17k_dual_ref",
+      "base_commit": "346fd48ca87a1ecbe50a3fb929b50a723f319332",
+      "research_dir": "research/cutscene17k_20261204",
+      "usa": {
+        "added": 1,
+        "bytes": 17348,
+        "manifest_sha256": "febad29e2c7a3e560c6e7c380d010845f3322c186a324588747ea58b69380ebe",
+        "prior_elf_sha256": "9af3dea518f2b03642fe2f878f6c9d6d01a13bf4d19035ab02887d9d13377d50",
+        "elf_sha256": "e3a6fac3c7ac8a0762d48f896204f5e3427d38bcc8dfbf9ec8c9bdfc96a689b5",
+        "guarded_abs": [
+          [
+            "src/cutscene17k_dual_ref/usa_candidate.c.o",
+            "D_8022B2C0_694CA0"
+          ],
+          [
+            "src/cutscene17k_dual_ref/usa_candidate.c.o",
+            "D_8022B2D0_694CB0"
+          ],
+          [
+            "src/cutscene17k_dual_ref/usa_candidate.c.o",
+            "D_8022B320_694D00"
+          ]
+        ],
+        "proof": "results/usa_cutscene17k_dual_ref_g2_20261204.json",
+        "sdk_flags": {},
+        "relocs_before": 82080,
+        "relocs_after": 82118,
+        "relocation_sha": "a02d305dfca2b8450eb03e135979397956383d5151cc73fb1c2fa0b49bd37734"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 17336,
+        "manifest_sha256": "f83f7c03466bf59424f9d92b390fa0d32b0b160c59e145487a7d5d876d8571f6",
+        "prior_elf_sha256": "0b050ef56c362a1523777fae986ae203655a726e6e006797f20a104bc3938d86",
+        "elf_sha256": "6177bb3b58123dfda525db0b69842a167016abfa276497b90d3506c19495112e",
+        "guarded_abs": [],
+        "proof": "results/japan_0_cutscene17k_dual_ref_g2_20261204.json",
+        "sdk_flags": {},
+        "relocs_before": 80652,
+        "relocs_after": 80690,
+        "relocation_sha": "af75ff9af2655a009b8dcefcdd51028b054948bdc55bd5adcd005411ee12ab99"
+      }
     }
   ],
   "frozen_usa_before_registry": {
