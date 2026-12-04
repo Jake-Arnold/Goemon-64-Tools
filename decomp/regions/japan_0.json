@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 1323,
-    "accepted_original_C": 4342,
-    "accepted_original_bytes": 405360,
-    "asm_remaining": 3034,
+    "new_original_C": 1324,
+    "accepted_original_C": 4343,
+    "accepted_original_bytes": 405496,
+    "asm_remaining": 3033,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1386,7 +1386,8 @@
       "skybox_background_wave2",
       "astra_sweep_jp137_20261203",
       "astra_sweep1000_20261203",
-      "astra_sweep2_1000_20261203"
+      "astra_sweep2_1000_20261203",
+      "pr_cleanup_japan1"
     ]
   }
 }

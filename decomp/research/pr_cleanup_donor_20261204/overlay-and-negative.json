@@ -1,0 +1,34 @@
+{
+  "loaded_sections_equal": 1091,
+  "all_loaded_section_contents_equal_to_original_ROM": true,
+  "section_identities_digest_sha256": "5766bba43f3a57fdb018be75b51622a402fd61710b96912388eceb2b3ec88392",
+  "checked_section_fields": [
+    "byte_length",
+    "byte_sha256",
+    "name",
+    "named_relocations",
+    "named_relocations_sha256",
+    "rom_offset",
+    "vma"
+  ],
+  "candidate_section": {
+    "name": ".file_11",
+    "rom_offset": 5819232,
+    "vma": 2149387152,
+    "byte_length": 264896,
+    "byte_sha256": "24effe45991bd22db6c21442dc787824506f1844e1b8c119981a87123c4ac898",
+    "named_relocations": 8718,
+    "named_relocations_sha256": "1e17db2525bea9e857eb06fd2369b72f6925906c0d9287adad9ae86c9222ce2e"
+  },
+  "candidate_name": "func_801FE6DC_5BA6AC",
+  "original_vma": "0x801fe6dc",
+  "original_rom": "0x5ba6ac",
+  "original_bytes": 136,
+  "all_original_positive_extents_exact": true,
+  "positive_functions": 7376,
+  "all_predecessor_function_identities_including_zero": 7396,
+  "original_code_sha256": "be225b549297045b88e01b7bbffa07c64079176ff864773dbf6555c00b269251",
+  "linked_shortened_loop_sha256": "ca9fa0871173c162118d93ca11c78e5a0901aa91c1e55bc8b36145e13a9c3ec9",
+  "linked_negative_first_difference": 64,
+  "changed_semantics": "iterate 9 rather than 10 entries"
+}

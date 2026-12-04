@@ -1,0 +1,28 @@
+{
+  "base": "424191253433bf65cb3d42af8121800e68acb26c",
+  "base_tree": "a9b5ab6bb4848569b53a3c874b3bd92a0d676331",
+  "archive_workflow": 47219030444,
+  "archive_artifact": 15780742106,
+  "archive_zip_sha256": "94c32c48ff4196e9b18b6ca9e4a7d1de382fe3834a06ab2ba1421f3eb291908d",
+  "archive_tar_sha256": "f6327db238cd2a1f5a4baa22bb922913cfc3079e0f0f733b049fd5123ad76f59",
+  "pinned_predecessor_files": {
+    "decomp/manifest.json": "89130136e15317d33f14a1ec9eb10e606dcab2f9209411ce16eab6dd8eb200f7",
+    "decomp/results/combined.json": "4374e8a094622f5c15fc0b3421337aa632a2e2ea63104edd40e04f0c005acd4d",
+    "decomp/results/inventory.json": "cd98f3bf331eec94319a106ae96d29a60881e44b656a1ec7922a8f9385034525",
+    "decomp/regions/japan_0.json": "9950af49fefe8801a99e56adffe304b06a9ffff96ddf228248129519596d80ef",
+    "decomp/batches/registry.json": "4e392092b82d17d48282648f6e4c5bbacc9bcb77642a2edaccb56cb927afce4a"
+  },
+  "donor_region": "USA",
+  "donor_name": "func_801F97D4_5B56E4",
+  "source_PR": 190,
+  "authenticated_donor_source": "src/file11_camera_reset_5b56e4.c",
+  "Japanese_owner": "asm/japan_0/5B8090.s",
+  "new_g2": {
+    "usa": 0,
+    "japan_0": 1
+  },
+  "new_bytes": {
+    "usa": 0,
+    "japan_0": 136
+  }
+}

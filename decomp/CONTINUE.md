@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+
+## 4 December 2026: PR-backlog donor replay, Japan +1 (136 bytes)
+
+The independently replayed Japanese overlay reset `func_801FE6DC_5BA6AC` matches all 34 MIPS words and four original named relocations. The USA donor was already canonical. Both regional expanded images and retail recompressions are byte-exact; no symbols, relocations or compiler flags were patched. The Japanese count is **4,343 C / 405,496 bytes / 3,033 ASM**. USA stays **4,014 C / 344,420 bytes / 3,349 ASM**. No gameplay interpretation beyond the observed field resets is claimed. No other research target is promoted. The full hosted regression must pass on the actual merge revision before publication.
+
+[Native proof, source and remaining donors](research/pr_cleanup_donor_20261204/README.md).
+
 ## 3 December 2026: open-PR consolidation, USA Controller Pak free-space query
 
 One new USA function from PR #299 passed complete native G2 in its original mixed owner, including a changed-divisor control. USA: **4,014 C / 344,420 original bytes / 3,349 ASM**; Japan unchanged at **4,342 C / 405,360 original bytes / 3,034 ASM**. Original expanded/retail ROMs, all function identities, complete named relocations, stable globals and strict inventory verified. C11C stays ASM. No new acceptance exception. [Source, limitations and replay proofs](research/pr_consolidation_20261203/README.md). Publication requires hosted regression and branch routing at the exact merge revision.
