@@ -1,0 +1,147 @@
+[
+  {
+    "name": "func_80001D60_2960",
+    "rom_offset": 10592,
+    "vma": 2147491168,
+    "original_bytes": 52,
+    "relocation_count": 2,
+    "usa_donor": "func_80001DC0_29C0"
+  },
+  {
+    "name": "func_80001D94_2994",
+    "rom_offset": 10644,
+    "vma": 2147491220,
+    "original_bytes": 92,
+    "relocation_count": 3,
+    "usa_donor": "func_80001DF4_29F4"
+  },
+  {
+    "name": "func_80001DF0_29F0",
+    "rom_offset": 10736,
+    "vma": 2147491312,
+    "original_bytes": 96,
+    "relocation_count": 4,
+    "usa_donor": "func_80001E50_2A50"
+  },
+  {
+    "name": "func_801D6994_601414",
+    "rom_offset": 6296596,
+    "vma": 2149411220,
+    "original_bytes": 68,
+    "relocation_count": 4,
+    "usa_donor": "func_801D1264_5FC644"
+  },
+  {
+    "name": "func_801E31F8_60DC78",
+    "rom_offset": 6347896,
+    "vma": 2149462520,
+    "original_bytes": 60,
+    "relocation_count": 3,
+    "usa_donor": "func_801DDABC_608E9C"
+  },
+  {
+    "name": "func_801E4D00_60F780",
+    "rom_offset": 6354816,
+    "vma": 2149469440,
+    "original_bytes": 76,
+    "relocation_count": 0,
+    "usa_donor": "func_801DF5C4_60A9A4"
+  },
+  {
+    "name": "func_801D3CF8_6421E8",
+    "rom_offset": 6562280,
+    "vma": 2149399800,
+    "original_bytes": 84,
+    "relocation_count": 4,
+    "usa_donor": "func_801CE5C8_63D418"
+  },
+  {
+    "name": "func_801D3F6C_64245C",
+    "rom_offset": 6562908,
+    "vma": 2149400428,
+    "original_bytes": 104,
+    "relocation_count": 5,
+    "usa_donor": "func_801CE83C_63D68C"
+  },
+  {
+    "name": "func_801D4054_642544",
+    "rom_offset": 6563140,
+    "vma": 2149400660,
+    "original_bytes": 148,
+    "relocation_count": 4,
+    "usa_donor": "func_801CE924_63D774"
+  },
+  {
+    "name": "func_801D6090_644580",
+    "rom_offset": 6571392,
+    "vma": 2149408912,
+    "original_bytes": 76,
+    "relocation_count": 4,
+    "usa_donor": "func_801D0960_63F7B0"
+  },
+  {
+    "name": "func_801D60DC_6445CC",
+    "rom_offset": 6571468,
+    "vma": 2149408988,
+    "original_bytes": 76,
+    "relocation_count": 4,
+    "usa_donor": "func_801D09AC_63F7FC"
+  },
+  {
+    "name": "func_801D6584_644A74",
+    "rom_offset": 6572660,
+    "vma": 2149410180,
+    "original_bytes": 108,
+    "relocation_count": 4,
+    "usa_donor": "func_801D0E54_63FCA4"
+  },
+  {
+    "name": "func_801D669C_644B8C",
+    "rom_offset": 6572940,
+    "vma": 2149410460,
+    "original_bytes": 96,
+    "relocation_count": 4,
+    "usa_donor": "func_801D0F6C_63FDBC"
+  },
+  {
+    "name": "func_801E812C_65661C",
+    "rom_offset": 6645276,
+    "vma": 2149482796,
+    "original_bytes": 64,
+    "relocation_count": 0,
+    "usa_donor": "func_801E29FC_65184C"
+  },
+  {
+    "name": "func_801D1100_6A1C30",
+    "rom_offset": 6954032,
+    "vma": 2149388544,
+    "original_bytes": 84,
+    "relocation_count": 1,
+    "usa_donor": "func_801CB9D0_69D140"
+  },
+  {
+    "name": "func_08000000_72D9C0",
+    "rom_offset": 7526848,
+    "vma": 134217728,
+    "original_bytes": 144,
+    "relocation_count": 13,
+    "usa_donor": "func_08000000_7295A0"
+  },
+  {
+    "name": "func_080016A4_736B44",
+    "rom_offset": 7564100,
+    "vma": 134223524,
+    "original_bytes": 204,
+    "relocation_count": 18,
+    "usa_donor": "func_080014F0_7327A0"
+  },
+  {
+    "name": "func_08000BC4_7414A4",
+    "rom_offset": 7607460,
+    "vma": 134220740,
+    "original_bytes": 152,
+    "relocation_count": 0,
+    "usa_counterpart": "func_08000C18_73D228",
+    "method": "independent regional reconstruction: JP 152 bytes versus USA 72; not a source transplant"
+  }
+]

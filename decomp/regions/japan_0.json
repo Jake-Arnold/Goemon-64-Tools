@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 631,
-    "accepted_original_C": 3650,
-    "accepted_original_bytes": 277636,
-    "asm_remaining": 3726,
+    "new_original_C": 1325,
+    "accepted_original_C": 4344,
+    "accepted_original_bytes": 422832,
+    "asm_remaining": 3032,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1377,7 +1377,18 @@
       "exec_batch17_30",
       "exec_batch18_51",
       "exec_batch19_102",
-      "exec_batch20_84"
+      "exec_batch20_84",
+      "exec_batch21_18",
+      "exec_batch22_50",
+      "exec_batch23_49",
+      "skybox_tile_22798",
+      "exec_batch24_44",
+      "skybox_background_wave2",
+      "astra_sweep_jp137_20261203",
+      "astra_sweep1000_20261203",
+      "astra_sweep2_1000_20261203",
+      "pr_cleanup_japan1",
+      "cutscene17k_dual_ref"
     ]
   }
 }

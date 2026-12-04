@@ -1,0 +1,2 @@
+typedef struct {char pad[0x20];float value;} Child;typedef struct {char pad[0x18];Child *child;} Mid;typedef struct {Mid *mid;char pad[0x94];unsigned int count;} State;
+void func_801DF5C4_60A9A4(State *s){Mid *m=s->mid;Child *c=m->child;c->value=s->count/100.0;}

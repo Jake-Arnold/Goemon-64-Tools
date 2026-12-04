@@ -198,6 +198,52 @@ def predecessor(m: dict, root: Path = ROOT, rom: bytes | None = None) -> list[di
     return before
 
 
+def named_relocation_head(reg: dict, region: str, *, before_batch: str | None = None) -> dict:
+    """Effective named-link identity for an exact predecessor in the registry chain."""
+    base = reg[f"base_{region}"]
+    head = {"elf_sha256": base["elf_sha256"], "count": base["relocs"], "sha": base["relocation_sha"]}
+    for batch in reg["batches"]:
+        if batch["id"] == before_batch:
+            break
+        cfg = batch.get(region)
+        if cfg is None:
+            continue
+        need(cfg["prior_elf_sha256"] == head["elf_sha256"], f"{batch['id']} {region} broken ELF chain")
+        need(cfg.get("relocs_before", base["relocs"]) == head["count"], f"{batch['id']} {region} broken named relocation chain")
+        count = cfg.get("relocs_after", base["relocs"])
+        sha_ = cfg.get("relocation_sha", base["relocation_sha"])
+        need(type(count) is int and count > 0 and isinstance(sha_, str) and re.fullmatch(r"[0-9a-f]{64}", sha_) is not None,
+             f"{batch['id']} {region} malformed named relocation fingerprint")
+        head = {"elf_sha256": cfg["elf_sha256"], "count": count, "sha": sha_}
+    return head
+
+
+def ordinary_relocation_fields(proof: dict, head: dict) -> dict:
+    """Prepare/pin an ordinary batch only when the entire named link has not changed."""
+    need(proof.get("prior_elf_sha256") == head["elf_sha256"], "ordinary trial is not bound to the verified named predecessor ELF")
+    need(proof.get("semantic_relocations_exact") is True
+         and proof.get("relocations_removed") == [] and proof.get("relocations_added") == [],
+         "ordinary trial changed the named relocation multiset")
+    need(proof.get("semantic_relocations_before") == head["count"]
+         and proof.get("semantic_relocations_after") == head["count"]
+         and proof.get("semantic_relocation_sha256") == head["sha"],
+         "ordinary trial named relocation count/fingerprint differs from the verified predecessor")
+    return {"relocs_before": head["count"], "relocs_after": head["count"], "relocation_sha": head["sha"]}
+
+
+def proven_named_relocation_head(region: str, root: Path = ROOT) -> dict:
+    """Validate the canonical receipts before using an inherited fingerprint."""
+    reg = load_registry(root)
+    if any(region in b for b in reg["batches"]):
+        if region == "usa":
+            usa_documents(root)
+        elif region == "japan_0":
+            validate_jp(root)
+        else:
+            raise ValueError("Unknown canonical region")
+    return named_relocation_head(reg, region)
+
+
 def validate_native_proof(
     batch: dict,
     region: str,
@@ -209,6 +255,18 @@ def validate_native_proof(
 ) -> dict:
     cfg = batch[region]
     fs = batch_rows(batch, region, root)
+    if batch["namespace"] == "aswfile3":
+        from . import file_table_mixed3
+        need(region == "usa", "mixed file table is USA-only")
+        file_table_mixed3.validate_evidence(fs, proof.get("mixed_file_table"))
+    if batch["namespace"] == "prreturn1":
+        from . import return_zero_mixed1
+        need(region == "usa", "mixed return_zero is USA-only")
+        return_zero_mixed1.validate_evidence(fs, proof.get("mixed_return_zero"))
+    cutscene_dual_reference = batch["namespace"] == "cutscene17k_dual_ref"
+    if cutscene_dual_reference:
+        from .research.cutscene17k_20261204 import adapter
+        adapter.check_proof(region, fs, batch, proof)
     byname = {f["name"]: f for f in fs}
     old = len(prior_names)
     n = cfg["added"]
@@ -237,10 +295,19 @@ def validate_native_proof(
     }
     for k, v in expected.items():
         need(proof.get(k) == v, f"{batch['id']} {region} proof field {k}")
-    for k in ("expanded_rom_exact", "retail_exact", "function_identity_exact", "globals_exact", "ownership_exact", "semantic_relocations_exact"):
+    for k in ("expanded_rom_exact", "retail_exact", "function_identity_exact", "globals_exact", "ownership_exact"):
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
-    for k in ("errors", "blocked", "function_removed", "function_added", "relocations_added", "relocations_removed", "globals_removed", "globals_added"):
+    for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
+    if not cutscene_dual_reference:
+        need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
+        for k in ("relocations_added", "relocations_removed"):
+            need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
+        prev = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
+        fields = ordinary_relocation_fields(proof, prev)
+        for k, v in fields.items():
+            default = base_cfg["relocation_sha"] if k == "relocation_sha" else base_cfg["relocs"]
+            need(cfg.get(k, default) == v, f"{batch['id']} {region} did not preserve its proven named predecessor {k}")
     need(proof.get("first_rom_mismatch") is None, f"{batch['id']} {region} rom mismatch")
     need(len(proof["native"]) == n and {x["name"] for x in proof["native"]} == set(byname), f"{batch['id']} {region} native records")
     for x in proof["native"]:

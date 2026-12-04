@@ -1,0 +1,50 @@
+{
+  "source": "PR #299, 482832dbd3764154d408141fc69d6a1ddb357644",
+  "base_commit": "d623c8872fd7b515c0a6d0a2875f8ef1b3b5d457",
+  "status": "PASSED",
+  "usa_independent_original_address": {
+    "name": "func_80023788_24388",
+    "region": "usa",
+    "rom_offset": 148360,
+    "vma": 2147628936,
+    "original_bytes": 104,
+    "status": "PASSED",
+    "positive_sha256": "94ca59c0fc7d7e3c7b78afc905be8f20f49d4a1338cd822de5ac82dd5b819318",
+    "negative_sha256": "e9883d34a3b5e90556c526751186ef5e6192b848d5f5103c72d94777c6042a16",
+    "named_relocations": 6
+  },
+  "usa_complete_predecessor_func_metadata_identical": true,
+  "usa_all_positive_original_function_addresses_count": 7376,
+  "usa_raw_pristine_preexisting_extent_delta": {
+    "name": "func_8003F6E8_402E8",
+    "raw": 48,
+    "canonical_predecessor_and_successor": 56
+  },
+  "usa_semantic_relocations_exact": true,
+  "usa_all_loaded_sections_exact": 1091,
+  "containing_section": {
+    "name": ".main",
+    "rom_offset": 4176,
+    "vma": 2147484752,
+    "byte_length": 515024,
+    "byte_sha256": "510fb4239caf7895cc4afdfc9b624ce21d0217005f4dfe5de47ad98a92621974",
+    "named_relocations": 14922,
+    "named_relocations_sha256": "0de7381b33aacb3c7970a025baa563c3aa84f95933e082e2c60459b8f4a9a09c"
+  },
+  "japan_unchanged": {
+    "region": "japan_0",
+    "changed": false,
+    "sha256_pinned_canonical_elf": "3474203900d0ee026047cbb0a0d9d1a846a952ff3ed0f4a49ff512109e320d43",
+    "expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "retail_sha1": "9843ee979b5f6c80f5eda85df0baed9ae7c4e73b",
+    "retail_exact_vs_original": true,
+    "expanded_exact_vs_original": true,
+    "positive_original_func_identities": 7376,
+    "matching_c": 4342,
+    "semantic_relocations": 80652,
+    "semantic_relocations_sha256": "a4094a4a38467b3f5369dd6d123a0194d43a0fb0be8dbf50a005395b6cb67354",
+    "stable_globals": 26393,
+    "positive_func_extents_match_pristine": true,
+    "unchanged_sha_means_no_single_rel_or_global_changed": true
+  }
+}

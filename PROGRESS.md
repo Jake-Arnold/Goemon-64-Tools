@@ -1,7 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
-> **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
-> Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
+## 4 December 2026 — Semantic audit of merged PRs #322–335 (metadata only)
+
+- Rechecked stable/decomp `7fff243b04a5928058ff734cf87bedf47d1a4a61`, authenticated source archive 15851970987 and exact Git tree `ecc683329f68bc3f53701cfec80bd1bacba10d4e`; stable hosted regression succeeded. Integrated [semantic follow-up](decomp/semantics/DELTA_REVIEW_20261204.md), the 90 curated regional records, 943 source-pinned structural records, 22 reviewed regional pairs and 68 cutscene phase records. USA 4,015 / 361,768 B, JP 4,344 / 422,832 B; no native ownership or proof change. Prior #320 note preserved byte-for-byte; JP rice-ball recovery counterpart now identified with USA-only action guard. Exact original ZIP source files verified by Git blob identity.
+- Prior standalone review tests passed against earlier inventory kit; combined inventory and mandatory hosted regression/routing must pass on this updated PR before merge. Native IDO, ROM and gameplay tests NOT_RUN. Next: resolve individual cutscene identity, event and actor hypotheses with live controls, and unclassified structural records. Historical semantic milestones retained below without deleting stable progress.
 
 ## 1 December 2026 — Gameplay interaction semantic consolidation (metadata only)
 
@@ -11,6 +13,130 @@
 ## 1 December 2026 — Gameplay interaction semantic research (metadata only; historical PR #320 entry)
 
 - Added [gameplay interaction notes](docs/GAMEPLAY_INTERACTION_RESEARCH_20261201.md): probable Dogo Hot Springs timed HP recovery (pending Batch #19), likely automatic rice-ball recovery (merged Batch #17), and follow-up actor/waypoint/event/durability leads. Pinned source links, evidence and negative-control plans distinguish observed code from unverified scene/action identities. No source, proof, canonical counts, or toolkit permissions changed. Native/runtime tests not run; review and hosted CI pending.
+
+## 28 November 2026 — Refined semantic purpose confidence (metadata only)
+
+- Rechecked stable/decomp 997dc92c69ef8170a14eae4b4086a78aca6f0dd8 and PR #308 head 9ba1475ba5a0988700315f3a8d01058fad4a1225; verified the source archive checksum and stable Git tree. Separate implementation confidence from purpose confidence and scope. Added 124 regional source reviews (245 curated total), 25 additional reviewed pairs (70 total), and 733 static identified-callee leads. Role confidence USA 82 Confirmed / 435 High / 4 Medium / 3,008 Unknown; Japan 60 / 412 / 3 / 2,918. Counts unchanged: USA 3,529 C / 259,300 B, JP 3,393 C / 240,424 B. No-op purpose stays Unknown; 751 resource wrappers describe a family, not actor identities.
+- Targeted semantic tests 7/7 PASS, deterministic regeneration PASS, canonical census/byte reconciliation PASS. Additional local promotion-integrity command did not complete in the session's execution window; hosted full regression remains the required gate. Native IDO/ROM/gameplay NOT_RUN (metadata only). Next: use dependency leads to resolve exact actor and transition roles with original caller/placement/runtime evidence.
+
+## 27 November 2026 — Canonical semantic inventory (metadata only)
+
+- Verified live stable/decomp 997dc92c69ef8170a14eae4b4086a78aca6f0dd8 and authenticated source archive tree 74871f952d9eea15e551997f1c7d0d93ea09564e. Existing promotion integrity and batch registry PASS: USA 3,529 / 259,300 B; Japan 3,393 / 240,424 B. No G2 delta.
+- Added a reproducible ROM-free semantic index covering all 6,922 reconstructed functions, with confidence counts USA 330 Confirmed / 421 High / 202 Medium / 2,576 Unknown; JP 313 / 415 / 480 / 2,185. 121 curated regional annotations, 45 reviewed counterpart pairs, 247 equal-digest candidate pairs, five structures and 27 field observations. 5,963 hash-pinned source bodies resolved. Automatic classifications and named-call references describe local behaviour only; no complete gameplay or dynamic call graph claim. See decomp/semantics/README.md.
+- Targeted semantic tests 5/5 PASS; native IDO and fresh ROM/gameplay proof NOT_RUN (no executable or canonical proof changes). Required hosted full ROM-free CI and branch routing must pass before merge. Next: review Unknown functions by subsystem, validate inferred fields and runtime roles.
+
+## 4 December 2026: cutscene test discovery follow-up
+
+- Use absolute imports in the two new ROM-free test modules so the hosted suite can discover them as top-level modules. Twelve focused controls pass in the same discovery mode. Native sources, proof receipts and acceptance checks are unchanged.
+
+
+## 4 December 2026 — USA/Japan-0 cutscene controller native G2 candidate
+
+Two exact original File 18 functions from research PR #332: USA func_8020D998_677378 (17,348 B), Japan-0 func_80212788_67BE78 (17,336 B). The unrelated tilemap renderer and its research PR are unchanged. Predicted canonical totals: USA 4,015 C / 361,768 B / 3,348 ASM; Japan-0 4,344 C / 422,832 B / 3,032 ASM.
+
+Exact stock IDO 5.3 object and complete independent original-Splat dual references; original expanded and recompressed retail ROMs match in full. The pinned native and shadow relocation multisets are identical with exactly 60 removed and 98 added vs named predecessor in each region. No changes outside these original text/pool bounds. All 7,376 original function identities, USA 26,714/Japan-0 26,393 stable globals and allocated sections are unchanged; exact one-function ownership change per region. Five compiled wrong-source/shape controls per region rejected. USA only: three authenticated existing ABS NOTYPE restoration bytes, no code/data/relocation edits. The ordinary named comparator remains unchanged for all other batches. The next ordinary batch inherits and persists the exact verified predecessor named fingerprint; stale defaults or an unequal named multiset are rejected.
+
+[Sources and reproducible receipts](decomp/research/cutscene17k_20261204/README.md). Candidate acceptance requires full hosted regression and branch routing at the exact merge ref; no gameplay claim.
+
+## 4 December 2026: PR-backlog donor replay, Japan +1 (136 bytes)
+
+The independently replayed Japanese overlay reset `func_801FE6DC_5BA6AC` matches all 34 MIPS words and four original named relocations. The USA donor was already canonical. Both regional expanded images and retail recompressions are byte-exact; no symbols, relocations or compiler flags were patched. The Japanese count is **4,343 C / 405,496 bytes / 3,033 ASM**. USA stays **4,014 C / 344,420 bytes / 3,349 ASM**. No gameplay interpretation beyond the observed field resets is claimed. No other research target is promoted. The full hosted regression must pass on the actual merge revision before publication.
+
+[Native proof, source and held research](decomp/research/pr_cleanup_donor_20261204/README.md).
+
+## 3 December 2026: open-PR consolidation, USA Controller Pak free-space query
+
+One new USA function from PR #299 passed complete native G2 in its original mixed owner, including a changed-divisor control. USA: **4,014 C / 344,420 original bytes / 3,349 ASM**; Japan unchanged at **4,342 C / 405,360 original bytes / 3,034 ASM**. Original expanded/retail ROMs, all function identities, complete named relocations, stable globals and strict inventory verified. C11C stays ASM. No new acceptance exception. [Source, limitations and replay proofs](decomp/research/pr_consolidation_20261203/README.md). Publication requires hosted regression and branch routing at the exact merge revision.
+
+> **Historical archive:** All pre-rotation entries (965 KB verbatim) are preserved in [docs/archive/PROGRESS_HISTORY_20261126.md](docs/archive/PROGRESS_HISTORY_20261126.md).
+> Keep this file concise (rolling active milestones only; archive older entries when approaching ~25 KB so agent sessions do not load hundreds of kilobytes of history).
+
+## 3 December 2026: second 1,000-target native matching sweep
+
+Full original native G2 from `stable/decomp@effb8aa668db`: **255 of 255** isolated exact matches passed production verification.
+
+| Region | New functions | New original bytes | Candidate total C | Original C bytes | Remaining ASM |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| usa | 31 | 6,956 | 4,013 | 344,316 | 3,350 |
+| japan_0 | 224 | 41,696 | 4,342 | 405,360 | 3,034 |
+
+Both complete 32 MiB expanded images and 16 MiB recompressed retail ROMs are byte-exact. The original 7,376 positive-size ELF function identities, named relocations, stable globals and original overlays remain exact in each region. Every promoted candidate has its own compiled changed-behaviour control; all were rejected. No new compiler workaround, game asset data, or gameplay claim is introduced.
+
+Hosted full ROM-free regression and branch routing must pass on the exact PR merge revision before publication. Until then the listed totals are local candidate counts.
+
+[Sources, exact predecessor pins and replay proof](decomp/research/astra_sweep2_1000_20261203/README.md)
+
+## 3 December 2026: 1,000-target native matching sweep promotion
+
+Full native G2 against `stable/decomp@b8e2f96e703a`; 341 of 344 isolated matches passed complete combined production verification.
+
+- [usa: 88 C functions, 14,952 bytes](decomp/results/usa_astra_sweep1000_20261203_g2_20261203.json); canonical 3,982 C / 337,360 original bytes / 3,381 ASM remaining. ELF SHA-256 `4dddf65dfb2fd629c4e74d9b107b64db5bba043da3a88b592e925dbdc0f043bf`.
+- [japan_0: 253 C functions, 48,656 bytes](decomp/results/japan_0_astra_sweep1000_20261203_g2_20261203.json); canonical 4,118 C / 363,664 original bytes / 3,258 ASM remaining. ELF SHA-256 `3b50dc2f826655c2865d7bd3fb8451872454098bd0dbcd2ebd4e314108efd4f0`.
+
+The complete expanded and recompressed retail images, 7,376 original positive-size FUNC entries per region, the full named semantic relocation multisets and stable global metadata remain exact. Each compiled changed-source control was rejected. The three original interior entries remain assembly-owned (USA 0x6D2BAC; Japan 0x6D75BC and 0x709CE4). No ROMs, original ASM, compiler, binary or gameplay report is distributed. Hosted full regression and branch routing must pass before merge.
+
+## 3 December 2026: native sweep promotion
+
+Full native G2 against `stable/decomp@b204caf86da5`. Scoped batches and receipts:
+
+- [usa: 26 C functions, 3,032 bytes](decomp/results/usa_astra_sweep_usa26_20261203_g2_20261203.json) (`astra_sweep_usa26_20261203`).
+- [usa: 3 C functions, 240 bytes](decomp/results/usa_astra_sweep_usa3mixed_20261203_g2_20261203.json) (`astra_sweep_usa3mixed_20261203`).
+- [japan_0: 137 C functions, 20,528 bytes](decomp/results/japan_0_astra_sweep_jp137_20261203_g2_20261203.json) (`astra_sweep_jp137_20261203`).
+
+Canonical successor totals:
+
+- USA: 3,894 reconstructed C, 322,408 original bytes, 3,469 remaining ASM. ELF SHA-256 `745180aa0ba7ca3d053c3a92dfffb65b0084ba3a7b5b22974f5c9af6d2fbb52b`.
+- Japan-0: 3,865 reconstructed C, 315,008 original bytes, 3,511 remaining ASM. ELF SHA-256 `9e5ea04d6c28d93e77ee9a89acfb3257ce54b48aaec6d7d6caf7a05b3ddd1dc8`.
+
+Full expanded and recompressed retail images match the supplied originals. All 7,376 FUNC identities, absolute VMAs, semantic relocation multisets, stable globals, and exact new marker removals were checked. Japan 0x6B13B0 stays ASM. No ROM, prior ASM, compiler, or executable is distributed. No emulator gameplay claim.
+
+## 3 December 2026 — Skybox background wave 2 (`skybox_background_wave2`, USA +7 / Japan-0 +7)
+
+- Authenticated `stable/decomp@34e05cff` after Batch #24 merged, SHA-pinned source artifact 15702615012, pinned original upstream and SGI IDO 5.3. Reconstructed both canonical predecessors to their exact recorded ELF hashes; no ownership overlap with Batch #24. Earlier isolated and complete original-owner/pristine-ROM checks passed; the initial G2 on 5f8c1576 was superseded by a fresh native G2 on the new base.
+- Both regional `decomp.run_promotion --activate` trials passed all 14 native positive and 14 altered-source negative checks, full expanded and recompressed retail ROM equality, 7,376 ELF function identities, semantic relocations (USA 82,080 / Japan 80,652), stable globals (26,714 / 26,393), exact ownership and strict inventory. Seven functions and 4,952 bytes added per region. No new compiler finding; no additional guarded undefined-ABS restorations. Existing USA inline-label metadata restoration retained. Initialization remains ASM; previously accepted viewport/wrap/tile routines not counted twice.
+- Candidate totals: USA 3,865 reconstructed C / 319,136 B / 3,498 ASM (3,878 C including 13 upstream); Japan-0 3,728 C / 294,480 B / 3,648 ASM. `decomp.promotion_integrity --validate` and `decomp.batch_registry` PASS (26 registered batches). Hosted full ROM-free regression and branch routing required before merge. [Source provenance and proof](decomp/research/skybox_background_wave2_20261202/README.md).
+
+## 3 December 2026 — Combined Waves 27 + 28 6× Neon Low Batch #24 (`exec_batch24_44`, USA +25 / Japan +19 — USA 3,858 C & >314 KB!)
+
+- Authenticated live `stable/decomp@5f8c1576` (after PR #326 / `skybox_tile_22798` passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).
+- Combined Swarm Waves 27 + 28 (`12× fresh gemini-4-neon-low` workers `jp27-1`–`jp27-6` & `n28-1`–`n28-6`, hard 2-attempt cap): Wave 27 (60 untouched single-`jr` Japan targets `diff_words 11–18`) matched **8** direct standard-`-O2` Japan functions + **5** zero-token JP→USA mirrors; Wave 28 (60 untouched large single-`jr` USA targets `diff_words 44–46` from `harvest-batch21-pool`) matched **20/60 (33.3%)** direct standard-`-O2` USA functions (incl. 364 B `func_80217558_5D2A28`) + **11** zero-token USA→JP mirrors = **44 total pure standard-`-O2` verified functions (+7,136 B)** — pushing **USA to `3,858` C (`314,184 B`, `3,505` remaining ASM; `3,871 / 7,376 = 52.48%` incl. 13 upstream)** and **Japan to `3,721` C (`289,528 B`, `3,655` remaining ASM; `50.45%`)**.
+- Standalone `python3 -m decomp.run_promotion --activate` passed full native G2 in both regions on the first try with **zero edits** to `verify.py`, `promotion_integrity.py`, `local_ci.py`, or existing test files:
+  - **USA (+25 / +4,164 B → 3,858 reconstructed C / 314,184 B / 3,505 ASM; 3,871 C incl. 13 upstream):** 25/25 positives exact (100% standard `-O2`), 25/25 altered-source negatives rejected; exact 32 MiB expanded (`6ea0ed71032ce08fc2745f412d84936382197494`) and 16 MiB retail (`df8083a54296b8c151917c5333e1c85f014a2a66`) ROMs; 7,376 FUNC, 82,080 relocs, 26,714 globals; ELF `4c5e3c3d292002dc5b9ccedc3278ae4411ac228437658bb98a86bb04c2e7e0a0`; 6 guarded ABS restorations (`EXISTING_QUIRK_REPRODUCED`); independent original-baseline `decomp.inventory` exact match.
+  - **Japan (+19 / +2,972 B → 3,721 reconstructed C / 289,528 B / 3,655 ASM):** 19/19 positives exact (100% standard `-O2`), 19/19 altered-source negatives rejected; exact 32 MiB expanded (`6f8745fecc3a5e7d4918c7a73353eb0726116ded`) and 16 MiB retail (`9843ee979b5f6c80f5eda85df0baed9ae7c4e73b`) ROMs; 7,376 FUNC, 80,652 relocs, 26,393 globals; ELF `3cede887957b25c75f41c65765f205ed7a43d0f18e526ea94d481f6b14d09489`; 0 ABS restorations.
+- Verified `decomp.promotion_integrity --validate` PASS, `decomp.batch_registry` PASS (`registered_batches: 25`), independent USA `decomp.inventory` exact match, and 20/20 targeted fast Python tests PASS. Dated proofs: `decomp/results/usa_exec_batch24_44_g2_20261126.json`, `decomp/results/japan_0_exec_batch24_44_g2_20261126.json`. Full hosted GitHub Actions `Decomp ROM-free regression` and branch routing checks required before merge. No gameplay/toolkit claim or proprietary inputs committed.
+
+## 2 December 2026 — Skybox tile renderer, USA and Japan-0
+
+- Promoted the requested USA `func_80021B98_22798` and its Japanese counterpart from the Batch #23 predecessor. Both produce 415/415 original native instructions and all four cursor relocations. The source credits klorfmorf’s upstream `sys/gbg.c` reconstruction.
+- Both native G2 trials passed the full expanded and recompressed retail ROMs, ELF identities, complete semantic relocations, stable globals, strict ownership/inventory and altered-source negative. Each adds one C function and 1,660 bytes. The nearby tile donor stays outside this batch.
+- The hosted ROM-free regression and branch routing gates apply to the promotion PR. Later promotions should pin the resulting stable ELF/manifest before replay. [Proof and sources](decomp/research/skybox_tile_promotion_20261202/README.md)
+
+## 2 December 2026 — Combined Waves 25 + 26 6× Neon Low Batch #23 (`exec_batch23_49`, USA +23 / Japan +26 — Japan >3,700 C & BOTH REGIONS >50%!)
+
+- Authenticated live `stable/decomp@cbb558bf` (after PR #323 / Batch #22 passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).
+- Combined Swarm Waves 25 + 26 (`12× fresh gemini-4-neon-low` workers `n25-1`–`n25-6` & `jp26-1`–`jp26-6`, hard 2-attempt cap): Wave 25 (60 multi-`jr` USA targets) matched **16** direct standard-`-O2` USA functions + **12** zero-token USA→JP mirrors; Wave 26 (60 clean single-`jr` Japan targets `diff_words 2–11` from `harvest-jp-pool`) matched **14** direct standard-`-O2` Japan functions + **7** zero-token JP→USA mirrors = **49 total pure standard-`-O2` verified functions (+5,220 B)** — pushing **Japan past 3,700 C and past 50% of all 7,376 functions (`3,701 / 7,376 = 50.18%`, `284,896 B`, `3,675` remaining ASM)** and **USA to `3,832` C (`308,360 B`, `3,531` remaining ASM; `3,845 / 7,376 = 52.13%` incl. 13 upstream)**!
+- Standalone `python3 -m decomp.run_promotion --activate` passed full native G2 in both regions on the first try with **zero edits** to `verify.py`, `promotion_integrity.py`, `local_ci.py`, or existing test files:
+  - **USA (+23 / +2,448 B → 3,832 reconstructed C / 308,360 B / 3,531 ASM; 3,845 C incl. 13 upstream):** 23/23 positives exact (100% standard `-O2`), 23/23 altered-source negatives rejected; exact 32 MiB expanded (`6ea0ed71032ce08fc2745f412d84936382197494`) and 16 MiB retail (`df8083a54296b8c151917c5333e1c85f014a2a66`) ROMs; 7,376 FUNC, 82,080 relocs, 26,714 globals; ELF `b2095d21d9d64019597cf7f31aa694488524f42b7a625f10cdcf2adeab786521`; 8 guarded ABS restorations (`EXISTING_QUIRK_REPRODUCED`); independent original-baseline `decomp.inventory` exact match.
+  - **Japan (+26 / +2,772 B → 3,701 reconstructed C / 284,896 B / 3,675 ASM):** 26/26 positives exact (100% standard `-O2`), 26/26 altered-source negatives rejected; exact 32 MiB expanded (`6f8745fecc3a5e7d4918c7a73353eb0726116ded`) and 16 MiB retail (`9843ee979b5f6c80f5eda85df0baed9ae7c4e73b`) ROMs; 7,376 FUNC, 80,652 relocs, 26,393 globals; ELF `fcd78eac3ab1b84eb75cfe4d354a2bc56484711b737534c622a89e94071a41fd`; 2 guarded ABS restorations (`EXISTING_QUIRK_REPRODUCED`).
+- Verified `decomp.promotion_integrity --validate` PASS, `decomp.batch_registry` PASS (`registered_batches: 23`), independent USA `decomp.inventory` exact match, and 20/20 targeted fast Python tests PASS. Dated proofs: `decomp/results/usa_exec_batch23_49_g2_20261126.json`, `decomp/results/japan_0_exec_batch23_49_g2_20261126.json`. Full hosted GitHub Actions `Decomp ROM-free regression` and branch routing checks required before merge. No gameplay/toolkit claim or proprietary inputs committed.
+
+## 2 December 2026 — Combined Waves 23 + 24 6× Neon Low Batch #22 (`exec_batch22_50`, USA +29 / Japan +21 — USA >3,800 C!)
+
+- Authenticated live `stable/decomp@a7e58fd0` (after PR #322 / Batch #21 passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).
+- Combined Swarm Waves 23 + 24 (`12× fresh gemini-4-neon-low` workers `n23-1`–`n23-6` & `n24-1`–`n24-6`, 120 large pure-ASM USA targets `diff_words 39–44`, `24.5 KB`, hard 2-attempt cap): Wave 23 matched **19/60** (17 `-O2` + 2 individually proven `-O2 -g3` `func_8003AE04_3BA04`, `func_8003CD84_3D984` rejecting default `-O2`) and Wave 24 matched **10/60** (100% `-O2`) = **29 exact USA matches (5,512 B)**. Zero-token cross-region mirroring ported **21** counterparts into Japan (**3,688 B**) for **50 total verified functions (+9,200 B)** — pushing **USA past 3,800 C (`3,809` C / `305,912 B` / `3,554` ASM; `51.82%` incl. 13 upstream)** and **Japan to `3,675` C (`3,701` remaining ASM)**.
+- Standalone `python3 -m decomp.run_promotion --activate` passed full native G2 in both regions on the first try with **zero edits** to `verify.py`, `promotion_integrity.py`, `local_ci.py`, or existing test files:
+  - **USA (+29 / +5,512 B → 3,809 reconstructed C / 305,912 B / 3,554 ASM; 3,822 C incl. 13 upstream):** 29/29 positives exact (27 `-O2` + 2 `-O2 -g3`), 29/29 altered-source negatives rejected, 2/2 default-`-O2` controls rejected; exact 32 MiB expanded (`6ea0ed71032ce08fc2745f412d84936382197494`) and 16 MiB retail (`df8083a54296b8c151917c5333e1c85f014a2a66`) ROMs; 7,376 FUNC, 82,080 relocs, 26,714 globals; ELF `96feafa03a39bd77c8ed76fabfd0697a617ed206229a8971618affedc626e293`; 8 guarded ABS restorations (`EXISTING_QUIRK_REPRODUCED`); independent original-baseline `decomp.inventory` exact match.
+  - **Japan (+21 / +3,688 B → 3,675 reconstructed C / 282,124 B / 3,701 ASM):** 21/21 positives exact, 21/21 altered-source negatives rejected; exact 32 MiB expanded (`6f8745fecc3a5e7d4918c7a73353eb0726116ded`) and 16 MiB retail (`9843ee979b5f6c80f5eda85df0baed9ae7c4e73b`) ROMs; 7,376 FUNC, 80,652 relocs, 26,393 globals; ELF `7da61858455a3f506a8ee9c882ed7efe5d804739623e76483cdda999f21908ac`; 0 ABS restorations.
+- Verified `decomp.promotion_integrity --validate` PASS, `decomp.batch_registry` PASS (`registered_batches: 22`), independent USA `decomp.inventory` exact match, and 20/20 targeted fast Python tests PASS. Dated proofs: `decomp/results/usa_exec_batch22_50_g2_20261126.json`, `decomp/results/japan_0_exec_batch22_50_g2_20261126.json`. Full hosted GitHub Actions `Decomp ROM-free regression` and branch routing checks required before merge. No gameplay/toolkit claim or proprietary inputs committed.
+
+## 1 December 2026 — Swarm Wave 22 6× Neon Low Batch #21 (`exec_batch21_18`, USA +14 / Japan +4 — USA >300 KB!)
+
+- Authenticated live `stable/decomp@0b17b96f` (after PR #321 / Batch #20 passed CI and merged) and pinned original upstream `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee` with authentic SGI IDO 5.3 (`76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`).
+- Zero-token 10-core CPU harvest (`harvest-batch21-pool`) scanned 2,305 authoritative remaining unescalated pure-ASM USA functions (`20–600 B`), exporting 596 fresh clean `func_*` packets (`132.5 KB`). Swarm Wave 22 (`6× fresh gemini-4-neon-low`, `n22-1`–`n22-6`, 60 large functions `13,068 B`, hard 2-attempt cap): **14/60** exact USA matches (**2,900 B**, incl. 312 B `func_802043E4_62F7C4`, 328 B `func_80206AA4_631E84`, and 1 individually proven `-O2 -g3` `func_80039E9C_3AA9C` rejecting default `-O2`). Zero-token cross-region mirroring ported **4** counterparts into Japan (**800 B**) for **18 total verified functions (+3,700 B)** — pushing **USA past 300 KB (`300,400 B`)** of matching reconstructed C!
+- Standalone `python3 -m decomp.run_promotion --activate` passed full native G2 in both regions with **zero edits** to `verify.py`, `promotion_integrity.py`, `local_ci.py`, or existing test files:
+  - **USA (+14 / +2,900 B → 3,780 reconstructed C / 300,400 B / 3,583 ASM; 3,793 C incl. 13 upstream):** 14/14 positives exact (13 `-O2` + 1 `-O2 -g3` `func_80039E9C_3AA9C`), 14/14 altered-source negatives rejected, 1/1 default-`-O2` control rejected; exact 32 MiB expanded (`6ea0ed71032ce08fc2745f412d84936382197494`) and 16 MiB retail (`df8083a54296b8c151917c5333e1c85f014a2a66`) ROMs; 7,376 FUNC, 82,080 relocs, 26,714 globals; ELF `87c24ba7fc78a6be5e33b181fdbc13b4a90e06cd05fe5af1ca7e3e19cc560171`; 3 guarded ABS restorations (`EXISTING_QUIRK_REPRODUCED`); independent original-baseline `decomp.inventory` exact match.
+  - **Japan (+4 / +800 B → 3,654 reconstructed C / 278,436 B / 3,722 ASM):** 4/4 positives exact (100% standard `-O2`), 4/4 altered-source negatives rejected; exact 32 MiB expanded (`6f8745fecc3a5e7d4918c7a73353eb0726116ded`) and 16 MiB retail (`9843ee979b5f6c80f5eda85df0baed9ae7c4e73b`) ROMs; 7,376 FUNC, 80,652 relocs, 26,393 globals; ELF `b647c990b4f7640c23868edbba13c806820e1741d41b9b03c867a586c73b4a14`; 0 ABS restorations.
+- Verified `decomp.promotion_integrity --validate` PASS, `decomp.batch_registry` PASS (`registered_batches: 21`), independent USA `decomp.inventory` exact match, and 20/20 targeted fast Python tests PASS. Dated proofs: `decomp/results/usa_exec_batch21_18_g2_20261126.json`, `decomp/results/japan_0_exec_batch21_18_g2_20261126.json`. Full hosted GitHub Actions `Decomp ROM-free regression` and branch routing checks required before merge. No gameplay/toolkit claim or proprietary inputs committed.
 
 ## 1 December 2026 — Combined Waves 20 + 21 6× Neon Low Batch #20 (`exec_batch20_84`, USA +52 / Japan +32)
 
@@ -85,17 +211,6 @@
 - Rebuilt all Japanese predecessor stages from original ROM with pinned upstream and IDO 5.3; exact Batch #14 ELF `dd315530109d5597f36696fe39cabcd02ee78c135dad60ef26845a70962bc059` at live base `997dc92c69ef8170a14eae4b4086a78aca6f0dd8`.
 - All 33 standard-flag candidates and 33 altered-source controls passed native G2, expanded and retail ROM equality, 7,376 FUNC identities, 80,652 semantic relocs, 26,393 stable globals, ownership and strict inventory. No metadata restoration. Japan: 3,426 reconstructed C / 246,520 bytes / 3,950 ASM. ELF `fe1e4143bac0d8fbcfc4eaba208957080c1c9f4f879d99616c32caefa7f8cca9`. Includes two transitions from #266, and the coordinate setter port. Proof: `decomp/results/japan_0_pending_replay_jp33_g2_20261128.json`.
 - Registry and promotion integrity passed locally. USA unchanged; 71 ordinary USA candidates require separate canonical G2. Twenty special-flag candidates remain excluded: approved O2, O1 and O2-g3 probes did not match. No compiler flag policy or verification changes. Hosted full regression and branch routing required before merge.
-
-## 28 November 2026 — Refined semantic purpose confidence (metadata only)
-
-- Rechecked stable/decomp 997dc92c69ef8170a14eae4b4086a78aca6f0dd8 and PR #308 head 9ba1475ba5a0988700315f3a8d01058fad4a1225; verified the source archive checksum and stable Git tree. Separate implementation confidence from purpose confidence and scope. Added 124 regional source reviews (245 curated total), 25 additional reviewed pairs (70 total), and 733 static identified-callee leads. Role confidence USA 82 Confirmed / 435 High / 4 Medium / 3,008 Unknown; Japan 60 / 412 / 3 / 2,918. Counts unchanged: USA 3,529 C / 259,300 B, JP 3,393 C / 240,424 B. No-op purpose stays Unknown; 751 resource wrappers describe a family, not actor identities.
-- Targeted semantic tests 7/7 PASS, deterministic regeneration PASS, canonical census/byte reconciliation PASS. Additional local promotion-integrity command did not complete in the session's execution window; hosted full regression remains the required gate. Native IDO/ROM/gameplay NOT_RUN (metadata only). Next: use dependency leads to resolve exact actor and transition roles with original caller/placement/runtime evidence.
-
-## 27 November 2026 — Canonical semantic inventory (metadata only)
-
-- Verified live stable/decomp 997dc92c69ef8170a14eae4b4086a78aca6f0dd8 and authenticated source archive tree 74871f952d9eea15e551997f1c7d0d93ea09564e. Existing promotion integrity and batch registry PASS: USA 3,529 / 259,300 B; Japan 3,393 / 240,424 B. No G2 delta.
-- Added a reproducible ROM-free semantic index covering all 6,922 reconstructed functions, with confidence counts USA 330 Confirmed / 421 High / 202 Medium / 2,576 Unknown; JP 313 / 415 / 480 / 2,185. 121 curated regional annotations, 45 reviewed counterpart pairs, 247 equal-digest candidate pairs, five structures and 27 field observations. 5,963 hash-pinned source bodies resolved. Automatic classifications and named-call references describe local behaviour only; no complete gameplay or dynamic call graph claim. See decomp/semantics/README.md.
-- Targeted semantic tests 5/5 PASS; native IDO and fresh ROM/gameplay proof NOT_RUN (no executable or canonical proof changes). Required hosted full ROM-free CI and branch routing must pass before merge. Next: review Unknown functions by subsystem, validate inferred fields and runtime roles.
 
 ## 27 November 2026 — Tiered Swarm Hydrogen-Medium Batch #14 (`exec_batch14_40`, USA +24 / Japan +16)
 
@@ -269,3 +384,17 @@
 - Independent full `python3 -m decomp.verify` integrated replay exit 0: USA3039, 205,920 bytes, identical canonical comparison/source hashes/retained assembly and pinned candidate ELF; strict original-baseline inventory equals canonical. Replay proof `decomp/results/usa_promo195_integrated_replay_20261125.json`. PR #271 initial hosted regression failed four stale assertions (CI step counts and historical VM fingerprint); corrected tests retain all 72 full and 15 quick checks, use the frozen historical projection, and bind the current proof to the actually replayed verifier hash. Ten targeted tests pass (one private-ROM availability skip). The independent verifier expected-source-set test now includes the 100 Promo195 USA sources and passes; rerun full hosted regression before merge.
 
 ## 2026-11-25 — Japan dispatcher JP2843 native integration candidate
+
+
+## 2026-12-04: consolidate historical PR research without merging candidate code
+
+- Added a dated research index for 12 regionally C-owned function cohorts and 14 superseded Japanese 3C90 experiments. Both original PR histories and discussions remain addressable; record the exact original head in a durable archive tag before removing a branch. Do not retire an active or moved head.
+- The ledger preserves changed modes and blob identities, available original source/controls, and provenance for all 26 heads. It does not re-import binary parts, original ROM/ASM, toolchains or private traces. Japan 3C90 remains unfinished; #246, #263 and the independent 3658 donor in #227 stay active.
+- Source/delta verification is ROM-free and does not replace native G2 or hosted CI. Canonical ownership, manifests, and toolkits are unchanged: zero new matching functions are claimed. See decomp/research/pr_retirement_20261204/.
+
+
+## 2026-12-04: retain four further completed native research cohorts
+
+- Added a source-only appendix for the earlier Japanese four-function C-Right rebase (#205), USA F37C pool study (#207), Japanese 2BE0 dispatcher (#256) and 3984/3A10 pair (#266). Eight regional target rows already have canonical C ownership; this is not a new promotion.
+- Original controls, exact file/delta witnesses and historical proof remain accessible. The live runtime freeze, JP 3C90 and independent 3658/transition research continue separately. Verify the latest heads, merged appendix and original-head archival tags before administrative cleanup.
+- Offline source and history verification: see decomp/research/pr_retirement_20261204/appendix/. Production and toolkit files are unchanged.

@@ -1,23 +1,77 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 4 December 2026 — USA/Japan-0 cutscene controller native G2 candidate
+
+Two exact original File 18 functions from research PR #332: USA func_8020D998_677378 (17,348 B), Japan-0 func_80212788_67BE78 (17,336 B). The unrelated tilemap renderer and its research PR are unchanged. Predicted canonical totals: USA 4,015 C / 361,768 B / 3,348 ASM; Japan-0 4,344 C / 422,832 B / 3,032 ASM.
+
+Exact stock IDO 5.3 object and complete independent original-Splat dual references; original expanded and recompressed retail ROMs match in full. The pinned native and shadow relocation multisets are identical with exactly 60 removed and 98 added vs named predecessor in each region. No changes outside these original text/pool bounds. All 7,376 original function identities, USA 26,714/Japan-0 26,393 stable globals and allocated sections are unchanged; exact one-function ownership change per region. Five compiled wrong-source/shape controls per region rejected. USA only: three authenticated existing ABS NOTYPE restoration bytes, no code/data/relocation edits. The ordinary named comparator remains unchanged for all other batches.
+
+[Sources and reproducible receipts](research/cutscene17k_20261204/README.md). Candidate acceptance requires full hosted regression and branch routing at the exact merge ref; no gameplay claim.
+
+## 4 December 2026: PR-backlog donor replay, Japan +1 (136 bytes)
+
+The independently replayed Japanese overlay reset `func_801FE6DC_5BA6AC` matches all 34 MIPS words and four original named relocations. The USA donor was already canonical. Both regional expanded images and retail recompressions are byte-exact; no symbols, relocations or compiler flags were patched. The Japanese count is **4,343 C / 405,496 bytes / 3,033 ASM**. USA stays **4,014 C / 344,420 bytes / 3,349 ASM**. No gameplay interpretation beyond the observed field resets is claimed. No other research target is promoted. The full hosted regression must pass on the actual merge revision before publication.
+
+[Native proof, source and remaining donors](research/pr_cleanup_donor_20261204/README.md).
+
+## 3 December 2026: open-PR consolidation, USA Controller Pak free-space query
+
+One new USA function from PR #299 passed complete native G2 in its original mixed owner, including a changed-divisor control. USA: **4,014 C / 344,420 original bytes / 3,349 ASM**; Japan unchanged at **4,342 C / 405,360 original bytes / 3,034 ASM**. Original expanded/retail ROMs, all function identities, complete named relocations, stable globals and strict inventory verified. C11C stays ASM. No new acceptance exception. [Source, limitations and replay proofs](research/pr_consolidation_20261203/README.md). Publication requires hosted regression and branch routing at the exact merge revision.
+
 > **Historical archives:** Full prior continuation logs are preserved verbatim in [CONTINUE_HISTORY_20261126.md](CONTINUE_HISTORY_20261126.md) (91 KB) and [CONTINUE_HISTORY_20261121.md](CONTINUE_HISTORY_20261121.md) (167 KB).
 
-## Batch #20 (`exec_batch20_84`, full local native G2; hosted CI required before merge)
+## 3 December 2026: second 1,000-target native matching sweep
 
-This candidate promotes USA +52 / +8,556 B and Japan +32 / +5,272 B (+84 / +13,828 B total, 100% standard `-O2`) from `stable/decomp@7b5f8f82` via combined Swarm Waves 20 + 21 (`12× fresh gemini-4-neon-low`, 53/107 direct USA hits minus 1 held `MIXED_C_OWNER` case `func_80036448_37048` in `src/object_flags.c`) plus zero-token Japan mirroring — pushing USA to `3,766` C (`3,779` incl. 13 upstream = `51.23%`, `<3,600` ASM) and Japan to `3,650` C. The current source-tree counts below become canonical once the topic PR merges after full hosted CI and branch routing.
+Full original native G2 from `stable/decomp@effb8aa668db`: **255 of 255** isolated exact matches passed production verification.
 
-## Current source-tree state (`exec_batch20_84`; canonical after required PR merge)
+| Region | New functions | New original bytes | Candidate total C | Original C bytes | Remaining ASM |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| usa | 31 | 6,956 | 4,013 | 344,316 | 3,350 |
+| japan_0 | 224 | 41,696 | 4,342 | 405,360 | 3,034 |
 
-| Region | Reconstructed C | Matching Bytes | Remaining ASM | Total Positive ELF FUNCs | Expanded 32 MiB SHA-1 | Retail 16 MiB SHA-1 | Semantic Relocs | Stable Globals |
+Both complete 32 MiB expanded images and 16 MiB recompressed retail ROMs are byte-exact. The original 7,376 positive-size ELF function identities, named relocations, stable globals and original overlays remain exact in each region. Every promoted candidate has its own compiled changed-behaviour control; all were rejected. No new compiler workaround, game asset data, or gameplay claim is introduced.
+
+Hosted full ROM-free regression and branch routing must pass on the exact PR merge revision before publication. Until then the listed totals are local candidate counts.
+
+[Sources, exact predecessor pins and replay proof](research/astra_sweep2_1000_20261203/README.md)
+
+## 3 December 2026: 1,000-target native matching sweep promotion
+
+Full native G2 against `stable/decomp@b8e2f96e703a`; 341 of 344 isolated matches passed complete combined production verification.
+
+- [usa: 88 C functions, 14,952 bytes](results/usa_astra_sweep1000_20261203_g2_20261203.json); canonical 3,982 C / 337,360 original bytes / 3,381 ASM remaining. ELF SHA-256 `4dddf65dfb2fd629c4e74d9b107b64db5bba043da3a88b592e925dbdc0f043bf`.
+- [japan_0: 253 C functions, 48,656 bytes](results/japan_0_astra_sweep1000_20261203_g2_20261203.json); canonical 4,118 C / 363,664 original bytes / 3,258 ASM remaining. ELF SHA-256 `3b50dc2f826655c2865d7bd3fb8451872454098bd0dbcd2ebd4e314108efd4f0`.
+
+The complete expanded and recompressed retail images, 7,376 original positive-size FUNC entries per region, the full named semantic relocation multisets and stable global metadata remain exact. Each compiled changed-source control was rejected. The three original interior entries remain assembly-owned (USA 0x6D2BAC; Japan 0x6D75BC and 0x709CE4). No ROMs, original ASM, compiler, binary or gameplay report is distributed. Hosted full regression and branch routing must pass before merge.
+
+## 3 December 2026: native sweep promotion
+
+Full native G2 against `stable/decomp@b204caf86da5`. Scoped batches and receipts:
+
+- [usa: 26 C functions, 3,032 bytes](results/usa_astra_sweep_usa26_20261203_g2_20261203.json) (`astra_sweep_usa26_20261203`).
+- [usa: 3 C functions, 240 bytes](results/usa_astra_sweep_usa3mixed_20261203_g2_20261203.json) (`astra_sweep_usa3mixed_20261203`).
+- [japan_0: 137 C functions, 20,528 bytes](results/japan_0_astra_sweep_jp137_20261203_g2_20261203.json) (`astra_sweep_jp137_20261203`).
+
+Canonical successor totals:
+
+- USA: 3,894 reconstructed C, 322,408 original bytes, 3,469 remaining ASM. ELF SHA-256 `745180aa0ba7ca3d053c3a92dfffb65b0084ba3a7b5b22974f5c9af6d2fbb52b`.
+- Japan-0: 3,865 reconstructed C, 315,008 original bytes, 3,511 remaining ASM. ELF SHA-256 `9e5ea04d6c28d93e77ee9a89acfb3257ce54b48aaec6d7d6caf7a05b3ddd1dc8`.
+
+Full expanded and recompressed retail images match the supplied originals. All 7,376 FUNC identities, absolute VMAs, semantic relocation multisets, stable globals, and exact new marker removals were checked. Japan 0x6B13B0 stays ASM. No ROM, prior ASM, compiler, or executable is distributed. No emulator gameplay claim.
+
+## Skybox background wave 2 (`skybox_background_wave2`)
+
+The fourteen original-address background dispatch, panorama, clip, wrap, general texture tile and render-state functions passed full native G2 on `stable/decomp@34e05cff` (after Batch #24). Seven C functions and 4,952 bytes added per region; all altered-source negatives rejected. The initialization functions remain ASM. Existing viewport/wrap/tile promotions are not double-counted. [Source attribution, controls and proof](research/skybox_background_wave2_20261202/README.md)
+
+| Region | Reconstructed C | Matching bytes | Remaining ASM | Positive ELF FUNCs | Expanded SHA-1 | Retail SHA-1 | Semantic relocations | Stable globals |
 | --- | ---: | ---: | ---: | ---: | --- | --- | ---: | ---: |
-| **USA** | **3,766** *(+13 upstream = 3,779)* | **297,500** | **3,597** | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
-| **Japan (`japan_0`)** | **3,650** | **277,636** | **3,726** | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
+| USA | 3,865 (+13 upstream = 3,878) | 319,136 | 3,498 | 7,376 | `6ea0ed71032ce08fc2745f412d84936382197494` | `df8083a54296b8c151917c5333e1c85f014a2a66` | 82,080 | 26,714 |
+| Japan-0 | 3,728 | 294,480 | 3,648 | 7,376 | `6f8745fecc3a5e7d4918c7a73353eb0726116ded` | `9843ee979b5f6c80f5eda85df0baed9ae7c4e73b` | 80,652 | 26,393 |
 
-- **Pinned upstream:** `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`
-- **Authentic compiler:** SGI IDO 5.3 `cc` SHA-256 `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`
-- **Current source-tree successor ELF SHA-256s:**
-  - USA 3,766: `3d5c57fd679321ae340d9bba54bd532dae6acdb179c990dd186c3a93aeb389b6`
-  - Japan 3,650: `6cf04fb5e3af1b28fedb5b8f3cf417806bf63dd2298345d99a8c949a36179835`
+Pinned upstream is `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`. The IDO 5.3 driver SHA-256 is `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`.
+
+- USA successor ELF SHA-256 `a5071d9afc5ea362da692d5dc9cfe617ced2adc03ed7ef30fc2305c4040eccaa`
+- Japan-0 successor ELF SHA-256 `e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e`
 
 ## Unified Data-Driven Promotion Workflow (All Future Batches)
 

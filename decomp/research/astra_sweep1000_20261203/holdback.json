@@ -1,0 +1,140 @@
+[
+  {
+    "name": "func_08003ACC_6D2BAC",
+    "reason": "Original GLOBAL interior entry identity would disappear in standalone C; preserve symbol and all incoming relocations.",
+    "section_index": "79",
+    "interior": {
+      "D_08003B10_6D2BF0": {
+        "value": 134232848,
+        "size": 0,
+        "kind": "FUNC",
+        "bind": "GLOBAL",
+        "index": "ABS"
+      }
+    },
+    "incoming_relocations": {},
+    "region": "usa",
+    "rom_offset": "0x6D2BAC",
+    "vma": "0x08003ACC",
+    "original_bytes": 160,
+    "code_sha256": "282dd4491018ca144f17ef6abf096aa1022e4bb77d75e77dacbda8d4ef3a3b15",
+    "before_and_after_marker_exact": true,
+    "before_and_after_interior_symbols_exact": true,
+    "before_and_after_named_relocations_exact": true,
+    "original_ASM_retained": true
+  },
+  {
+    "name": "func_08003ABC_6D75BC",
+    "reason": "Original GLOBAL interior entry identity would disappear in standalone C; preserve symbol and all incoming relocations.",
+    "section_index": "79",
+    "interior": {
+      "D_08003B10_6D7610": {
+        "value": 134232848,
+        "size": 0,
+        "kind": "FUNC",
+        "bind": "GLOBAL",
+        "index": "ABS"
+      }
+    },
+    "incoming_relocations": {
+      "D_08003B10_6D7610": [
+        {
+          "section": ".rel.file_32",
+          "site": 134223848,
+          "type": "R_MIPS_HI16",
+          "symbol_value": 134232848
+        },
+        {
+          "section": ".rel.file_32",
+          "site": 134223860,
+          "type": "R_MIPS_LO16",
+          "symbol_value": 134232848
+        },
+        {
+          "section": ".rel.file_32",
+          "site": 134225804,
+          "type": "R_MIPS_HI16",
+          "symbol_value": 134232848
+        },
+        {
+          "section": ".rel.file_32",
+          "site": 134225816,
+          "type": "R_MIPS_LO16",
+          "symbol_value": 134232848
+        },
+        {
+          "section": ".rel.file_32",
+          "site": 134230624,
+          "type": "R_MIPS_HI16",
+          "symbol_value": 134232848
+        },
+        {
+          "section": ".rel.file_32",
+          "site": 134230636,
+          "type": "R_MIPS_LO16",
+          "symbol_value": 134232848
+        }
+      ]
+    },
+    "region": "japan_0",
+    "rom_offset": "0x6D75BC",
+    "vma": "0x08003ABC",
+    "original_bytes": 140,
+    "code_sha256": "227e5830ffbc60a426f70f59386c29b2b0577ca9aae4990ac9ff99ec9dc46647",
+    "before_and_after_marker_exact": true,
+    "before_and_after_interior_symbols_exact": true,
+    "before_and_after_named_relocations_exact": true,
+    "original_ASM_retained": true
+  },
+  {
+    "name": "func_08004644_709CE4",
+    "reason": "Original GLOBAL interior entry identity would disappear in standalone C; preserve symbol and all incoming relocations.",
+    "section_index": "121",
+    "interior": {
+      "D_08004690_709D30": {
+        "value": 134235792,
+        "size": 0,
+        "kind": "FUNC",
+        "bind": "GLOBAL",
+        "index": "ABS"
+      }
+    },
+    "incoming_relocations": {
+      "D_08004690_709D30": [
+        {
+          "section": ".rel.file_46",
+          "site": 134221280,
+          "type": "R_MIPS_HI16",
+          "symbol_value": 134235792
+        },
+        {
+          "section": ".rel.file_46",
+          "site": 134221284,
+          "type": "R_MIPS_LO16",
+          "symbol_value": 134235792
+        },
+        {
+          "section": ".rel.file_46",
+          "site": 134221372,
+          "type": "R_MIPS_HI16",
+          "symbol_value": 134235792
+        },
+        {
+          "section": ".rel.file_46",
+          "site": 134221376,
+          "type": "R_MIPS_LO16",
+          "symbol_value": 134235792
+        }
+      ]
+    },
+    "region": "japan_0",
+    "rom_offset": "0x709CE4",
+    "vma": "0x08004644",
+    "original_bytes": 148,
+    "code_sha256": "8658f21e9b1d9a003148b3ce7349f53bb614b2bbb2c16407543b6db40e9f187a",
+    "before_and_after_marker_exact": true,
+    "before_and_after_interior_symbols_exact": true,
+    "before_and_after_named_relocations_exact": true,
+    "original_ASM_retained": true
+  }
+]

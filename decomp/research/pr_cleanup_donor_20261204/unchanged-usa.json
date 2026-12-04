@@ -1,0 +1,23 @@
+{
+  "region": "usa",
+  "changed": false,
+  "raw_splat_preexisting_size_annotation": {
+    "name": "func_8003F6E8_402E8",
+    "raw": 48,
+    "canonical": 56,
+    "unchanged": true
+  },
+  "canonical_c": 4014,
+  "upstream_unmarked_excluded": 13,
+  "remaining_assembly": 3349,
+  "canonical_original_bytes": 344420,
+  "positive_original_elf_identities": 7376,
+  "stable_globals": 26714,
+  "original_semantic_relocations": 82080,
+  "canonical_semantic_relocations_sha256": "4355f0fb9f6fa47bc6c301ac91b93c97682abb205df57db5052d31fa665a7722",
+  "identical_pinned_elf_sha256": "9af3dea518f2b03642fe2f878f6c9d6d01a13bf4d19035ab02887d9d13377d50",
+  "expanded_matches_original": true,
+  "retail_recompressed_matches_original": true,
+  "expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+  "retail_sha1": "df8083a54296b8c151917c5333e1c85f014a2a66"
+}

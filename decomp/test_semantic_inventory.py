@@ -101,7 +101,9 @@ class SemanticInventoryTests(unittest.TestCase):
         self.assertEqual(hot['counterpart']['name'], 'func_080000DC_74173C')
         rice = self.index['usa', 'func_801E5274_5A1184']
         self.assertIn('No separate zero-HP predicate', rice['behavior'])
-        self.assertIsNone(rice['counterpart'])
+        self.assertEqual(rice['counterpart']['name'], 'func_801EA4CC_5A649C')
+        self.assertEqual(rice['prior_research'], 'https://github.com/Jake-Arnold/Goemon-64-Tools/pull/320')
+        self.assertIn('USA rejects action 0x2D/0x2E', rice['unresolved'])
         self.assertEqual(self.index['japan_0', 'func_80224ED8_5E0468']['role_confidence'], 'Medium')
 
     def test_gameplay_rejects_stale_source(self):

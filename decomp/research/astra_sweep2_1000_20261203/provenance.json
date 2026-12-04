@@ -1,0 +1,51 @@
+{
+  "base_commit": "effb8aa668db0b047e34bb99e4e3c3c5eb48d366",
+  "source_archive_artifact_id": 15740515456,
+  "source_archive_sha256": "b98d9ba36253c28f34ebc09b0ca953410d87518bd32dd18d83aaec72e4f21389",
+  "source_tar_sha256": "0febf960bafb3c9a7a5837336ee97afea4c34eef933c8fed0fee424cbb842d31",
+  "upstream_commit": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "roster_sha256": "1975e6ed9c0f5ae2571ccd9b4298e3d26a2250e5d975b54f95196d06431d815f",
+  "normalized_input_sha256": "eb117215b28449cc5164ba908c64bd70fe59c5728dd560dc5d7729ad9c32e157",
+  "canonical_predecessor_files_sha256": {
+    "manifest.json": "8109af8af0f9f471dd1c8f52352bf9b4b962fdf69809e19bf9b55e075af7b7d5",
+    "results/combined.json": "a5380fc62ce6138f0259c9ece642e06e4784a52551eae12362e53de8c20b6518",
+    "results/inventory.json": "5a099138e4c4f2e6a25344c488ff3a1edc29d4221a80fdb248b56c6bbcca147a",
+    "regions/japan_0.json": "bdd8edcdfdc0b4cf0f4d3cbf313e3d35db27811980f5b459367abec80f0e6ff0",
+    "batches/registry.json": "23288713fede85bf4a6defba69e683655ae47edbe6c3b903bf0b9ddd2c003f80"
+  },
+  "attempted": 1000,
+  "isolated_exact": {
+    "usa": 31,
+    "japan_0": 224
+  },
+  "holdbacks": [],
+  "new_region_counts": {
+    "usa": [
+      4013,
+      344316,
+      3350
+    ],
+    "japan_0": [
+      4342,
+      405360,
+      3034
+    ]
+  },
+  "local_promotion_integrity": {
+    "usa": {
+      "status": "PASS",
+      "accepted_C": 4013,
+      "accepted_original_bytes": 344316,
+      "remaining_assembly": 3350,
+      "errors": []
+    },
+    "japan_0": {
+      "status": "PASS",
+      "accepted_C": 4342,
+      "accepted_original_bytes": 405360,
+      "remaining_assembly": 3034,
+      "registered_batches": 29
+    }
+  },
+  "whitespace_normalization_receipt_sha256": "5345f3f4f245da15f74efde26f2c17be0ec34a4faefbdc93b0a6eb32cb3f66a6"
+}

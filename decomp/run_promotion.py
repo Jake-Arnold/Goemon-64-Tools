@@ -72,6 +72,10 @@ def run_single_region_trial(
     uv: str,
     jobs: int,
 ) -> dict:
+    if namespace == "cutscene17k_dual_ref":
+        from decomp.research.cutscene17k_20261204 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf)
+
     co = checkout.resolve()
     base = pristine.resolve()
     w = work.resolve()
@@ -127,7 +131,12 @@ def run_single_region_trial(
         d["stage"] = "owner_integration"
         _write_json(report, d)
 
-        doc = stage_with_prefix(co, region, candidates=resolved_rows, namespace=namespace)
+        from decomp import file_table_mixed3, return_zero_mixed1
+        adapters = {file_table_mixed3.NAMESPACE: (file_table_mixed3, "mixed_file_table"),
+                    return_zero_mixed1.NAMESPACE: (return_zero_mixed1, "mixed_return_zero")}
+        mixed = adapters.get(namespace)
+        doc = (mixed[0].staged(co, region, resolved_rows) if mixed else
+               stage_with_prefix(co, region, candidates=resolved_rows, namespace=namespace))
         d["blocked"] = doc["blocked"]
         d["staged"] = len(doc["functions"])
         d["fragments"] = len(doc["fragments"])
@@ -208,6 +217,11 @@ def run_single_region_trial(
         if d["errors"] or any("error" in x for x in d["native"]):
             raise ValueError("Native object or retained ASM fragment gate failed")
 
+        if mixed:
+            adapter, proof_key = mixed
+            d[proof_key] = adapter.apply_owner(co, w, uv, jobs, doc)
+            # Isolated probes are never linked. Only the unchanged active owner can provide ABS provenance.
+            doc = {**doc, "functions": [{**f, "staged_path": adapter.OWNER} for f in doc["functions"]]}
         finish(region, co, base, w, uv, jobs, d, doc)
         d.update(
             base_commit=base_commit,
@@ -245,6 +259,14 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    cutscene_dual_reference = args.namespace == "cutscene17k_dual_ref"
+    if cutscene_dual_reference:
+        from decomp.research.cutscene17k_20261204 import adapter
+        if not (args.batch_id == adapter.NAMESPACE and args.research_dir == adapter.RESEARCH_DIR
+                and args.base_commit == adapter.BASE and args.usa_snapshot and args.usa_pristine
+                and args.jp_snapshot and args.jp_pristine
+                and all((bdir / f"{r}-candidates.json").is_file() for r in adapter.SCOPE)):
+            parser.error("The fixed cutscene dual-reference batch requires both exact original-region inputs")
 
     entry: dict = {
         "id": args.batch_id,
@@ -260,10 +282,8 @@ def main() -> None:
         manifest_path = bdir / f"{region}-candidates.json"
         if not manifest_path.is_file() or snap is None or pristine is None:
             continue
-        prior_elf = reg[f"base_{region}"]["elf_sha256"]
-        for prev_b in reg["batches"]:
-            if region in prev_b:
-                prior_elf = prev_b[region]["elf_sha256"]
+        prior_named = regmod.proven_named_relocation_head(region, root)
+        prior_elf = prior_named["elf_sha256"]
         trial_co = args.work / f"{region}-checkout"
         if trial_co.exists():
             shutil.rmtree(trial_co)
@@ -296,6 +316,15 @@ def main() -> None:
             "proof": proof_rel,
             "sdk_flags": sdk_flags,
         }
+        if cutscene_dual_reference:
+            entry[region].update(relocs_before=proof["semantic_relocations_before"],
+                                 relocs_after=proof["semantic_relocations_after"],
+                                 relocation_sha=proof["semantic_relocation_sha256"])
+        else:
+            pinned = regmod.ordinary_relocation_fields(proof, prior_named)
+            base_cfg = reg[f"base_{region}"]
+            if prior_named["count"] != base_cfg["relocs"] or prior_named["sha"] != base_cfg["relocation_sha"]:
+                entry[region].update(pinned)
         if args.activate:
             _write_json(root / proof_rel, proof)
         receipt["regions"][region] = {

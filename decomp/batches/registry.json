@@ -3052,6 +3052,1054 @@
         "proof": "results/japan_0_exec_batch20_84_g2_20261126.json",
         "sdk_flags": {}
       }
+    },
+    {
+      "id": "exec_batch21_18",
+      "namespace": "exb021",
+      "base_commit": "0b17b96f",
+      "research_dir": "research/exec_batch21_20261201",
+      "usa": {
+        "added": 14,
+        "bytes": 2900,
+        "manifest_sha256": "b4323abbea04a1617f0642c734e55951ae98cfd54864c876e6815952451e28ad",
+        "prior_elf_sha256": "3d5c57fd679321ae340d9bba54bd532dae6acdb179c990dd186c3a93aeb389b6",
+        "elf_sha256": "87c24ba7fc78a6be5e33b181fdbc13b4a90e06cd05fe5af1ca7e3e19cc560171",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb021/func_80039E9C_3AA9C.c.o",
+            "D_801C0A68_1C1668"
+          ],
+          [
+            "build/usa/src/exb021/func_80039E9C_3AA9C.c.o",
+            "D_801C0C28_1C1828"
+          ],
+          [
+            "build/usa/src/exb021/func_80039E9C_3AA9C.c.o",
+            "D_801C1728_1C2328"
+          ]
+        ],
+        "proof": "results/usa_exec_batch21_18_g2_20261126.json",
+        "sdk_flags": {
+          "func_80039E9C_3AA9C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      },
+      "japan_0": {
+        "added": 4,
+        "bytes": 800,
+        "manifest_sha256": "9baab8e7d41c9b2322dcad86fabff56e11aa1f0ef52d500df33ac3aadd6f7ae6",
+        "prior_elf_sha256": "6cf04fb5e3af1b28fedb5b8f3cf417806bf63dd2298345d99a8c949a36179835",
+        "elf_sha256": "b647c990b4f7640c23868edbba13c806820e1741d41b9b03c867a586c73b4a14",
+        "guarded_abs": [],
+        "proof": "results/japan_0_exec_batch21_18_g2_20261126.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "exec_batch22_50",
+      "namespace": "exb022",
+      "base_commit": "a7e58fd0",
+      "research_dir": "research/exec_batch22_20261202",
+      "usa": {
+        "added": 29,
+        "bytes": 5512,
+        "manifest_sha256": "099312d65a03e87644cf35f8b759fa30e6985cca388b0828634cb852d27f135a",
+        "prior_elf_sha256": "87c24ba7fc78a6be5e33b181fdbc13b4a90e06cd05fe5af1ca7e3e19cc560171",
+        "elf_sha256": "96feafa03a39bd77c8ed76fabfd0697a617ed206229a8971618affedc626e293",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb022/func_800232EC_23EEC.c.o",
+            "D_80168A08_169608"
+          ],
+          [
+            "build/usa/src/exb022/func_800232EC_23EEC.c.o",
+            "D_80168A78_169678"
+          ],
+          [
+            "build/usa/src/exb022/func_8003AE04_3BA04.c.o",
+            "D_801C1728_1C2328"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C09CC_1C15CC"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C0A68_1C1668"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C1728_1C2328"
+          ],
+          [
+            "build/usa/src/exb022/func_8003CD84_3D984.c.o",
+            "D_801C172C_1C232C"
+          ],
+          [
+            "build/usa/src/exb022/func_801D7B74_593A84.c.o",
+            "D_8020D1EE_5C90FE"
+          ]
+        ],
+        "proof": "results/usa_exec_batch22_50_g2_20261126.json",
+        "sdk_flags": {
+          "func_8003AE04_3BA04": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003CD84_3D984": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      },
+      "japan_0": {
+        "added": 21,
+        "bytes": 3688,
+        "manifest_sha256": "b52c7f70349aad1f79e5ba77636979f26528838252205501b79c5cdafe82b18e",
+        "prior_elf_sha256": "b647c990b4f7640c23868edbba13c806820e1741d41b9b03c867a586c73b4a14",
+        "elf_sha256": "7da61858455a3f506a8ee9c882ed7efe5d804739623e76483cdda999f21908ac",
+        "guarded_abs": [],
+        "proof": "results/japan_0_exec_batch22_50_g2_20261126.json",
+        "sdk_flags": {
+          "func_8003AA74_3B674": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "exec_batch23_49",
+      "namespace": "exb023",
+      "base_commit": "cbb558bf",
+      "research_dir": "research/exec_batch23_20261202",
+      "usa": {
+        "added": 23,
+        "bytes": 2448,
+        "manifest_sha256": "6fbb9656b3dfef515a04dd3a6f30202f9f96f5809b92642eaa9fc45392b00579",
+        "prior_elf_sha256": "96feafa03a39bd77c8ed76fabfd0697a617ed206229a8971618affedc626e293",
+        "elf_sha256": "b2095d21d9d64019597cf7f31aa694488524f42b7a625f10cdcf2adeab786521",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb023/func_8001080C_1140C.c.o",
+            "D_80167EF8_168AF8"
+          ],
+          [
+            "build/usa/src/exb023/func_80010864_11464.c.o",
+            "D_80167EF8_168AF8"
+          ],
+          [
+            "build/usa/src/exb023/func_80037C20_38820.c.o",
+            "D_8016DAF0_16E6F0"
+          ],
+          [
+            "build/usa/src/exb023/func_80037C20_38820.c.o",
+            "D_8016DAF8_16E6F8"
+          ],
+          [
+            "build/usa/src/exb023/func_801CE068_63CEB8.c.o",
+            "D_3ADF4"
+          ],
+          [
+            "build/usa/src/exb023/func_801D31B4_666064.c.o",
+            "D_801E9970_67C820"
+          ],
+          [
+            "build/usa/src/exb023/func_801E794C_5A385C.c.o",
+            "D_800C7DB4"
+          ],
+          [
+            "build/usa/src/exb023/func_80222344_5DD814.c.o",
+            "D_80209984"
+          ]
+        ],
+        "proof": "results/usa_exec_batch23_49_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 26,
+        "bytes": 2772,
+        "manifest_sha256": "fa638ff644abb988267008b98ba94220e169815a1597de19138c8e6b04918bff",
+        "prior_elf_sha256": "7da61858455a3f506a8ee9c882ed7efe5d804739623e76483cdda999f21908ac",
+        "elf_sha256": "fcd78eac3ab1b84eb75cfe4d354a2bc56484711b737534c622a89e94071a41fd",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/exb023/func_8001F70C_2030C.c.o",
+            "D_3ADDF"
+          ],
+          [
+            "build/japan_0/src/exb023/func_801D3798_641C88.c.o",
+            "D_3ADF4"
+          ]
+        ],
+        "proof": "results/japan_0_exec_batch23_49_g2_20261126.json",
+        "sdk_flags": {
+          "func_8001F70C_2030C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skybox_tile_22798",
+      "namespace": "skyboxtile",
+      "base_commit": "aca1342f87ae7a57a01dd0397c4c1e9cfc70e06f",
+      "research_dir": "research/skybox_tile_promotion_20261202",
+      "usa": {
+        "added": 1,
+        "bytes": 1660,
+        "manifest_sha256": "f6bda7bac814d21f202cc0120cecf972dbd9528c5df74d211bbcdf550929581f",
+        "prior_elf_sha256": "b2095d21d9d64019597cf7f31aa694488524f42b7a625f10cdcf2adeab786521",
+        "elf_sha256": "93535e289f8f990c18c9a891fe8a1eb99dd0328a24bb93d547d5ee5906d69b0f",
+        "guarded_abs": [],
+        "proof": "results/usa_skybox_tile_22798_g2_20261202.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 1660,
+        "manifest_sha256": "23b332ed1e46392d126ed6d78ef95d0ad0e1af49717173b92c509d3d444e825f",
+        "prior_elf_sha256": "fcd78eac3ab1b84eb75cfe4d354a2bc56484711b737534c622a89e94071a41fd",
+        "elf_sha256": "cc092df86eee438108a1b0a0ef0fa55c8db07abb08785567ffa37dffdc7b4000",
+        "guarded_abs": [],
+        "proof": "results/japan_0_skybox_tile_22798_g2_20261202.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "exec_batch24_44",
+      "namespace": "exb024",
+      "base_commit": "5f8c15761f4f621f1dfed076d62c9541ee5ba8a3",
+      "research_dir": "research/exec_batch24_20261202",
+      "usa": {
+        "added": 25,
+        "bytes": 4164,
+        "manifest_sha256": "608fa2c2536aeb0d7fa038e42615d4b341a863492d79aff8f102f53bd81a30b5",
+        "prior_elf_sha256": "93535e289f8f990c18c9a891fe8a1eb99dd0328a24bb93d547d5ee5906d69b0f",
+        "elf_sha256": "4c5e3c3d292002dc5b9ccedc3278ae4411ac228437658bb98a86bb04c2e7e0a0",
+        "guarded_abs": [
+          [
+            "build/usa/src/exb024/func_8003C3C0_3CFC0.c.o",
+            "D_801C1728_1C2328"
+          ],
+          [
+            "build/usa/src/exb024/func_801F64E8_5B23F8.c.o",
+            "D_800C7DB2"
+          ],
+          [
+            "build/usa/src/exb024/func_801F64E8_5B23F8.c.o",
+            "D_8015C604"
+          ],
+          [
+            "build/usa/src/exb024/func_801F64E8_5B23F8.c.o",
+            "D_8015C6AC"
+          ],
+          [
+            "build/usa/src/exb024/func_802133B4_67CD94.c.o",
+            "D_8022F1C0_698BA0"
+          ],
+          [
+            "build/usa/src/exb024/func_802133B4_67CD94.c.o",
+            "D_8022F1C4_698BA4"
+          ]
+        ],
+        "proof": "results/usa_exec_batch24_44_g2_20261126.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 19,
+        "bytes": 2972,
+        "manifest_sha256": "3dfc567ad11ff9777f228b98fbd287215dd4c98ea1f2f5d67fa19aa7e7913776",
+        "prior_elf_sha256": "cc092df86eee438108a1b0a0ef0fa55c8db07abb08785567ffa37dffdc7b4000",
+        "elf_sha256": "3cede887957b25c75f41c65765f205ed7a43d0f18e526ea94d481f6b14d09489",
+        "guarded_abs": [],
+        "proof": "results/japan_0_exec_batch24_44_g2_20261126.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "skybox_background_wave2",
+      "namespace": "skyboxbg2",
+      "base_commit": "34e05cff37d9735d3ba397bb532b577fec9ea681",
+      "research_dir": "research/skybox_background_wave2_20261202",
+      "usa": {
+        "added": 7,
+        "bytes": 4952,
+        "manifest_sha256": "60595ebd47b7ac7ba9f6f952aff8363a3cda962a7591207760a7932d55a21785",
+        "prior_elf_sha256": "4c5e3c3d292002dc5b9ccedc3278ae4411ac228437658bb98a86bb04c2e7e0a0",
+        "elf_sha256": "a5071d9afc5ea362da692d5dc9cfe617ced2adc03ed7ef30fc2305c4040eccaa",
+        "guarded_abs": [],
+        "proof": "results/usa_skybox_background_wave2_g2_20261203.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 7,
+        "bytes": 4952,
+        "manifest_sha256": "cb8132f52c04695d50c7b30faf6ddf55bf06aa7bf8523623d682bbd78acf7371",
+        "prior_elf_sha256": "3cede887957b25c75f41c65765f205ed7a43d0f18e526ea94d481f6b14d09489",
+        "elf_sha256": "e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e",
+        "guarded_abs": [],
+        "proof": "results/japan_0_skybox_background_wave2_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "astra_sweep_usa26_20261203",
+      "namespace": "aswusa26",
+      "base_commit": "b204caf86da578c3f55f98cd7e9f46fadf973f2f",
+      "research_dir": "research/astra_sweep_usa26_20261203",
+      "usa": {
+        "added": 26,
+        "bytes": 3032,
+        "manifest_sha256": "ec0c6d419ca2b1ebee5d0814ef4fc1f11a5433d4c144e9b538115b4a07c10b17",
+        "prior_elf_sha256": "a5071d9afc5ea362da692d5dc9cfe617ced2adc03ed7ef30fc2305c4040eccaa",
+        "elf_sha256": "c14e497cac4e976257988ba10c6675a70b32da5df39263769afb5411f78a4fbe",
+        "guarded_abs": [],
+        "proof": "results/usa_astra_sweep_usa26_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "astra_sweep_usa3mixed_20261203",
+      "namespace": "aswfile3",
+      "base_commit": "b204caf86da578c3f55f98cd7e9f46fadf973f2f",
+      "research_dir": "research/astra_sweep_usa3mixed_20261203",
+      "usa": {
+        "added": 3,
+        "bytes": 240,
+        "manifest_sha256": "ad29a3ed93f58607b1ff70378f14aa5b97967809d0d78243e653cecc82245ef4",
+        "prior_elf_sha256": "c14e497cac4e976257988ba10c6675a70b32da5df39263769afb5411f78a4fbe",
+        "elf_sha256": "745180aa0ba7ca3d053c3a92dfffb65b0084ba3a7b5b22974f5c9af6d2fbb52b",
+        "guarded_abs": [],
+        "proof": "results/usa_astra_sweep_usa3mixed_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "astra_sweep_jp137_20261203",
+      "namespace": "aswjp137",
+      "base_commit": "b204caf86da578c3f55f98cd7e9f46fadf973f2f",
+      "research_dir": "research/astra_sweep_jp137_20261203",
+      "japan_0": {
+        "added": 137,
+        "bytes": 20528,
+        "manifest_sha256": "4b447482143ceca18ce6d259038509138ff024be618c752939f648d8d7fc722f",
+        "prior_elf_sha256": "e883006f42334709d967a192bb1846ec9d7e9acd17d81c14a014520978461c3e",
+        "elf_sha256": "9e5ea04d6c28d93e77ee9a89acfb3257ce54b48aaec6d7d6caf7a05b3ddd1dc8",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/aswjp137/func_080028B4_6BA634.c.o",
+            "D_3ADCE"
+          ],
+          [
+            "build/japan_0/src/aswjp137/func_801E1640_60C0C0.c.o",
+            "D_800AAA0"
+          ],
+          [
+            "build/japan_0/src/aswjp137/func_80200328_62ADA8.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof": "results/japan_0_astra_sweep_jp137_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "astra_sweep1000_20261203",
+      "namespace": "asw1kc",
+      "base_commit": "b8e2f96e703acb573b46bddb223e30cadd4cfe96",
+      "research_dir": "research/astra_sweep1000_20261203",
+      "usa": {
+        "added": 88,
+        "bytes": 14952,
+        "manifest_sha256": "1f4f6024332d10dddac6bb0a990b409f34471317b47901c2a7af9793044f4e96",
+        "prior_elf_sha256": "745180aa0ba7ca3d053c3a92dfffb65b0084ba3a7b5b22974f5c9af6d2fbb52b",
+        "elf_sha256": "4dddf65dfb2fd629c4e74d9b107b64db5bba043da3a88b592e925dbdc0f043bf",
+        "guarded_abs": [
+          [
+            "build/usa/src/asw1kc/func_080018E4_7029E4.c.o",
+            "D_8015CDC0"
+          ],
+          [
+            "build/usa/src/asw1kc/func_08007850_6BAAF0.c.o",
+            "D_8015CDB4"
+          ],
+          [
+            "build/usa/src/asw1kc/func_0800A5E0_6BD880.c.o",
+            "D_3ADCE"
+          ],
+          [
+            "build/usa/src/asw1kc/func_801CB95C_69E57C.c.o",
+            "D_801D701C_6A9C3C"
+          ],
+          [
+            "build/usa/src/asw1kc/func_801EB9B4_5A78C4.c.o",
+            "D_8020D220_5C9130"
+          ],
+          [
+            "build/usa/src/asw1kc/func_801F750C_5B341C.c.o",
+            "D_800C7D52"
+          ],
+          [
+            "build/usa/src/asw1kc/func_801F75C0_5B34D0.c.o",
+            "D_3AE0A"
+          ],
+          [
+            "build/usa/src/asw1kc/func_801F75C0_5B34D0.c.o",
+            "D_800C7AA4"
+          ],
+          [
+            "build/usa/src/asw1kc/func_801F75C0_5B34D0.c.o",
+            "D_800C7AC6"
+          ],
+          [
+            "build/usa/src/asw1kc/func_801F7690_5B35A0.c.o",
+            "D_8015C570"
+          ],
+          [
+            "build/usa/src/asw1kc/func_80225AB4_5E0F84.c.o",
+            "D_8015CD88"
+          ]
+        ],
+        "proof": "results/usa_astra_sweep1000_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 253,
+        "bytes": 48656,
+        "manifest_sha256": "e431896d44a2e7bcbc2a55b98b51f407b155c2c4e034d0c1be865f0097ef2779",
+        "prior_elf_sha256": "9e5ea04d6c28d93e77ee9a89acfb3257ce54b48aaec6d7d6caf7a05b3ddd1dc8",
+        "elf_sha256": "3b50dc2f826655c2865d7bd3fb8451872454098bd0dbcd2ebd4e314108efd4f0",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/asw1kc/func_801D0C7C_5FB6FC.c.o",
+            "D_3ADD2"
+          ],
+          [
+            "build/japan_0/src/asw1kc/func_801E65B8_611038.c.o",
+            "D_800BAF0"
+          ],
+          [
+            "build/japan_0/src/asw1kc/func_80207EEC_63296C.c.o",
+            "D_80148E0"
+          ],
+          [
+            "build/japan_0/src/asw1kc/func_802081CC_632C4C.c.o",
+            "D_8015660"
+          ],
+          [
+            "build/japan_0/src/asw1kc/func_8020E1B0_638C30.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof": "results/japan_0_astra_sweep1000_20261203_g2_20261203.json",
+        "sdk_flags": {
+          "func_80039B0C_3A70C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003B0C0_3BCC0": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003B50C_3C10C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003B9D8_3C5D8": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003BA94_3C694": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003BD78_3C978": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003BF98_3CB98": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003C390_3CF90": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003C888_3D488": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003C9F4_3D5F4": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003CA9C_3D69C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_801D0C7C_5FB6FC": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_802125D0_6A2510": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "astra_sweep2_1000_20261203",
+      "namespace": "astra_sweep2k",
+      "base_commit": "effb8aa668db0b047e34bb99e4e3c3c5eb48d366",
+      "research_dir": "research/astra_sweep2_1000_20261203",
+      "usa": {
+        "added": 31,
+        "bytes": 6956,
+        "manifest_sha256": "04987adf0e28a3cfd477b64aec43269fbdb4f603e25da7225aa5ca3cbe484c57",
+        "prior_elf_sha256": "4dddf65dfb2fd629c4e74d9b107b64db5bba043da3a88b592e925dbdc0f043bf",
+        "elf_sha256": "e5f284c53c80e62ad8a7e9c543a2b14f426912f2797c547045113c7a91c8281c",
+        "guarded_abs": [
+          [
+            "build/usa/src/astra_sweep2k/func_08000000_6C8210.c.o",
+            "D_8015CD30"
+          ]
+        ],
+        "proof": "results/usa_astra_sweep2_1000_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      },
+      "japan_0": {
+        "added": 224,
+        "bytes": 41696,
+        "manifest_sha256": "2da40d57e5fb1e097060dbd41bbfe04724055a0b7c6e372ed98a6cc0950fa940",
+        "prior_elf_sha256": "3b50dc2f826655c2865d7bd3fb8451872454098bd0dbcd2ebd4e314108efd4f0",
+        "elf_sha256": "3474203900d0ee026047cbb0a0d9d1a846a952ff3ed0f4a49ff512109e320d43",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/astra_sweep2k/func_0800029C_714E2C.c.o",
+            "D_3AE23"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_080002FC_71B6BC.c.o",
+            "D_CF89C"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000434_7120A4.c.o",
+            "D_CF898"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000434_7120A4.c.o",
+            "D_CF899"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000720_6D8B20.c.o",
+            "D_8004B10"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000AE4_6E9234.c.o",
+            "D_8005520"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08000AE4_6E9234.c.o",
+            "D_8007520"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08003384_6FAF14.c.o",
+            "D_CF898"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_08003384_6FAF14.c.o",
+            "D_CF899"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_80006200_6E00.c.o",
+            "D_80000300"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801DA314_604D94.c.o",
+            "D_3ADB2"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801E67C0_611240.c.o",
+            "D_800B7B0"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AE29"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE0"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE4"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE6"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFE8"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_801FF5F4_5BB5C4.c.o",
+            "D_3AFEA"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_80216B60_680250.c.o",
+            "D_3ADCA"
+          ],
+          [
+            "build/japan_0/src/astra_sweep2k/func_80216B60_680250.c.o",
+            "D_3AE1C"
+          ]
+        ],
+        "proof": "results/japan_0_astra_sweep2_1000_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "pr_consolidation_20261203",
+      "namespace": "prreturn1",
+      "base_commit": "d623c8872fd7b515c0a6d0a2875f8ef1b3b5d457",
+      "research_dir": "research/pr_consolidation_20261203",
+      "usa": {
+        "added": 1,
+        "bytes": 104,
+        "manifest_sha256": "0f43824967d75e23408624ad4c71c761961d86c27cc9544bba425f2034b3ab55",
+        "prior_elf_sha256": "e5f284c53c80e62ad8a7e9c543a2b14f426912f2797c547045113c7a91c8281c",
+        "elf_sha256": "9af3dea518f2b03642fe2f878f6c9d6d01a13bf4d19035ab02887d9d13377d50",
+        "guarded_abs": [],
+        "proof": "results/usa_pr_consolidation_20261203_g2_20261203.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "pr_cleanup_japan1",
+      "namespace": "prcleandonor",
+      "base_commit": "424191253433bf65cb3d42af8121800e68acb26c",
+      "research_dir": "research/pr_cleanup_donor_20261204",
+      "japan_0": {
+        "added": 1,
+        "bytes": 136,
+        "manifest_sha256": "67ab6145ceab30a497352cdde4cb9b3e297b9564b8f1a97336a8cf5042956682",
+        "prior_elf_sha256": "3474203900d0ee026047cbb0a0d9d1a846a952ff3ed0f4a49ff512109e320d43",
+        "elf_sha256": "0b050ef56c362a1523777fae986ae203655a726e6e006797f20a104bc3938d86",
+        "guarded_abs": [],
+        "proof": "results/japan_0_pr_cleanup_japan1_g2_20261204.json",
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "cutscene17k_dual_ref",
+      "namespace": "cutscene17k_dual_ref",
+      "base_commit": "346fd48ca87a1ecbe50a3fb929b50a723f319332",
+      "research_dir": "research/cutscene17k_20261204",
+      "usa": {
+        "added": 1,
+        "bytes": 17348,
+        "manifest_sha256": "febad29e2c7a3e560c6e7c380d010845f3322c186a324588747ea58b69380ebe",
+        "prior_elf_sha256": "9af3dea518f2b03642fe2f878f6c9d6d01a13bf4d19035ab02887d9d13377d50",
+        "elf_sha256": "e3a6fac3c7ac8a0762d48f896204f5e3427d38bcc8dfbf9ec8c9bdfc96a689b5",
+        "guarded_abs": [
+          [
+            "src/cutscene17k_dual_ref/usa_candidate.c.o",
+            "D_8022B2C0_694CA0"
+          ],
+          [
+            "src/cutscene17k_dual_ref/usa_candidate.c.o",
+            "D_8022B2D0_694CB0"
+          ],
+          [
+            "src/cutscene17k_dual_ref/usa_candidate.c.o",
+            "D_8022B320_694D00"
+          ]
+        ],
+        "proof": "results/usa_cutscene17k_dual_ref_g2_20261204.json",
+        "sdk_flags": {},
+        "relocs_before": 82080,
+        "relocs_after": 82118,
+        "relocation_sha": "a02d305dfca2b8450eb03e135979397956383d5151cc73fb1c2fa0b49bd37734"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 17336,
+        "manifest_sha256": "f83f7c03466bf59424f9d92b390fa0d32b0b160c59e145487a7d5d876d8571f6",
+        "prior_elf_sha256": "0b050ef56c362a1523777fae986ae203655a726e6e006797f20a104bc3938d86",
+        "elf_sha256": "6177bb3b58123dfda525db0b69842a167016abfa276497b90d3506c19495112e",
+        "guarded_abs": [],
+        "proof": "results/japan_0_cutscene17k_dual_ref_g2_20261204.json",
+        "sdk_flags": {},
+        "relocs_before": 80652,
+        "relocs_after": 80690,
+        "relocation_sha": "af75ff9af2655a009b8dcefcdd51028b054948bdc55bd5adcd005411ee12ab99"
+      }
     }
   ],
   "frozen_usa_before_registry": {

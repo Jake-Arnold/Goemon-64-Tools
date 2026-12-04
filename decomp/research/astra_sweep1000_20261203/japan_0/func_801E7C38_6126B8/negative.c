@@ -1,0 +1,28 @@
+#include "m2c_types.h"
+void *func_80035558_36158(void *, M2C_UNK *, M2C_UNK, M2C_UNK *, f32, f32, f32, s32, s32, s32, f32, f32, f32, s32, s32); /* extern */
+M2C_UNK func_801D88EC_60336C(void *, M2C_UNK *);    /* extern */
+extern M2C_UNK D_8020F940_63A3C0;
+extern M2C_UNK D_8020FF00_63A980;
+extern M2C_UNK func_801E8214_612C94;
+
+void *func_801E7C38_6126B8(void *parent, f32 arg1, f32 arg2, f32 arg3, f32 arg4, f32 arg5, f32 arg6, f32 arg7) {
+volatile unsigned int goemon_negative_control=1;
+
+
+    void *temp_v0;
+
+
+    temp_v0 = func_80035558_36158(parent, &func_801E8214_612C94, 0, &D_8020FF00_63A980, arg2, arg3, arg4, 0x8000, 0x8000, 0x8000, arg1, arg1, arg1, 0x4A8, 0);
+
+    if (temp_v0 != NULL) {
+        M2C_FIELD(temp_v0, f32 *, 0x70) = arg5;
+        M2C_FIELD(temp_v0, f32 *, 0x74) = arg6;
+        M2C_FIELD(temp_v0, f32 *, 0x78) = arg7;
+        M2C_FIELD(temp_v0, s32 *, 0xA0) = 5;
+        M2C_FIELD(temp_v0, s32 *, 0xA4) = 0x19;
+
+        func_801D88EC_60336C(temp_v0, &D_8020F940_63A3C0);
+
+    }
+    return temp_v0;
+}

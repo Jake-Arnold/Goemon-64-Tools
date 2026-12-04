@@ -145,6 +145,8 @@ def refine(index, root):
             add(row['region'],row['name'],'sdk_'+sub,row['name'],op,'library','Confirmed')
     from .semantic_gameplay import refine_gameplay
     refine_gameplay(index, root, add)
+    from .semantic_delta import refine_delta
+    refine_delta(index, root, add)
     # Dependency leads are not classifications of their callers. No propagation of gameplay aliases.
     for row in index.values():
         row['behavior_confidence'] = row['confidence']
