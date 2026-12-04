@@ -1,8 +1,10 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
-## 4 December 2026: temporary proof transport (not for merge)
+## 4 December 2026 — 14 cutscene direct callees: full native canonical G2
 
-This isolated branch regenerates the exact locally verified canonical proof blob after the connector rejected a large upload. It writes no refs from Actions and changes no proof gates. The workflow is excluded from the promotion PR.
+From live stable/decomp 7fff243b04a5928058ff734cf87bedf47d1a4a61, both complete canonical predecessors were rebuilt to their exact registered ELF SHA-256s. Stock IDO 5.3 original owners: USA +10 / 2,328 B; Japan-0 +4 / 844 B. All 14 behavior-negative controls rejected; full original expanded and recompressed retail ROMs byte-exact, 7,376 FUNC identities per region, 26,714/26,393 stable globals, unchanged complete named relocation multisets (82,118/80,690), strict ownership and inventories. No new compiler finding, no new metadata exception. Local promotion integrity and batch registry PASS (32 batches).
+
+Candidate totals: **USA 4,025 C / 364,096 B / 3,338 ASM; Japan-0 4,348 C / 423,676 B / 3,028 ASM**. USA count excludes 13 upstream C. Replay logistics: nested original Splat nonmatchings paths, portable Python for retail compression and validating persisted JSON instead of in-memory tuple/list receipts; no gate changes. Source archive fallback authenticated. Full required hosted CI and branch routing must pass on the exact merge candidate. No gameplay claim. See decomp/research/cutscene_callees_20261204/README.md and both cutscene_callees14_20261204 G2 receipts.
 
 ## 4 December 2026 — cutscene callee manifest preflight
 
