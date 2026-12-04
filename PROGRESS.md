@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026: temporary proof transport (not for merge)
+
+This isolated branch regenerates the exact locally verified canonical proof blob after the connector rejected a large upload. It writes no refs from Actions and changes no proof gates. The workflow is excluded from the promotion PR.
+
 ## 4 December 2026 — cutscene callee manifest preflight
 
 Supply the exact shared m2c_types.h in each candidate directory, matching all 14 existing header SHA-256 pins; no C, flags, manifest pins, native proof or canonical ownership changed. Local batch_rows validation against both original expanded ROMs and current accepted names passes. No new compiler finding (NOT_RUN for this metadata correction). Canonical successor G2 remains pending.

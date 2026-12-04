@@ -1,0 +1,52 @@
+name: Temporary cutscene proof materialization
+on:
+  push:
+    branches: [decomp/cutscene-proof-materialize]
+    paths: [.github/workflows/cutscene-proof-materialize.yml]
+permissions:
+  contents: read
+jobs:
+  materialize:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reproduce and validate exact canonical proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -m venv "$RUNNER_TEMP/goemon-proof"
+          "$RUNNER_TEMP/goemon-proof/bin/python" -m pip install -r requirements.txt
+          "$RUNNER_TEMP/goemon-proof/bin/python" - <<'PY'
+          from decomp import batch_registry as b
+          import hashlib, json
+          out, inv = b.usa_documents(b.ROOT)
+          data = (json.dumps(out, separators=(",", ":")) + "\n").encode()
+          assert hashlib.sha256(data).hexdigest() == "6a3c6d97a33d48941c0bfdc47131422e2839c5f236ea2918d9d6a3b428c4f4d2"
+          assert hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest() == "990449bf82d1831d5f6958870cd43f34ec4d8070"
+          assert b.read(b.ROOT / "results/inventory.json") == inv
+          (b.ROOT / "results/combined.json").write_bytes(data)
+          PY
+          "$RUNNER_TEMP/goemon-proof/bin/python" -m decomp.promotion_integrity --validate
+          "$RUNNER_TEMP/goemon-proof/bin/python" -m decomp.batch_registry
+      - name: Store only the exact verified Git blob
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, hashlib, json, os
+          from pathlib import Path
+          data = Path("decomp/results/combined.json").read_bytes()
+          assert hashlib.sha256(data).hexdigest() == "6a3c6d97a33d48941c0bfdc47131422e2839c5f236ea2918d9d6a3b428c4f4d2"
+          Path(os.environ["RUNNER_TEMP"], "blob.json").write_text(json.dumps({"content":base64.b64encode(data).decode(),"encoding":"base64"}))
+          PY
+          actual=$(gh api --method POST "repos/$GITHUB_REPOSITORY/git/blobs" --input "$RUNNER_TEMP/blob.json" --jq .sha)
+          test "$actual" = "990449bf82d1831d5f6958870cd43f34ec4d8070"
+          printf 'Verified proof blob: %s\n' "$actual"

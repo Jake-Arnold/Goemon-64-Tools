@@ -4100,6 +4100,38 @@
         "relocs_after": 80690,
         "relocation_sha": "af75ff9af2655a009b8dcefcdd51028b054948bdc55bd5adcd005411ee12ab99"
       }
+    },
+    {
+      "id": "cutscene_callees14_20261204",
+      "namespace": "cutscenecallees14",
+      "base_commit": "7fff243b04a5928058ff734cf87bedf47d1a4a61",
+      "research_dir": "research/cutscene_callees_20261204",
+      "usa": {
+        "added": 10,
+        "bytes": 2328,
+        "manifest_sha256": "b1099cab05aab592fd30b51d9b95fb1beec11fef9ca78669df3a8d925a9c2aa1",
+        "prior_elf_sha256": "e3a6fac3c7ac8a0762d48f896204f5e3427d38bcc8dfbf9ec8c9bdfc96a689b5",
+        "elf_sha256": "bfd2c79315bc96603f8c9573e90cc4bd6920e048e306e148d070198a944e2173",
+        "guarded_abs": [],
+        "proof": "results/usa_cutscene_callees14_20261204_g2_20261204.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "a02d305dfca2b8450eb03e135979397956383d5151cc73fb1c2fa0b49bd37734"
+      },
+      "japan_0": {
+        "added": 4,
+        "bytes": 844,
+        "manifest_sha256": "076d2038de484b8974878547858e4af44ea9f8088a6ed14f1b28378fe170e48c",
+        "prior_elf_sha256": "6177bb3b58123dfda525db0b69842a167016abfa276497b90d3506c19495112e",
+        "elf_sha256": "98dffcd63c8b60b7f14eec5431d75db3a8a0ed36d5f2f1038ce35b02d98275ea",
+        "guarded_abs": [],
+        "proof": "results/japan_0_cutscene_callees14_20261204_g2_20261204.json",
+        "sdk_flags": {},
+        "relocs_before": 80690,
+        "relocs_after": 80690,
+        "relocation_sha": "af75ff9af2655a009b8dcefcdd51028b054948bdc55bd5adcd005411ee12ab99"
+      }
     }
   ],
   "frozen_usa_before_registry": {
