@@ -1,5 +1,10 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026: cutscene test discovery follow-up
+
+- Use absolute imports in the two new ROM-free test modules so the hosted suite can discover them as top-level modules. Twelve focused controls pass in the same discovery mode. Native sources, proof receipts and acceptance checks are unchanged.
+
+
 ## 4 December 2026 — USA/Japan-0 cutscene controller native G2 candidate
 
 Two exact original File 18 functions from research PR #332: USA func_8020D998_677378 (17,348 B), Japan-0 func_80212788_67BE78 (17,336 B). The unrelated tilemap renderer and its research PR are unchanged. Predicted canonical totals: USA 4,015 C / 361,768 B / 3,348 ASM; Japan-0 4,344 C / 422,832 B / 3,032 ASM.

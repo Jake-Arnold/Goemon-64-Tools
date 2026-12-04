@@ -1,8 +1,8 @@
 """Post-cutscene ordinary proofs inherit, and cannot change, the verified full named set."""
 from copy import deepcopy
 from unittest import TestCase
-from . import batch_registry as regmod
-from .research.cutscene17k_20261204 import review_guard
+from decomp import batch_registry as regmod
+from decomp.research.cutscene17k_20261204 import review_guard
 
 class NamedSuccessorTests(TestCase):
  def local_trial_fixture(self,region):
