@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026 — cutscene callee manifest preflight
+
+Supply the exact shared m2c_types.h in each candidate directory, matching all 14 existing header SHA-256 pins; no C, flags, manifest pins, native proof or canonical ownership changed. Local batch_rows validation against both original expanded ROMs and current accepted names passes. No new compiler finding (NOT_RUN for this metadata correction). Canonical successor G2 remains pending.
+
 ## 4 December 2026 — consolidated cutscene callees, original-side full links
 
 14 native-exact bodies (USA 10 / 2,328 B, Japan-0 4 / 844 B). Fresh original Splat references, all 14 behavioral negatives rejected, two formatting negatives reproduce 22/24. Both pristine regional full expanded and recompressed retail images match; all 7,376 FUNC identities per region, stable globals, exact named relocations and strict incremental ownership preserved. USA pristine-only runner rejected canonical inline ABS provenance; independent inspection of unmodified pristine link passes. Not canonical G2; canonical counts unchanged. [Prepared manifests and source](decomp/research/cutscene_callees_20261204/README.md).
