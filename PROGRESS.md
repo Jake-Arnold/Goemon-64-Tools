@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026: finish individual review of the 943-function cohort
+
+- Completed the remaining 798 individual reviews (196 USA and 602 Japan) across five non-overlapping lanes, with accepted source and original-range hashes independently verified. The original cohort now has an individual review for each regional identity.
+- Identified the original homecoming ending controller, a meaningful File31 regional trigger difference, Impact selector-4's low-health attack list, Silver/Gold/Diamond key event branches, and separate America/France departure movie hooks. Distinguish exact code behavior from specific gameplay identities.
+- [Report, per-function evidence and local-only replays](decomp/semantics/individual/README.md). No native builds, compiler changes, C ownership or toolkit changes.
+
 ## 4 December 2026: native texture-loader pair
 
 - USA A148 and Japan-0 9FF8: 2,984 original bytes each. Both expanded and retail ROMs, named relocations, stable globals and original ELF function identities verified on the exact #335 predecessor.

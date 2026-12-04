@@ -1,0 +1,116 @@
+{
+  "usa": {
+    "routine_rom": 7111184,
+    "size": 260,
+    "flag_index": 363,
+    "guard": "Y > 50 and -38 <= Z <= 28 and X <= -143",
+    "false_target_rom": 7111432,
+    "synthetic_boundary_tests": [
+      {
+        "xyz": [
+          0,
+          60,
+          0
+        ],
+        "passes": false
+      },
+      {
+        "xyz": [
+          -143,
+          60,
+          -38
+        ],
+        "passes": true
+      },
+      {
+        "xyz": [
+          -143,
+          50,
+          -38
+        ],
+        "passes": false
+      },
+      {
+        "xyz": [
+          -143,
+          60,
+          28
+        ],
+        "passes": true
+      },
+      {
+        "xyz": [
+          -142.875,
+          60,
+          -38
+        ],
+        "passes": false
+      },
+      {
+        "xyz": [
+          -143,
+          60,
+          28.125
+        ],
+        "passes": false
+      }
+    ]
+  },
+  "japan_0": {
+    "routine_rom": 7130240,
+    "size": 180,
+    "flag_index": 363,
+    "guard": "Y > 50",
+    "false_target_rom": 7130408,
+    "synthetic_boundary_tests": [
+      {
+        "xyz": [
+          0,
+          60,
+          0
+        ],
+        "passes": true
+      },
+      {
+        "xyz": [
+          -143,
+          60,
+          -38
+        ],
+        "passes": true
+      },
+      {
+        "xyz": [
+          -143,
+          50,
+          -38
+        ],
+        "passes": false
+      },
+      {
+        "xyz": [
+          -143,
+          60,
+          28
+        ],
+        "passes": true
+      },
+      {
+        "xyz": [
+          -142.875,
+          60,
+          -38
+        ],
+        "passes": true
+      },
+      {
+        "xyz": [
+          -143,
+          60,
+          28.125
+        ],
+        "passes": true
+      }
+    ]
+  }
+}

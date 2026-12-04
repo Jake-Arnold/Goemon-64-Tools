@@ -1,0 +1,142 @@
+{
+  "usa": {
+    "original_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+    "resource_expanded_rom_offset": 7599408,
+    "roles": [
+      {
+        "variant": 0,
+        "role": "silver",
+        "event": 109,
+        "resource": 93,
+        "native_call_rom_offset": 7289592,
+        "script_start": 9544,
+        "first_named_text_command": 9648,
+        "script_prefix_sha256": "c1d39ad9d353f9239d21ae43560e078dfdcbf89c7617b6e9ca58a47b833b2653",
+        "text_range": [
+          1516,
+          1582
+        ],
+        "text_sha256": "8b1b99d44a4d82e0c6bc9d4fc08b76838a15b78b6947ca578796a8d26a986e4d",
+        "text_references_in_prefix": 3
+      },
+      {
+        "variant": 1,
+        "role": "gold",
+        "event": 110,
+        "resource": 93,
+        "native_call_rom_offset": 7289644,
+        "script_start": 10076,
+        "first_named_text_command": 10180,
+        "script_prefix_sha256": "4e4cc9ae1aac49b96f45c1d19799399f3b6a0581c1bdc07e58fa6fbed6665cc3",
+        "text_range": [
+          1584,
+          1648
+        ],
+        "text_sha256": "b23df874124f115f3cda7970b414ba0595687ef2eb4c7298865c8f2d19809137",
+        "text_references_in_prefix": 3
+      },
+      {
+        "variant": 2,
+        "role": "diamond",
+        "event": 111,
+        "resource": 93,
+        "native_call_rom_offset": 7289696,
+        "script_start": 10608,
+        "first_named_text_command": 10712,
+        "script_prefix_sha256": "c065b947684b5fddf07342bfb891516e3e508fa0b0688cfec98c4ab34968365f",
+        "text_range": [
+          1648,
+          1714
+        ],
+        "text_sha256": "de2a1d1ceb0f243d84e0f5abaec0d34ef88d2fc8cca41a6a37de90a23d89c090",
+        "text_references_in_prefix": 3
+      },
+      {
+        "variant": 3,
+        "role": "sasuke_battery_no_2",
+        "event": 129,
+        "resource": 93,
+        "native_call_rom_offset": 7499324,
+        "script_start": 13876,
+        "first_named_text_command": 13980,
+        "script_prefix_sha256": "b7e32f79b19ce8bffdacd4b0482bec6624c8ad66b36d9b5f89549e963ba0fb25",
+        "text_range": [
+          3004,
+          3078
+        ],
+        "text_sha256": "28e56921625146c9eed6618af75009fbc571f32b1152907f09f1cfb46753cec8",
+        "text_references_in_prefix": 3
+      }
+    ]
+  },
+  "japan_0": {
+    "original_expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "resource_expanded_rom_offset": 7615296,
+    "roles": [
+      {
+        "variant": 0,
+        "role": "silver",
+        "event": 109,
+        "resource": 93,
+        "native_call_rom_offset": 7307688,
+        "script_start": 6668,
+        "first_named_text_command": 6772,
+        "script_prefix_sha256": "591043464fbc8230f8a80971fa916880ab3a978db3215870d13c17966a13ba23",
+        "text_range": [
+          740,
+          782
+        ],
+        "text_sha256": "9aef2f56b2f7553bdd40d76bacb8c48f8cfac70c09b0ba50cfb987ec917051c1",
+        "text_references_in_prefix": 3
+      },
+      {
+        "variant": 1,
+        "role": "gold",
+        "event": 110,
+        "resource": 93,
+        "native_call_rom_offset": 7307740,
+        "script_start": 7200,
+        "first_named_text_command": 7304,
+        "script_prefix_sha256": "1e8e1c42214ddfd060a29d9eaa084e05bb1154f603ed3842de21397b9c0f81e3",
+        "text_range": [
+          784,
+          828
+        ],
+        "text_sha256": "218f2951c25c6937df39246605e490fd094e860fd895c3e12b9f42ba5f307641",
+        "text_references_in_prefix": 3
+      },
+      {
+        "variant": 2,
+        "role": "diamond",
+        "event": 111,
+        "resource": 93,
+        "native_call_rom_offset": 7307792,
+        "script_start": 7732,
+        "first_named_text_command": 7836,
+        "script_prefix_sha256": "b2fa6b66ad5ec4860faac1c5662963a8bfc7240383d0dfcc2d98c94953efe563",
+        "text_range": [
+          828,
+          868
+        ],
+        "text_sha256": "d685a64823ce70a4c4ab3017947aed29e82f7b7177e01194bc0a48d6ec5f5dc1",
+        "text_references_in_prefix": 3
+      },
+      {
+        "variant": 3,
+        "role": "sasuke_battery_no_2",
+        "event": 129,
+        "resource": 93,
+        "native_call_rom_offset": 7516764,
+        "script_start": 11056,
+        "first_named_text_command": 11160,
+        "script_prefix_sha256": "1817177d9f18326cc6cd33e2f9dab5f6498a9a8be650eab11f0cb4bde8160aed",
+        "text_range": [
+          1764,
+          1800
+        ],
+        "text_sha256": "54211369c0651626d6d7af0534891f4808d56790c805f691488aaeab5759963a",
+        "text_references_in_prefix": 3
+      }
+    ]
+  }
+}
