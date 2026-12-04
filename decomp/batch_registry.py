@@ -263,6 +263,9 @@ def validate_native_proof(
         from . import return_zero_mixed1
         need(region == "usa", "mixed return_zero is USA-only")
         return_zero_mixed1.validate_evidence(fs, proof.get("mixed_return_zero"))
+    if batch["namespace"] == "texload2" and region == "usa":
+        from . import texture_loader_mixed1
+        texture_loader_mixed1.validate_evidence(fs, proof.get("mixed_texture_loader"))
     cutscene_dual_reference = batch["namespace"] == "cutscene17k_dual_ref"
     if cutscene_dual_reference:
         from .research.cutscene17k_20261204 import adapter
