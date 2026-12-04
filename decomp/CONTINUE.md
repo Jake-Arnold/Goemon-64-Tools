@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 4 December 2026 — 14 cutscene direct callees: full native canonical G2
+
+From live stable/decomp 7fff243b04a5928058ff734cf87bedf47d1a4a61, both complete canonical predecessors were rebuilt to their exact registered ELF SHA-256s. Stock IDO 5.3 original owners: USA +10 / 2,328 B; Japan-0 +4 / 844 B. All 14 behavior-negative controls rejected; full original expanded and recompressed retail ROMs byte-exact, 7,376 FUNC identities per region, 26,714/26,393 stable globals, unchanged complete named relocation multisets (82,118/80,690), strict ownership and inventories. No new compiler finding, no new metadata exception. Local promotion integrity and batch registry PASS (32 batches).
+
+Candidate totals: **USA 4,025 C / 364,096 B / 3,338 ASM; Japan-0 4,348 C / 423,676 B / 3,028 ASM**. USA count excludes 13 upstream C. Replay logistics: nested original Splat nonmatchings paths, portable Python for retail compression and validating persisted JSON instead of in-memory tuple/list receipts; no gate changes. Source archive fallback authenticated. Full required hosted CI and branch routing must pass on the exact merge candidate. No gameplay claim. See research/cutscene_callees_20261204/README.md and both cutscene_callees14_20261204 G2 receipts.
+
 ## 4 December 2026 — USA/Japan-0 cutscene controller native G2 candidate
 
 Two exact original File 18 functions from research PR #332: USA func_8020D998_677378 (17,348 B), Japan-0 func_80212788_67BE78 (17,336 B). The unrelated tilemap renderer and its research PR are unchanged. Predicted canonical totals: USA 4,015 C / 361,768 B / 3,348 ASM; Japan-0 4,344 C / 422,832 B / 3,032 ASM.
