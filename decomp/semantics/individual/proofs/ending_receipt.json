@@ -1,0 +1,326 @@
+{
+  "usa": {
+    "rom_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+    "ending_controller_rom": 6853548,
+    "ending_controller_vma": 2149710284,
+    "ending_controller_size": 16792,
+    "ending_controller_sha256": "d9552cac4e6c127c9e85604f239db9a7f10928e6207c4452be2d2a88724e5bd5",
+    "file117_rom": 8027200,
+    "file117_size": 6688,
+    "file117_sha256": "1247a175c10e14affe71e93b79dd97af06ded7509f4729b0f5670c2a2c89bd15",
+    "events": {
+      "0x2f8": {
+        "reachable_vm_instructions": 31,
+        "text_refs": 13,
+        "distinct_text_refs": 10,
+        "conditions": [
+          [
+            3452,
+            2148910856,
+            32770,
+            45
+          ]
+        ],
+        "event_start": 3452,
+        "script_sha256": "f3915667f7415ed7abdf87d7b62756e96b1fc154f6132b936743bcb75e4e2ec3",
+        "phase": 5,
+        "direct_call_rom": 6856912,
+        "resource_id": 117
+      },
+      "0x2f9": {
+        "reachable_vm_instructions": 12,
+        "text_refs": 5,
+        "distinct_text_refs": 5,
+        "conditions": [],
+        "event_start": 3808,
+        "script_sha256": "1008dc3ccff2cfc8bcabe54d88ea5864bc06782ffe5f9c95dc283af3d94f7c77",
+        "phase": 5,
+        "direct_call_rom": 6857196,
+        "resource_id": 117
+      },
+      "0x2fa": {
+        "reachable_vm_instructions": 34,
+        "text_refs": 19,
+        "distinct_text_refs": 12,
+        "conditions": [],
+        "event_start": 3940,
+        "script_sha256": "e14ccc1fc75c68b49f0ddf43a4c01c8d08eaef57fb57a3d7c8e09802e46342a7",
+        "phase": 10,
+        "direct_call_rom": 6860552,
+        "resource_id": 117
+      },
+      "0x2fb": {
+        "reachable_vm_instructions": 22,
+        "text_refs": 11,
+        "distinct_text_refs": 8,
+        "conditions": [],
+        "event_start": 4280,
+        "script_sha256": "ac061f6ff295a8e58ec6836342b2527cb05884a8462ade19281dce7f628a2907",
+        "phase": 11,
+        "direct_call_rom": 6862180,
+        "resource_id": 117
+      },
+      "0x2fc": {
+        "reachable_vm_instructions": 48,
+        "text_refs": 29,
+        "distinct_text_refs": 17,
+        "conditions": [],
+        "event_start": 4508,
+        "script_sha256": "e45024315487914b739ec538c1387403dbc31692046def65dd44bd8af5d5512b",
+        "phase": 13,
+        "direct_call_rom": 6862664,
+        "resource_id": 117
+      },
+      "0x2fd": {
+        "reachable_vm_instructions": 12,
+        "text_refs": 5,
+        "distinct_text_refs": 5,
+        "conditions": [],
+        "event_start": 4976,
+        "script_sha256": "06c58d7a5d9cc8c93a4265cca817812980993b5327144a4b0a6dc97373763b50",
+        "phase": 14,
+        "direct_call_rom": 6864488,
+        "resource_id": 117
+      },
+      "0x2fe": {
+        "reachable_vm_instructions": 11,
+        "text_refs": 4,
+        "distinct_text_refs": 4,
+        "conditions": [],
+        "event_start": 5108,
+        "script_sha256": "b07862b68781ba7ebc44f6d8ad29931e187a5f55415932cdcf9d7fbb0c7a5f60",
+        "phase": 15,
+        "direct_call_rom": 6865240,
+        "resource_id": 117
+      },
+      "0x2ff": {
+        "reachable_vm_instructions": 45,
+        "text_refs": 26,
+        "distinct_text_refs": 15,
+        "conditions": [],
+        "event_start": 5232,
+        "script_sha256": "f16044ea0c5716f6399514fa01f32b15cbb4840f0a6d8db74fa5c04aff997545",
+        "phase": 16,
+        "direct_call_rom": 6865968,
+        "resource_id": 117
+      },
+      "0x300": {
+        "reachable_vm_instructions": 24,
+        "text_refs": 13,
+        "distinct_text_refs": 10,
+        "conditions": [],
+        "event_start": 5676,
+        "script_sha256": "f98c921b4c411e94b81b230c056e21f1f3b52b876ad3a63a8e351f6730173c5a",
+        "phase": 17,
+        "direct_call_rom": 6866492,
+        "resource_id": 117
+      },
+      "0x301": {
+        "reachable_vm_instructions": 22,
+        "text_refs": 11,
+        "distinct_text_refs": 8,
+        "conditions": [],
+        "event_start": 5920,
+        "script_sha256": "4d84ac12cad5a92598f4ec41d98890128d1c02efe128ffda537dce6a42e5984d",
+        "phase": 19,
+        "direct_call_rom": 6867640,
+        "resource_id": 117
+      },
+      "0x302": {
+        "reachable_vm_instructions": 28,
+        "text_refs": 15,
+        "distinct_text_refs": 10,
+        "conditions": [],
+        "event_start": 6148,
+        "script_sha256": "d20cc41a313dfba77a8f4c902f750a876a2b0aa9d64bc8a85a85d3c1cf023663",
+        "phase": 20,
+        "direct_call_rom": 6868500,
+        "resource_id": 117
+      },
+      "0x303": {
+        "reachable_vm_instructions": 12,
+        "text_refs": 5,
+        "distinct_text_refs": 5,
+        "conditions": [],
+        "event_start": 6432,
+        "script_sha256": "5fe5bd70ca9d2648219deee19539052f4c9a1d23ac78a2fda2dffde3cc79f4ac",
+        "phase": 21,
+        "direct_call_rom": 6869228,
+        "resource_id": 117
+      },
+      "0x304": {
+        "reachable_vm_instructions": 11,
+        "text_refs": 4,
+        "distinct_text_refs": 4,
+        "conditions": [],
+        "event_start": 6564,
+        "script_sha256": "dbeee2d2def15277c917693c6a018182fccb0ebfa96c499ff226dbe0da5c809b",
+        "phase": 23,
+        "direct_call_rom": 6869524,
+        "resource_id": 117
+      }
+    }
+  },
+  "japan_0": {
+    "rom_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "ending_controller_rom": 6872732,
+    "ending_controller_vma": 2149730220,
+    "ending_controller_size": 16792,
+    "ending_controller_sha256": "f4f877963e378043fffa912199e2ecbc6d45996b77328088448c7723d4dad11e",
+    "file117_rom": 7941472,
+    "file117_size": 6560,
+    "file117_sha256": "8099c1378eec789541e0228a5f8320519a69676ab9a1f2c35779c5ac4431389a",
+    "events": {
+      "0x2f8": {
+        "reachable_vm_instructions": 37,
+        "text_refs": 13,
+        "distinct_text_refs": 10,
+        "conditions": [
+          [
+            2308,
+            2148933368,
+            32770,
+            40
+          ]
+        ],
+        "event_start": 2308,
+        "script_sha256": "3ad310438be783a529182f51178fa0f9510e77c61d134bc2b653b9ca094dc6bf",
+        "phase": 5,
+        "direct_call_rom": 6876096,
+        "resource_id": 117
+      },
+      "0x2f9": {
+        "reachable_vm_instructions": 14,
+        "text_refs": 5,
+        "distinct_text_refs": 5,
+        "conditions": [],
+        "event_start": 2736,
+        "script_sha256": "62e1d4036885fdb090ee95aca3e667c161868d7f1aabf466e6a932872b934434",
+        "phase": 5,
+        "direct_call_rom": 6876380,
+        "resource_id": 117
+      },
+      "0x2fa": {
+        "reachable_vm_instructions": 44,
+        "text_refs": 19,
+        "distinct_text_refs": 12,
+        "conditions": [],
+        "event_start": 2892,
+        "script_sha256": "8fd568555687facaac56f33aa4a46777f1bb92ae7be9a1a58ce19ffc19422266",
+        "phase": 10,
+        "direct_call_rom": 6879736,
+        "resource_id": 117
+      },
+      "0x2fb": {
+        "reachable_vm_instructions": 27,
+        "text_refs": 10,
+        "distinct_text_refs": 7,
+        "conditions": [],
+        "event_start": 3352,
+        "script_sha256": "2dda43388b8692c1c85926f53d84afab435f2129611f92af949b7690e817b0e3",
+        "phase": 11,
+        "direct_call_rom": 6881364,
+        "resource_id": 117
+      },
+      "0x2fc": {
+        "reachable_vm_instructions": 63,
+        "text_refs": 28,
+        "distinct_text_refs": 16,
+        "conditions": [],
+        "event_start": 3644,
+        "script_sha256": "bbb80f67224b8c6bd36e782f747a51359b4b5881ee0fa944163b9ba9fb5a651c",
+        "phase": 13,
+        "direct_call_rom": 6881848,
+        "resource_id": 117
+      },
+      "0x2fd": {
+        "reachable_vm_instructions": 14,
+        "text_refs": 5,
+        "distinct_text_refs": 5,
+        "conditions": [],
+        "event_start": 4296,
+        "script_sha256": "516db6d118ab1b0d452b0b61695297416c33e9228fd0735db51c6a2c36b2acd0",
+        "phase": 14,
+        "direct_call_rom": 6883672,
+        "resource_id": 117
+      },
+      "0x2fe": {
+        "reachable_vm_instructions": 11,
+        "text_refs": 4,
+        "distinct_text_refs": 4,
+        "conditions": [],
+        "event_start": 4452,
+        "script_sha256": "8f55de83f23acc55cbde6271707bd6f6105913f094b2f2f000c77104cd68a635",
+        "phase": 15,
+        "direct_call_rom": 6884424,
+        "resource_id": 117
+      },
+      "0x2ff": {
+        "reachable_vm_instructions": 57,
+        "text_refs": 28,
+        "distinct_text_refs": 17,
+        "conditions": [],
+        "event_start": 4576,
+        "script_sha256": "0ed5d3136561731a3bf761c0fab2e05e70e7bacb8ccba76965dbca23cd751e4f",
+        "phase": 16,
+        "direct_call_rom": 6885152,
+        "resource_id": 117
+      },
+      "0x300": {
+        "reachable_vm_instructions": 30,
+        "text_refs": 13,
+        "distinct_text_refs": 10,
+        "conditions": [],
+        "event_start": 5156,
+        "script_sha256": "4d3df218c17c3b3ad5ccdc4565d2e7183f4174f83afdf918a5c089bfad782a38",
+        "phase": 17,
+        "direct_call_rom": 6885676,
+        "resource_id": 117
+      },
+      "0x301": {
+        "reachable_vm_instructions": 31,
+        "text_refs": 12,
+        "distinct_text_refs": 9,
+        "conditions": [],
+        "event_start": 5472,
+        "script_sha256": "7e0dd1ee8acffec2ce2d8b45e427347ad478a5a766c92fedce85d2fe59d273b6",
+        "phase": 19,
+        "direct_call_rom": 6886824,
+        "resource_id": 117
+      },
+      "0x302": {
+        "reachable_vm_instructions": 36,
+        "text_refs": 17,
+        "distinct_text_refs": 12,
+        "conditions": [],
+        "event_start": 5804,
+        "script_sha256": "7bb189607828988f0f057a6b30c555f3d63a50bcfb2cea4ba0bc15cb6bb56ead",
+        "phase": 20,
+        "direct_call_rom": 6887684,
+        "resource_id": 117
+      },
+      "0x303": {
+        "reachable_vm_instructions": 20,
+        "text_refs": 5,
+        "distinct_text_refs": 5,
+        "conditions": [],
+        "event_start": 6176,
+        "script_sha256": "5c6103132beff5f32663e55eaaf7ce9f474fd27f672dc66c4ebffa414d4dcb1e",
+        "phase": 21,
+        "direct_call_rom": 6888412,
+        "resource_id": 117
+      },
+      "0x304": {
+        "reachable_vm_instructions": 13,
+        "text_refs": 4,
+        "distinct_text_refs": 4,
+        "conditions": [],
+        "event_start": 6404,
+        "script_sha256": "7e7e3d4cad3ea020343cc6d2a49d9286d0946586c94fd0a108c87fbd82a4b0ae",
+        "phase": 23,
+        "direct_call_rom": 6888708,
+        "resource_id": 117
+      }
+    }
+  }
+}

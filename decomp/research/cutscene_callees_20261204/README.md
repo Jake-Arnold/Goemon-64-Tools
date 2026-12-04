@@ -1,3 +1,13 @@
+# Cutscene direct callee consolidation — refreshed native G2
+
+USA +10 (2,328 original bytes), Japan-0 +4 (844). Rebuilt both current regional predecessors, then replayed all fourteen pinned native IDO candidates and behavior-negative controls. Exact expanded and recompressed retail ROMs, 7,376 ELF function identities in each region, unchanged full named relocation sets, stable globals, and one-to-one ownership changes all verified. No compiler, acceptance or toolkit changes.
+
+USA 4,026 C / 367,080 bytes / 3,337 ASM; Japan-0 4,349 C / 426,660 bytes / 3,027 ASM. Base `0104d1ff62f526204877ca2f19ae8e1174812fed`. Requires exact full hosted regression and branch-routing gates before merge.
+
+**Latest exact proofs:** [USA](../../results/usa_cutscene_callees14_20261204_g2_20261204.json) and [Japan-0](../../results/japan_0_cutscene_callees14_20261204_g2_20261204.json). The older native proof below is historical. The previous receipts remain in the PR history.
+
+---
+
 # Cutscene direct callee consolidation — canonical native G2
 
 **PASSED_G2_LOCAL**, registered batch cutscene_callees14_20261204. Fresh canonical predecessor rebuild and complete production native G2 on stable/decomp 7fff243b04a5928058ff734cf87bedf47d1a4a61. Hosted full ROM-free regression and branch routing required before merge. The original-side research below is retained as historical evidence, superseded for acceptance by these canonical trials.

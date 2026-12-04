@@ -1,0 +1,631 @@
+[
+  {
+    "region": "japan_0",
+    "name": "func_8000A2E0_AEE0",
+    "owner": "main",
+    "rom_offset": 44768,
+    "vma": 2147525344,
+    "size": 80,
+    "source": {
+      "path": "research/colab_donor_wave125_20261128/sources/japan_0/func_8000A2E0_AEE0/candidate.c",
+      "sha256": "5ece36f2ad08541f46d9d286e4046865cf9f9f28db2a98a458f27e1bde29051e"
+    },
+    "original_sha256": "5083cc40b9fe0224ceaf63f38853fd52e5277476ab623646522d49277baea4c7",
+    "alias": "initialize_two_background_descriptors",
+    "behavior": "Calls the regional descriptor initializer exactly twice, on adjacent 0x44-byte records; the USA mixed-unit source also contains its upstream per-record initializer.",
+    "behavior_confidence": "Confirmed",
+    "role": "Restore both background descriptors to the inactive common defaults before use.",
+    "role_confidence": "Confirmed",
+    "unresolved": "These are two reusable records, not two named skies; reset does not identify a scene.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_8000A430_B030"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_8000A330_AF30"
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_8000A330_AF30",
+    "owner": "main",
+    "rom_offset": 44848,
+    "vma": 2147525424,
+    "size": 120,
+    "source": {
+      "path": "research/jp55_allatonce_20261122/sources/func_8000A330_AF30.c",
+      "sha256": "fbaca6b5df2ca2f6a079cef5ab777de150c58e09565b3d9920fd7d751eb100c3"
+    },
+    "original_sha256": "17f8db98f6fcf89d7ef9fcb2a85c3f867f9e7f141ef327e542d8691c7f9eb6e6",
+    "alias": "reset_inactive_ci8_background_descriptor",
+    "behavior": "Writes u8 kind at +4 to 0x85, resource ID 0, u16 flags 0x8009, 320x240 source dimensions, clip bounds 0,0,319,239, bpp 8 and zero pointers/UV/XY/WH. No write to alpha or first linkage word.",
+    "behavior_confidence": "Confirmed",
+    "role": "Inactive kind-5 background defaults. Bit 7 skips render queue dispatch; the CI8 panorama flag is a default, not proof this record is currently drawn.",
+    "role_confidence": "Confirmed",
+    "unresolved": "USA upstream func_8000A480_B080 independently agrees; excluded from reconstructed USA row counts.",
+    "part_of_866": false,
+    "counterpart": null,
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80013D54_14954",
+    "owner": "main",
+    "rom_offset": 84308,
+    "vma": 2147564884,
+    "size": 84,
+    "source": {
+      "path": "research/colab_donor_wave125_20261128/sources/japan_0/func_80013D54_14954/candidate.c",
+      "sha256": "d485667f7ab6c1f4c464d2c59d83a44ab2dbc69b2d40c13512245a21f4b9f8d4"
+    },
+    "original_sha256": "77a9638b5a65db553e6304ce86e036e5912012f6f64229feccb27d30ef8021f1",
+    "alias": "lookup_loaded_wave_resource_by_id",
+    "behavior": "ID 0 returns 0. Searches successive 8-byte records; compares u16 ID at +0, returns word +4 on match, or -1 on reaching a zero-ID terminator.",
+    "behavior_confidence": "Confirmed",
+    "role": "Find the loaded resource address. The background dispatcher calls this shared resolver with the descriptor ID; only the non-0x2000 path resolves here.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Not a dedicated skybox table. USA upstream func_800141C4_14DC4 independently agrees; excluded from reconstructed USA total.",
+    "part_of_866": false,
+    "counterpart": null,
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80035970_36570",
+    "owner": "main",
+    "rom_offset": 222576,
+    "vma": 2147703152,
+    "size": 132,
+    "source": {
+      "path": "research/astra_sweep2_1000_20261203/japan_0/func_80035970_36570/candidate.c",
+      "sha256": "39bb1af4ef96890c5b45b96eba92701775c2d15c4d460d7bafc105627b664a59"
+    },
+    "original_sha256": "63cceae28803b79ad402d463b4cc0b2766f360eee3dd868be5eaede43255e7b8",
+    "alias": "reset_background_record_free_list",
+    "behavior": "Publishes the head at the first pool record, writes both +0 links at 0x44 stride, and clears the signed halfword usage counter and a separate word. The final next pointer is one-past the two-record pool, not NULL.",
+    "behavior_confidence": "Confirmed",
+    "role": "Reset kind-5 background-object supply; head slot and count are entry 5 in the class tables.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Do not interpret one-past as a third drawable record. The allocator checks remaining capacity.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80035D00_36900"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80035B5C_3675C",
+    "owner": "main",
+    "rom_offset": 223068,
+    "vma": 2147703644,
+    "size": 240,
+    "source": {
+      "path": "research/exec_batch19_20261201/sources/japan_0/func_80035B5C_3675C/candidate.c",
+      "sha256": "54e84cca883be2c5d7acd507546f8cae6bf57ba0eb61d6f4c1d1efcae3e26432"
+    },
+    "original_sha256": "84eeb76b5bbe98a96d7e77081e5f9ebe840163ef02233624d4289eed5d9e8726",
+    "alias": "append_typed_render_records_to_task",
+    "behavior": "Checks u16 class capacity minus s16 used against u8 request count; acquires from selected class; appends through owner head +0x18/tail +0x1C, returns first node; zero on rejection or failed acquisition.",
+    "behavior_confidence": "Confirmed",
+    "role": "Generic renderer-record pool allocation. File 19 requests class 5, count 1 for its background; the allocator is not sky-specific.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Do not infer a sky/resource identity from any unrelated caller. Failure mid-loop has no local rollback.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80035EEC_36AEC"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_800359FC_365FC"
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217CB4_69F3B4",
+    "owner": "file_19",
+    "rom_offset": 6943668,
+    "vma": 2149678260,
+    "size": 112,
+    "source": {
+      "path": "research/astra_sweep2_1000_20261203/japan_0/func_80217CB4_69F3B4/candidate.c",
+      "sha256": "744a8bc2d483f3c3ded1dbfc0c82c5a3e6f2c7e6e5fd4b0d3979daf86160ac2d"
+    },
+    "original_sha256": "94116f3a9a5ac0585adb2b1554591eba368b8f14110823120c4add082da18f48",
+    "alias": "update_file19_background_uv",
+    "behavior": "If signed task+0x60 > 0, add +0x70/+0x80 float steps into +0x6C/+0x7C and decrement +0x60. Regardless of counter, dereference +0x88 and write UV = (+0x68 + +0x6C, +0x78 + +0x7C) to descriptor +0x14/+0x18.",
+    "behavior_confidence": "Confirmed",
+    "role": "Combines a base and optional bounded incremental scroll with each included background descriptor.",
+    "role_confidence": "Confirmed",
+    "unresolved": "USA original func_80212EBC_69A8BC independently agrees; new isolated native proof only, excluded from canonical row and reciprocal-pair counts.",
+    "part_of_866": true,
+    "counterpart": null,
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217D24_69F424",
+    "owner": "file_19",
+    "rom_offset": 6943780,
+    "vma": 2149678372,
+    "size": 220,
+    "source": {
+      "path": "research/exec_batch9_20261127/sources/japan_0/func_80217D24_69F424/candidate.c",
+      "sha256": "4d28ac3591d317ca1651294ea33bb0e05cea82c5b306bf2a596d87e3eb8459e1"
+    },
+    "original_sha256": "4cbe4671878fd5dd90f93c3351320eb9c791c91ef60b68b796abcb704fa446a1",
+    "alias": "create_file19_ci8_panorama_task",
+    "behavior": "Allocates a task with scroll callback and one class-5 record. On either unavailable allocation returns null. Otherwise sets 0x8009, default wave 0x7B, source 640x240, priority byte 1, UV zero and display WH 319.0x239.0; returns task.",
+    "behavior_confidence": "Confirmed",
+    "role": "File 19 panorama producer: feeds resource-resolving CI8 panorama branch. Camera-aware controller may change resource after creation.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Neither clouds, stars nor a named map are identified. The two regional default-width floats were read separately.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80212F2C_69A92C"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_80034A78_35678",
+      "func_80035B5C_3675C"
+    ],
+    "installed_callbacks": [
+      "func_80217CB4_69F3B4"
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217E3C_69F53C",
+    "owner": "file_19",
+    "rom_offset": 6944060,
+    "vma": 2149678652,
+    "size": 20,
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass567/c_sources/func_80217E3C_69F53C.c",
+      "sha256": "bce82bbf070dbaa00b9a771bd204d24e2325f3aa15b93a3926611f57097ebf0a"
+    },
+    "original_sha256": "0b7dfb9af4cb48ecf57d3ec6618fea108979e29c171d47b22a48d633e10bef85",
+    "alias": "set_file19_background_uv_component",
+    "behavior": "Stores two float inputs at task+0x6C/+0x7C. The installed callback sums this pair with +0x68/+0x78.",
+    "behavior_confidence": "Confirmed",
+    "role": "Set the UV component used by File 19 camera tracking and optional per-update increments.",
+    "role_confidence": "Confirmed",
+    "unresolved": "These are texture-coordinate components, not camera angles or final screen pixels.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80213044_69AA44"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217E50_69F550",
+    "owner": "file_19",
+    "rom_offset": 6944080,
+    "vma": 2149678672,
+    "size": 20,
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass567/c_sources/func_80217E50_69F550.c",
+      "sha256": "9f6c3ca6ba55d8776930f4f8704f99f83cff9aea92026b4088818512ae894f9f"
+    },
+    "original_sha256": "08821d671be7ae8f0dab4f4a517a88c070e738cbc310a6fd5344525845526580",
+    "alias": "set_file19_background_uv_base",
+    "behavior": "Stores two float inputs at task+0x68/+0x78; update later adds them to +0x6C/+0x7C.",
+    "behavior_confidence": "Confirmed",
+    "role": "Set the base offset of the File 19 background without changing its camera-follow component.",
+    "role_confidence": "Confirmed",
+    "unresolved": "The leaf is not itself an animation or camera reader.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80213058_69AA58"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217E64_69F564",
+    "owner": "file_19",
+    "rom_offset": 6944100,
+    "vma": 2149678692,
+    "size": 12,
+    "source": {
+      "path": "research/jp_retry29_20261121/sources/func_80217E64_69F564.c",
+      "sha256": "e77a8478066175820a6860354c951b5d8db6e02a419a2a6ac3322a13a503943a"
+    },
+    "original_sha256": "d03d616eb99f88c79f84ed138428e365635acf1f3a179f4f9427e1898a5e1d7d",
+    "alias": "set_file19_background_resource_id",
+    "behavior": "Loads descriptor at task+0x88 and writes low 16 bits of input at descriptor+0x0C. Does not load/register its image itself.",
+    "behavior_confidence": "Confirmed",
+    "role": "Set which wave ID the background dispatcher will resolve. The controller uses 0x7B, 0x7D and 0x291.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Not a write to the fixed resource-table slot; no proof these numbers uniquely identify named artwork.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_8021306C_69AA6C"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217E70_69F570",
+    "owner": "file_19",
+    "rom_offset": 6944112,
+    "vma": 2149678704,
+    "size": 28,
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass567/c_sources/func_80217E70_69F570.c",
+      "sha256": "41b1f7700998270a1ddfc4ac8a64bff9ac122b52e95db7515cf0b7e050803b29"
+    },
+    "original_sha256": "f457e0a166b611d7d6032757530d2f1d0185b57dabaa0e60b94d7057c111c171",
+    "alias": "read_file19_background_texture_dimensions",
+    "behavior": "Follows task+0x88, sign-extends descriptor halfwords +0x10 and +0x12, writes width and height through two distinct s32 output pointers.",
+    "behavior_confidence": "Confirmed",
+    "role": "Supply texture dimensions to the controller for scaling normalized camera angles to UV units.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Not the screen viewport. Earlier USA source-index omission independently resolved against archive22 promotion manifest.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80213078_69AA78"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217E8C_69F58C",
+    "owner": "file_19",
+    "rom_offset": 6944140,
+    "vma": 2149678732,
+    "size": 20,
+    "source": {
+      "path": "research/jp1686_promotion/sources/pass567/c_sources/func_80217E8C_69F58C.c",
+      "sha256": "e4cce2cc4793ddde8c9b4c55632de83b8f11f82ca8300953a6a58bdaa351ef92"
+    },
+    "original_sha256": "181235cff48709de0567df732ff82fb1eccf1fc0e344082b648cd7ba1cffc4c3",
+    "alias": "read_file19_background_uv_component",
+    "behavior": "Copies task +0x6C and +0x7C to float output pointers, not the final summed descriptor UV.",
+    "behavior_confidence": "Confirmed",
+    "role": "Read the current component; the camera-follow path retains its vertical value when controller flag +0xE4 is nonzero.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Setter/getter pair does not prove all other controllers use camera-relative scroll.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80213094_69AA94"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80217EA0_69F5A0",
+    "owner": "file_19",
+    "rom_offset": 6944160,
+    "vma": 2149678752,
+    "size": 276,
+    "source": {
+      "path": "research/exec_batch9_20261127/sources/japan_0/func_80217EA0_69F5A0/candidate.c",
+      "sha256": "8ec82b413cf3adea63bf5e98d59a056ee44d57381cb4e14ff13a17b317c46737"
+    },
+    "original_sha256": "bf4ed4e6c5be4c3501892ffb6a77508bbae3feb7a8bf09d874716f9281182b1a",
+    "alias": "create_file19_ci8_strip_background_task",
+    "behavior": "Same callback/class-5 allocation and null gates, but sets flags 9, ID 0x291, 320x240 source, XY/UV zero and clip bounds 0,0,319,239; not the 0x8000 panorama path.",
+    "behavior_confidence": "Confirmed",
+    "role": "File 19 alternate background uses the default vertical-wrap dispatcher and shared per-update UV callback.",
+    "role_confidence": "Confirmed",
+    "unresolved": "No asset appearance or map name implied by the 0x291 number.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_802130A8_69AAA8"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_80034A78_35678",
+      "func_80035B5C_3675C"
+    ],
+    "installed_callbacks": [
+      "func_80217CB4_69F3B4"
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_8000A430_B030",
+    "owner": "main",
+    "rom_offset": 45104,
+    "vma": 2147525680,
+    "size": 80,
+    "source": {
+      "path": "research/batch302_20261125/mixed_units/92F0.c",
+      "sha256": "b84f712eb7d94ebfee8504d8bbca8d18c33c92a7e7f784b05074eff9c8f3d64f"
+    },
+    "original_sha256": "950260aaa8ae3bdd9c5bf0cbddf7ad3a12b8b6fff0133f9e7bdf906ba5db5473",
+    "alias": "initialize_two_background_descriptors",
+    "behavior": "Calls the regional descriptor initializer exactly twice, on adjacent 0x44-byte records; the USA mixed-unit source also contains its upstream per-record initializer.",
+    "behavior_confidence": "Confirmed",
+    "role": "Restore both background descriptors to the inactive common defaults before use.",
+    "role_confidence": "Confirmed",
+    "unresolved": "These are two reusable records, not two named skies; reset does not identify a scene.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_8000A2E0_AEE0"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_8000A480_B080"
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80035D00_36900",
+    "owner": "main",
+    "rom_offset": 223488,
+    "vma": 2147704064,
+    "size": 132,
+    "source": {
+      "path": "research/exec_batch19_20261201/sources/usa/func_80035D00_36900/candidate.c",
+      "sha256": "0ef4610c08aeba4be2b7cd0aea8d5db0e074a274854d9f7c9aa5a65cc24dfdae"
+    },
+    "original_sha256": "71fbc4c8c26babab78635b184e35ce5fa1bcf6525b84acaed3c6dfe69e6dbde3",
+    "alias": "reset_background_record_free_list",
+    "behavior": "Publishes the head at the first pool record, writes both +0 links at 0x44 stride, and clears the signed halfword usage counter and a separate word. The final next pointer is one-past the two-record pool, not NULL.",
+    "behavior_confidence": "Confirmed",
+    "role": "Reset kind-5 background-object supply; head slot and count are entry 5 in the class tables.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Do not interpret one-past as a third drawable record. The allocator checks remaining capacity.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80035970_36570"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "usa",
+    "name": "func_80035EEC_36AEC",
+    "owner": "main",
+    "rom_offset": 223980,
+    "vma": 2147704556,
+    "size": 240,
+    "source": {
+      "path": "research/exec_batch19_20261201/sources/usa/func_80035EEC_36AEC/candidate.c",
+      "sha256": "a7867f21b344206f548727b5614bf839f2dbecc35ccd3d8669cff1f4cede92d9"
+    },
+    "original_sha256": "b728b9a8ec7af5431de0d7f9603095d815b93a7812df3cac6415c51b44c060de",
+    "alias": "append_typed_render_records_to_task",
+    "behavior": "Checks u16 class capacity minus s16 used against u8 request count; acquires from selected class; appends through owner head +0x18/tail +0x1C, returns first node; zero on rejection or failed acquisition.",
+    "behavior_confidence": "Confirmed",
+    "role": "Generic renderer-record pool allocation. File 19 requests class 5, count 1 for its background; the allocator is not sky-specific.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Do not infer a sky/resource identity from any unrelated caller. Failure mid-loop has no local rollback.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80035B5C_3675C"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_80035D8C_3698C"
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80212F2C_69A92C",
+    "owner": "file_19",
+    "rom_offset": 6924588,
+    "vma": 2149658412,
+    "size": 220,
+    "source": {
+      "path": "research/exec_batch9_20261127/sources/usa/func_80212F2C_69A92C/candidate.c",
+      "sha256": "8e07f76c5dbfbe2b50f013cb8c8a84890ebc71b971f64bcbf7fd30cf2e0ab052"
+    },
+    "original_sha256": "0004c01b42a18de84c002414a34e8c0c3173967d99ffd75af46b4a2257888c26",
+    "alias": "create_file19_ci8_panorama_task",
+    "behavior": "Allocates a task with scroll callback and one class-5 record. On either unavailable allocation returns null. Otherwise sets 0x8009, default wave 0x7B, source 640x240, priority byte 1, UV zero and display WH 319.0x239.0; returns task.",
+    "behavior_confidence": "Confirmed",
+    "role": "File 19 panorama producer: feeds resource-resolving CI8 panorama branch. Camera-aware controller may change resource after creation.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Neither clouds, stars nor a named map are identified. The two regional default-width floats were read separately.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80217D24_69F424"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_80034E08_35A08",
+      "func_80035EEC_36AEC"
+    ],
+    "installed_callbacks": [
+      "func_80212EBC_69A8BC"
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_80213044_69AA44",
+    "owner": "file_19",
+    "rom_offset": 6924868,
+    "vma": 2149658692,
+    "size": 20,
+    "source": {
+      "path": "research/pending_micro15_20261119/sources/micro15_010.c",
+      "sha256": "e4a138d3d380e4cbb67edf805483e8bdb755217a1115b04854e0d1609b1f6732"
+    },
+    "original_sha256": "0b7dfb9af4cb48ecf57d3ec6618fea108979e29c171d47b22a48d633e10bef85",
+    "alias": "set_file19_background_uv_component",
+    "behavior": "Stores two float inputs at task+0x6C/+0x7C. The installed callback sums this pair with +0x68/+0x78.",
+    "behavior_confidence": "Confirmed",
+    "role": "Set the UV component used by File 19 camera tracking and optional per-update increments.",
+    "role_confidence": "Confirmed",
+    "unresolved": "These are texture-coordinate components, not camera angles or final screen pixels.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80217E3C_69F53C"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "usa",
+    "name": "func_80213058_69AA58",
+    "owner": "file_19",
+    "rom_offset": 6924888,
+    "vma": 2149658712,
+    "size": 20,
+    "source": {
+      "path": "research/pending_micro15_20261119/sources/micro15_011.c",
+      "sha256": "48d9da70f396a2ecb71eeb0163772d67eeb4880b25230f547a358f79b23fff58"
+    },
+    "original_sha256": "08821d671be7ae8f0dab4f4a517a88c070e738cbc310a6fd5344525845526580",
+    "alias": "set_file19_background_uv_base",
+    "behavior": "Stores two float inputs at task+0x68/+0x78; update later adds them to +0x6C/+0x7C.",
+    "behavior_confidence": "Confirmed",
+    "role": "Set the base offset of the File 19 background without changing its camera-follow component.",
+    "role_confidence": "Confirmed",
+    "unresolved": "The leaf is not itself an animation or camera reader.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80217E50_69F550"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "usa",
+    "name": "func_8021306C_69AA6C",
+    "owner": "file_19",
+    "rom_offset": 6924908,
+    "vma": 2149658732,
+    "size": 12,
+    "source": {
+      "path": "research/pending_micro20_20261119/sources/micro20_015.c",
+      "sha256": "373f45d0525d0741d77c8115327652e460153da2163d507f5ee6c52e25922451"
+    },
+    "original_sha256": "d03d616eb99f88c79f84ed138428e365635acf1f3a179f4f9427e1898a5e1d7d",
+    "alias": "set_file19_background_resource_id",
+    "behavior": "Loads descriptor at task+0x88 and writes low 16 bits of input at descriptor+0x0C. Does not load/register its image itself.",
+    "behavior_confidence": "Confirmed",
+    "role": "Set which wave ID the background dispatcher will resolve. The controller uses 0x7B, 0x7D and 0x291.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Not a write to the fixed resource-table slot; no proof these numbers uniquely identify named artwork.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80217E64_69F564"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "usa",
+    "name": "func_80213078_69AA78",
+    "owner": "file_19",
+    "rom_offset": 6924920,
+    "vma": 2149658744,
+    "size": 28,
+    "source": {
+      "path": "research/pending_archive22_20261119/sources/archive22_021.c",
+      "sha256": "d796490fd6b316368275194d4f89d4c97b67aa028f496e034a2e0ac10d875b21"
+    },
+    "original_sha256": "f457e0a166b611d7d6032757530d2f1d0185b57dabaa0e60b94d7057c111c171",
+    "alias": "read_file19_background_texture_dimensions",
+    "behavior": "Follows task+0x88, sign-extends descriptor halfwords +0x10 and +0x12, writes width and height through two distinct s32 output pointers.",
+    "behavior_confidence": "Confirmed",
+    "role": "Supply texture dimensions to the controller for scaling normalized camera angles to UV units.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Not the screen viewport. Earlier USA source-index omission independently resolved against archive22 promotion manifest.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80217E70_69F570"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "usa",
+    "name": "func_80213094_69AA94",
+    "owner": "file_19",
+    "rom_offset": 6924948,
+    "vma": 2149658772,
+    "size": 20,
+    "source": {
+      "path": "research/pending_micro15_20261119/sources/micro15_012.c",
+      "sha256": "bd357c6bc13cd107f3ffe75440c510ced6f830628a69d935a8613d6776805c87"
+    },
+    "original_sha256": "181235cff48709de0567df732ff82fb1eccf1fc0e344082b648cd7ba1cffc4c3",
+    "alias": "read_file19_background_uv_component",
+    "behavior": "Copies task +0x6C and +0x7C to float output pointers, not the final summed descriptor UV.",
+    "behavior_confidence": "Confirmed",
+    "role": "Read the current component; the camera-follow path retains its vertical value when controller flag +0xE4 is nonzero.",
+    "role_confidence": "Confirmed",
+    "unresolved": "Setter/getter pair does not prove all other controllers use camera-relative scroll.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80217E8C_69F58C"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown"
+  },
+  {
+    "region": "usa",
+    "name": "func_802130A8_69AAA8",
+    "owner": "file_19",
+    "rom_offset": 6924968,
+    "vma": 2149658792,
+    "size": 276,
+    "source": {
+      "path": "research/exec_batch9_20261127/sources/usa/func_802130A8_69AAA8/candidate.c",
+      "sha256": "edd6f4c05d82519d39a35c648b054e1b3a7ca02629d350db4bb19fff4e61011f"
+    },
+    "original_sha256": "bf1713df7a793bba638f487055043c11cefb0c543373adc3836619ba08cc5441",
+    "alias": "create_file19_ci8_strip_background_task",
+    "behavior": "Same callback/class-5 allocation and null gates, but sets flags 9, ID 0x291, 320x240 source, XY/UV zero and clip bounds 0,0,319,239; not the 0x8000 panorama path.",
+    "behavior_confidence": "Confirmed",
+    "role": "File 19 alternate background uses the default vertical-wrap dispatcher and shared per-update UV callback.",
+    "role_confidence": "Confirmed",
+    "unresolved": "No asset appearance or map name implied by the 0x291 number.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80217EA0_69F5A0"
+    },
+    "subsystem": "rendering",
+    "gameplay_role_confidence": "Unknown",
+    "reviewed_calls": [
+      "func_80034E08_35A08",
+      "func_80035EEC_36AEC"
+    ],
+    "installed_callbacks": [
+      "func_80212EBC_69A8BC"
+    ]
+  }
+]

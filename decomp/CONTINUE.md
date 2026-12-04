@@ -1,10 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
-## 4 December 2026 — 14 cutscene direct callees: full native canonical G2
+## 4 December 2026: fourteen cutscene direct callees on refreshed stable
 
-From live stable/decomp 7fff243b04a5928058ff734cf87bedf47d1a4a61, both complete canonical predecessors were rebuilt to their exact registered ELF SHA-256s. Stock IDO 5.3 original owners: USA +10 / 2,328 B; Japan-0 +4 / 844 B. All 14 behavior-negative controls rejected; full original expanded and recompressed retail ROMs byte-exact, 7,376 FUNC identities per region, 26,714/26,393 stable globals, unchanged complete named relocation multisets (82,118/80,690), strict ownership and inventories. No new compiler finding, no new metadata exception. Local promotion integrity and batch registry PASS (32 batches).
+USA +10 (2,328 original bytes), Japan-0 +4 (844). Rebuilt both current regional predecessors, then replayed all fourteen pinned native IDO candidates and behavior-negative controls. Exact expanded and recompressed retail ROMs, 7,376 ELF function identities in each region, unchanged full named relocation sets, stable globals, and one-to-one ownership changes all verified. No compiler, acceptance or toolkit changes.
 
-Candidate totals: **USA 4,025 C / 364,096 B / 3,338 ASM; Japan-0 4,348 C / 423,676 B / 3,028 ASM**. USA count excludes 13 upstream C. Replay logistics: nested original Splat nonmatchings paths, portable Python for retail compression and validating persisted JSON instead of in-memory tuple/list receipts; no gate changes. Source archive fallback authenticated. Full required hosted CI and branch routing must pass on the exact merge candidate. No gameplay claim. See research/cutscene_callees_20261204/README.md and both cutscene_callees14_20261204 G2 receipts.
+USA 4,026 C / 367,080 bytes / 3,337 ASM; Japan-0 4,349 C / 426,660 bytes / 3,027 ASM. Base `0104d1ff62f526204877ca2f19ae8e1174812fed`. Requires exact full hosted regression and branch-routing gates before merge.
+
 
 ## 4 December 2026 — USA/Japan-0 cutscene controller native G2 candidate
 

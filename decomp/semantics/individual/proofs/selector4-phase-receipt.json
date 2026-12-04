@@ -1,0 +1,464 @@
+[
+  {
+    "region": "usa",
+    "expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+    "router_rom": 6451908,
+    "dispatcher_rom": 6453000,
+    "dispatcher_table_rom": 6528580,
+    "action4_registration_rom": 6453148,
+    "action4_callback_vma": 2149568648,
+    "action4_callback_rom": 6456424,
+    "phase_plans": [
+      {
+        "hp_band": "enemy_hp >= 1501",
+        "list_rom": 6452148,
+        "table_rom": 6528448,
+        "slots": [
+          {
+            "slot": 0,
+            "action_id": 2,
+            "requested_wait": 100,
+            "jal_rom": 6452196
+          },
+          {
+            "slot": 1,
+            "action_id": 1,
+            "requested_wait": 100,
+            "jal_rom": 6452216
+          },
+          {
+            "slot": 2,
+            "action_id": 2,
+            "requested_wait": 20,
+            "jal_rom": 6452236
+          },
+          {
+            "slot": 3,
+            "action_id": 1,
+            "requested_wait": 100,
+            "jal_rom": 6452256
+          },
+          {
+            "slot": 4,
+            "action_id": 2,
+            "requested_wait": 40,
+            "jal_rom": 6452276
+          },
+          {
+            "slot": 5,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6452296
+          },
+          {
+            "slot": 6,
+            "action_id": 2,
+            "requested_wait": 60,
+            "jal_rom": 6452316
+          },
+          {
+            "slot": 7,
+            "action_id": 2,
+            "requested_wait": 100,
+            "jal_rom": 6452336
+          },
+          {
+            "slot": 8,
+            "action_id": 5,
+            "requested_wait": 50,
+            "jal_rom": 6452356
+          },
+          {
+            "slot": 9,
+            "action_id": 1,
+            "requested_wait": 80,
+            "jal_rom": 6452376
+          },
+          {
+            "slot": 10,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6452400
+          }
+        ]
+      },
+      {
+        "hp_band": "1001 <= enemy_hp <= 1500",
+        "list_rom": 6452432,
+        "table_rom": 6528492,
+        "slots": [
+          {
+            "slot": 0,
+            "action_id": 5,
+            "requested_wait": 40,
+            "jal_rom": 6452480
+          },
+          {
+            "slot": 1,
+            "action_id": 6,
+            "requested_wait": 60,
+            "jal_rom": 6452500
+          },
+          {
+            "slot": 2,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6452520
+          },
+          {
+            "slot": 3,
+            "action_id": 3,
+            "requested_wait": 100,
+            "jal_rom": 6452540
+          },
+          {
+            "slot": 4,
+            "action_id": 1,
+            "requested_wait": 20,
+            "jal_rom": 6452560
+          },
+          {
+            "slot": 5,
+            "action_id": 2,
+            "requested_wait": 80,
+            "jal_rom": 6452580
+          },
+          {
+            "slot": 6,
+            "action_id": 5,
+            "requested_wait": 40,
+            "jal_rom": 6452600
+          },
+          {
+            "slot": 7,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6452620
+          },
+          {
+            "slot": 8,
+            "action_id": 1,
+            "requested_wait": 20,
+            "jal_rom": 6452640
+          },
+          {
+            "slot": 9,
+            "action_id": 2,
+            "requested_wait": 80,
+            "jal_rom": 6452660
+          },
+          {
+            "slot": 10,
+            "action_id": 6,
+            "requested_wait": 60,
+            "jal_rom": 6452684
+          }
+        ]
+      },
+      {
+        "hp_band": "enemy_hp <= 1000",
+        "list_rom": 6452716,
+        "table_rom": 6528536,
+        "slots": [
+          {
+            "slot": 0,
+            "action_id": 4,
+            "requested_wait": 80,
+            "jal_rom": 6452764
+          },
+          {
+            "slot": 1,
+            "action_id": 6,
+            "requested_wait": 20,
+            "jal_rom": 6452784
+          },
+          {
+            "slot": 2,
+            "action_id": 3,
+            "requested_wait": 60,
+            "jal_rom": 6452804
+          },
+          {
+            "slot": 3,
+            "action_id": 3,
+            "requested_wait": 60,
+            "jal_rom": 6452824
+          },
+          {
+            "slot": 4,
+            "action_id": 4,
+            "requested_wait": 80,
+            "jal_rom": 6452844
+          },
+          {
+            "slot": 5,
+            "action_id": 6,
+            "requested_wait": 60,
+            "jal_rom": 6452864
+          },
+          {
+            "slot": 6,
+            "action_id": 4,
+            "requested_wait": 80,
+            "jal_rom": 6452884
+          },
+          {
+            "slot": 7,
+            "action_id": 6,
+            "requested_wait": 20,
+            "jal_rom": 6452904
+          },
+          {
+            "slot": 8,
+            "action_id": 3,
+            "requested_wait": 20,
+            "jal_rom": 6452924
+          },
+          {
+            "slot": 9,
+            "action_id": 1,
+            "requested_wait": 30,
+            "jal_rom": 6452944
+          },
+          {
+            "slot": 10,
+            "action_id": 6,
+            "requested_wait": 20,
+            "jal_rom": 6452968
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "region": "japan_0",
+    "expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "router_rom": 6471828,
+    "dispatcher_rom": 6472920,
+    "dispatcher_table_rom": 6548500,
+    "action4_registration_rom": 6473068,
+    "action4_callback_vma": 2149590968,
+    "action4_callback_rom": 6476344,
+    "phase_plans": [
+      {
+        "hp_band": "enemy_hp >= 1501",
+        "list_rom": 6472068,
+        "table_rom": 6548368,
+        "slots": [
+          {
+            "slot": 0,
+            "action_id": 2,
+            "requested_wait": 100,
+            "jal_rom": 6472116
+          },
+          {
+            "slot": 1,
+            "action_id": 1,
+            "requested_wait": 100,
+            "jal_rom": 6472136
+          },
+          {
+            "slot": 2,
+            "action_id": 2,
+            "requested_wait": 20,
+            "jal_rom": 6472156
+          },
+          {
+            "slot": 3,
+            "action_id": 1,
+            "requested_wait": 100,
+            "jal_rom": 6472176
+          },
+          {
+            "slot": 4,
+            "action_id": 2,
+            "requested_wait": 40,
+            "jal_rom": 6472196
+          },
+          {
+            "slot": 5,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6472216
+          },
+          {
+            "slot": 6,
+            "action_id": 2,
+            "requested_wait": 60,
+            "jal_rom": 6472236
+          },
+          {
+            "slot": 7,
+            "action_id": 2,
+            "requested_wait": 100,
+            "jal_rom": 6472256
+          },
+          {
+            "slot": 8,
+            "action_id": 5,
+            "requested_wait": 50,
+            "jal_rom": 6472276
+          },
+          {
+            "slot": 9,
+            "action_id": 1,
+            "requested_wait": 80,
+            "jal_rom": 6472296
+          },
+          {
+            "slot": 10,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6472320
+          }
+        ]
+      },
+      {
+        "hp_band": "1001 <= enemy_hp <= 1500",
+        "list_rom": 6472352,
+        "table_rom": 6548412,
+        "slots": [
+          {
+            "slot": 0,
+            "action_id": 5,
+            "requested_wait": 40,
+            "jal_rom": 6472400
+          },
+          {
+            "slot": 1,
+            "action_id": 6,
+            "requested_wait": 60,
+            "jal_rom": 6472420
+          },
+          {
+            "slot": 2,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6472440
+          },
+          {
+            "slot": 3,
+            "action_id": 3,
+            "requested_wait": 100,
+            "jal_rom": 6472460
+          },
+          {
+            "slot": 4,
+            "action_id": 1,
+            "requested_wait": 20,
+            "jal_rom": 6472480
+          },
+          {
+            "slot": 5,
+            "action_id": 2,
+            "requested_wait": 80,
+            "jal_rom": 6472500
+          },
+          {
+            "slot": 6,
+            "action_id": 5,
+            "requested_wait": 40,
+            "jal_rom": 6472520
+          },
+          {
+            "slot": 7,
+            "action_id": 5,
+            "requested_wait": 100,
+            "jal_rom": 6472540
+          },
+          {
+            "slot": 8,
+            "action_id": 1,
+            "requested_wait": 20,
+            "jal_rom": 6472560
+          },
+          {
+            "slot": 9,
+            "action_id": 2,
+            "requested_wait": 80,
+            "jal_rom": 6472580
+          },
+          {
+            "slot": 10,
+            "action_id": 6,
+            "requested_wait": 60,
+            "jal_rom": 6472604
+          }
+        ]
+      },
+      {
+        "hp_band": "enemy_hp <= 1000",
+        "list_rom": 6472636,
+        "table_rom": 6548456,
+        "slots": [
+          {
+            "slot": 0,
+            "action_id": 4,
+            "requested_wait": 80,
+            "jal_rom": 6472684
+          },
+          {
+            "slot": 1,
+            "action_id": 6,
+            "requested_wait": 20,
+            "jal_rom": 6472704
+          },
+          {
+            "slot": 2,
+            "action_id": 3,
+            "requested_wait": 60,
+            "jal_rom": 6472724
+          },
+          {
+            "slot": 3,
+            "action_id": 3,
+            "requested_wait": 60,
+            "jal_rom": 6472744
+          },
+          {
+            "slot": 4,
+            "action_id": 4,
+            "requested_wait": 80,
+            "jal_rom": 6472764
+          },
+          {
+            "slot": 5,
+            "action_id": 6,
+            "requested_wait": 60,
+            "jal_rom": 6472784
+          },
+          {
+            "slot": 6,
+            "action_id": 4,
+            "requested_wait": 80,
+            "jal_rom": 6472804
+          },
+          {
+            "slot": 7,
+            "action_id": 6,
+            "requested_wait": 20,
+            "jal_rom": 6472824
+          },
+          {
+            "slot": 8,
+            "action_id": 3,
+            "requested_wait": 20,
+            "jal_rom": 6472844
+          },
+          {
+            "slot": 9,
+            "action_id": 1,
+            "requested_wait": 30,
+            "jal_rom": 6472864
+          },
+          {
+            "slot": 10,
+            "action_id": 6,
+            "requested_wait": 20,
+            "jal_rom": 6472888
+          }
+        ]
+      }
+    ]
+  }
+]

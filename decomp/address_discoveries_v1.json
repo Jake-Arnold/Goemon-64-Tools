@@ -1,7 +1,7 @@
 {
   "format": "goemon-address-discoveries-v1",
   "version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-04",
   "description": "Decomp-only research metadata for toolkit discovery sync. Original code VMAs remain reference-only; script VM guest globals are not automatically mapped to Japanese offsets.",
   "entries": [
     {
@@ -3229,6 +3229,70 @@
       ],
       "other_region_evidence": "JP NG5J-0 original LUI/LW pointer load ROM 0x4D70/0x4D74; pinned mnsg symbol map names g_system_ptr=0x80161DB8.",
       "next_test": "Read-only original USA and JP gameplay capture to confirm same initialized-pointer semantics in matched scenes; do not translate pointed-to object addresses."
+    },
+    {
+      "id": "research:wave_cache_slot5_id_low_usa",
+      "name": "Sixth resident wave-resource entry: ID low byte",
+      "region": "usa",
+      "revision": "NG5E-0",
+      "address": "0x80167FE9",
+      "category": "engine_state",
+      "data_type": "u8",
+      "width": 1,
+      "signed": false,
+      "endian": "big",
+      "mask": null,
+      "counterpart": "0x8016D7C9",
+      "confidence": "research_observed",
+      "crosswalk_status": "instruction_traced",
+      "source": "decomp/semantics/rendering_rom_receipt.json",
+      "evidence": "func_800141C4_14DC4 independently loads table base 0x80167FC0, compares u16 IDs at +0 (eight-byte stride) and returns the data pointer at +4; the recorded byte is base+5*8+1.",
+      "context": "Shared resource cache; a slot ID is not an always-valid skybox selector. No write permission or effect claim. The opted-out descriptor-resolution path does not use this lookup.",
+      "mips_refs": [
+        "func_800141C4_14DC4"
+      ],
+      "other_region_evidence": "Each original regional wave resolver directly materializes its own base. No saved-data heuristic.",
+      "next_test": "Read-only track descriptor ID, all loaded slot IDs and matched resource pointer on scene entry/reload; test an unrelated resource registration.",
+      "live_readable": false,
+      "control": null,
+      "discovered": "2026-12-04",
+      "updated": "2026-12-04",
+      "source_revision": "Authenticated original USA and Japan-0 expanded instruction sequences; stable/decomp 7fff243b",
+      "aliases": [],
+      "owner": "generic resident resource lookup; unsaved fixed table with mutable entries",
+      "may_auto_write": false
+    },
+    {
+      "id": "research:wave_cache_slot5_id_low_japan",
+      "name": "Sixth resident wave-resource entry: ID low byte",
+      "region": "japan",
+      "revision": "NG5J-0",
+      "address": "0x8016D7C9",
+      "category": "engine_state",
+      "data_type": "u8",
+      "width": 1,
+      "signed": false,
+      "endian": "big",
+      "mask": null,
+      "counterpart": "0x80167FE9",
+      "confidence": "research_observed",
+      "crosswalk_status": "instruction_traced",
+      "source": "decomp/semantics/rendering_rom_receipt.json",
+      "evidence": "func_80013D54_14954 independently loads table base 0x8016D7A0, compares u16 IDs at +0 (eight-byte stride) and returns the data pointer at +4; the recorded byte is base+5*8+1.",
+      "context": "Shared resource cache; a slot ID is not an always-valid skybox selector. No write permission or effect claim. The opted-out descriptor-resolution path does not use this lookup.",
+      "mips_refs": [
+        "func_80013D54_14954"
+      ],
+      "other_region_evidence": "Each original regional wave resolver directly materializes its own base. No saved-data heuristic.",
+      "next_test": "Read-only track descriptor ID, all loaded slot IDs and matched resource pointer on scene entry/reload; test an unrelated resource registration.",
+      "live_readable": false,
+      "control": null,
+      "discovered": "2026-12-04",
+      "updated": "2026-12-04",
+      "source_revision": "Authenticated original USA and Japan-0 expanded instruction sequences; stable/decomp 7fff243b",
+      "aliases": [],
+      "owner": "generic resident resource lookup; unsaved fixed table with mutable entries",
+      "may_auto_write": false
     }
   ]
 }

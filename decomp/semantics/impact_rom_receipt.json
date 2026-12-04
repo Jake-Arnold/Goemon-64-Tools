@@ -1,0 +1,154 @@
+[
+  {
+    "region": "usa",
+    "expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+    "selector": 4,
+    "selector_case_vma": 2149385836,
+    "setup_rom": 6468432,
+    "boss_init_rom": 6447760,
+    "constructor_call_rom": 6448184,
+    "constructor_rom": 6495600,
+    "callback_rom": 6495876,
+    "callback_sha256": "f89d2a1b0a9b10a065202362bcd703ed6aae1162ff7bd7e9fb85bb3b144975f8",
+    "constructor_sha256": "2fd5dfb3877f73a84cf021cc2a39f25ec062c1396929026281ef554bbd5afaeb",
+    "phase_count_field": 2071,
+    "phase_counter_increment_rom": 6456864,
+    "phase_clear_rom": 6457388,
+    "moving_child_spawn_calls": [
+      6457284,
+      6457344
+    ],
+    "model_tag": 1206,
+    "model_entry": 134219952,
+    "model_resource_start": 20440720,
+    "stored_model_size": 2464,
+    "declared_virtual_extent": 18848,
+    "resource_sha256": "138631c9f003a0d0135331eec9732a8d88c4f5fd08f3af29c8aa4afaafe21d8f",
+    "material_rom": 6513064,
+    "material_sha256": "5d92e32877e600bc0c1427e92392552964d942fd86ac4bec7330f63723103a42",
+    "model_starting_z": -1010,
+    "primitive_triangles": 6,
+    "mesh_half_bounds_xyz": [
+      [
+        [
+          -20,
+          20
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -20,
+          20
+        ],
+        [
+          -20,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "texture_segmented_addresses": [
+      134228384,
+      134232480
+    ],
+    "texture_dimensions": [
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ]
+    ],
+    "render_format": "IA8",
+    "texel_artwork": "not decoded; references outside stored geometry bank"
+  },
+  {
+    "region": "japan_0",
+    "expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "selector": 4,
+    "selector_case_vma": 2149408156,
+    "setup_rom": 6488352,
+    "boss_init_rom": 6467680,
+    "constructor_call_rom": 6468104,
+    "constructor_rom": 6515520,
+    "callback_rom": 6515796,
+    "callback_sha256": "c7447af51a97191fa49a820a8e4e7e7d50344b2a62ac010abd120ba3b23da510",
+    "constructor_sha256": "d3b87d90e5415c4c4ea760129288a64c096cc243ce918ab90f6e6abce1dae182",
+    "phase_count_field": 2071,
+    "phase_counter_increment_rom": 6476784,
+    "phase_clear_rom": 6477308,
+    "moving_child_spawn_calls": [
+      6477204,
+      6477264
+    ],
+    "model_tag": 1206,
+    "model_entry": 134219952,
+    "model_resource_start": 20365792,
+    "stored_model_size": 2464,
+    "declared_virtual_extent": 18848,
+    "resource_sha256": "138631c9f003a0d0135331eec9732a8d88c4f5fd08f3af29c8aa4afaafe21d8f",
+    "material_rom": 6532984,
+    "material_sha256": "5d92e32877e600bc0c1427e92392552964d942fd86ac4bec7330f63723103a42",
+    "model_starting_z": -1010,
+    "primitive_triangles": 6,
+    "mesh_half_bounds_xyz": [
+      [
+        [
+          -20,
+          20
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -20,
+          20
+        ],
+        [
+          -20,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "texture_segmented_addresses": [
+      134228384,
+      134232480
+    ],
+    "texture_dimensions": [
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ]
+    ],
+    "render_format": "IA8",
+    "texel_artwork": "not decoded; references outside stored geometry bank"
+  }
+]

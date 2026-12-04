@@ -4102,18 +4102,79 @@
       }
     },
     {
-      "id": "cutscene_callees14_20261204",
-      "namespace": "cutscenecallees14",
+      "id": "texture_loader_dual_20261204",
+      "namespace": "texload2",
       "base_commit": "7fff243b04a5928058ff734cf87bedf47d1a4a61",
+      "research_dir": "research/texture_loader_dual_20261204",
+      "usa": {
+        "added": 1,
+        "bytes": 2984,
+        "manifest_sha256": "31fd61c1414ab7dccea7f1cfe5e80090f20cdabf2e3164bd3cc32a983a0a1222",
+        "prior_elf_sha256": "e3a6fac3c7ac8a0762d48f896204f5e3427d38bcc8dfbf9ec8c9bdfc96a689b5",
+        "elf_sha256": "0614f047b4ec0e00544e6f4c7a9d006d3f3be1d646203df380676312d73d5456",
+        "guarded_abs": [
+          [
+            "build/usa/src/92F0.c.o",
+            "D_8014FA54_150654"
+          ],
+          [
+            "build/usa/src/92F0.c.o",
+            "D_801529D8_1535D8"
+          ],
+          [
+            "build/usa/src/92F0.c.o",
+            "D_80167A60_168660"
+          ],
+          [
+            "build/usa/src/92F0.c.o",
+            "D_80167A64_168664"
+          ],
+          [
+            "build/usa/src/92F0.c.o",
+            "D_80167A68_168668"
+          ],
+          [
+            "build/usa/src/92F0.c.o",
+            "D_80167A6C_16866C"
+          ],
+          [
+            "build/usa/src/92F0.c.o",
+            "D_80167A72_168672"
+          ]
+        ],
+        "sdk_flags": {},
+        "proof": "results/usa_texture_loader_dual_20261204_g2_20261204.json",
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "a02d305dfca2b8450eb03e135979397956383d5151cc73fb1c2fa0b49bd37734"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 2984,
+        "manifest_sha256": "1aaf9fd975661ae02ab099bc1cfce6e3fb2a97255630b39d60346c052cf01979",
+        "prior_elf_sha256": "6177bb3b58123dfda525db0b69842a167016abfa276497b90d3506c19495112e",
+        "elf_sha256": "6e6f026a369b11d72e217e1e7fdca4355e3c176019c5b4a48bf43dc8c71a65b5",
+        "relocs_before": 80690,
+        "relocs_after": 80690,
+        "relocation_sha": "af75ff9af2655a009b8dcefcdd51028b054948bdc55bd5adcd005411ee12ab99",
+        "proof": "results/japan_0_texture_loader_dual_20261204_g2_20261204.json",
+        "guarded_abs": [],
+        "sdk_flags": {}
+      }
+    },
+    {
+      "id": "cutscene_callees14_20261204",
+      "namespace": "cutcal14",
+      "base_commit": "0104d1ff62f526204877ca2f19ae8e1174812fed",
       "research_dir": "research/cutscene_callees_20261204",
       "usa": {
         "added": 10,
         "bytes": 2328,
         "manifest_sha256": "b1099cab05aab592fd30b51d9b95fb1beec11fef9ca78669df3a8d925a9c2aa1",
-        "prior_elf_sha256": "e3a6fac3c7ac8a0762d48f896204f5e3427d38bcc8dfbf9ec8c9bdfc96a689b5",
-        "elf_sha256": "bfd2c79315bc96603f8c9573e90cc4bd6920e048e306e148d070198a944e2173",
-        "guarded_abs": [],
+        "prior_elf_sha256": "0614f047b4ec0e00544e6f4c7a9d006d3f3be1d646203df380676312d73d5456",
+        "elf_sha256": "9c1aff108766c8ffa98f8e82213f8c043a9629575b0ee21a75efb5366135ea04",
         "proof": "results/usa_cutscene_callees14_20261204_g2_20261204.json",
+        "guarded_abs": [],
         "sdk_flags": {},
         "relocs_before": 82118,
         "relocs_after": 82118,
@@ -4123,10 +4184,10 @@
         "added": 4,
         "bytes": 844,
         "manifest_sha256": "076d2038de484b8974878547858e4af44ea9f8088a6ed14f1b28378fe170e48c",
-        "prior_elf_sha256": "6177bb3b58123dfda525db0b69842a167016abfa276497b90d3506c19495112e",
-        "elf_sha256": "98dffcd63c8b60b7f14eec5431d75db3a8a0ed36d5f2f1038ce35b02d98275ea",
-        "guarded_abs": [],
+        "prior_elf_sha256": "6e6f026a369b11d72e217e1e7fdca4355e3c176019c5b4a48bf43dc8c71a65b5",
+        "elf_sha256": "b717ccfbf34aece11808f554a43ac2132eba3ff6f5893b560937b3a2473adb87",
         "proof": "results/japan_0_cutscene_callees14_20261204_g2_20261204.json",
+        "guarded_abs": [],
         "sdk_flags": {},
         "relocs_before": 80690,
         "relocs_after": 80690,

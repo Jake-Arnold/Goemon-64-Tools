@@ -1,0 +1,180 @@
+{
+  "japan_0": {
+    "callback_original_sha256": "94116f3a9a5ac0585adb2b1554591eba368b8f14110823120c4add082da18f48",
+    "camera_call_roms": [
+      6929948,
+      6930012,
+      6930048,
+      6930212,
+      6930228,
+      6930320
+    ],
+    "controller_original_sha256": "baca44cbebf94c2326e36bef77a9f1d979929780c1dd06443c4f44f328615676",
+    "expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "lookup_function_sha256": "77a9638b5a65db553e6304ce86e036e5912012f6f64229feccb27d30ef8021f1",
+    "negative_fraction_case": {
+      "after_wrap": 1279.5,
+      "input_u": -0.25,
+      "source_u": 639.75
+    },
+    "queue_kind": 5,
+    "region": "japan_0",
+    "resource_calls": [
+      {
+        "call_rom": 6921312,
+        "phase": 3,
+        "resource": 123
+      },
+      {
+        "call_rom": 6922444,
+        "phase": 7,
+        "resource": 123
+      },
+      {
+        "call_rom": 6923300,
+        "phase": 14,
+        "resource": 125
+      },
+      {
+        "call_rom": 6923724,
+        "phase": 16,
+        "resource": 657
+      },
+      {
+        "call_rom": 6927380,
+        "phase": 39,
+        "resource": 125
+      },
+      {
+        "call_rom": 6929792,
+        "phase": 46,
+        "resource": 123
+      }
+    ],
+    "resource_table_base": 2148980640,
+    "same_id_file_boundaries": [
+      [
+        123,
+        7962032,
+        7962032
+      ],
+      [
+        125,
+        7962032,
+        7962032
+      ],
+      [
+        657,
+        18675008,
+        18675008
+      ]
+    ],
+    "slot5_id_low_byte": 2148980681,
+    "standalone_cache_direct_call_rom": 38784,
+    "theme_caption_event": {
+      "controller_phase": 3,
+      "distinct_text_references": 23,
+      "event": 776,
+      "event_call_rom": 6921276,
+      "first_lyric_token_sha256": "c885585c2bd5defba1c65b9634eb85fda99763a32357220f4b819086568daf17",
+      "literal_assignments": 22,
+      "native_callbacks": 17,
+      "ordered_text_references": 56,
+      "physical_offset": 7949216,
+      "resource_sha256": "5d4964d92bbb23e90877ffd68266f19df477f55b0dd244af763e1eafcb7c5a7e",
+      "script_end_exclusive": 1524,
+      "script_offset": 584,
+      "script_resource": 119,
+      "script_sha256": "663ecc4da71d69f4705e99a17d972fbae654affe7c23fc321f0a5dbf6524b979"
+    }
+  },
+  "usa": {
+    "callback_original_sha256": "94116f3a9a5ac0585adb2b1554591eba368b8f14110823120c4add082da18f48",
+    "camera_call_roms": [
+      6910756,
+      6910820,
+      6910856,
+      6911020,
+      6911036,
+      6911128
+    ],
+    "controller_original_sha256": "0f527528766abd507012c42fed875f55c5cc67b129e57d9ab0d73007ecb4418c",
+    "expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+    "lookup_function_sha256": "79822bca5da191c2bd89d27989bd5d258e993a62675281c943cea897caf24d9d",
+    "negative_fraction_case": {
+      "after_wrap": 1279.5,
+      "input_u": -0.25,
+      "source_u": 639.75
+    },
+    "queue_kind": 5,
+    "region": "usa",
+    "resource_calls": [
+      {
+        "call_rom": 6902128,
+        "phase": 3,
+        "resource": 123
+      },
+      {
+        "call_rom": 6903252,
+        "phase": 7,
+        "resource": 123
+      },
+      {
+        "call_rom": 6904108,
+        "phase": 14,
+        "resource": 125
+      },
+      {
+        "call_rom": 6904532,
+        "phase": 16,
+        "resource": 657
+      },
+      {
+        "call_rom": 6908188,
+        "phase": 39,
+        "resource": 125
+      },
+      {
+        "call_rom": 6910600,
+        "phase": 46,
+        "resource": 123
+      }
+    ],
+    "resource_table_base": 2148958144,
+    "same_id_file_boundaries": [
+      [
+        123,
+        8052176,
+        8052176
+      ],
+      [
+        125,
+        8052176,
+        8052176
+      ],
+      [
+        657,
+        18764000,
+        18764000
+      ]
+    ],
+    "slot5_id_low_byte": 2148958185,
+    "standalone_cache_direct_call_rom": 39120,
+    "theme_caption_event": {
+      "controller_phase": 3,
+      "distinct_text_references": 21,
+      "event": 776,
+      "event_call_rom": 6902092,
+      "first_lyric_token_sha256": "90e262a0efc4194a9971b339d42b677ff7d38005ac7088d74b1b1facc3a7fb69",
+      "literal_assignments": 22,
+      "native_callbacks": 17,
+      "ordered_text_references": 55,
+      "physical_offset": 8035456,
+      "resource_sha256": "f2eda3481dd94ab8ade38f46b6c4cf9d3ff3d5121eb9fffc3be8ccc6d29024e3",
+      "script_end_exclusive": 1924,
+      "script_offset": 992,
+      "script_resource": 119,
+      "script_sha256": "1e16eb46931f7a36f35d412145fdc0dd46098f391324a4ad15719737569de000"
+    }
+  }
+}

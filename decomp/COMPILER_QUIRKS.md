@@ -444,10 +444,21 @@ EXISTING_QUIRK_REPRODUCED under pinned stock IDO 5.3 (-O2 -mips2, no -Olimit ove
 
 USA additionally reproduces the previously guarded three one-byte ABS/NOTYPE metadata restorations; source bytes, raw payloads, relocation sections and ROM bytes unchanged. Independent controls change C behaviour at +0x435C, table target, table addend, pool literal and synthetic immediate. All ten fail exact proof as expected. See [source, exact flag/hash receipts, and replay](research/cutscene17k_20261204/README.md). No general compiler rule or comparator suppression is introduced.
 
-### 4 December 2026 — consolidated cutscene direct callees
+### Texture-loader mixed unit: original ABS/NOTYPE metadata (2026-12-04)
 
-NO_NEW_COMPILER_FINDING for 12 prior donor/interpolation candidates; EXISTING_QUIRK_REPRODUCED for USA 596B8C and Japan-0 59C10C, whose result declaration on opening-brace line changes +0x18/+0x1C spill/move ordering. Both split-line controls 22/24 and changed-mask controls 23/24. All 14 native original-Splat positives and negatives replayed on pinned archive; independent pristine full links exact. Generic USA runner's canonical inline ABS restoration is not applicable to pristine reference; original-side unmodified-link proof is separate research, not a comparator or acceptance change. Canonical G2 not established. [Source and scope](research/cutscene_callees_20261204/README.md).
+The USA `92F0.c` owner keeps every text byte, all 156 named relocations, and
+its original function identities when the native texture body replaces A148.
+Native IDO promotes six named undefined symbols in this body to OBJECT; the
+recompiled owner reproduces the existing D_8014FA54 case as well. The only
+permitted restoration is the existing link-time ABS metadata guard, backed by
+the exact original and predecessor linked NOTYPE identities. No instruction
+or relocation bytes are modified. The independently rebuilt Japan loader keeps
+the ordinary relocation path; only compiler alignment padding is trimmed.
 
-### Cutscene direct callees canonical G2 — NO_NEW_COMPILER_FINDING (4 December 2026)
 
-All 14 positive/negative native attempts completed using original IDO 5.3 flags and original owner contexts after exact predecessor reconstruction. Source-line wrapper formatting finding recorded during isolated research remains valid; no new compiler behavior in the canonical trial. No newly guarded ABS restorations or new acceptance exceptions. Complete named relocation fingerprint inherited unchanged in each region, 82,118 USA and 80,690 Japan-0. See both registered cutscene_callees14_20261204 G2 receipts and per-function source/control manifests. Replay logistics (nested Splat paths, portable Python, persisted JSON shape) are not compiler quirks.
+### Cutscene direct callee current-predecessor replay (2026-12-04)
+
+The fourteen already researched native IDO callee sources replay exactly after the texture-loader promotion.
+The two action-wrapper prior source-line quirk classes remain `EXISTING_QUIRK_REPRODUCED`.
+No new compiler behavior or metadata exception was needed. All 14 compiled behavior-negative controls
+failed equivalence as intended; retained ASM fragments and the full original regional links passed.

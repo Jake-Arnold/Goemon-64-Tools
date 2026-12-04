@@ -1,0 +1,480 @@
+{
+  "usa": {
+    "expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+    "resource": 113,
+    "resource_offset": 8005616,
+    "resource_size": 5472,
+    "resource_sha256": "28e6e858f7d3d13398ccc24432a5b150a7f3bf3f75e537d8f1a7c9b5559e859f",
+    "events": [
+      {
+        "event": 650,
+        "phase": 10,
+        "script_offset": 2860,
+        "end_exclusive": 2976,
+        "script_sha256": "1625907364360af9d06e76a268bc4006716fd077318b8c09abe7e694317d3c62",
+        "text_references": 5,
+        "native_callbacks": 1
+      },
+      {
+        "event": 651,
+        "phase": 10,
+        "script_offset": 2976,
+        "end_exclusive": 3092,
+        "script_sha256": "6ef0d674820e0e38bc685771c6ccfa0c0dfef599ded1529e45c58e17ecab7950",
+        "text_references": 5,
+        "native_callbacks": 1
+      },
+      {
+        "event": 652,
+        "phase": 12,
+        "script_offset": 3092,
+        "end_exclusive": 3256,
+        "script_sha256": "35c590d58805ab14c20eb2e0b0404f94cbd1adb7b0de486d5bf8d1e9a1ee6070",
+        "text_references": 8,
+        "native_callbacks": 2
+      },
+      {
+        "event": 653,
+        "phase": 12,
+        "script_offset": 3256,
+        "end_exclusive": 3684,
+        "script_sha256": "569705f310ad403ef4d3a5a942a2f513907509e984713c3a41bb169b005b5c5a",
+        "text_references": 26,
+        "native_callbacks": 7
+      },
+      {
+        "event": 654,
+        "phase": 14,
+        "script_offset": 3684,
+        "end_exclusive": 3840,
+        "script_sha256": "cbb1b5479955429639d169283cc01cee87beb257fcc44013c7fdbeaca7f35231",
+        "text_references": 7,
+        "native_callbacks": 2
+      },
+      {
+        "event": 655,
+        "phase": 15,
+        "script_offset": 3840,
+        "end_exclusive": 4060,
+        "script_sha256": "7c114478fcecd381ac293a5d250aeb0d79859e88494746594dbdbf7b7a295518",
+        "text_references": 12,
+        "native_callbacks": 3
+      },
+      {
+        "event": 656,
+        "phase": 21,
+        "script_offset": 4060,
+        "end_exclusive": 4168,
+        "script_sha256": "56f6f46d78da9ac4588fc79d37da681f29bae013858802a5d1c56e2d7539bd9b",
+        "text_references": 4,
+        "native_callbacks": 1
+      },
+      {
+        "event": 657,
+        "phase": 21,
+        "script_offset": 4168,
+        "end_exclusive": 4364,
+        "script_sha256": "21d0842e4ba2c70190a55aab5e9209e13503a2f4e51ed7277d5ed14453836322",
+        "text_references": 9,
+        "native_callbacks": 3
+      },
+      {
+        "event": 658,
+        "phase": 27,
+        "script_offset": 4364,
+        "end_exclusive": 4536,
+        "script_sha256": "63e29622239c9a827ef0345e380679877140e8502ca8743dfe297f351412f6dc",
+        "text_references": 9,
+        "native_callbacks": 2
+      },
+      {
+        "event": 659,
+        "phase": 28,
+        "script_offset": 4536,
+        "end_exclusive": 4652,
+        "script_sha256": "4b5e9681d3e8bf186bcc4d0c01a29072f64e56697db0b0791d44fc111d44bfc7",
+        "text_references": 5,
+        "native_callbacks": 1
+      },
+      {
+        "event": 660,
+        "phase": 29,
+        "script_offset": 4652,
+        "end_exclusive": 4848,
+        "script_sha256": "6f1e630cf91cf7debff837efabb6304aa04944d68e3c7fd8aedda894a4c95b6d",
+        "text_references": 9,
+        "native_callbacks": 3
+      },
+      {
+        "event": 661,
+        "phase": 30,
+        "script_offset": 4848,
+        "end_exclusive": 5060,
+        "script_sha256": "eb323e3029dc2d98d8e940a7935e3dd0d348dd53060ed32008ea59e404fb4275",
+        "text_references": 11,
+        "native_callbacks": 3
+      },
+      {
+        "event": 662,
+        "phase": 31,
+        "script_offset": 5060,
+        "end_exclusive": 5472,
+        "script_sha256": "90239fcd2873e862be83ad37dd7fda2b86fb8c501856669b5ccbdc1230636818",
+        "text_references": 24,
+        "native_callbacks": 7
+      }
+    ],
+    "flag_call_delay_slots": {
+      "415": [
+        7356432,
+        7450432,
+        7450468
+      ],
+      "449": [
+        7040024,
+        7026264
+      ]
+    },
+    "tier_stores": [
+      {
+        "file": 97,
+        "set_offset": 48744,
+        "tier": 3
+      },
+      {
+        "file": 97,
+        "set_offset": 49072,
+        "tier": 3
+      },
+      {
+        "file": 107,
+        "set_offset": 7676,
+        "tier": 1,
+        "menu_label_offset": 7096,
+        "description_target": 7328,
+        "purchase_target": 7476
+      },
+      {
+        "file": 107,
+        "set_offset": 8140,
+        "tier": 2,
+        "menu_label_offset": 7112,
+        "description_target": 7816,
+        "purchase_target": 7964
+      },
+      {
+        "file": 108,
+        "set_offset": 8128,
+        "tier": 1,
+        "menu_label_offset": 7540,
+        "description_target": 7780,
+        "purchase_target": 7928
+      },
+      {
+        "file": 108,
+        "set_offset": 8592,
+        "tier": 2,
+        "menu_label_offset": 7556,
+        "description_target": 8268,
+        "purchase_target": 8416
+      },
+      {
+        "file": 109,
+        "set_offset": 11088,
+        "tier": 1,
+        "menu_label_offset": 10484,
+        "description_target": 10740,
+        "purchase_target": 10888
+      },
+      {
+        "file": 109,
+        "set_offset": 11552,
+        "tier": 2,
+        "menu_label_offset": 10500,
+        "description_target": 11228,
+        "purchase_target": 11376
+      },
+      {
+        "file": 110,
+        "set_offset": 8244,
+        "tier": 2,
+        "menu_label_offset": 7664,
+        "description_target": 7920,
+        "purchase_target": 8068
+      },
+      {
+        "file": 110,
+        "set_offset": 8684,
+        "tier": 3,
+        "menu_label_offset": 7680,
+        "description_target": 8384,
+        "purchase_target": 8532
+      },
+      {
+        "file": 111,
+        "set_offset": 7928,
+        "tier": 2,
+        "menu_label_offset": 7348,
+        "description_target": 7604,
+        "purchase_target": 7752
+      },
+      {
+        "file": 111,
+        "set_offset": 8368,
+        "tier": 3,
+        "menu_label_offset": 7364,
+        "description_target": 8068,
+        "purchase_target": 8216
+      }
+    ],
+    "recovery_calls": [
+      5856712,
+      5858420,
+      5897720
+    ],
+    "coordinates_xmin_xmax_zmin": [
+      699.0,
+      777.0,
+      -323.0
+    ]
+  },
+  "japan_0": {
+    "expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "resource": 113,
+    "resource_offset": 7923392,
+    "resource_size": 5248,
+    "resource_sha256": "7683fcf59c71bea34715c2c14351c28a0735fe6406d45f2501bf3d4629262787",
+    "events": [
+      {
+        "event": 650,
+        "phase": 10,
+        "script_offset": 1988,
+        "end_exclusive": 2128,
+        "script_sha256": "c3c704c5af1e9d79ca23f8363dba7038d0a8db2e535208733c2e2b59ca01148a",
+        "text_references": 5,
+        "native_callbacks": 2
+      },
+      {
+        "event": 651,
+        "phase": 10,
+        "script_offset": 2128,
+        "end_exclusive": 2268,
+        "script_sha256": "ad810f7b26dbb7c50e8b84dd4d5ebd333606609bea57671725a3a85f10927ec5",
+        "text_references": 5,
+        "native_callbacks": 2
+      },
+      {
+        "event": 652,
+        "phase": 12,
+        "script_offset": 2268,
+        "end_exclusive": 2480,
+        "script_sha256": "684c9b7865b6c9c2d6b98ad191049e53364c84f79ff51c181a4bb63466bbbb75",
+        "text_references": 8,
+        "native_callbacks": 4
+      },
+      {
+        "event": 653,
+        "phase": 12,
+        "script_offset": 2480,
+        "end_exclusive": 3028,
+        "script_sha256": "669b90b8b16ee733ee5bae52d15f2416340c944fe44afc52801b3ee7d75538da",
+        "text_references": 29,
+        "native_callbacks": 11
+      },
+      {
+        "event": 654,
+        "phase": 14,
+        "script_offset": 3028,
+        "end_exclusive": 3240,
+        "script_sha256": "4d7e471c41d0ce8e1fb88816b8c9d43d87962aeeaababa135b5c3848293376d3",
+        "text_references": 8,
+        "native_callbacks": 4
+      },
+      {
+        "event": 655,
+        "phase": 15,
+        "script_offset": 3240,
+        "end_exclusive": 3516,
+        "script_sha256": "92205808cf7ce84ee22132b6969c20984d929d5bae1403e4888a86ff80bd06ab",
+        "text_references": 13,
+        "native_callbacks": 5
+      },
+      {
+        "event": 656,
+        "phase": 21,
+        "script_offset": 3516,
+        "end_exclusive": 3656,
+        "script_sha256": "693ee36dfe950d48b51cbd9dcc3539135d6ea25eb804ca525964fc4a192405b3",
+        "text_references": 5,
+        "native_callbacks": 2
+      },
+      {
+        "event": 657,
+        "phase": 21,
+        "script_offset": 3656,
+        "end_exclusive": 3876,
+        "script_sha256": "e413c6c4d5308753b841622b5c8f55d1f976e4813f64d7f8eaa01d9647b16859",
+        "text_references": 9,
+        "native_callbacks": 4
+      },
+      {
+        "event": 658,
+        "phase": 27,
+        "script_offset": 3876,
+        "end_exclusive": 4096,
+        "script_sha256": "5ff90ad8ca0bdb94637776cafb87c6d8fd7b2ee06a2902189ba7b07096fe6ad6",
+        "text_references": 9,
+        "native_callbacks": 4
+      },
+      {
+        "event": 659,
+        "phase": 28,
+        "script_offset": 4096,
+        "end_exclusive": 4236,
+        "script_sha256": "4e4cc97861ab9ec2f918c6f2eca595b27e2bdba8ef42433e42916aaba217ec09",
+        "text_references": 5,
+        "native_callbacks": 2
+      },
+      {
+        "event": 660,
+        "phase": 29,
+        "script_offset": 4236,
+        "end_exclusive": 4456,
+        "script_sha256": "49a6fe91b196d29e3c2b2749ee352a30e7463760607d626e2127ffcdfb6c4af3",
+        "text_references": 9,
+        "native_callbacks": 4
+      },
+      {
+        "event": 661,
+        "phase": 30,
+        "script_offset": 4456,
+        "end_exclusive": 4716,
+        "script_sha256": "7193443ddddca304cdc0972eabf5430e18f2c9ef01d8f5be6585a02bd6cc8e28",
+        "text_references": 11,
+        "native_callbacks": 5
+      },
+      {
+        "event": 662,
+        "phase": 31,
+        "script_offset": 4716,
+        "end_exclusive": 5240,
+        "script_sha256": "1e22050feea088b11f9a4785cf66d5cae2df639a5a81504b5577bb189d739e00",
+        "text_references": 26,
+        "native_callbacks": 11
+      }
+    ],
+    "flag_call_delay_slots": {
+      "415": [
+        7374228,
+        7468064,
+        7468100
+      ],
+      "449": [
+        7059092,
+        7045428
+      ]
+    },
+    "tier_stores": [
+      {
+        "file": 97,
+        "set_offset": 33116,
+        "tier": 3
+      },
+      {
+        "file": 97,
+        "set_offset": 33428,
+        "tier": 3
+      },
+      {
+        "file": 107,
+        "set_offset": 4868,
+        "tier": 1,
+        "menu_label_offset": 4280,
+        "description_target": 4520,
+        "purchase_target": 4668
+      },
+      {
+        "file": 107,
+        "set_offset": 5332,
+        "tier": 2,
+        "menu_label_offset": 4296,
+        "description_target": 5008,
+        "purchase_target": 5156
+      },
+      {
+        "file": 108,
+        "set_offset": 4832,
+        "tier": 1,
+        "menu_label_offset": 4244,
+        "description_target": 4484,
+        "purchase_target": 4632
+      },
+      {
+        "file": 108,
+        "set_offset": 5296,
+        "tier": 2,
+        "menu_label_offset": 4260,
+        "description_target": 4972,
+        "purchase_target": 5120
+      },
+      {
+        "file": 109,
+        "set_offset": 6972,
+        "tier": 1,
+        "menu_label_offset": 6368,
+        "description_target": 6624,
+        "purchase_target": 6772
+      },
+      {
+        "file": 109,
+        "set_offset": 7436,
+        "tier": 2,
+        "menu_label_offset": 6384,
+        "description_target": 7112,
+        "purchase_target": 7260
+      },
+      {
+        "file": 110,
+        "set_offset": 5012,
+        "tier": 2,
+        "menu_label_offset": 4432,
+        "description_target": 4688,
+        "purchase_target": 4836
+      },
+      {
+        "file": 110,
+        "set_offset": 5452,
+        "tier": 3,
+        "menu_label_offset": 4448,
+        "description_target": 5152,
+        "purchase_target": 5300
+      },
+      {
+        "file": 111,
+        "set_offset": 4940,
+        "tier": 2,
+        "menu_label_offset": 4360,
+        "description_target": 4616,
+        "purchase_target": 4764
+      },
+      {
+        "file": 111,
+        "set_offset": 5380,
+        "tier": 3,
+        "menu_label_offset": 4376,
+        "description_target": 5080,
+        "purchase_target": 5228
+      }
+    ],
+    "recovery_calls": [
+      5878640,
+      5880340,
+      5919028
+    ],
+    "coordinates_xmin_xmax_zmin": [
+      699.0,
+      777.0,
+      -323.0
+    ]
+  }
+}
