@@ -1,0 +1,2048 @@
+[
+  {
+    "state": 0,
+    "description": "Wait until the signed local counter reaches 3.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          169,
+          174
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 3
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          169,
+          174
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 1,
+    "description": "Issue setup request 0x15F before entering the setup phase; do not interpret this as a dialogue number.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          175,
+          178
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          175,
+          178
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      }
+    }
+  },
+  {
+    "state": 2,
+    "description": "Create the two persistent local handles +0x10/+0x14, initialize camera-related globals, then branch on the independently traced selector. Value 1 seeds 449; the shared tail makes the first state-10 tick 450, so that path jumps directly into its exit test, not the ordinary two speeches.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          179,
+          216
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          179,
+          216
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      }
+    }
+  },
+  {
+    "state": 3,
+    "description": "Cue 0x126 on the first tick; create +0x1C at tick 120. This is before the first attributed speech.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          217,
+          226
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": ">=",
+            "value": 211
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          217,
+          226
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": ">=",
+            "value": 211
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 4,
+    "description": "Follow coordinates read from handle +0x1C and use separate fixed camera vector; cue 0x255 at tick 74.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          227,
+          240
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 74
+          },
+          {
+            "operator": ">=",
+            "value": 361
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          227,
+          240
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 74
+          },
+          {
+            "operator": ">=",
+            "value": 361
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 5,
+    "description": "Pan one camera coordinate with integer counter/2. Switch camera settings and install the scene vector block before the next segment.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          241,
+          261
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 110
+          },
+          {
+            "operator": ">=",
+            "value": 331
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          241,
+          261
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 110
+          },
+          {
+            "operator": ">=",
+            "value": 331
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 6,
+    "description": "Retire +0x1C and create four +0x20 slots at tick 120. These are handles, not identified model names.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          262,
+          278
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": ">=",
+            "value": 301
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          262,
+          278
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": ">=",
+            "value": 301
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 7,
+    "description": "Continue decreasing the shared float and fix both camera-vector inputs while waiting.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          279,
+          288
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 361
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          279,
+          288
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 361
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 8,
+    "description": "Hold one camera vector and change the other; restore the previous target as the phase exits.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          289,
+          299
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 81
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          289,
+          299
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 81
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 9,
+    "description": "Timed hold before the shop-expulsion dialogue.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          300,
+          305
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 301
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          300,
+          305
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 301
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 10,
+    "description": "Store Manager expels the pair and warns them not to return. The second speech plays after a new +0x18 handle was created and repositioned; its role is a candidate, not a speaking-model proof.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          306,
+          417
+        ],
+        "numbered_events": [
+          650,
+          651
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 20
+          },
+          {
+            "operator": "==",
+            "value": 30
+          },
+          {
+            "operator": "==",
+            "value": 40
+          },
+          {
+            "operator": "==",
+            "value": 60
+          },
+          {
+            "operator": "==",
+            "value": 80
+          },
+          {
+            "operator": "==",
+            "value": 100
+          },
+          {
+            "operator": "==",
+            "value": 70
+          },
+          {
+            "operator": "==",
+            "value": 110
+          },
+          {
+            "operator": "==",
+            "value": 195
+          },
+          {
+            "operator": "==",
+            "value": 275
+          },
+          {
+            "operator": "==",
+            "value": 450
+          },
+          {
+            "operator": ">=",
+            "value": 100
+          },
+          {
+            "operator": "<",
+            "value": 201
+          },
+          {
+            "operator": ">=",
+            "value": 195
+          },
+          {
+            "operator": "<",
+            "value": 296
+          },
+          {
+            "operator": ">=",
+            "value": 100
+          },
+          {
+            "operator": "<",
+            "value": 201
+          },
+          {
+            "operator": ">=",
+            "value": 195
+          },
+          {
+            "operator": "<",
+            "value": 296
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          306,
+          417
+        ],
+        "numbered_events": [
+          650,
+          651
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 20
+          },
+          {
+            "operator": "==",
+            "value": 30
+          },
+          {
+            "operator": "==",
+            "value": 40
+          },
+          {
+            "operator": "==",
+            "value": 60
+          },
+          {
+            "operator": "==",
+            "value": 80
+          },
+          {
+            "operator": "==",
+            "value": 100
+          },
+          {
+            "operator": "==",
+            "value": 70
+          },
+          {
+            "operator": "==",
+            "value": 110
+          },
+          {
+            "operator": "==",
+            "value": 195
+          },
+          {
+            "operator": "==",
+            "value": 275
+          },
+          {
+            "operator": "==",
+            "value": 450
+          },
+          {
+            "operator": ">=",
+            "value": 100
+          },
+          {
+            "operator": "<",
+            "value": 201
+          },
+          {
+            "operator": ">=",
+            "value": 195
+          },
+          {
+            "operator": "<",
+            "value": 296
+          },
+          {
+            "operator": ">=",
+            "value": 100
+          },
+          {
+            "operator": "<",
+            "value": 201
+          },
+          {
+            "operator": ">=",
+            "value": 195
+          },
+          {
+            "operator": "<",
+            "value": 296
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 11,
+    "description": "Intervening pose/sound sequence after eviction. Timed pulses and actor-directed calls, no new numbered dialogue.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          418,
+          462
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 40
+          },
+          {
+            "operator": "==",
+            "value": 320
+          },
+          {
+            "operator": "==",
+            "value": 350
+          },
+          {
+            "operator": "==",
+            "value": 280
+          },
+          {
+            "operator": "==",
+            "value": 310
+          },
+          {
+            "operator": "==",
+            "value": 340
+          },
+          {
+            "operator": ">=",
+            "value": 361
+          },
+          {
+            "operator": ">=",
+            "value": 260
+          },
+          {
+            "operator": "<",
+            "value": 301
+          },
+          {
+            "operator": ">=",
+            "value": 300
+          },
+          {
+            "operator": "<",
+            "value": 341
+          },
+          {
+            "operator": ">=",
+            "value": 0
+          },
+          {
+            "operator": "<",
+            "value": 301
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          418,
+          462
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 40
+          },
+          {
+            "operator": "==",
+            "value": 320
+          },
+          {
+            "operator": "==",
+            "value": 350
+          },
+          {
+            "operator": "==",
+            "value": 280
+          },
+          {
+            "operator": "==",
+            "value": 310
+          },
+          {
+            "operator": "==",
+            "value": 340
+          },
+          {
+            "operator": ">=",
+            "value": 361
+          },
+          {
+            "operator": ">=",
+            "value": 260
+          },
+          {
+            "operator": "<",
+            "value": 301
+          },
+          {
+            "operator": ">=",
+            "value": 300
+          },
+          {
+            "operator": "<",
+            "value": 341
+          },
+          {
+            "operator": ">=",
+            "value": 0
+          },
+          {
+            "operator": "<",
+            "value": 301
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 12,
+    "description": "Goemon confronts Ebisumaru about removing his clothes; the pair discuss his failed discount dance. A camera setup uses the X/Z midpoint of +0x10 and +0x14.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          463,
+          500
+        ],
+        "numbered_events": [
+          652,
+          653
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 180
+          },
+          {
+            "operator": "==",
+            "value": 300
+          },
+          {
+            "operator": "==",
+            "value": 330
+          },
+          {
+            "operator": "==",
+            "value": 510
+          },
+          {
+            "operator": "==",
+            "value": 576
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          463,
+          500
+        ],
+        "numbered_events": [
+          652,
+          653
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 180
+          },
+          {
+            "operator": "==",
+            "value": 300
+          },
+          {
+            "operator": "==",
+            "value": 330
+          },
+          {
+            "operator": "==",
+            "value": 510
+          },
+          {
+            "operator": "==",
+            "value": 576
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 13,
+    "description": "Non-dialogue sequence between the argument and the disturbance: several separately timed actor actions and a cue.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          501,
+          519
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 10
+          },
+          {
+            "operator": "==",
+            "value": 300
+          },
+          {
+            "operator": "==",
+            "value": 370
+          },
+          {
+            "operator": "==",
+            "value": 630
+          },
+          {
+            "operator": "==",
+            "value": 650
+          },
+          {
+            "operator": "==",
+            "value": 910
+          },
+          {
+            "operator": "==",
+            "value": 1190
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          501,
+          519
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 10
+          },
+          {
+            "operator": "==",
+            "value": 300
+          },
+          {
+            "operator": "==",
+            "value": 370
+          },
+          {
+            "operator": "==",
+            "value": 630
+          },
+          {
+            "operator": "==",
+            "value": 650
+          },
+          {
+            "operator": "==",
+            "value": 910
+          },
+          {
+            "operator": "==",
+            "value": 1190
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 14,
+    "description": "Goemon and Ebisumaru react to an unexpected disturbance; the callback also schedules distinct cues around the spoken event.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          520,
+          566
+        ],
+        "numbered_events": [
+          654
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 260
+          },
+          {
+            "operator": "==",
+            "value": 30
+          },
+          {
+            "operator": "==",
+            "value": 210
+          },
+          {
+            "operator": "==",
+            "value": 380
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          520,
+          566
+        ],
+        "numbered_events": [
+          654
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 260
+          },
+          {
+            "operator": "==",
+            "value": 30
+          },
+          {
+            "operator": "==",
+            "value": 210
+          },
+          {
+            "operator": "==",
+            "value": 380
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 15,
+    "description": "Goemon describes a large passing object and Ebisumaru identifies its direction as Oedo Castle. This does not name the mesh represented by +0x30[3].",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          567,
+          609
+        ],
+        "numbered_events": [
+          655
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 234
+          },
+          {
+            "operator": "==",
+            "value": 60
+          },
+          {
+            "operator": "==",
+            "value": 500
+          },
+          {
+            "operator": "==",
+            "value": 1060
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          567,
+          609
+        ],
+        "numbered_events": [
+          655
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 234
+          },
+          {
+            "operator": "==",
+            "value": 60
+          },
+          {
+            "operator": "==",
+            "value": 500
+          },
+          {
+            "operator": "==",
+            "value": 1060
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 16,
+    "description": "Timed hold before the next sequence.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          610,
+          615
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 721
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          610,
+          615
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 721
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 17,
+    "description": "If missing, create +0x30[3]; use and reposition the handle, set lighting-like parameters and change phase.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          616,
+          637
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          616,
+          637
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 18,
+    "description": "At the end of the interval retire +0x40 and +0x30[3] and clear both. Not a dialogue event.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          638,
+          651
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 484
+          },
+          {
+            "operator": "==",
+            "value": 500
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          638,
+          651
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 484
+          },
+          {
+            "operator": "==",
+            "value": 500
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 19,
+    "description": "Gate the next segment on a helper returning nonzero; its duration is not just a fixed counter threshold.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          652,
+          657
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          652,
+          657
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      }
+    }
+  },
+  {
+    "state": 20,
+    "description": "Create a new cast/set of handles, switch camera vectors and lighting-like values; leads into the antagonist dialogue.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          658,
+          689
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 137
+          },
+          {
+            "operator": "==",
+            "value": 167
+          },
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": ">=",
+            "value": 501
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          658,
+          689
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 137
+          },
+          {
+            "operator": "==",
+            "value": 167
+          },
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": ">=",
+            "value": 501
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 21,
+    "description": "Baron announces arrival; the Mystery Man orders the castle attack and the Mystery Woman responds. +0x20[1] is animated on the first event; +0x20[2]/[3] are created for the pair on the second. Correlation is not a verified binding of either handle to a particular model.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          690,
+          716
+        ],
+        "numbered_events": [
+          656,
+          657
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": "==",
+            "value": 300
+          },
+          {
+            "operator": "==",
+            "value": 360
+          },
+          {
+            "operator": "==",
+            "value": 480
+          },
+          {
+            "operator": "==",
+            "value": 460
+          },
+          {
+            "operator": "==",
+            "value": 764
+          },
+          {
+            "operator": "==",
+            "value": 780
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          690,
+          716
+        ],
+        "numbered_events": [
+          656,
+          657
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": "==",
+            "value": 300
+          },
+          {
+            "operator": "==",
+            "value": 360
+          },
+          {
+            "operator": "==",
+            "value": 480
+          },
+          {
+            "operator": "==",
+            "value": 460
+          },
+          {
+            "operator": "==",
+            "value": 764
+          },
+          {
+            "operator": "==",
+            "value": 780
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 22,
+    "description": "Clear existing +0x20 slots before setting up the next shot; move directly to 23.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          717,
+          748
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          717,
+          748
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": []
+      }
+    }
+  },
+  {
+    "state": 23,
+    "description": "Drive a camera curve and initiate repeated colour-parameterized effects later in the phase. Their appearance is not established from arguments alone.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          749,
+          778
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "<",
+            "value": 500
+          },
+          {
+            "operator": "==",
+            "value": 500
+          },
+          {
+            "operator": ">=",
+            "value": 401
+          },
+          {
+            "operator": "==",
+            "value": 600
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          749,
+          778
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "<",
+            "value": 500
+          },
+          {
+            "operator": "==",
+            "value": 500
+          },
+          {
+            "operator": ">=",
+            "value": 401
+          },
+          {
+            "operator": "==",
+            "value": 600
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 24,
+    "description": "Continue repeated effect creation with different timing, then retire handles before the next segment. No exact asset name.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          779,
+          814
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "<",
+            "value": 150
+          },
+          {
+            "operator": "<",
+            "value": 180
+          },
+          {
+            "operator": "==",
+            "value": 60
+          },
+          {
+            "operator": "==",
+            "value": 180
+          },
+          {
+            "operator": "==",
+            "value": 240
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          779,
+          814
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "<",
+            "value": 150
+          },
+          {
+            "operator": "<",
+            "value": 180
+          },
+          {
+            "operator": "==",
+            "value": 60
+          },
+          {
+            "operator": "==",
+            "value": 180
+          },
+          {
+            "operator": "==",
+            "value": 240
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 25,
+    "description": "Reconfigure lighting-like parameters and start a new moving handle. No attributed speech.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          815,
+          843
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 60
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          815,
+          843
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 60
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 26,
+    "description": "Timed changeover rearranges/clears previous handles before the castle-interior dialogue.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          844,
+          910
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 11
+          },
+          {
+            "operator": "==",
+            "value": 10
+          },
+          {
+            "operator": "==",
+            "value": 40
+          },
+          {
+            "operator": "==",
+            "value": 80
+          },
+          {
+            "operator": "==",
+            "value": 120
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          844,
+          910
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 11
+          },
+          {
+            "operator": "==",
+            "value": 10
+          },
+          {
+            "operator": "==",
+            "value": 40
+          },
+          {
+            "operator": "==",
+            "value": 80
+          },
+          {
+            "operator": "==",
+            "value": 120
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 27,
+    "description": "The Lord calls the scene peaceful; Princess Yuki hears commotion outside. Actor slots are allocated before dialogue and cleared during the exit.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          911,
+          966
+        ],
+        "numbered_events": [
+          658
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 30
+          },
+          {
+            "operator": "==",
+            "value": 390
+          },
+          {
+            "operator": "==",
+            "value": 600
+          },
+          {
+            "operator": "==",
+            "value": 720
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          911,
+          966
+        ],
+        "numbered_events": [
+          658
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 30
+          },
+          {
+            "operator": "==",
+            "value": 390
+          },
+          {
+            "operator": "==",
+            "value": 600
+          },
+          {
+            "operator": "==",
+            "value": 720
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 28,
+    "description": "The Lord reacts in alarm. Contrast the original JP exclamation with the localized English question; the event and controller phase are still homologous.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          967,
+          1024
+        ],
+        "numbered_events": [
+          659
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 250
+          },
+          {
+            "operator": "==",
+            "value": 490
+          },
+          {
+            "operator": "==",
+            "value": 506
+          },
+          {
+            "operator": ">=",
+            "value": 251
+          },
+          {
+            "operator": "<",
+            "value": 400
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          967,
+          1024
+        ],
+        "numbered_events": [
+          659
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 250
+          },
+          {
+            "operator": "==",
+            "value": 490
+          },
+          {
+            "operator": "==",
+            "value": 506
+          },
+          {
+            "operator": ">=",
+            "value": 251
+          },
+          {
+            "operator": "<",
+            "value": 400
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 29,
+    "description": "The Mystery Man remarks on the scheme. The return of the same speaking identity does not establish a unique model/animation ID.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          1025,
+          1062
+        ],
+        "numbered_events": [
+          660
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 420
+          },
+          {
+            "operator": "==",
+            "value": 436
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          1025,
+          1062
+        ],
+        "numbered_events": [
+          660
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 420
+          },
+          {
+            "operator": "==",
+            "value": 436
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 30,
+    "description": "Goemon and Ebisumaru react to what has happened to Oedo Castle. The dialogue returns the focus to the pair.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          1063,
+          1134
+        ],
+        "numbered_events": [
+          661
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": ">",
+            "value": 0
+          },
+          {
+            "operator": "<",
+            "value": 420
+          },
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": "==",
+            "value": 480
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          1063,
+          1134
+        ],
+        "numbered_events": [
+          661
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": ">",
+            "value": 0
+          },
+          {
+            "operator": "<",
+            "value": 420
+          },
+          {
+            "operator": "==",
+            "value": 1
+          },
+          {
+            "operator": "==",
+            "value": 120
+          },
+          {
+            "operator": "==",
+            "value": 480
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 31,
+    "description": "Goemon urges pursuit; Ebisumaru asks to go home and change first. Timed body/pose and position calls continue independently of the attributed text.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Confirmed",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          1135,
+          1184
+        ],
+        "numbered_events": [
+          662
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 440
+          },
+          {
+            "operator": "==",
+            "value": 650
+          },
+          {
+            "operator": "==",
+            "value": 670
+          },
+          {
+            "operator": "==",
+            "value": 690
+          },
+          {
+            "operator": "==",
+            "value": 670
+          },
+          {
+            "operator": "==",
+            "value": 740
+          },
+          {
+            "operator": "==",
+            "value": 1100
+          },
+          {
+            "operator": "==",
+            "value": 1180
+          },
+          {
+            "operator": "==",
+            "value": 1220
+          },
+          {
+            "operator": ">=",
+            "value": 1471
+          },
+          {
+            "operator": ">=",
+            "value": 1221
+          },
+          {
+            "operator": ">=",
+            "value": 1220
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          1135,
+          1184
+        ],
+        "numbered_events": [
+          662
+        ],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 440
+          },
+          {
+            "operator": "==",
+            "value": 650
+          },
+          {
+            "operator": "==",
+            "value": 670
+          },
+          {
+            "operator": "==",
+            "value": 690
+          },
+          {
+            "operator": "==",
+            "value": 670
+          },
+          {
+            "operator": "==",
+            "value": 740
+          },
+          {
+            "operator": "==",
+            "value": 1100
+          },
+          {
+            "operator": "==",
+            "value": 1180
+          },
+          {
+            "operator": "==",
+            "value": 1220
+          },
+          {
+            "operator": ">=",
+            "value": 1471
+          },
+          {
+            "operator": ">=",
+            "value": 1221
+          },
+          {
+            "operator": ">=",
+            "value": 1220
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 32,
+    "description": "At tick 60 seed the exit movement, resetting the counter and selecting phase 33.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          1185,
+          1194
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 60
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          1185,
+          1194
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": "==",
+            "value": 60
+          }
+        ]
+      }
+    }
+  },
+  {
+    "state": 33,
+    "description": "Issue a positional cue every 14 qualifying ticks, then at counter >=121 set system bytes +0x3ADCA=2 and +0x3ADD5=1. USA alone also calls its additional helper in that branch. No saved story bit is established by these byte stores.",
+    "implementation_confidence": "Confirmed",
+    "scene_beat_confidence": "Unknown",
+    "regions": {
+      "usa": {
+        "symbol": "func_8020D998_677378",
+        "source_lines": [
+          1195,
+          1207
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 0
+          },
+          {
+            "operator": "<",
+            "value": 121
+          },
+          {
+            "operator": ">=",
+            "value": 121
+          }
+        ]
+      },
+      "japan_0": {
+        "symbol": "func_80212788_67BE78",
+        "source_lines": [
+          1195,
+          1207
+        ],
+        "numbered_events": [],
+        "literal_counter_tests": [
+          {
+            "operator": ">=",
+            "value": 0
+          },
+          {
+            "operator": "<",
+            "value": 121
+          },
+          {
+            "operator": ">=",
+            "value": 121
+          }
+        ]
+      }
+    }
+  }
+]

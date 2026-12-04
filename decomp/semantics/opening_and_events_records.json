@@ -1,0 +1,958 @@
+[
+  {
+    "region": "usa",
+    "name": "func_8020D998_677378",
+    "owner": "file_18",
+    "rom_offset": 6779768,
+    "vma": 2149636504,
+    "size": 17348,
+    "original_sha256": "22ae44a5e7dd0b11dbf6304a56b278f9d040942898abfb92622d853ec3b94430",
+    "alias": "update_file18_cutscene_timeline",
+    "behavior": "File 18 schedules 13 US/JP numbered events through 10 of its 34 phases. Each resolves separately through its own native event directory to resource 113. Distinct story beats established by independently decoded, terminated scripts and attributed dialogue in both ROMs.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "Confirmed",
+    "unresolved": "Speaker labels do not identify model handles; seeing a spoken reference to an object does not establish its on-screen mesh or exact frame.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80212788_67BE78"
+    },
+    "source_path": "research/cutscene17k_20261204/sources/usa/func_8020D998_677378/candidate.c",
+    "source_sha256": "2d072fabdc2c9a266bb893d217cb56ba4a168db81f7760279b2efca7f2bdbce9",
+    "prior_alias": "update_file18_cutscene_timeline",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "cutscene",
+    "gameplay_role_confidence": "Confirmed",
+    "gameplay_role": "Opening store expulsion, attack on Oedo Castle and decision to investigate."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80212788_67BE78",
+    "owner": "file_18",
+    "rom_offset": 6798968,
+    "vma": 2149656456,
+    "size": 17336,
+    "original_sha256": "9b141d0959ebf89dddc6f3a9612f8e73c11dc26ac70aa570b2a039916521ae61",
+    "alias": "update_file18_cutscene_timeline",
+    "behavior": "File 18 schedules 13 US/JP numbered events through 10 of its 34 phases. Each resolves separately through its own native event directory to resource 113. Distinct story beats established by independently decoded, terminated scripts and attributed dialogue in both ROMs.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "Confirmed",
+    "unresolved": "Speaker labels do not identify model handles; seeing a spoken reference to an object does not establish its on-screen mesh or exact frame.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_8020D998_677378"
+    },
+    "source_path": "research/cutscene17k_20261204/sources/japan_0/func_80212788_67BE78/candidate.c",
+    "source_sha256": "7b91bb33a27f2926083c738c92b073b217fe6c272435597b08ce3b65565c1d40",
+    "prior_alias": "update_file18_cutscene_timeline",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "cutscene",
+    "gameplay_role_confidence": "Confirmed",
+    "gameplay_role": "Opening store expulsion, attack on Oedo Castle and decision to investigate."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80216B60_680250",
+    "owner": "file_18",
+    "rom_offset": 6816336,
+    "vma": 2149673824,
+    "size": 292,
+    "original_sha256": "55198498a9d7a22ba90ec33bcc0ef367e39c80951dd8c89cdbbf84fd158f12e4",
+    "alias": "create_opening_timeline_task",
+    "behavior": "Registers the 17KB controller as a callback via the task factory with parent and third argument zero; failure returns zero; success sets system +0x3ADCA to 1, seeds two camera vectors and local handles at task+0x5C+4/+8 before returning.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "Confirmed",
+    "unresolved": "USA original factory registration is also observed (ROM 0x67B764–0x67B77B), but no canonical matching-C peer is assigned.",
+    "part_of_866": true,
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_80212788_67BE78"
+      },
+      {
+        "kind": "direct_named_call",
+        "symbol": "func_80034A78_35678"
+      }
+    ],
+    "source_path": "research/astra_sweep2_1000_20261203/japan_0/func_80216B60_680250/candidate.c",
+    "source_sha256": "9a90771041f153f4e766eb3c0dc1f99b4cc79de9f65521e8c9e68e017b5c10f2",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "cutscene",
+    "gameplay_role_confidence": "Confirmed",
+    "gameplay_role": "Initializes the opening timeline task and its camera context."
+  },
+  {
+    "region": "usa",
+    "name": "func_801E5274_5A1184",
+    "owner": "file_11",
+    "rom_offset": 5902724,
+    "vma": 2149470836,
+    "size": 180,
+    "original_sha256": "7b90d6fdf1ebbef9f28a2082e6b17276af75d1a45c6db3ba4733aca4e4b80aa4",
+    "alias": "consume_pending_health_recovery",
+    "behavior": "A 32-bit selector 1/2/3 adds 8/20/signed maximum-HP low byte and is cleared following the helper; nonzero out-of-range selectors also clear and report success without invoking an HP adjuster. At two direct call sites per region, a positive current HP word bypasses recovery; a third call uses an actor +0x98 halfword test.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "Confirmed",
+    "unresolved": "No universal claim of zero-HP-only activation. USA rejects action byte 0x2D/2E before the switch; JP has no equivalent local guard. At least one writer zero-extends a u8 to a full word. Shop descriptions say 4/10/full (8/20/maximum internal units in C). This confirms the ratio for the two specified recovery amounts, not live HUD rounding, all HP displays, or a dead-player-only invariant.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_801EA4CC_5A649C"
+    },
+    "source_path": "research/exec_batch17_20261201/sources/usa/func_801E5274_5A1184/candidate.c",
+    "source_sha256": "85dc70ba46e8bb6e1b7e05c733262f49ee53d7b085e9ae5a068d0d70a61b410a",
+    "prior_alias": "consume_pending_health_recovery",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "Confirmed",
+    "gameplay_role": "Automatic plain/plum/fish rice-ball recovery: tier 1/2/3. Independently decoded USA and Japan shop option labels, selection jumps, descriptions, conditional purchase paths and immediate selector assignments establish the three item identities. Two direct caller paths in each region attempt recovery on depleted HP."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_801EA4CC_5A649C",
+    "owner": "file_11",
+    "rom_offset": 5923996,
+    "vma": 2149491916,
+    "size": 144,
+    "original_sha256": "337f6746733a1e79517eb05c9f7e38672a9dec7036261bfd5126125a8d8970e0",
+    "alias": "consume_pending_health_recovery",
+    "behavior": "A 32-bit selector 1/2/3 adds 8/20/signed maximum-HP low byte and is cleared following the helper; nonzero out-of-range selectors also clear and report success without invoking an HP adjuster. At two direct call sites per region, a positive current HP word bypasses recovery; a third call uses an actor +0x98 halfword test.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "Confirmed",
+    "unresolved": "No universal claim of zero-HP-only activation. USA rejects action byte 0x2D/2E before the switch; JP has no equivalent local guard. At least one writer zero-extends a u8 to a full word. Shop descriptions say 4/10/full (8/20/maximum internal units in C). This confirms the ratio for the two specified recovery amounts, not live HUD rounding, all HP displays, or a dead-player-only invariant.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_801E5274_5A1184"
+    },
+    "source_path": "research/astra_sweep1000_20261203/japan_0/func_801EA4CC_5A649C/candidate.c",
+    "source_sha256": "716f5a181867444c73edb2678845a50f82e88ed656f273416e2cce5cbb715438",
+    "prior_alias": "consume_pending_health_recovery",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "Confirmed",
+    "gameplay_role": "Automatic plain/plum/fish rice-ball recovery: tier 1/2/3. Independently decoded USA and Japan shop option labels, selection jumps, descriptions, conditional purchase paths and immediate selector assignments establish the three item identities. Two direct caller paths in each region attempt recovery on depleted HP."
+  },
+  {
+    "region": "usa",
+    "name": "func_80222140_5DD610",
+    "owner": "file_12",
+    "rom_offset": 6149648,
+    "vma": 2149720384,
+    "size": 20,
+    "original_sha256": "beb3b2f47ebee2fcafdfd87eab1e89b97a4300b484f418e96ebb82716b4c05e6",
+    "alias": "set_pending_recovery_tier_from_vm_byte",
+    "behavior": "Reads unsigned VM/work byte and zero-extends into the full saved pending-recovery word consumed by File 11. Original store is precisely the return delay slot in each region.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Shop command paths directly assign the selector independently; they are not shown calling this native setter. Save reload behaviour is not verified.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80226EB0_5E2440"
+    },
+    "source_path": "research/pending_isolated233_20261120/sources/iso233_120.c",
+    "source_sha256": "cc2ba003a32e4bac4b33f97a991ebf67d7d436491da949064cb4243d285865d7",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "One producer of the rice-ball recovery selector."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80226EB0_5E2440",
+    "owner": "file_12",
+    "rom_offset": 6169664,
+    "vma": 2149740208,
+    "size": 20,
+    "original_sha256": "589956193d9ef46fb8a66f92747c0cbcf22c2396b626b8aef57b900ddc173c3c",
+    "alias": "set_pending_recovery_tier_from_vm_byte",
+    "behavior": "Reads unsigned VM/work byte and zero-extends into the full saved pending-recovery word consumed by File 11. Original store is precisely the return delay slot in each region.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Shop command paths directly assign the selector independently; they are not shown calling this native setter. Save reload behaviour is not verified.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80222140_5DD610"
+    },
+    "source_path": "research/jp1686_promotion/sources/pass567/c_sources/func_80226EB0_5E2440.c",
+    "source_sha256": "52ab20d77b0112e4d78fb82e8bff5cba15dfaa658f9ab8d13948950551d8cb19",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "One producer of the rice-ball recovery selector."
+  },
+  {
+    "region": "usa",
+    "name": "func_80222094_5DD564",
+    "owner": "file_12",
+    "rom_offset": 6149476,
+    "vma": 2149720212,
+    "size": 76,
+    "original_sha256": "1fad42decb6c118b07a86c92dd907adebcc6a9f454d5af24ea1ecd2bbdb55ae4",
+    "alias": "compare_pending_recovery_tier_to_vm_byte",
+    "behavior": "Compares the signed recovery-selector word against a zero-extended work byte and writes output code 0/1/2 for less/equal/greater into a second work word. No recovery is consumed.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "The comparison supports an ordered tier, not quantity or an identified shop restriction.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_80226E04_5E2394"
+    },
+    "source_path": "research/pending_isolated233_20261120/sources/iso233_118.c",
+    "source_sha256": "7eb05258b8ed65fddb45301507feead0b229dac7bc1a78c77d786d9f22cdc5ae",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Read-only comparison companion to the recovery-tier setter."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_80226E04_5E2394",
+    "owner": "file_12",
+    "rom_offset": 6169492,
+    "vma": 2149740036,
+    "size": 76,
+    "original_sha256": "fd5d5b6d207593d8a42cfbe4c32f8871a0fd6ccfe9268f33f72000b5121e8890",
+    "alias": "compare_pending_recovery_tier_to_vm_byte",
+    "behavior": "Compares the signed recovery-selector word against a zero-extended work byte and writes output code 0/1/2 for less/equal/greater into a second work word. No recovery is consumed.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "The comparison supports an ordered tier, not quantity or an identified shop restriction.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_80222094_5DD564"
+    },
+    "source_path": "research/colab_donor_wave125_20261128/sources/japan_0/func_80226E04_5E2394/candidate.c",
+    "source_sha256": "cd52db1b5fad250cbd793403c5567e80667b4fc8897c430dbaa849a7c082c80c",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Read-only comparison companion to the recovery-tier setter."
+  },
+  {
+    "region": "usa",
+    "name": "func_080000DC_73D4AC",
+    "owner": "file_80",
+    "rom_offset": 7591084,
+    "vma": 134217948,
+    "size": 244,
+    "original_sha256": "8fe8743d0c77632fcbe75b677b7b1211fbd186d2b3522b65c474f3ef6efddf84",
+    "alias": "update_timed_healing_region",
+    "behavior": "Inclusive X=699..777 and Z=-323..-245 from separate original float pools plus code immediate; accepts global actor state 0x14/0x15 only. The 180th consecutive qualifying update adds 40 internal HP units; uninterrupted stays can repeat and an invalid tick resets the counter.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "Confirmed",
+    "unresolved": "Timer updates, not wall time. +40 is an internal-unit delta before clamp; displayed hearts/points, actual venue and pose remain unverified.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_080000DC_74173C"
+    },
+    "source_path": "research/exec_batch19_20261201/sources/usa/func_080000DC_73D4AC/candidate.c",
+    "source_sha256": "e39103996169cb424eef8ca3e6aac6465c77f8e995af637524aeb1152256c602",
+    "prior_alias": "update_timed_healing_region",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Timed healing zone; Dogo Hot Springs is a candidate venue, not a verified scene/placement identity."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080000DC_74173C",
+    "owner": "file_80",
+    "rom_offset": 7608124,
+    "vma": 134217948,
+    "size": 244,
+    "original_sha256": "982058bacfb1fc3df97ccac24459ede8e88171dffbf542e1ae6a3c315368b0d5",
+    "alias": "update_timed_healing_region",
+    "behavior": "Inclusive X=699..777 and Z=-323..-245 from separate original float pools plus code immediate; accepts global actor state 0x14/0x15 only. The 180th consecutive qualifying update adds 40 internal HP units; uninterrupted stays can repeat and an invalid tick resets the counter.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "Confirmed",
+    "unresolved": "Timer updates, not wall time. +40 is an internal-unit delta before clamp; displayed hearts/points, actual venue and pose remain unverified.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_080000DC_73D4AC"
+    },
+    "source_path": "research/exec_batch19_20261201/sources/japan_0/func_080000DC_74173C/candidate.c",
+    "source_sha256": "fc0639dc2c870fd60823c4d61322359f774d41766c9d27dee3387de1debf8dda",
+    "prior_alias": "update_timed_healing_region",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "player_resources",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Timed healing zone; Dogo Hot Springs is a candidate venue, not a verified scene/placement identity."
+  },
+  {
+    "region": "usa",
+    "name": "func_08002788_6FD988",
+    "owner": "file_44",
+    "rom_offset": 7330184,
+    "vma": 134227848,
+    "size": 152,
+    "original_sha256": "0e04f07f97538e03192979a34f0133c9e5d8a371f4d8af87c53188d7543d2099",
+    "alias": "update_waypoint_a",
+    "behavior": "Passes signed actor destination triplet +0xC8/CA/CC and signed actor +0xD6 / 20.0 to the motion helper. Zero return installs the other endpoint callback rather than calling it directly. Both endpoints and cross-references are independently present in both regional owners.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Transport/platform model and occupied room are not identified.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_08002788_701F58"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002820_6FDA20"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_8021B988_5D6E58"
+      }
+    ],
+    "source_path": "research/exec_batch19_20261201/sources/usa/func_08002788_6FD988/candidate.c",
+    "source_sha256": "ee7c1b135a97c9c0bdb0998f115f19fc8cd7080d62344b68ad2f2dc0a6756cfa",
+    "prior_alias": "update_waypoint_a",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Reciprocating two-waypoint actor."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08002788_701F58",
+    "owner": "file_44",
+    "rom_offset": 7348056,
+    "vma": 134227848,
+    "size": 152,
+    "original_sha256": "0fe42f97e9e8a690e4b3413b449ac93f2664a375452118e0162984db3152f5d3",
+    "alias": "update_waypoint_a",
+    "behavior": "Passes signed actor destination triplet +0xC8/CA/CC and signed actor +0xD6 / 20.0 to the motion helper. Zero return installs the other endpoint callback rather than calling it directly. Both endpoints and cross-references are independently present in both regional owners.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Transport/platform model and occupied room are not identified.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_08002788_6FD988"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002820_701FF0"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_802206F8_5DBC88"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_08002788_701F58/candidate.c",
+    "source_sha256": "8e6a55c65301e89d88a0f580b1aac9de0bb90bc4debf44387961950ab3cc0c85",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Reciprocating two-waypoint actor."
+  },
+  {
+    "region": "usa",
+    "name": "func_08002820_6FDA20",
+    "owner": "file_44",
+    "rom_offset": 7330336,
+    "vma": 134228000,
+    "size": 148,
+    "original_sha256": "c8bce14273d418f4d89a66a36a5c5da3c199ebf204e0fcefd2977a135285ab10",
+    "alias": "update_waypoint_b",
+    "behavior": "Passes signed actor destination triplet +0xD0/D2/D4 and signed actor +0xD6 / 20.0 to the motion helper. Zero return installs the other endpoint callback rather than calling it directly. Both endpoints and cross-references are independently present in both regional owners.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Transport/platform model and occupied room are not identified.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_08002820_701FF0"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002788_6FD988"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_8021B988_5D6E58"
+      }
+    ],
+    "source_path": "research/exec_batch19_20261201/sources/usa/func_08002820_6FDA20/candidate.c",
+    "source_sha256": "79224cb083dc7d9ecee4706a0b9d54836850782bc87589f684f6de8930342afc",
+    "prior_alias": "update_waypoint_b",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Reciprocating two-waypoint actor."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08002820_701FF0",
+    "owner": "file_44",
+    "rom_offset": 7348208,
+    "vma": 134228000,
+    "size": 148,
+    "original_sha256": "13ac9a2b55adc248fd2c2822fb3409eaa3ca0bcae3862b95d809701100cb4c98",
+    "alias": "update_waypoint_b",
+    "behavior": "Passes signed actor destination triplet +0xD0/D2/D4 and signed actor +0xD6 / 20.0 to the motion helper. Zero return installs the other endpoint callback rather than calling it directly. Both endpoints and cross-references are independently present in both regional owners.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Transport/platform model and occupied room are not identified.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_08002820_6FDA20"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002788_701F58"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_802206F8_5DBC88"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_08002820_701FF0/candidate.c",
+    "source_sha256": "eee30c204f81cfb308708fb0b2a981af7a265b3d174f2e3aeb5150838f06b365",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Reciprocating two-waypoint actor."
+  },
+  {
+    "region": "usa",
+    "name": "func_08002180_6FD380",
+    "owner": "file_44",
+    "rom_offset": 7328640,
+    "vma": 134226304,
+    "size": 140,
+    "original_sha256": "ea34998399e340495fd98c7f01dd8a20b75d1af4e3991116b05d63c5c21d00e4",
+    "alias": "move_to_and_snap_file44_endpoint_a",
+    "behavior": "Moves using f32 XYZ +0x4/8/C and speed-like +0x24 in the struct at actor +0xE0. On helper zero, snaps output transform XYZ +8/C/10 precisely to that destination, sets actor s16 +0x8A to ten and installs the same continuation as the opposite endpoint.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Not the +C8/D0 pair; pointer-based storage, snap and common continuation are distinct.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_08002180_701950"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002298_6FD498"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_8021B988_5D6E58"
+      }
+    ],
+    "source_path": "research/exec_batch19_20261201/sources/usa/func_08002180_6FD380/candidate.c",
+    "source_sha256": "52fb5a17c589223e4f954a2a6177b5edb5e9b6391a77ba318c4bd00c1df7e2dd",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Endpoint traversal and final position snap in a separate two-destination controller."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08002180_701950",
+    "owner": "file_44",
+    "rom_offset": 7346512,
+    "vma": 134226304,
+    "size": 140,
+    "original_sha256": "544d8be50b6de0cea9ec0dc5e0a02f0eea918f6d95ad3e770b5fb4073d9c0ac8",
+    "alias": "move_to_and_snap_file44_endpoint_a",
+    "behavior": "Moves using f32 XYZ +0x4/8/C and speed-like +0x24 in the struct at actor +0xE0. On helper zero, snaps output transform XYZ +8/C/10 precisely to that destination, sets actor s16 +0x8A to ten and installs the same continuation as the opposite endpoint.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Not the +C8/D0 pair; pointer-based storage, snap and common continuation are distinct.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_08002180_6FD380"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002298_701A68"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_802206F8_5DBC88"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_08002180_701950/candidate.c",
+    "source_sha256": "87659588296e167fd6b67233a55bbaea93d4bf41e1460b0fba187f6e151226da",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Endpoint traversal and final position snap in a separate two-destination controller."
+  },
+  {
+    "region": "usa",
+    "name": "func_0800220C_6FD40C",
+    "owner": "file_44",
+    "rom_offset": 7328780,
+    "vma": 134226444,
+    "size": 140,
+    "original_sha256": "19ea93b5ecd2f0bd68eab26372b080fc4b30c7aeb59f7627bbf01d20c3305d84",
+    "alias": "move_to_and_snap_file44_endpoint_b",
+    "behavior": "Moves using f32 XYZ +0x10/14/18 and speed-like +0x24 in the struct at actor +0xE0. On helper zero, snaps output transform XYZ +8/C/10 precisely to that destination, sets actor s16 +0x8A to ten and installs the same continuation as the opposite endpoint.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Not the +C8/D0 pair; pointer-based storage, snap and common continuation are distinct.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_0800220C_7019DC"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002298_6FD498"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_8021B988_5D6E58"
+      }
+    ],
+    "source_path": "research/exec_batch19_20261201/sources/usa/func_0800220C_6FD40C/candidate.c",
+    "source_sha256": "eb9b8f2aa7ae7074d7bf628c397062a1ca41b0fce8c124712599653d5865534b",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Endpoint traversal and final position snap in a separate two-destination controller."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800220C_7019DC",
+    "owner": "file_44",
+    "rom_offset": 7346652,
+    "vma": 134226444,
+    "size": 140,
+    "original_sha256": "cdc203eced17a85df412fffc479436c1c9aeb2aa3544952527a9f508b1dd7f12",
+    "alias": "move_to_and_snap_file44_endpoint_b",
+    "behavior": "Moves using f32 XYZ +0x10/14/18 and speed-like +0x24 in the struct at actor +0xE0. On helper zero, snaps output transform XYZ +8/C/10 precisely to that destination, sets actor s16 +0x8A to ten and installs the same continuation as the opposite endpoint.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Not the +C8/D0 pair; pointer-based storage, snap and common continuation are distinct.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_0800220C_6FD40C"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002298_701A68"
+      },
+      {
+        "kind": "direct_call_via_cast",
+        "symbol": "func_802206F8_5DBC88"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_0800220C_7019DC/candidate.c",
+    "source_sha256": "05f4a545e40da75b40a84323be7328e122d5a6f01252a89665652bd8730746ba",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Endpoint traversal and final position snap in a separate two-destination controller."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800204C_70181C",
+    "owner": "file_44",
+    "rom_offset": 7346204,
+    "vma": 134225996,
+    "size": 308,
+    "original_sha256": "7ee62bb538028a79da680feaca1ec16fb8f865086cd01aba4e898750cab8d7f2",
+    "alias": "select_file44_endpoint_from_relative_height",
+    "behavior": "With global gate byte +0x58 clear, compares current Y exactly against destination B or A and tests another Y against signed threshold or transform pointer identity. Issues 0x154 to an effect helper and installs A or B movement callback, respectively.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Actual actor/room, contact pointer identity and effect class remain unresolved.",
+    "part_of_866": true,
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002180_701950"
+      },
+      {
+        "kind": "callback_reference",
+        "symbol": "func_0800220C_7019DC"
+      }
+    ],
+    "source_path": "research/astra_sweep2_1000_20261203/japan_0/func_0800204C_70181C/candidate.c",
+    "source_sha256": "b58ed2442bcd294f09d9c7c63e741f147fe54799a96500202580f72f2836cbdf",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Selects which endpoint to approach, based on relative height or contact-like pointer equality."
+  },
+  {
+    "region": "usa",
+    "name": "func_08000F74_6FC174",
+    "owner": "file_44",
+    "rom_offset": 7324020,
+    "vma": 134221684,
+    "size": 136,
+    "original_sha256": "01f0238cb9a6374fd4f0c717368bf830ba88a89eebc6551c53f57b25cf33d3b7",
+    "alias": "advance_angle_to_quarter_boundary_a",
+    "behavior": "Adds signed task +0xDA into 16-bit transform angle +0x14. When its low byte is zero, calls effect 0x2A0, sets 50-count timer, clears three f32 fields +0x78/7C/80, and installs the separately identified continuation.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Mirrored blocks differ in successor, so do not merge them or infer a specific prop. No claim all inputs reach a boundary.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_08000F74_700744"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08000E64_6FC064"
+      }
+    ],
+    "source_path": "research/exec_batch17_20261201/sources/usa/func_08000F74_6FC174/candidate.c",
+    "source_sha256": "4a4e5363ea451fe79fc5f7dd4ca0a0abea93df87fc37aa03dbf60a9ca3113863",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Quarter-boundary motion stop/reset stage."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000F74_700744",
+    "owner": "file_44",
+    "rom_offset": 7341892,
+    "vma": 134221684,
+    "size": 136,
+    "original_sha256": "575a0230ada5317db79f3f8638006ddb11bb8eb59a17d50a75c1e1640cb4ed27",
+    "alias": "advance_angle_to_quarter_boundary_a",
+    "behavior": "Adds signed task +0xDA into 16-bit transform angle +0x14. When its low byte is zero, calls effect 0x2A0, sets 50-count timer, clears three f32 fields +0x78/7C/80, and installs the separately identified continuation.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Mirrored blocks differ in successor, so do not merge them or infer a specific prop. No claim all inputs reach a boundary.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_08000F74_6FC174"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08000E64_700634"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_08000F74_700744/candidate.c",
+    "source_sha256": "f9285aa509abe90301f7e7b4dcc3f49aa61c5ecee84aed25cd7608c2cd7c28be",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Quarter-boundary motion stop/reset stage."
+  },
+  {
+    "region": "usa",
+    "name": "func_0800119C_6FC39C",
+    "owner": "file_44",
+    "rom_offset": 7324572,
+    "vma": 134222236,
+    "size": 136,
+    "original_sha256": "9287eeb68977e13091ad227e8662042deee7d57dec8c07b63962b8b8f5eb09af",
+    "alias": "advance_angle_to_quarter_boundary_b",
+    "behavior": "Adds signed task +0xDA into 16-bit transform angle +0x14. When its low byte is zero, calls effect 0x2A0, sets 50-count timer, clears three f32 fields +0x78/7C/80, and installs the separately identified continuation.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Mirrored blocks differ in successor, so do not merge them or infer a specific prop. No claim all inputs reach a boundary.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_0800119C_70096C"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_080010A8_6FC2A8"
+      }
+    ],
+    "source_path": "research/astra_sweep_usa26_20261203/usa/func_0800119C_6FC39C/candidate.c",
+    "source_sha256": "5619b8d9de7727e25f5bcc6ccd11ad5408d23e48a442be54577c584d788f4f54",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Quarter-boundary motion stop/reset stage."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800119C_70096C",
+    "owner": "file_44",
+    "rom_offset": 7342444,
+    "vma": 134222236,
+    "size": 136,
+    "original_sha256": "35cb8189d0a3e208d808156f47cba02dfbe187c4c17b6e43bc03e743b2d8b419",
+    "alias": "advance_angle_to_quarter_boundary_b",
+    "behavior": "Adds signed task +0xDA into 16-bit transform angle +0x14. When its low byte is zero, calls effect 0x2A0, sets 50-count timer, clears three f32 fields +0x78/7C/80, and installs the separately identified continuation.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Mirrored blocks differ in successor, so do not merge them or infer a specific prop. No claim all inputs reach a boundary.",
+    "part_of_866": true,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_0800119C_6FC39C"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_080010A8_700878"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_0800119C_70096C/candidate.c",
+    "source_sha256": "54fee71e92d28d3c0eaf12a1b0ba50a76c8c62d8d472f8e32b9596672de78734",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Quarter-boundary motion stop/reset stage."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08001224_7009F4",
+    "owner": "file_44",
+    "rom_offset": 7342580,
+    "vma": 134222372,
+    "size": 164,
+    "original_sha256": "0677c75d1ea3e3c1c9d25b49bf2aacb39e38dc3620b5812ad131eb1a34e9d25c",
+    "alias": "initialize_file44_quantized_motion_b",
+    "behavior": "Copies signed +0xD0 to +0xD8, divides each signed +0xD2/D4/D6 by 100.0 into +0x78/7C/80, sets signed +0xDA to 8 and registers the B quarter-boundary handler.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Physical object and measurement units unresolved.",
+    "part_of_866": true,
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_0800119C_70096C"
+      }
+    ],
+    "source_path": "research/astra_sweep1000_20261203/japan_0/func_08001224_7009F4/candidate.c",
+    "source_sha256": "fd179396ab516a207634436d7dc5798cd150c714d3e663aa25f9da46a8dff1b5",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Initialization side of the B motion family."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800053C_71B8FC",
+    "owner": "file_57",
+    "rom_offset": 7452924,
+    "vma": 134219068,
+    "size": 168,
+    "original_sha256": "3e418bc3ce0b304bbc2061533990bf51391a3d365c137105e440ae1f9fe559cf",
+    "alias": "set_27_flags_before_two_recipient_event",
+    "behavior": "Calls the verified file57 setter of all 27 saved flags 0xA7..0xC1 and another helper BEFORE checking linked task state +0xCD. If that byte equals 3, changes it to 4 and starts the event at u16 +0xA4 for recipient 1 if the linked pointer is the global actor pointer, 2 otherwise, then installs a successor.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Flag writes are not conditional on state 3 in this body; no shop/story/puzzle name assigned.",
+    "part_of_866": true,
+    "typed_edges": [
+      {
+        "kind": "direct_named_call",
+        "symbol": "func_080024BC_71D87C"
+      },
+      {
+        "kind": "callback_reference",
+        "symbol": "func_080005E4_71B9A4"
+      }
+    ],
+    "source_path": "research/astra_sweep1000_20261203/japan_0/func_0800053C_71B8FC/candidate.c",
+    "source_sha256": "3a85a23d7b9e46ca1c4b433e5f89aedf4e7808b57690e621a37b2fc7727c9114",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "File 57 actor sequence ties the flag bank to a recipient-selected numbered event."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000C8C_71C04C",
+    "owner": "file_57",
+    "rom_offset": 7454796,
+    "vma": 134220940,
+    "size": 176,
+    "original_sha256": "69026b24043422d95cd5ada889216d6bba6475ab41ee3362de8f15db276fa782",
+    "alias": "dispatch_two_recipient_event_and_clear_actor_bit28",
+    "behavior": "With linked task byte +0xCD equal to 3, changes it to 4, dispatches event selected by u16 +0xA4 to target 1/2 by pointer identity, clears bit 28 from +0x60 and registers its own continuation.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "Does not call the range setter; presence of the same dispatch pattern is not evidence the two flag banks or actor identities match.",
+    "part_of_866": true,
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08000D3C_71C0FC"
+      }
+    ],
+    "source_path": "research/astra_sweep1000_20261203/japan_0/func_08000C8C_71C04C/candidate.c",
+    "source_sha256": "46f3cecb474265113c4785aaebb0db171595abeb64c5e7651ea78bcb48794704",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Parallel recipient-selection actor branch distinct from the all-27-flags path."
+  },
+  {
+    "region": "usa",
+    "name": "func_08002EB4_703FB4",
+    "owner": "file_46",
+    "rom_offset": 7356340,
+    "vma": 134229684,
+    "size": 164,
+    "original_sha256": "3742c23da195688af5e4e8061c51a696377bb25271bc13798f3cb68d090107c6",
+    "alias": "trigger_saved_flag_19f_on_z_proximity",
+    "behavior": "Compares the absolute difference of one position axis (Z) to 200, strict less-than, with no X/Y test. On success sets bank-C flag 0x19F, stores a companion signed halfword 1 and installs the continuation. Always calls the actor helper and zeroes signed halfwords +0xD4/+0xDE. A separate File 58 consumer tests this same flag and clears it on the taken path in each original.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "No specific scene or NPC is identified. Earlier literal reference survey missed the indirect setter; absence from its counts is not absence of a producer.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_08002E98_708538"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002F58_704058"
+      }
+    ],
+    "source_path": "research/exec_batch20_20261201/sources/usa/func_08002EB4_703FB4/candidate.c",
+    "source_sha256": "0e018a60d36811474e61efc2c627e18e4b5e5abeaa87beb4310e23e4c7746abf",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Proximity producer for a cross-overlay consumable signal; not a demonstrated permanent unlock."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08002E98_708538",
+    "owner": "file_46",
+    "rom_offset": 7374136,
+    "vma": 134229656,
+    "size": 164,
+    "original_sha256": "d311d9467fff1fb72bd01e89d55ba1f89c4e1ebe1240be6bbbf674e934b9b14a",
+    "alias": "trigger_saved_flag_19f_on_z_proximity",
+    "behavior": "Compares the absolute difference of one position axis (Z) to 200, strict less-than, with no X/Y test. On success sets bank-C flag 0x19F, stores a companion signed halfword 1 and installs the continuation. Always calls the actor helper and zeroes signed halfwords +0xD4/+0xDE. A separate File 58 consumer tests this same flag and clears it on the taken path in each original.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "No specific scene or NPC is identified. Earlier literal reference survey missed the indirect setter; absence from its counts is not absence of a producer.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_08002EB4_703FB4"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08002F3C_7085DC"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_08002E98_708538/candidate.c",
+    "source_sha256": "f0a8b07b78ed469149d874e12639e0cafde55fbdb6a955fd2f4a80d2747e729f",
+    "prior_alias": "trigger_saved_flag_19f_on_z_proximity",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Proximity producer for a cross-overlay consumable signal; not a demonstrated permanent unlock."
+  },
+  {
+    "region": "usa",
+    "name": "func_0800390C_6B6BAC",
+    "owner": "file_29",
+    "rom_offset": 7039916,
+    "vma": 134232332,
+    "size": 168,
+    "original_sha256": "45dc6dd8580d1b6b8ba3bf399afe861892dee403abf258af1bd4fc2d9577d036",
+    "alias": "update_flag_1c1_completion",
+    "behavior": "Post-decrements unsigned +0x8A, cueing 0x181 on OLD zero. Independently checks an actor helper with argument 4; on zero cues 8, sets saved bank-C bit 0x1C1, clears flag 0x20 in actor +0x60 and installs a continuation. Another File 29 entry tests the saved flag in both original regions.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "The 0x1C1 saved bit is not the 0x1C1 cutscene timer seed. No scene/puzzle identity, permanent-unlock or never-cleared claim.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "japan_0",
+      "name": "func_080038A8_6BB628"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_080039B4_6B6C54"
+      }
+    ],
+    "source_path": "research/exec_batch20_20261201/sources/usa/func_0800390C_6B6BAC/candidate.c",
+    "source_sha256": "c0799686677006617a3b2a1e793efbe503ac84efe93a2f55d12aec236dd01c90",
+    "prior_alias": null,
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Records completion for later branching in the same actor overlay."
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080038A8_6BB628",
+    "owner": "file_29",
+    "rom_offset": 7058984,
+    "vma": 134232232,
+    "size": 168,
+    "original_sha256": "5133962a2ff17f7472e8e15d939cca339905f41b3f7d4ea359177ebfae0e30f9",
+    "alias": "update_flag_1c1_completion",
+    "behavior": "Post-decrements unsigned +0x8A, cueing 0x181 on OLD zero. Independently checks an actor helper with argument 4; on zero cues 8, sets saved bank-C bit 0x1C1, clears flag 0x20 in actor +0x60 and installs a continuation. Another File 29 entry tests the saved flag in both original regions.",
+    "behavior_confidence": "Confirmed",
+    "role_confidence": "High",
+    "unresolved": "The 0x1C1 saved bit is not the 0x1C1 cutscene timer seed. No scene/puzzle identity, permanent-unlock or never-cleared claim.",
+    "part_of_866": false,
+    "counterpart": {
+      "region": "usa",
+      "name": "func_0800390C_6B6BAC"
+    },
+    "typed_edges": [
+      {
+        "kind": "callback_reference",
+        "symbol": "func_08003950_6BB6D0"
+      }
+    ],
+    "source_path": "research/astra_sweep_jp137_20261203/japan_0/func_080038A8_6BB628/candidate.c",
+    "source_sha256": "095447c25f361cb58648a7a915abb1e0bea1078b2f233bd09cac316fe729d544",
+    "prior_alias": "update_flag_1c1_completion",
+    "role_scope": "gameplay_subsystem",
+    "subsystem": "event_actor",
+    "gameplay_role_confidence": "High",
+    "gameplay_role": "Records completion for later branching in the same actor overlay."
+  }
+]

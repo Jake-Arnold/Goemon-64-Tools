@@ -1,0 +1,64 @@
+{
+  "usa": {
+    "blocks_checked": 205,
+    "files_covering_all_three_lateral_projections_by_x_at_y0": {
+      "-346": [
+        212
+      ],
+      "-360": [
+        138,
+        200,
+        212,
+        262
+      ],
+      "-345": [],
+      "-347": [],
+      "-359": [
+        141
+      ],
+      "-361": []
+    },
+    "near_and_far_file": 212,
+    "selectors": [
+      [
+        2,
+        3
+      ]
+    ],
+    "plane_array_offset": 11538736,
+    "tree_array_offset": 11546856,
+    "block_sha256": "774c4c53bcad0b93ccbbaa896bc732582910dcc7ff0cdedd9e894e78ceee114f",
+    "height_control_200": false
+  },
+  "japan_0": {
+    "blocks_checked": 205,
+    "files_covering_all_three_lateral_projections_by_x_at_y0": {
+      "-346": [
+        212
+      ],
+      "-360": [
+        138,
+        200,
+        212,
+        262
+      ],
+      "-345": [],
+      "-347": [],
+      "-359": [
+        141
+      ],
+      "-361": []
+    },
+    "near_and_far_file": 212,
+    "selectors": [
+      [
+        2,
+        3
+      ]
+    ],
+    "plane_array_offset": 11454976,
+    "tree_array_offset": 11463096,
+    "block_sha256": "774c4c53bcad0b93ccbbaa896bc732582910dcc7ff0cdedd9e894e78ceee114f",
+    "height_control_200": false
+  }
+}

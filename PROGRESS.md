@@ -6,6 +6,38 @@
 - USA uses the existing 92F0 mixed translation unit; all 8,080 text bytes and 156 named relocations match. Each region rejects a one-constant palette control. The display list behavior is inferred from code, not a gameplay test.
 - Requires full hosted branch routing and ROM-free regression at the exact merge revision. PR #332 and semantic inventory work are separate.
 
+## 4 December 2026 — Semantic audit of merged PRs #322–335 (metadata only)
+
+- Rechecked stable/decomp `7fff243b04a5928058ff734cf87bedf47d1a4a61`, authenticated source archive 15851970987 and exact Git tree `ecc683329f68bc3f53701cfec80bd1bacba10d4e`; stable hosted regression succeeded. Integrated [semantic follow-up](decomp/semantics/DELTA_REVIEW_20261204.md), the 90 curated regional records, 943 source-pinned structural records, 22 reviewed regional pairs and 68 cutscene phase records. USA 4,015 / 361,768 B, JP 4,344 / 422,832 B; no native ownership or proof change. Prior #320 note preserved byte-for-byte; JP rice-ball recovery counterpart now identified with USA-only action guard. Exact original ZIP source files verified by Git blob identity.
+- Prior standalone review tests passed against earlier inventory kit; combined inventory and mandatory hosted regression/routing must pass on this updated PR before merge. Native IDO, ROM and gameplay tests NOT_RUN. Next: resolve individual cutscene identity, event and actor hypotheses with live controls, and unclassified structural records. Historical semantic milestones retained below without deleting stable progress.
+
+## 4 December 2026: source-pinned semantic deep review
+
+- Added individual semantic evidence for 175 canonical functions (73 USA, 102 Japan), including 68 of the 866 structural-only entries and 62 new reciprocal regional pairs. Refined 34 paired opening phases and ranked the 798 remaining cohort entries.
+- Independent original-code evidence links File 18 to the opening shop and Oedo Castle, and the still-unmatched File 19 controller to the theme-song sequence. Established the three rice-ball tiers, original camera-room override records, a static Impact panel, and the difference between analog epsilon and saturation.
+- No C ownership, proof, or toolkit changes. Seven isolated native matches are research only until full G2. [Detailed report and replays](decomp/semantics/DEEP_REVIEW_20261204.md).
+
+
+## 1 December 2026 — Gameplay interaction semantic consolidation (metadata only)
+
+- Transposed every PR #320 finding into the canonical semantic inventory candidate (#308); retained [original research notes](docs/GAMEPLAY_INTERACTION_RESEARCH_20261201.md) byte-for-byte (Git blob ae7c0d3b0f7bcdc5ebf35f6f018522732e1035bf). Batch #19 is merged. Rechecked all 12 referenced regional symbols, owners, extents and pinned C hashes, including four reciprocal pairs; added confirmed local behavior and separate gameplay-purpose confidence. Confirmed +40 HP after 180 eligible updates, not an event ID; probable Dogo Hot Springs, likely rice-ball recovery, waypoint/region exit, event-gated actor and object-counter hypotheses retain source caveats and negative controls. Reviewed direct calls separately from installed callbacks. No new source, proof, counts or toolkit permissions.
+- Refreshed stable/decomp 0b17b96fc3cdb8f4385565e232cb918ba5c71477, authenticated archive 15546507259 and Git tree d515f5e7aea0503dd4f0ded236775e01bf5bdedf after Batch #20 merged during review. Canonical totals USA 3,766 C / 297,500 B, Japan 3,650 C / 277,636 B; 257 curated regional functions, 74 reviewed pairs, 801 dependency leads. Nine semantic tests PASS, two deterministic index generations identical, exact note blob verified. Native IDO/ROM/gameplay NOT_RUN; full hosted regression and branch routing required before merge. Next: live scene/action identification, three rice-ball variants and caller/JP counterpart, waypoint actor and durability verification.
+
+## 1 December 2026 — Gameplay interaction semantic research (metadata only; historical PR #320 entry)
+
+- Added [gameplay interaction notes](docs/GAMEPLAY_INTERACTION_RESEARCH_20261201.md): probable Dogo Hot Springs timed HP recovery (pending Batch #19), likely automatic rice-ball recovery (merged Batch #17), and follow-up actor/waypoint/event/durability leads. Pinned source links, evidence and negative-control plans distinguish observed code from unverified scene/action identities. No source, proof, canonical counts, or toolkit permissions changed. Native/runtime tests not run; review and hosted CI pending.
+
+## 28 November 2026 — Refined semantic purpose confidence (metadata only)
+
+- Rechecked stable/decomp 997dc92c69ef8170a14eae4b4086a78aca6f0dd8 and PR #308 head 9ba1475ba5a0988700315f3a8d01058fad4a1225; verified the source archive checksum and stable Git tree. Separate implementation confidence from purpose confidence and scope. Added 124 regional source reviews (245 curated total), 25 additional reviewed pairs (70 total), and 733 static identified-callee leads. Role confidence USA 82 Confirmed / 435 High / 4 Medium / 3,008 Unknown; Japan 60 / 412 / 3 / 2,918. Counts unchanged: USA 3,529 C / 259,300 B, JP 3,393 C / 240,424 B. No-op purpose stays Unknown; 751 resource wrappers describe a family, not actor identities.
+- Targeted semantic tests 7/7 PASS, deterministic regeneration PASS, canonical census/byte reconciliation PASS. Additional local promotion-integrity command did not complete in the session's execution window; hosted full regression remains the required gate. Native IDO/ROM/gameplay NOT_RUN (metadata only). Next: use dependency leads to resolve exact actor and transition roles with original caller/placement/runtime evidence.
+
+## 27 November 2026 — Canonical semantic inventory (metadata only)
+
+- Verified live stable/decomp 997dc92c69ef8170a14eae4b4086a78aca6f0dd8 and authenticated source archive tree 74871f952d9eea15e551997f1c7d0d93ea09564e. Existing promotion integrity and batch registry PASS: USA 3,529 / 259,300 B; Japan 3,393 / 240,424 B. No G2 delta.
+- Added a reproducible ROM-free semantic index covering all 6,922 reconstructed functions, with confidence counts USA 330 Confirmed / 421 High / 202 Medium / 2,576 Unknown; JP 313 / 415 / 480 / 2,185. 121 curated regional annotations, 45 reviewed counterpart pairs, 247 equal-digest candidate pairs, five structures and 27 field observations. 5,963 hash-pinned source bodies resolved. Automatic classifications and named-call references describe local behaviour only; no complete gameplay or dynamic call graph claim. See decomp/semantics/README.md.
+- Targeted semantic tests 5/5 PASS; native IDO and fresh ROM/gameplay proof NOT_RUN (no executable or canonical proof changes). Required hosted full ROM-free CI and branch routing must pass before merge. Next: review Unknown functions by subsystem, validate inferred fields and runtime roles.
+
 ## 4 December 2026: cutscene test discovery follow-up
 
 - Use absolute imports in the two new ROM-free test modules so the hosted suite can discover them as top-level modules. Twelve focused controls pass in the same discovery mode. Native sources, proof receipts and acceptance checks are unchanged.
