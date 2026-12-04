@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026: native texture-loader pair
+
+- USA A148 and Japan-0 9FF8: 2,984 original bytes each. Both expanded and retail ROMs, named relocations, stable globals and original ELF function identities verified on the exact #335 predecessor.
+- USA uses the existing 92F0 mixed translation unit; all 8,080 text bytes and 156 named relocations match. Each region rejects a one-constant palette control. The display list behavior is inferred from code, not a gameplay test.
+- Requires full hosted branch routing and ROM-free regression at the exact merge revision. PR #332 and semantic inventory work are separate.
+
 ## 4 December 2026: cutscene test discovery follow-up
 
 - Use absolute imports in the two new ROM-free test modules so the hosted suite can discover them as top-level modules. Twelve focused controls pass in the same discovery mode. Native sources, proof receipts and acceptance checks are unchanged.

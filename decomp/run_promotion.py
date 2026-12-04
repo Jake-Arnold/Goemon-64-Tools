@@ -131,9 +131,11 @@ def run_single_region_trial(
         d["stage"] = "owner_integration"
         _write_json(report, d)
 
-        from decomp import file_table_mixed3, return_zero_mixed1
+        from decomp import file_table_mixed3, return_zero_mixed1, texture_loader_mixed1
         adapters = {file_table_mixed3.NAMESPACE: (file_table_mixed3, "mixed_file_table"),
                     return_zero_mixed1.NAMESPACE: (return_zero_mixed1, "mixed_return_zero")}
+        if region == "usa":
+            adapters[texture_loader_mixed1.NAMESPACE] = (texture_loader_mixed1, "mixed_texture_loader")
         mixed = adapters.get(namespace)
         doc = (mixed[0].staged(co, region, resolved_rows) if mixed else
                stage_with_prefix(co, region, candidates=resolved_rows, namespace=namespace))
