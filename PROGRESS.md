@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026 — cutscene event wrapper native retry
+
+USA `func_801DAC7C_596B8C` and Japan-0 `func_801E013C_59C10C`, 96 bytes each, now independently ISOLATED_EXACT (24/24 words, one named relocation and raw addend, original-address linked FUNC VMA/extent). Source-line grouping alone fixes the adjacent +0x18/+0x1C move/spill mismatch. Both formatting negatives reproduce 22/24; both changed-mask negatives 23/24. EXISTING_QUIRK_REPRODUCED. Whole-owner and canonical G2 NOT_RUN; retain ASM and unchanged counts. [Research](decomp/research/cutscene_event_wrapper_retry_20261204/README.md).
+
 ## 4 December 2026: cutscene test discovery follow-up
 
 - Use absolute imports in the two new ROM-free test modules so the hosted suite can discover them as top-level modules. Twelve focused controls pass in the same discovery mode. Native sources, proof receipts and acceptance checks are unchanged.
