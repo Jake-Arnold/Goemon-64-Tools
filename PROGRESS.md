@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026 — consolidated cutscene callees, original-side full links
+
+14 native-exact bodies (USA 10 / 2,328 B, Japan-0 4 / 844 B). Fresh original Splat references, all 14 behavioral negatives rejected, two formatting negatives reproduce 22/24. Both pristine regional full expanded and recompressed retail images match; all 7,376 FUNC identities per region, stable globals, exact named relocations and strict incremental ownership preserved. USA pristine-only runner rejected canonical inline ABS provenance; independent inspection of unmodified pristine link passes. Not canonical G2; canonical counts unchanged. [Prepared manifests and source](decomp/research/cutscene_callees_20261204/README.md).
+
 ## 4 December 2026: cutscene test discovery follow-up
 
 - Use absolute imports in the two new ROM-free test modules so the hosted suite can discover them as top-level modules. Twelve focused controls pass in the same discovery mode. Native sources, proof receipts and acceptance checks are unchanged.
