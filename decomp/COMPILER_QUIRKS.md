@@ -455,3 +455,10 @@ the exact original and predecessor linked NOTYPE identities. No instruction
 or relocation bytes are modified. The independently rebuilt Japan loader keeps
 the ordinary relocation path; only compiler alignment padding is trimmed.
 
+
+### Cutscene direct callee current-predecessor replay (2026-12-04)
+
+The fourteen already researched native IDO callee sources replay exactly after the texture-loader promotion.
+The two action-wrapper prior source-line quirk classes remain `EXISTING_QUIRK_REPRODUCED`.
+No new compiler behavior or metadata exception was needed. All 14 compiled behavior-negative controls
+failed equivalence as intended; retained ASM fragments and the full original regional links passed.

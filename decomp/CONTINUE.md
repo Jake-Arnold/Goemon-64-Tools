@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 4 December 2026: fourteen cutscene direct callees on refreshed stable
+
+USA +10 (2,328 original bytes), Japan-0 +4 (844). Rebuilt both current regional predecessors, then replayed all fourteen pinned native IDO candidates and behavior-negative controls. Exact expanded and recompressed retail ROMs, 7,376 ELF function identities in each region, unchanged full named relocation sets, stable globals, and one-to-one ownership changes all verified. No compiler, acceptance or toolkit changes.
+
+USA 4,026 C / 367,080 bytes / 3,337 ASM; Japan-0 4,349 C / 426,660 bytes / 3,027 ASM. Base `0104d1ff62f526204877ca2f19ae8e1174812fed`. Requires exact full hosted regression and branch-routing gates before merge.
+
+
 ## 4 December 2026 — USA/Japan-0 cutscene controller native G2 candidate
 
 Two exact original File 18 functions from research PR #332: USA func_8020D998_677378 (17,348 B), Japan-0 func_80212788_67BE78 (17,336 B). The unrelated tilemap renderer and its research PR are unchanged. Predicted canonical totals: USA 4,015 C / 361,768 B / 3,348 ASM; Japan-0 4,344 C / 422,832 B / 3,032 ASM.

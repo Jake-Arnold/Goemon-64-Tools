@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 4 December 2026: fourteen cutscene direct callees on refreshed stable
+
+USA +10 (2,328 original bytes), Japan-0 +4 (844). Rebuilt both current regional predecessors, then replayed all fourteen pinned native IDO candidates and behavior-negative controls. Exact expanded and recompressed retail ROMs, 7,376 ELF function identities in each region, unchanged full named relocation sets, stable globals, and one-to-one ownership changes all verified. No compiler, acceptance or toolkit changes.
+
+USA 4,026 C / 367,080 bytes / 3,337 ASM; Japan-0 4,349 C / 426,660 bytes / 3,027 ASM. Base `0104d1ff62f526204877ca2f19ae8e1174812fed`. Requires exact full hosted regression and branch-routing gates before merge.
+
+
 ## 4 December 2026: finish individual review of the 943-function cohort
 
 - Completed the remaining 798 individual reviews (196 USA and 602 Japan) across five non-overlapping lanes, with accepted source and original-range hashes independently verified. The original cohort now has an individual review for each regional identity.
