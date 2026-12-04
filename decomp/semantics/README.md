@@ -41,3 +41,7 @@ Refreshed base `0b17b96fc3cdb8f4385565e232cb918ba5c71477` (Batch #20): USA 3,766
 ## Deep review: 4 December 2026
 
 [Research report and coverage](DEEP_REVIEW_20261204.md): 175 distinct source-pinned records, 62 new independently reviewed regional pairs, and refinements to all 34 opening phases in both regions. The same inventory now applies these refinements after the historical annotations. Earlier aliases remain usable; implementation, broader subsystem role, and specific gameplay confidence remain separate. Proof sources and C ownership are unchanged. See the [ranked remaining cohort](frontier_20261204.tsv) for unresolved work and the report for isolated native candidates that are not G2 promotions.
+
+## Individual coverage of the remainder
+
+[Continuation report and per-function evidence](individual/README.md) records individual review of the remaining 798 source entries. The index retains known subsystem operations without assigning gameplay identities where evidence is insufficient. This finishes the original selected 943-function cohort, not the whole game's inventory.

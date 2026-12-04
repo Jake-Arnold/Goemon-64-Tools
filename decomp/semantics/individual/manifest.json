@@ -1,0 +1,28 @@
+{
+  "format": "goemon-individual-semantic-cohort-v1",
+  "cohort_size": 798,
+  "reviewed": 798,
+  "remaining": 0,
+  "lanes": {
+    "movement": {
+      "reviewed": 135,
+      "assigned": 135
+    },
+    "impact": {
+      "reviewed": 217,
+      "assigned": 217
+    },
+    "engine": {
+      "reviewed": 140,
+      "assigned": 140
+    },
+    "rendering": {
+      "reviewed": 134,
+      "assigned": 134
+    },
+    "events": {
+      "reviewed": 172,
+      "assigned": 172
+    }
+  }
+}

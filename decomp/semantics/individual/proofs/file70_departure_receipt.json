@@ -1,0 +1,64 @@
+{
+  "usa": {
+    "original_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+    "departures": [
+      {
+        "selected_mode": 1,
+        "destination": "America",
+        "native_callback_rom_offset": 7529948,
+        "native_install_rom_offset": 7529736,
+        "native_event_call_rom_offset": 7530968,
+        "event": 468,
+        "resource": 101,
+        "relative_script_entry": 8332,
+        "prefix_sha256": "74887a5e86d635f50d7cfdec317e7b79ff52bfff59bf66cd02466c394d13af26",
+        "text_refs_through_identification": 7,
+        "location_text_sha256": "a83a9286676eedfec1a1372b1cb18a043b672efd832300816abb62e84a5bc265"
+      },
+      {
+        "selected_mode": 0,
+        "destination": "France",
+        "native_callback_rom_offset": 7531956,
+        "native_install_rom_offset": 7529860,
+        "native_event_call_rom_offset": 7532992,
+        "event": 500,
+        "resource": 102,
+        "relative_script_entry": 37652,
+        "prefix_sha256": "1181438695ab78a72bc11895438a406bbb8feec30318c3996eee6fd42a52c387",
+        "text_refs_through_identification": 6,
+        "location_text_sha256": "d2cf7054f2740f859c84cd3c4502f52df30eccd1b610cfc11e66e123f494befd"
+      }
+    ]
+  },
+  "japan_0": {
+    "original_expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
+    "departures": [
+      {
+        "selected_mode": 1,
+        "destination": "America",
+        "native_callback_rom_offset": 7546844,
+        "native_install_rom_offset": 7546632,
+        "native_event_call_rom_offset": 7547864,
+        "event": 468,
+        "resource": 101,
+        "relative_script_entry": 5792,
+        "prefix_sha256": "1380e52261ccd6aca37dbbb334cc48f4dfe11f236a185fbe51e25826f004c395",
+        "text_refs_through_identification": 8,
+        "location_text_sha256": "1d83078f1c321d4458e426f31a4afa795fc9a07b802afe2e80f97a7109ac20ed"
+      },
+      {
+        "selected_mode": 0,
+        "destination": "France",
+        "native_callback_rom_offset": 7548848,
+        "native_install_rom_offset": 7546756,
+        "native_event_call_rom_offset": 7549884,
+        "event": 500,
+        "resource": 102,
+        "relative_script_entry": 27872,
+        "prefix_sha256": "930675b53fa0d70df08a85084df9eeecc680d9aed1ad174a327399c7b81223fe",
+        "text_refs_through_identification": 7,
+        "location_text_sha256": "c167b37a097c583b0453eae531526ea6410780930f7812bf94167c18374dfb86"
+      }
+    ]
+  }
+}
