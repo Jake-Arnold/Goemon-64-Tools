@@ -6,7 +6,7 @@ from pathlib import Path
 from decomp.usa_opening_new2_promotion import stable_globals, elf_sections
 EXPECTED = {'D_08003690_704790': 0x08003690, 'D_08002360_6C1AB0': 0x08002360}
 
-def restore_inline(path, pristine, predecessor):
+def restore_inline(path, pristine, predecessor, *, expected=None):
     path = Path(path)
     original, prior, current = map(stable_globals, (pristine, predecessor, path))
     before = path.read_bytes()
@@ -15,7 +15,7 @@ def restore_inline(path, pristine, predecessor):
     tab, strings = secs['.symtab'], secs['.strtab']
     assert tab['entsize']==16
     records=[]
-    for name, addr in EXPECTED.items():
+    for name, addr in (EXPECTED if expected is None else expected).items():
         identity = (f'{addr:08x}', '0', 'FUNC', 'GLOBAL', 'DEFAULT', 'ABS', name)
         split = (*identity[:2], 'NOTYPE', *identity[3:])
         assert original[identity]==prior[identity]==1 and original[split]==prior[split]==0

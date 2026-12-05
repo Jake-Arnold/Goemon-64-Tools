@@ -7482,6 +7482,342 @@
         "relocs_after": 80686,
         "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
       }
+    },
+    {
+      "id": "neighbor122",
+      "namespace": "neighbor122",
+      "base_commit": "a828245db6a997374476c6439717c9296e3ae801",
+      "research_dir": "research/neighbor6_20261205",
+      "usa": {
+        "added": 95,
+        "bytes": 19396,
+        "manifest_sha256": "6408e6f85d96eb2f2579eaafb9f6d6e8b20430e2b9cd77e16062107faf7908f2",
+        "prior_elf_sha256": "c55e9c2ec5988f0023b44cee4930509a9c3ddce512eb6b1d61bfc3a10380c396",
+        "elf_sha256": "9a9ce1434ae90b7e2f22bbe2e0214c2eb3fa430d1c6cd8b8481af3a6f74aaa0a",
+        "proof": "results/usa_neighbor122_g2_20261205.json",
+        "guarded_abs": [
+          [
+            "build/usa/src/neighbor122/func_0800000C_70DFFC.c.o",
+            "D_801C7748_1C8348"
+          ],
+          [
+            "build/usa/src/neighbor122/func_0800000C_70DFFC.c.o",
+            "D_801C774C_1C834C"
+          ],
+          [
+            "build/usa/src/neighbor122/func_080002FC_71719C.c.o",
+            "D_CF89C"
+          ],
+          [
+            "build/usa/src/neighbor122/func_08000644_70CE64.c.o",
+            "D_3B07A"
+          ],
+          [
+            "build/usa/src/neighbor122/func_80015FDC_16BDC.c.o",
+            "D_80168188_168D88"
+          ],
+          [
+            "build/usa/src/neighbor122/func_80015FDC_16BDC.c.o",
+            "D_80168488_169088"
+          ],
+          [
+            "build/usa/src/neighbor122/func_80016120_16D20.c.o",
+            "D_80168188_168D88"
+          ],
+          [
+            "build/usa/src/neighbor122/func_80016120_16D20.c.o",
+            "D_80168488_169088"
+          ],
+          [
+            "build/usa/src/neighbor122/func_800161F0_16DF0.c.o",
+            "D_80168174_168D74"
+          ],
+          [
+            "build/usa/src/neighbor122/func_800161F0_16DF0.c.o",
+            "D_8016848C_16908C"
+          ],
+          [
+            "build/usa/src/neighbor122/func_801D2D68_5FE148.c.o",
+            "D_8019B70"
+          ],
+          [
+            "build/usa/src/neighbor122/func_801D2D68_5FE148.c.o",
+            "D_801A804"
+          ],
+          [
+            "build/usa/src/neighbor122/func_801D2D68_5FE148.c.o",
+            "D_801B0A0"
+          ],
+          [
+            "build/usa/src/neighbor122/func_801D2D68_5FE148.c.o",
+            "D_801BE38"
+          ],
+          [
+            "build/usa/src/neighbor122/func_80211D7C_67B75C.c.o",
+            "D_3ADCA"
+          ],
+          [
+            "build/usa/src/neighbor122/func_80211D7C_67B75C.c.o",
+            "D_3AE1C"
+          ]
+        ],
+        "sdk_flags": {
+          "guFrustum": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ],
+          "guAlign": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ],
+          "guPosition": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ],
+          "guLookAt": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ]
+        },
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      },
+      "japan_0": {
+        "added": 27,
+        "bytes": 6316,
+        "manifest_sha256": "936e3a9fb1311280b8f7161a2c049ef58e7a100973f6d4c9aeb653dd7fcca3c7",
+        "prior_elf_sha256": "2781631f2be5255c128b4269fe46996384c91caaafdc397b7000ceb457d14426",
+        "elf_sha256": "5582866d231668e90f57540c9353f1128c14116178ae8f9f18ee77c1d9f8580c",
+        "proof": "results/japan_0_neighbor122_g2_20261205.json",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/neighbor122/func_08000E64_6EC894.c.o",
+            "D_8002980"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_8014350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_8015350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_8016350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_8017350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_8018350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_8019350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_801A350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D44B0_670160.c.o",
+            "D_801B350"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D8488_602F08.c.o",
+            "D_801AC90"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D8488_602F08.c.o",
+            "D_801B924"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D8488_602F08.c.o",
+            "D_801C1C0"
+          ],
+          [
+            "build/japan_0/src/neighbor122/func_801D8488_602F08.c.o",
+            "D_801CF58"
+          ]
+        ],
+        "sdk_flags": {
+          "guFrustum": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ],
+          "guAlign": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ],
+          "guPosition": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ],
+          "guLookAt": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O3",
+            "-mips2"
+          ]
+        },
+        "relocs_before": 80686,
+        "relocs_after": 80686,
+        "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
+      }
     }
   ],
   "frozen_usa_before_registry": {

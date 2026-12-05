@@ -7,12 +7,12 @@ from decomp.research.wave194_20261125.abs_metadata import restore
 from collections import Counter
 from inline_metadata import restore_inline, EXPECTED
 sha=lambda b:hashlib.sha256(b).hexdigest()
-def finish(r,co,base,w,uv,jobs,d,doc):
+def finish(r,co,base,w,uv,jobs,d,doc,*,inline_extra=None):
  bd=co/f'build/{r}';elf=bd/'mnsg.elf';prior=w/'prior.elf';rom=stage.original(co,r);ldpath=co/f'.splat/{r}/mnsg.ld';ld=ldpath.read_text();aliases=[];ldpath.write_text(ld);d['preserved_original_labels']=aliases;d['errors']=[];save=lambda:(w/'summary.json').write_text(json.dumps(d,indent=2)+'\n')
  f0=cross._funcs(prior);g0=opening.stable_globals(prior);r0=glitch.all_semantic_relocations(prior);oldtxt=subprocess.check_output(['readelf','-Ws',str(prior)],text=True);oldfuncs,oldmarkers=inventory.parse_inventory_symbols(oldtxt)
  def link(label):
   elf.unlink(missing_ok=True);(bd/'mnsg.z64').unlink(missing_ok=True);stage.runmake(co,r,ld,[f'build/{r}/mnsg.z64'],w/(label+'.log'),uv,jobs)
-  if r=='usa':return [short72.restore_original_abs_label_type(elf,prior),native.restore_inline_usa(elf,prior),*restore_inline(elf,base/'build/usa/mnsg.elf',prior)]
+  if r=='usa':return [short72.restore_original_abs_label_type(elf,prior),native.restore_inline_usa(elf,prior),*restore_inline(elf,base/'build/usa/mnsg.elf',prior)] + (inline_extra(elf,base,prior,doc) if inline_extra else [])
   return []
  d['stage']='combined_link';save();d['known_metadata_restorations']=link('link-retry');save()
  rfirst=glitch.all_semantic_relocations(elf)

@@ -1,0 +1,50 @@
+#ifndef JP_M2C_TYPES_H
+#define JP_M2C_TYPES_H
+typedef float f32; typedef double f64; typedef signed int M2C_UNK; typedef signed char M2C_UNK8; typedef signed short M2C_UNK16; typedef signed int M2C_UNK32; typedef signed long long M2C_UNK64; typedef signed char s8; typedef unsigned char u8; typedef signed short s16; typedef unsigned short u16; typedef signed int s32; typedef unsigned int u32; typedef long long s64; typedef unsigned long long u64;
+#define M2C_FIELD(expr,type_ptr,offset) (*(type_ptr)((s8*)(expr)+(offset)))
+#endif
+#ifndef NULL
+#define NULL ((void *)0)
+#endif
+
+extern u8 func_80024670_25270[];
+#define call_func_80024670_25270 ((void * (*)())func_80024670_25270)
+extern u8 func_80035020_35C20[];
+#define call_func_80035020_35C20 ((M2C_UNK (*)())func_80035020_35C20)
+extern u8 func_8003521C_35E1C[];
+#define call_func_8003521C_35E1C ((void (*)(void *))func_8003521C_35E1C)
+extern f32 D_08001410_6AE7D0;
+extern f32 D_08001414_6AE7D4;
+extern M2C_UNK func_08000254_6AD614;
+extern M2C_UNK func_08000DA0_6AE160;
+extern M2C_UNK func_80024160_24D60;
+
+void func_08000F2C_6AE2EC(void *arg0, M2C_UNK arg1) {
+    void *temp_v0;
+    void *temp_v0_2;
+
+    temp_v0 = call_func_80024670_25270();
+    if (temp_v0 == NULL) {
+        call_func_80035020_35C20();
+        return;
+    }
+    M2C_FIELD(arg0, void **, 0xd4) = temp_v0;
+    M2C_FIELD(temp_v0, s32 *, 4) = 5;
+    M2C_FIELD(temp_v0, s32 *, 8) = 4;
+    M2C_FIELD(temp_v0, s32 *, 0xC) = 0xFA0;
+    M2C_FIELD(temp_v0, s32 *, 0x10) = 0xBB8;
+    M2C_FIELD(temp_v0, s32 *, 0) = 0;
+    M2C_FIELD(temp_v0, s8 *, 0x24) = 0;
+    M2C_FIELD(temp_v0, s8 *, 0x25) = 0;
+    M2C_FIELD(temp_v0, u8 *, 0x26) = 0x60;
+    M2C_FIELD(temp_v0, u8 *, 0x27) = 0xC0;
+    M2C_FIELD(temp_v0, f32 *, 0x14) = (f32) D_08001410_6AE7D0;
+    M2C_FIELD(temp_v0, f32 *, 0x18) = (f32) D_08001414_6AE7D4;
+    temp_v0_2 = M2C_FIELD(arg0, void **, 0x18);
+    M2C_FIELD(temp_v0_2, f32 *, 8) = 0.0f;
+    M2C_FIELD(temp_v0_2, f32 *, 0xC) = 10.0f;
+    M2C_FIELD(temp_v0_2, f32 *, 0x10) = 0.0f;
+    M2C_FIELD(temp_v0, M2C_UNK **, 0x1C) = &func_08000DA0_6AE160;
+    M2C_FIELD(temp_v0, M2C_UNK **, 0x20) = &func_08000254_6AD614;
+    call_func_8003521C_35E1C(&func_80024160_24D60);
+}
