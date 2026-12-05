@@ -300,6 +300,13 @@ def validate_native_proof(
         for name, item in evidence.items():
             need(item["owner"] == USA_MIXED_OWNERS[name] and item["negative_sha256"] == byname[name]["negative_sha256"]
                  and 0 <= item["negative_first_byte"] < byname[name]["original_bytes"], "wrong neighbor91 mixed owner evidence")
+    if batch["id"] == batch["namespace"] == "neighbor44" and region == "usa":
+        from .research.neighbor5_20261205.scope import USA_MIXED_OWNERS_44
+        evidence = {x["name"]: x for x in proof["native"] if x.get("whole_owner_exact") is True}
+        need(evidence.keys() == USA_MIXED_OWNERS_44.keys(), "missing neighbor44 mixed owner proof")
+        for name, item in evidence.items():
+            need(item["owner"] == USA_MIXED_OWNERS_44[name] and item["negative_sha256"] == byname[name]["negative_sha256"]
+                 and 0 <= item["negative_first_byte"] < byname[name]["original_bytes"], "wrong neighbor44 mixed owner evidence")
     old = len(prior_names)
     n = cfg["added"]
     new = old + n
@@ -354,6 +361,26 @@ def validate_native_proof(
         )
         if f.get("nonstandard_sdk_flags"):
             need(x.get("default_flags_rejected") is True, f"{batch['id']} {region} sdk default control {f['name']}")
+        if batch["id"] == batch["namespace"] == "neighbor44" and region == "usa" and f["name"] == "func_80211870_670820":
+            from .research.neighbor5_20261205 import us1952
+            us1952.scope(f)
+            binding = x.get("fixed_asset_bindings", {})
+            need(
+                binding.get("raw_named_relocations") == 199
+                and binding.get("ordinary_c_relocations") == 203
+                and binding.get("omitted_binding_relocations") == [201, 201]
+                and binding.get("wrong_address_controls_rejected") == 2
+                and binding.get("changed_source_rejected_with_original_relocations") is True
+                and binding.get("assembler_exported_defs_removed") == 2
+                and binding.get("restored_direct_input_declaration_bytes") == 8
+                and binding.get("only_defined_global") == us1952.NAME
+                and binding.get("original_text_sha256") == us1952.ORIGINAL_TEXT
+                and binding.get("address_sources") == {name: hex(value) for name, value, *_ in us1952.FIXED}
+                and re.fullmatch(r"[0-9a-f]{64}", binding.get("positive_stream_sha256", "")) is not None,
+                f"{batch['id']} {region} missing or incorrect fixed asset proof {f['name']}",
+            )
+        else:
+            need("fixed_asset_bindings" not in x, f"{batch['id']} {region} unexpected fixed asset proof {f['name']}")
         if sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS):
             need(x.get("sdk_o32_abi") == {
                 "before": "0x20000000", "original": "0x20001101", "after": "0x20001100",

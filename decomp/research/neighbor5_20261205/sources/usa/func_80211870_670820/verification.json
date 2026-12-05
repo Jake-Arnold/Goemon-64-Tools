@@ -1,0 +1,97 @@
+{
+  "name": "func_80211870_670820",
+  "extent": 1952,
+  "vma": "0x80211870",
+  "rom_offset": "0x670820",
+  "expanded_rom_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+  "native_sha256": "b58e868fdf22bdcf536e345a4cde6e1521936051186c10149ca9d258c3b28da9",
+  "negative_sha256": "8ffe9f84a13b5258f11b62b45780494a1203a80e620cc64310929c59050faf59",
+  "cc_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "asset_names_and_values": {
+    "D_8007000": 134246400,
+    "D_800B000": 134262784
+  },
+  "remaining_raw_object_differences": 0,
+  "raw_named_relocations_equal": true,
+  "assembly_pipeline": "untouched original IDO -S listing prefixed by two address-only declarations; original IDO assembler",
+  "direct_c_object_matches_raw_reference": false,
+  "dual_reference_relocation_delta_for_direct_c": [
+    [
+      396,
+      5,
+      "D_8007000"
+    ],
+    [
+      404,
+      6,
+      "D_8007000"
+    ],
+    [
+      588,
+      5,
+      "D_800B000"
+    ],
+    [
+      596,
+      6,
+      "D_800B000"
+    ]
+  ],
+  "results": {
+    "raw": {
+      "object_text_sha256": "c510c6157692c5bcf1f1b0eb3e396a18ff410900292c0199f87d078b12e9b877",
+      "relocations": 199,
+      "linked_sha256": "dacd50e9ae3e3b072c2302b5bec029431d1be212770dff2c8b487c27379ff6eb",
+      "matching_original_words": 488
+    },
+    "shadow": {
+      "object_text_sha256": "a2dbd531161e0477b40c7cd3bbc49c950815029cb107d21b473a14af29e79939",
+      "relocations": 203,
+      "linked_sha256": "dacd50e9ae3e3b072c2302b5bec029431d1be212770dff2c8b487c27379ff6eb",
+      "matching_original_words": 488
+    },
+    "direct": {
+      "object_text_sha256": "a2dbd531161e0477b40c7cd3bbc49c950815029cb107d21b473a14af29e79939",
+      "relocations": 203,
+      "linked_sha256": "dacd50e9ae3e3b072c2302b5bec029431d1be212770dff2c8b487c27379ff6eb",
+      "matching_original_words": 488
+    },
+    "native": {
+      "object_text_sha256": "c510c6157692c5bcf1f1b0eb3e396a18ff410900292c0199f87d078b12e9b877",
+      "relocations": 199,
+      "linked_sha256": "dacd50e9ae3e3b072c2302b5bec029431d1be212770dff2c8b487c27379ff6eb",
+      "matching_original_words": 488
+    },
+    "negative": {
+      "object_text_sha256": "7c4797557a39a4f5b510065d8ef5eae29db4013ef3677fecb63aeaa582df02bf",
+      "relocations": 199,
+      "linked_sha256": "1fd93347520f48f4e86aa49bfcad9b0c6d8b67be2911a1e0057597b011e91681",
+      "matching_original_words": 487
+    },
+    "omit-first": {
+      "object_text_sha256": "49c06c89f4c5f8cca27f1c02da967f83cb4ad1556d0638ce5da7866f886d0537",
+      "relocations": 201,
+      "linked_sha256": "dacd50e9ae3e3b072c2302b5bec029431d1be212770dff2c8b487c27379ff6eb",
+      "matching_original_words": 488
+    },
+    "omit-second": {
+      "object_text_sha256": "121a10d19073b14a04ead3e60bd9cb9e24d76bedb17ee3ea7a8fa6e83d6b1547",
+      "relocations": 201,
+      "linked_sha256": "dacd50e9ae3e3b072c2302b5bec029431d1be212770dff2c8b487c27379ff6eb",
+      "matching_original_words": 488
+    },
+    "wrong-first": {
+      "object_text_sha256": "9bc5f16a5aba0c626c8a1556c24e68eec11a6bc175a996c3001f10bbbc5a9d59",
+      "relocations": 199,
+      "linked_sha256": "559f905ced5082a95d8bcfab03c2b39beaeed3f37a9ee8f918d3016324813660",
+      "matching_original_words": 487
+    },
+    "wrong-second": {
+      "object_text_sha256": "643e81b9ca482b31e63c17c20917f97cbdc386dc4aca08593eca26356e0bb522",
+      "relocations": 199,
+      "linked_sha256": "acac494c56f0753e2c3f7d9ff0e78cbf57b01be2756b68e2dcd7c2dcf069d37e",
+      "matching_original_words": 487
+    }
+  },
+  "whole_rom_relink": "not run"
+}
