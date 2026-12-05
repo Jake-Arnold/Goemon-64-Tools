@@ -545,3 +545,33 @@ optimization or a condition permitting arbitrary PC16 differences.
   records. Full regional G2 preserves original bytes, named relocations,
   original positive FUNC identities and stable symbol/ownership evidence.
   This adapter is limited to this exact original function.
+
+### Eight SDK gu matrix wrappers require scoped IDO -O3 — 5 December 2026
+
+- **Outcome:** NEW_REPRODUCIBLE_QUIRK. guAlign, guFrustum, guPosition and
+  guLookAt each have exact USA and Japan-0 native witnesses; flags
+  use the original SDK's optimization differences on just these functions.
+- **First discrepancy:** stock -O2 changes call-argument scheduling and
+  stack/scratch setup. The exact -O3 variant matches original text, size and
+  named relocations. Eight unchanged-source -O2 comparisons and all
+  source-mutated behavior controls reject. See
+  `research/neighbor6_20261205` for flags, addresses and per-function source
+  pins; whole-ROM comparison and compiler default/control evidence are
+  frozen in this batch's receipts.
+- **Limits:** no global flag change. Never apply this to a different
+  original function, flags or source/control digest without new proof.
+
+### USA File 32 original alabel type after C owner split — 5 December 2026
+
+- **Outcome:** EXISTING_QUIRK_REPRODUCED on native
+  `func_08003CAC_6D2D8C` (168 B). The pristine ASM records exactly one
+  `alabel D_08003D10_6D2DF0` at VMA 0x08003D10 / ROM 0x6D2DF0.
+- **First discrepancy:** whole ROM and named relocation checks passed, but
+  uncorrected split-link failed the stable globals gate on this original
+  zero-size global ABS FUNC. The pristine and predecessor ELFs both
+  authenticate the original type and address.
+- **Resolution:** scope the existing byte-exact symbol-table guard to this
+  one original label and enclosing function. Restore its FUNC annotation
+  only from the exact split-link NOTYPE record; reject wrong owner, address,
+  missing/duplicate metadata evidence, and any bytes outside that symbol
+  record. No machine code or relocations are rewritten.

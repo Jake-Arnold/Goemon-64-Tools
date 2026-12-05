@@ -1,0 +1,24 @@
+typedef struct { short pix, next, prev;
+} N;
+ extern N D_8016D968_16E568[];
+extern int D_8016DC68_16E868;
+struct A { int pad[2],format;
+ };
+int func_80015CB0_168B0(struct A *a,int i){int pix;
+N *p,*old;
+ int h=D_8016DC68_16E868;
+p=&D_8016D968_16E568[i];
+if (i!=h){D_8016D968_16E568[p->prev].next=p->next;
+D_8016D968_16E568[p->next].prev=p->prev;
+old=&D_8016D968_16E568[h];
+D_8016D968_16E568[old->prev].next=i;
+D_8016DC68_16E868=i;
+p->prev=old->prev;
+old->prev=i;
+p->next=h;
+ }p=&D_8016D968_16E568[i];
+if(a->format==16)pix=p->pix;
+else{pix=p->pix;
+pix*=2;
+}return pix;
+}

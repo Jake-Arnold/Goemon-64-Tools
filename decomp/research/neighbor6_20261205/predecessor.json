@@ -1,0 +1,15 @@
+{
+  "base": "a828245db6a997374476c6439717c9296e3ae801",
+  "tree": "0327a4b0e2a4900b23cf66157ce7dad959992d42",
+  "source_archive_artifact": 15953323785,
+  "archive_exact": true,
+  "predecessor_hashes": {
+    "decomp/manifest.json": "e4717218d8445a95e18c15b5f8086159361f3db34cceba3f452e59bde082af95",
+    "decomp/batches/registry.json": "c1157c4da8a3bcd6ca6aac340c92fbe73e259837c1225363b80ed642a6aa6b2a",
+    "decomp/regions/japan_0.json": "d367ee0d9e4a541f5e6b2587c94c37b3f55b04c7a7f2adee88c9e42f11de6ccc",
+    "decomp/results/combined.json": "40412b3c5938d835dd4a319b453ebf895fd04a45efb8451d344c11ee942e08bb",
+    "decomp/results/inventory.json": "750cd0e78346a3d113857ab2e8f069abf0d5b0493efcdef29eecc66d8950cc7d"
+  },
+  "open_decomp_pr_count": 42,
+  "open_decomp_pr_mentions": {}
+}
