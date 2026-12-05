@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -78,6 +79,16 @@ def run_single_region_trial(
     if namespace == "cutscene17k_dual_ref":
         from decomp.research.cutscene17k_20261204 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf)
+
+    neighbor233 = namespace == "neighbor200"
+    neighbor233_mixed = neighbor233 and region == "usa"
+    neighbor233_dual = neighbor233 and region == "japan_0"
+    if neighbor233:
+        from decomp.research.neighbor200_20261205 import jp_dual as pc16
+        if base_commit != pc16.BASE or region not in ("usa", "japan_0"):
+            raise ValueError("neighbor200 requires its exact published #343 base")
+    if neighbor233_mixed:
+        from decomp.research.neighbor200_20261205 import mixed as batch233
 
     co = checkout.resolve()
     base = pristine.resolve()
@@ -148,6 +159,8 @@ def run_single_region_trial(
             neighbor_adapter.original_entry(co, prior)
         staged_rows = ([x for x in resolved_rows if x["name"] not in neighbor_adapter.MIXED]
                        if neighbor and region == "usa" else resolved_rows)
+        if neighbor233_mixed:
+            staged_rows = [x for x in resolved_rows if x["name"] not in batch233.MIXED]
         doc = (mixed[0].staged(co, region, resolved_rows) if mixed else
                stage_with_prefix(co, region, candidates=staged_rows, namespace=namespace))
         d["blocked"] = doc["blocked"]
@@ -240,7 +253,26 @@ def run_single_region_trial(
             d["staged"] = len(doc["functions"])
         if neighbor and region == "japan_0":
             obj, before = neighbor_adapter.retain_entry(co, w, uv, jobs, prior)
-        finish(region, co, base, w, uv, jobs, d, doc)
+        if neighbor233_mixed:
+            new_native, errors = batch233.apply(co, w, uv, jobs, resolved_rows, doc)
+            assert not errors
+            d["native"].extend(new_native)
+            d["staged"] = len(doc["functions"])
+        if neighbor233_dual:
+            # Stock omission is a negative control; no other link failure is excused.
+            try:
+                finish(region, co, base, w, uv, jobs, d, doc)
+            except subprocess.CalledProcessError:
+                link_log = (w / "link-retry.log").read_text()
+                bad = set(re.findall(r"undefined reference to `([^']+)'", link_log))
+                if d["stage"] != "combined_link" or bad != {row[3] for row in pc16.SCOPE.values()}:
+                    raise
+            else:
+                raise ValueError("expected original-label omission to fail")
+            local = pc16.prove(co, base, w / "dual_reference", prior, report, manifest_path, uv)
+            d = pc16.canonical(local)
+        else:
+            finish(region, co, base, w, uv, jobs, d, doc)
         if neighbor and region == "japan_0":
             assert _sha(obj.read_bytes()) == before
             assert neighbor_adapter.ORIGINAL_ENTRY in opening.stable_globals(elf)
@@ -291,6 +323,13 @@ def main() -> None:
                 and args.jp_snapshot and args.jp_pristine
                 and all((bdir / f"{r}-candidates.json").is_file() for r in adapter.SCOPE)):
             parser.error("The fixed warp batch requires both exact original-region inputs")
+    if args.namespace == "neighbor200":
+        from decomp.research.neighbor200_20261205 import jp_dual
+        if not (args.batch_id == args.namespace and args.research_dir == "research/neighbor200_20261205"
+                and args.base_commit == jp_dual.BASE and args.usa_snapshot and args.usa_pristine
+                and args.jp_snapshot and args.jp_pristine
+                and all((bdir / f"{r}-candidates.json").is_file() for r in ("usa", "japan_0"))):
+            parser.error("neighbor200 requires both exact original-region inputs")
     if args.namespace == "neighbor350":
         from decomp.research.neighbor350_20261205 import adapter
         if not (args.batch_id == adapter.NAMESPACE and args.research_dir == adapter.RESEARCH_DIR
@@ -355,7 +394,7 @@ def main() -> None:
             "proof": proof_rel,
             "sdk_flags": sdk_flags,
         }
-        if cutscene_dual_reference or warp_dual_reference:
+        if cutscene_dual_reference or warp_dual_reference or (args.namespace == "neighbor200" and region == "japan_0"):
             entry[region].update(relocs_before=proof["semantic_relocations_before"],
                                  relocs_after=proof["semantic_relocations_after"],
                                  relocation_sha=proof["semantic_relocation_sha256"])

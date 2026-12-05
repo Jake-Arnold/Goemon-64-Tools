@@ -1,0 +1,2 @@
+typedef unsigned int u32;typedef union {struct {unsigned int w0,w1;} words;long long force_structure_alignment;} Gfx;
+extern Gfx D_8020D930_69DB70[]; Gfx *func_8020D7E0_69DA20(Gfx *arg) { {										Gfx *_g = (Gfx *)(arg++);																_g->words.w0 = (((unsigned int) (((unsigned int)((6)) & ((0x01 << ( 8)) - 1)) << ( 24)))  | ((unsigned int) (((unsigned int)((0x00)) & ((0x01 << ( 8)) - 1)) << ( 16)))  |				((unsigned int) (((unsigned int)((0)) & ((0x01 << ( 16)) - 1)) << ( 0))) );					_g->words.w1 = (unsigned int)(D_8020D930_69DB70);				}  ;return arg;}

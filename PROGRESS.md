@@ -1,5 +1,25 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 5 December 2026: 233-function neighbor sweep
+
+Native G2 on published #343 adds **135 USA / 25,800 bytes** and **98
+Japan-0 / 16,256 bytes**. Candidate counts: USA **4,458 C / 443,968 B /
+2,905 ASM**; Japan-0 **4,570 C / 465,532 B / 2,806 ASM**.
+
+Both complete original expanded and retail ROMs, all 7,376 original
+function identities in each region, stable globals and exact ownership
+passed. All 233 compiled changed-behavior controls were rejected.
+USA named relocations match exactly. For the four scoped Japan PC16 cases,
+independently linked native/local/globalized references prove why the
+stock predecessor comparison has exactly four synthetic records that
+aren't in the original local form. The two complete reference graphs and
+ROMs are verified, and no branch words or native relocation entries are
+rewritten. The four omission negatives fail at the original labels.
+
+[Source and reproducible receipts](decomp/research/neighbor200_20261205/README.md).
+Hosted full regression and branch routing on the exact merge revision
+remain required. Later isolated sweeps are not included.
+
 ## 5 December 2026: 64-function follow-up sweep
 
 Native G2 against published #342 adds **31 USA / 3,940 bytes** and
