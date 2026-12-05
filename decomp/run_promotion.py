@@ -99,6 +99,12 @@ def run_single_region_trial(
     if neighbor91_mixed:
         from decomp.research.neighbor200_20261205 import mixed as batch233
 
+    neighbor44_mixed = namespace == "neighbor44" and region == "usa"
+    if neighbor44_mixed:
+        from decomp.research.neighbor200_20261205 import mixed as batch233
+        from decomp.research.neighbor5_20261205.scope import USA_MIXED_OWNERS_44
+        from decomp.research.neighbor5_20261205 import us1952
+
     co = checkout.resolve()
     base = pristine.resolve()
     w = work.resolve()
@@ -172,6 +178,8 @@ def run_single_region_trial(
             staged_rows = [x for x in resolved_rows if x["name"] not in batch233.MIXED]
         if neighbor91_mixed:
             staged_rows = [x for x in resolved_rows if x["name"] not in USA_MIXED_OWNERS]
+        if neighbor44_mixed:
+            staged_rows = [x for x in resolved_rows if x["name"] not in USA_MIXED_OWNERS_44]
         doc = (mixed[0].staged(co, region, resolved_rows) if mixed else
                stage_with_prefix(co, region, candidates=staged_rows, namespace=namespace))
         d["blocked"] = doc["blocked"]
@@ -218,14 +226,19 @@ def run_single_region_trial(
                 inc = Path(stage.ROOT).parent / f["include_dir"]
                 assert inc.is_dir()
                 obj.parent.mkdir(parents=True, exist_ok=True)
-                _run([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", obj, co / f["staged_path"]], co, w / (n + ".compile.log"))
+                bad = w / (n + ".negative.o")
+                is_1952 = neighbor44_mixed and n == us1952.NAME
+                if is_1952:
+                    rec["fixed_asset_bindings"] = us1952.compile_checked(co, base, prior, w, f, inc, obj, ref, bad)
+                else:
+                    _run([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", obj, co / f["staged_path"]], co, w / (n + ".compile.log"))
                 rec["native_exact"] = exact(obj, ref, f)
                 assert rec["native_exact"], "original object instructions, relocation or extent mismatch"
                 glitch.check_nontext(obj)
                 cross._trim_object(obj, z, rom[off : off + z])
 
-                bad = w / (n + ".negative.o")
-                _run([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", bad, Path(f["negative_source"])], co, w / (n + ".negative.log"))
+                if not is_1952:
+                    _run([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", bad, Path(f["negative_source"])], co, w / (n + ".negative.log"))
                 rec["negative_rejected"] = not exact(bad, ref, f)
                 assert rec["negative_rejected"], "negative unexpectedly exact"
 
@@ -281,6 +294,11 @@ def run_single_region_trial(
             d["staged"] = len(doc["functions"])
         if neighbor91_mixed:
             new_native, errors = batch233.apply(co, w, uv, jobs, resolved_rows, doc, owners=USA_MIXED_OWNERS)
+            assert not errors
+            d["native"].extend(new_native)
+            d["staged"] = len(doc["functions"])
+        if neighbor44_mixed:
+            new_native, errors = batch233.apply(co, w, uv, jobs, resolved_rows, doc, owners=USA_MIXED_OWNERS_44)
             assert not errors
             d["native"].extend(new_native)
             d["staged"] = len(doc["functions"])

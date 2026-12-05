@@ -1,0 +1,1 @@
+extern unsigned D_800573D8_57FD8[];unsigned func_80001D94_2994(unsigned short a) { return D_800573D8_57FD8[a] & 0x7fffffff & 0x7fffffff; }

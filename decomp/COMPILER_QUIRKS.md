@@ -525,3 +525,23 @@ optimization or a condition permitting arbitrary PC16 differences.
   flags are independently validated per function. Wrong flags, address,
   owner, region, batch and ABI header are rejected. This is not a new
   default or authority for any other SDK function.
+
+### USA 670820 fixed resource operands, original MIPS_NONE sites — 5 December 2026
+
+- **Outcome:** NEW_REPRODUCIBLE_QUIRK, USA original 0x670820 / VMA 0x80211870 /
+  1,952 bytes. Pinned IDO 5.3 settings and code/source digests are in
+  `research/neighbor5_20261205`. First discrepancy: original symbolic
+  address loading versus manually formed constants moved three instruction
+  words. Plain symbolic C matches all 488 linked words but adds four
+  named HI16/LO16 records that the original explicitly marked MIPS_NONE.
+- **Exact form:** retain the original IDO -S output verbatim. Its original
+  assembler resolves two independently authenticated fixed address declarations
+  before assembly. Remove only the two unreferenced input-object exports
+  by restoring canonical ordinary IDO symbol declarations; preserve the
+  original full link definitions. No machine-code or relocation edits.
+- **Controls:** plain -c has 203 records rather than the original 199;
+  either omitted binding gives 201. Either +4 address fails the original
+  image, and a changed resource selector fails despite the same 199
+  records. Full regional G2 preserves original bytes, named relocations,
+  original positive FUNC identities and stable symbol/ownership evidence.
+  This adapter is limited to this exact original function.
