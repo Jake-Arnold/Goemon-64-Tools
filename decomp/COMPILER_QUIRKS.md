@@ -594,3 +594,13 @@ optimization or a condition permitting arbitrary PC16 differences.
   native receipt. The original labelled function is not changed; one disjoint sibling splits. Verify the
   pristine/predecessor/current symbol identity and restore only its
   symbol-info byte, leaving instructions and relocations untouched.
+
+### Three empty callbacks use scoped IDO -O0 — 5 December 2026
+
+- **Outcome:** NEW_REPRODUCIBLE_QUIRK. The two USA helpers and one Japanese
+  helper use original 16-byte double-return bodies. Standard flags shrink
+  the body, but the exact per-function -O0 profiles preserve it.
+- Changed-behavior controls write a byte and reject. The allowlist pins exact
+  source, negative, extent, owner and original code digests; no global flags
+  change. The existing File 32 label guard rebases on exact #348 proof and
+  parent ELF, preserving its one original symbol-info byte only.

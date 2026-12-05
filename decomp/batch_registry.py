@@ -20,6 +20,7 @@ from . import consolidated_batch_promotion as native
 from . import promo36_promotion as base_stage
 from .research.neighbor6_20261205.sdk_scope import sdk_o3_allowed
 from .research.neighbor7_20261205.sdk_scope import sdk_o3_audio_allowed
+from .research.neighbor8_20261205.sdk_scope import sdk_o0_callback_allowed
 from .research.neighbor4_20261205.flags_scope import USA_MIXED_OWNERS, sdk_flags_allowed
 
 ROOT = Path(__file__).resolve().parent
@@ -119,7 +120,7 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
         expected_flags = sdk_flags.get(n, native.FLAGS)
         need(f["flags"] == expected_flags, f"flags {n}")
         if n in sdk_flags:
-            need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
+            need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o0_callback_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
         else:
             need(not f.get("nonstandard_sdk_flags"), f"unexpected nonstandard flag {n}")
         need(f["compiler_quirk_outcome"] in ALLOWED_OUTCOMES, f"compiler outcome {n}")
@@ -315,6 +316,9 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "neighbor34" and region == "usa":
         from .research.neighbor7_20261205.inherited_label import require_inherited_receipt
         require_inherited_receipt(root, byname.values(), proof)
+    if batch["id"] == batch["namespace"] == "neighbor26" and region == "usa":
+        from .research.neighbor8_20261205.inherited_label import validate_published_label
+        validate_published_label(root, byname.values(), proof)
     old = len(prior_names)
     n = cfg["added"]
     new = old + n

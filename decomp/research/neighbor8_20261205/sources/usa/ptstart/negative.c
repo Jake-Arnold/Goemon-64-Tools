@@ -1,0 +1,1 @@
+extern volatile unsigned char D_80168188_168D88;void ptstart(void) { D_80168188_168D88 = 1; }
