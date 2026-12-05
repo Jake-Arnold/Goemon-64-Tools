@@ -1,5 +1,18 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 5 December 2026: 34-function seventh neighbor sweep
+
+Native G2 against published #347 adds **23 USA / 5,832 bytes** and
+**11 Japan-0 / 1,764 bytes**. Candidate totals: **4,648 C / 480,524 B /
+2,715 ASM** USA and **4,671 C / 486,148 B / 2,705 ASM** Japan-0.
+
+Both complete original ROMs, exact ELF and named relocations, stable globals
+and ownership pass for both regions. All 34 changed-behavior controls reject.
+Six tightly scoped original SDK audio profiles reject default compiler flags.
+Eighth sweep excluded. Full hosted regression and routing required.
+
+[Sources and verification](decomp/research/neighbor7_20261205/README.md).
+
 ## 5 December 2026: 122-function sixth neighbor sweep
 
 Native G2 against published #346 adds **95 USA / 19,396 bytes** and

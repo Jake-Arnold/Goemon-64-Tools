@@ -575,3 +575,22 @@ optimization or a condition permitting arbitrary PC16 differences.
   only from the exact split-link NOTYPE record; reject wrong owner, address,
   missing/duplicate metadata evidence, and any bytes outside that symbol
   record. No machine code or relocations are rewritten.
+
+### Six SDK audio wrappers use scoped IDO -O3 — 5 December 2026
+
+- **Outcome:** NEW_REPRODUCIBLE_QUIRK. alSynSetFXParam, alResampleNew and
+  alEnvmixerNew are exact in USA and Japan-0 using their scoped optimization
+  profile, with instruction extent and named relocations unchanged.
+- **Controls:** the unchanged source compiled under stock flags and every
+  changed-behavior source reject in the pinned native trial. Exact original
+  owners, extents, flags and source/control digests are bound by
+  `research/neighbor7_20261205/sdk_scope.py`. No global optimization change.
+
+### Inherited USA File 32 label after a later relink — 5 December 2026
+
+- **Outcome:** EXISTING_QUIRK_REPRODUCED. A later split-link again emits
+  D_08003D10_6D2DF0 as NOTYPE rather than its original zero-size ABS FUNC.
+- **Guard:** pin the exact #347 predecessor ELF, original owner manifest and
+  native receipt. The original labelled function is not changed; one disjoint sibling splits. Verify the
+  pristine/predecessor/current symbol identity and restore only its
+  symbol-info byte, leaving instructions and relocations untouched.

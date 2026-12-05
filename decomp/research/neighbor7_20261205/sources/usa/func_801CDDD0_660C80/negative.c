@@ -1,0 +1,1 @@
+extern void func_801CD2FC_6601AC();extern char func_801CEF08_661DB8;extern void func_8003521C_35E1C();void func_801CDDD0_660C80(char* a,int b){char*v;v=(char*)a+0x60;if(!*(int*)((char*)a+0xac)){func_801CD2FC_6601AC();func_8003521C_35E1C(&func_801CEF08_661DB8);}*(int*)(v+0x50)-=1;}
