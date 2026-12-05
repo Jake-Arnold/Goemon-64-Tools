@@ -1,0 +1,1 @@
+long long __d_to_ll(double a) { return 0; }

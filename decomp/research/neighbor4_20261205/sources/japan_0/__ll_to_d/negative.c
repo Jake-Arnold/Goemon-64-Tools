@@ -1,0 +1,1 @@
+double __ll_to_d(long long a) { return ((double)a)+1; }

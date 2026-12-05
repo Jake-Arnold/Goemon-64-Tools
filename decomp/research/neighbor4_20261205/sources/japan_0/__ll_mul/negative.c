@@ -1,0 +1,1 @@
+long long __ll_mul(long long a,long long b) { return (a * b)+1; }

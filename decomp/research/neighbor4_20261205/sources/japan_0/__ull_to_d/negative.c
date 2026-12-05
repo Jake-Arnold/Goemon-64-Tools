@@ -1,0 +1,1 @@
+double __ull_to_d(unsigned long long a) { return ((double)a)+1; }

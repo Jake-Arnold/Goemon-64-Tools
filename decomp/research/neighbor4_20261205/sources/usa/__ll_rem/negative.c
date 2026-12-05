@@ -1,0 +1,1 @@
+long long __ll_rem(long long a,unsigned long long b) { return 0; }
