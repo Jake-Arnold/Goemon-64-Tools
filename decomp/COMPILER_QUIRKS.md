@@ -13,26 +13,6 @@ Before each native IDO matching C attempt, read the verified entries below; clas
 
 `NOT_RUN` applies only when no native compile occurred. Record ledger entries or none, original region/ROM offset/VMA, compiler version and exact flags, source SHA-256 for each variant, first original/generated instruction/relocation difference and mismatch class, commands, tested workarounds, and falsified hypotheses. Reproduce cross-function applicability independently. Add new reproducible positive/negative lessons to this central ledger and `PROGRESS.md` in the **same** research/implementation commit; a non-promotion is still useful evidence.
 
-### Original libultra arithmetic: scoped MIPS3 O32 ELF flags (5 December 2026)
-
-- **Outcome:** NEW_REPRODUCIBLE_QUIRK. Exactly 15 USA and 15 Japan-0 original
-  libultra arithmetic helpers, with original extents and source hashes in
-  `research/neighbor4_20261205`. Original IDO 5.3 SHA-256
-  `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`.
-- **First discrepancy:** ELF linker ABI metadata, after exact isolated text,
-  original extent and named relocations. The compiler accepts scoped
-  `-O1 -mips3 -32` but the output advertises `0x20000000`. The same original
-  SDK body independently assembled as O32 advertises `0x20001101`.
-  The unmarked USA whole link rejected the 15 objects as incompatible.
-- **Guarded correction:** original ELF32/MSB/MIPS relocatable reference and
-  exact old/new flags required; preserve the compiler's noreorder decision
-  and restore only the verified 32bitmode and O32 bits (`0x20001100`).
-  Retest unchanged object remainder and exact original code, extent and
-  named relocations. Original scopes, changed-behavior controls and default
-  flags are independently validated per function. Wrong flags, address,
-  owner, region, batch and ABI header are rejected. This is not a new
-  default or authority for any other SDK function.
-
 ### USA VM F37C/DF98 whole-unit independent original ASM reference — EXISTING_QUIRK_REPRODUCED (23 November 2026)
 
 - Reuse the authenticated 192-byte F37C and 528-byte DF98 native sources without source-shape changes. First mismatch class remains relocation provenance (compiler-local literal/jump table and resolved local branch), not native instruction or data bytes. The previously accepted E234 strict named gate is unchanged.
@@ -525,3 +505,23 @@ named external references. Removing each alias independently fails the
 link. No text or relocation rewrite and no general comparator exception.
 This reproduces the scoped source-layout precedent, not a new compiler
 optimization or a condition permitting arbitrary PC16 differences.
+
+### Original libultra arithmetic: scoped MIPS3 O32 ELF flags (5 December 2026)
+
+- **Outcome:** NEW_REPRODUCIBLE_QUIRK. Exactly 15 USA and 15 Japan-0 original
+  libultra arithmetic helpers, with original extents and source hashes in
+  `research/neighbor4_20261205`. Original IDO 5.3 SHA-256
+  `76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0`.
+- **First discrepancy:** ELF linker ABI metadata, after exact isolated text,
+  original extent and named relocations. The compiler accepts scoped
+  `-O1 -mips3 -32` but the output advertises `0x20000000`. The same original
+  SDK body independently assembled as O32 advertises `0x20001101`.
+  The unmarked USA whole link rejected the 15 objects as incompatible.
+- **Guarded correction:** original ELF32/MSB/MIPS relocatable reference and
+  exact old/new flags required; preserve the compiler's noreorder decision
+  and restore only the verified 32bitmode and O32 bits (`0x20001100`).
+  Retest unchanged object remainder and exact original code, extent and
+  named relocations. Original scopes, changed-behavior controls and default
+  flags are independently validated per function. Wrong flags, address,
+  owner, region, batch and ABI header are rejected. This is not a new
+  default or authority for any other SDK function.
