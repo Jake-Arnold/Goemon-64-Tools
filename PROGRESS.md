@@ -1,5 +1,11 @@
 ## 30 November 2026 — Google Drive source archive mirror
 
+## 5 December 2026: make the Toolkit address import reproducible
+
+- Fix repeated `--write`/ `--check` drift when decomp discoveries share controller fields with existing Toolkit aliases. Same-field refreshes retain reviewed alternate IDs, source evidence, and MIPS references without authorizing live reads or new writers.
+- Reproduced GitHub Actions run 47497469742, then replayed the same import from stable/decomp `3bf0d7e1` twice. Registry, audit and discovery output matched byte-for-byte; the new regression fails without this fix. The 27 catalogue/import tests pass.
+- The full local Toolkit runner reached 606 tests; one process-memory test was denied by the sandbox and 11 were skipped. Tk and hosted GitHub jobs were not verified locally. Next: review the Toolkit PR and let hosted checks run before merging, then confirm the scheduled import can open its metadata-only PR.
+
 - Add a separate stable-only mirror job to the existing source archive workflow, preserving GitHub publication, source-only contents, branch routing and retention. Verify the downloaded ZIP digest and Drive copy; credentials are supplied through a dedicated repository Actions secret. No PR uploads and no toolkit runtime changes or version bump.
 - Validation: reviewed pinned workflow and branch policy through GitHub; local full checkout unavailable (shell DNS failure). Hosted checks and a configured Drive upload remain unverified. Next: configure the dedicated Drive secret and dispatch the stable workflow.
 

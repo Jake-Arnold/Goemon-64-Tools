@@ -8,6 +8,7 @@ changes fail --check instead of silently overwriting a reviewed address.
 from __future__ import annotations
 
 import argparse
+from copy import deepcopy
 import json
 from pathlib import Path
 import sys
@@ -58,6 +59,7 @@ def synchronise(existing=None):
         check_saved_event_crosswalk(declarations["entries"])
         return declarations, [], len(declarations["entries"])
     validate_catalogue(existing)
+    existing = deepcopy(existing)
     # Primary rows and their stable aliases are the same authoritative
     # physical field. Index aliases for lookup, but keep each record only
     # once in the set passed to the consolidation routine.
@@ -101,6 +103,37 @@ def synchronise(existing=None):
         # after passing schema checks. Never accept remote writer permissions.
         if key.startswith(SOURCE_ONLY_TYPES):
             row["control"] = prior.get("control")
+            # A discovery may also be the primary row for a reviewed group
+            # of aliases at this same field. Refresh its own data, but do
+            # not discard the other source IDs or their review evidence.
+            if not diffs and (prior.get("id_aliases") or row.get("id_aliases")):
+                history = {
+                    (item["source_id"], item["confidence"]): item
+                    for item in (*row.get("confidence_sources", ()),
+                                 *prior.get("confidence_sources", ()))
+                    if item["source_id"] != key
+                }
+                primary_history = [
+                    item for item in row.get("confidence_sources", ())
+                    if item["source_id"] == key
+                ]
+                row["confidence_sources"] = primary_history + list(history.values())
+                row["mips_refs"] = list(dict.fromkeys(
+                    [*row.get("mips_refs", ()), *prior.get("mips_refs", ())]))
+                row["sources"] = sorted(set(
+                    [*row.get("sources", ()), *prior.get("sources", ())]))
+                row["aliases"] = list(dict.fromkeys(
+                    [*row.get("aliases", ()), *prior.get("aliases", ())]))
+                row["id_aliases"] = sorted(
+                    {prior["id"], *prior.get("id_aliases", ()),
+                     *row.get("id_aliases", ())} - {key})
+                fragments = row.get("evidence", "").split("; ")
+                for item in history.values():
+                    fragments.extend(item.get("evidence", "").split("; "))
+                row["evidence"] = "; ".join(dict.fromkeys(filter(None, fragments)))
+                # Re-key the consolidated record rather than passing the
+                # same field to consolidation twice after an alias rename.
+                current.pop(prior["id"], None)
             current[key] = row
         else:
             prior["sources"] = sorted(set(

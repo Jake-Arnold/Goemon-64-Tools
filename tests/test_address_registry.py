@@ -11,7 +11,7 @@ from practice.address_registry import (
 )
 from practice.address_catalogue import (
     SNAPSHOT, EXTERNAL, MENTIONS, DISCOVERIES, audit_catalogue,
-    build_catalogue, decode_read, search_entries, validate_catalogue,
+    build_catalogue, decode_read, search_entries, serialize, validate_catalogue,
     validate_entry,
 )
 from practice.address_catalogue_remote import (
@@ -263,12 +263,48 @@ class RegistryTests(unittest.TestCase):
 
     def test_automatic_registry_generation_is_reproducible(self):
         from scripts.sync_address_catalogue import synchronise
-        payload = load_registry()[0]
+        payload = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
         out, conflicts, added = synchronise(payload)
         self.assertFalse(conflicts, conflicts)
         self.assertEqual(added, 0)
-        self.assertEqual(set(r["id"] for r in payload["entries"]),
-                         set(r["id"] for r in out["entries"]))
+        self.assertEqual(serialize(payload), serialize(out))
+
+    def test_imported_alias_refresh_preserves_review_on_every_rebuild(self):
+        from scripts.import_decomp_address_manifest import import_upstream
+        from scripts.sync_address_catalogue import synchronise
+
+        payload = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
+        local = json.loads(DISCOVERIES.read_text(encoding="utf-8"))
+        aliases = {
+            "research:controller_japan_pressed": "research:glitch_start_input_halfword_jp",
+            "research:controller_usa_pressed": "research:glitch_start_input_halfword_us",
+        }
+        upstream = {"format": local["format"], "entries": []}
+        for row in local["entries"]:
+            if row["id"] in aliases.values():
+                upstream["entries"].append(dict(
+                    row, source="decomp/docs/address-sync-test.md",
+                    evidence="Independent source review."))
+        self.assertEqual(len(upstream["entries"]), 2)
+        imported, _ = import_upstream(local, upstream, upstream_revision="0123456789ab")
+        with tempfile.TemporaryDirectory() as folder:
+            manifest = Path(folder) / "address_discoveries_v1.json"
+            manifest.write_text(json.dumps(imported), encoding="utf-8")
+            with patch("practice.address_catalogue.DISCOVERIES", manifest):
+                first, conflicts, _ = synchronise(payload)
+                self.assertFalse(conflicts)
+                second, conflicts, added = synchronise(first)
+                self.assertFalse(conflicts)
+                self.assertEqual(added, 0)
+        self.assertEqual(serialize(first), serialize(second))
+        for primary, alias in aliases.items():
+            row, = [r for r in second["entries"] if r["id"] == primary]
+            self.assertIn(alias, row["id_aliases"])
+            self.assertFalse(any(r["id"] == alias for r in second["entries"]))
+            self.assertTrue(row["mips_refs"])
+            self.assertIn(alias, {h["source_id"] for h in row["confidence_sources"]})
+            self.assertIsNone(row["control"])
+            self.assertFalse(row["live_readable"])
 
 
 class RefreshTests(unittest.TestCase):
