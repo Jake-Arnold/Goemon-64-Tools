@@ -270,6 +270,12 @@ def validate_native_proof(
     if cutscene_dual_reference:
         from .research.cutscene17k_20261204 import adapter
         adapter.check_proof(region, fs, batch, proof)
+    warp_dual_reference = batch["namespace"] == "warp_literal_pools_20261205"
+    if warp_dual_reference:
+        from .research.warp_literal_pools_20261205 import adapter
+        adapter.check_proof(region, fs, batch, proof)
+        prev = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
+        need(prev == adapter.HEADS[region], "warp named predecessor mismatch")
     byname = {f["name"]: f for f in fs}
     old = len(prior_names)
     n = cfg["added"]
@@ -302,7 +308,7 @@ def validate_native_proof(
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
     for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
-    if not cutscene_dual_reference:
+    if not (cutscene_dual_reference or warp_dual_reference):
         need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
         for k in ("relocations_added", "relocations_removed"):
             need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")

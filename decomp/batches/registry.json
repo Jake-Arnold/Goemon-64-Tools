@@ -4193,6 +4193,38 @@
         "relocs_after": 80690,
         "relocation_sha": "af75ff9af2655a009b8dcefcdd51028b054948bdc55bd5adcd005411ee12ab99"
       }
+    },
+    {
+      "id": "warp_literal_pools_20261205",
+      "namespace": "warp_literal_pools_20261205",
+      "base_commit": "3bf0d7e1d6d12b0ba56964d962cc6fb572624b8c",
+      "research_dir": "research/warp_literal_pools_20261205",
+      "usa": {
+        "added": 3,
+        "bytes": 356,
+        "manifest_sha256": "8615804e67dacbdb2e6e30b57c5bddcea1b21efffdeeac6ef52347c1258f032c",
+        "prior_elf_sha256": "9c1aff108766c8ffa98f8e82213f8c043a9629575b0ee21a75efb5366135ea04",
+        "elf_sha256": "b21daf40f033f53f29281a9a1fe43d5bb663b13435d8f35d7fe79aa4960eca30",
+        "guarded_abs": [],
+        "proof": "results/usa_warp_literal_pools_20261205_g2.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      },
+      "japan_0": {
+        "added": 3,
+        "bytes": 356,
+        "manifest_sha256": "0692df26d5bfc538ba2673e41fc57d90889fa8a79a25f996e54690b326de8e6e",
+        "prior_elf_sha256": "b717ccfbf34aece11808f554a43ac2132eba3ff6f5893b560937b3a2473adb87",
+        "elf_sha256": "bbaabd49ee1f4fd4b0ca6528997d16f01318e932b2adfc0f82cdc1723461af12",
+        "guarded_abs": [],
+        "proof": "results/japan_0_warp_literal_pools_20261205_g2.json",
+        "sdk_flags": {},
+        "relocs_before": 80690,
+        "relocs_after": 80690,
+        "relocation_sha": "8a85f952f9a1cb07028b40fd354e1bec77db3036838ec696244f453b753a43d8"
+      }
     }
   ],
   "frozen_usa_before_registry": {
