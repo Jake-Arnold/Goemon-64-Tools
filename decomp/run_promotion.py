@@ -87,6 +87,10 @@ def run_single_region_trial(
     manifest_bytes = manifest_path.read_bytes()
     manifest_sha = _sha(manifest_bytes)
     rows = json.loads(manifest_bytes.decode("utf-8"))
+    neighbor = namespace == "neighbor350"
+    if neighbor:
+        from decomp.research.neighbor350_20261205 import adapter as neighbor_adapter
+        neighbor_adapter.scope(region, rows, base_commit)
     resolved_rows = [
         {**x, **{k: str((manifest_path.resolve().parent / x[k]).resolve()) for k in ("source", "negative_source")}}
         for x in rows
@@ -140,14 +144,18 @@ def run_single_region_trial(
         if region == "usa":
             adapters[texture_loader_mixed1.NAMESPACE] = (texture_loader_mixed1, "mixed_texture_loader")
         mixed = adapters.get(namespace)
+        if neighbor and region == "japan_0":
+            neighbor_adapter.original_entry(co, prior)
+        staged_rows = ([x for x in resolved_rows if x["name"] not in neighbor_adapter.MIXED]
+                       if neighbor and region == "usa" else resolved_rows)
         doc = (mixed[0].staged(co, region, resolved_rows) if mixed else
-               stage_with_prefix(co, region, candidates=resolved_rows, namespace=namespace))
+               stage_with_prefix(co, region, candidates=staged_rows, namespace=namespace))
         d["blocked"] = doc["blocked"]
         d["staged"] = len(doc["functions"])
         d["fragments"] = len(doc["fragments"])
         d["parents"] = len(doc["parents"])
         _write_json(report, d)
-        assert not doc["blocked"] and len(doc["functions"]) == len(resolved_rows), "active ASM staging blocked"
+        assert not doc["blocked"] and len(doc["functions"]) == len(staged_rows), "active ASM staging blocked"
 
         ld = (co / f".splat/{region}/mnsg.ld").read_text()
         d["stage"] = "native_objects"
@@ -227,7 +235,18 @@ def run_single_region_trial(
             d[proof_key] = adapter.apply_owner(co, w, uv, jobs, doc)
             # Isolated probes are never linked. Only the unchanged active owner can provide ABS provenance.
             doc = {**doc, "functions": [{**f, "staged_path": adapter.OWNER} for f in doc["functions"]]}
+        if neighbor and region == "usa":
+            d["native"].extend(neighbor_adapter.mixed_usa(co, w, uv, jobs, resolved_rows, doc))
+            d["staged"] = len(doc["functions"])
+        if neighbor and region == "japan_0":
+            obj, before = neighbor_adapter.retain_entry(co, w, uv, jobs, prior)
         finish(region, co, base, w, uv, jobs, d, doc)
+        if neighbor and region == "japan_0":
+            assert _sha(obj.read_bytes()) == before
+            assert neighbor_adapter.ORIGINAL_ENTRY in opening.stable_globals(elf)
+            d["inline_entry_witness"] = dict(name=neighbor_adapter.SYMBOL, owner=neighbor_adapter.OWNER,
+               vma=neighbor_adapter.VMA, extent=0, original_type="FUNC", original_without_anchor_type="NOTYPE",
+               native_object_unchanged=True, zero_allocated_payload_and_relocations=True)
         d.update(
             base_commit=base_commit,
             source_manifest_sha256=manifest_sha,
@@ -272,6 +291,13 @@ def main() -> None:
                 and args.jp_snapshot and args.jp_pristine
                 and all((bdir / f"{r}-candidates.json").is_file() for r in adapter.SCOPE)):
             parser.error("The fixed warp batch requires both exact original-region inputs")
+    if args.namespace == "neighbor350":
+        from decomp.research.neighbor350_20261205 import adapter
+        if not (args.batch_id == adapter.NAMESPACE and args.research_dir == adapter.RESEARCH_DIR
+                and args.base_commit == adapter.BASE and args.usa_snapshot and args.usa_pristine
+                and args.jp_snapshot and args.jp_pristine
+                and all((bdir / f"{r}-candidates.json").is_file() for r in adapter.SCOPE)):
+            parser.error("neighbor350 requires both exact original-region inputs")
     cutscene_dual_reference = args.namespace == "cutscene17k_dual_ref"
     if cutscene_dual_reference:
         from decomp.research.cutscene17k_20261204 import adapter

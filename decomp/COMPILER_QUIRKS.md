@@ -462,3 +462,21 @@ The fourteen already researched native IDO callee sources replay exactly after t
 The two action-wrapper prior source-line quirk classes remain `EXISTING_QUIRK_REPRODUCED`.
 No new compiler behavior or metadata exception was needed. All 14 compiled behavior-negative controls
 failed equivalence as intended; retained ASM fragments and the full original regional links passed.
+
+### Neighbor350 whole-unit and inline-entry replay (5 December 2026)
+
+The USA mixed owners reuse original declarations and preserve entire
+object text, named relocations and retained ASM ownership while each
+altered-source control changes its target bytes. No compiler flags change
+within these mixed owners (NO_NEW_COMPILER_FINDING).
+
+The Japan-0 `func_08003CA4_6D77A4` metadata check independently reproduced
+the loss of the original zero-size ABS FUNC entry
+`D_08003D10_6D7810` at +0x6C: without its label the native output shows
+NOTYPE despite exact ROM bytes and relocations. The replay verifies the
+original assembly and object association, then retains the exact entry
+with a zero-storage, zero-relocation declaration. The native owning
+object is unchanged, and the complete strict global and relocation
+comparators still pass. This is a scoped source-layout finding, not a
+general IDO code-generation or symbol-type exception. The original IDO
+flags, candidate and control hashes are in the regional manifests.

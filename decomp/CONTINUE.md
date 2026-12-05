@@ -1,5 +1,24 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 5 December 2026: 350-function neighbor sweep
+
+Native G2 adds **263 USA / 46,792 bytes** and **87 Japan-0 / 15,660 bytes** over
+the verified post-#341 predecessor. Candidate totals: **4,292 USA C /
+414,228 bytes / 3,071 ASM**; **4,439 Japan-0 C / 442,676 bytes / 2,937 ASM**.
+
+The stock pinned IDO replay checks every function and changed-behavior
+negative. Both 32 MiB expanded and 16 MiB retail images are byte-exact;
+7,376 original function identities per region, complete named relocation
+graphs, stable globals and strict ownership inventories are preserved.
+Seven USA candidates use checked in-place mixed-owner replacements.
+One Japanese zero-byte symbol retains its exact original FUNC metadata
+without altering native bytes or relaxing any comparator.
+
+[Source and replay](research/neighbor350_20261205/README.md).
+Full ROM-free regression and branch routing on the exact merge revision
+are required before publication. The second sweep of 64 isolated matches
+is separate and still needs G2. Research branches are untouched.
+
 ## 5 December 2026: six verified warp helpers
 
 Three USA and three Japan-0 routines (356 original bytes per region) passed native current-baseline whole-ROM replay. Both retail and expanded images are byte-exact. Independently assembled named and local-pool references account for the six specific HI16/LO16 replacements in each region; all other relocations, function identities, and global metadata are unchanged. The six control sets rejected all 24 wrong input variants.

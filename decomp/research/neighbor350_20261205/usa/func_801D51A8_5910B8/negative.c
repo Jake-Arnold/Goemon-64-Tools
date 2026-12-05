@@ -1,0 +1,3 @@
+#include "m2c_types.h"
+void func_801D51A8_5910B8(void *arg0, M2C_UNK arg1) {
+u16 x=M2C_FIELD(arg0,u16*,0xB0),y=M2C_FIELD(arg0,u16*,0xB2);if (M2C_FIELD(arg0,u16*,0xB0)>M2C_FIELD(arg0,u16*,0xB2)){if(M2C_FIELD(arg0,u16*,0xB0)-M2C_FIELD(arg0,u16*,0xB2)<15) M2C_FIELD(arg0,u16*,0xB0)=M2C_FIELD(arg0,u16*,0xB2);else M2C_FIELD(arg0,u16*,0xB0)-=16;}else{if(M2C_FIELD(arg0,u16*,0xB0)<M2C_FIELD(arg0,u16*,0xB2)) M2C_FIELD(arg0,u16*,0xB0)+=2; if(M2C_FIELD(arg0,u16*,0xB0)>M2C_FIELD(arg0,u16*,0xB2))M2C_FIELD(arg0,u16*,0xB0)=M2C_FIELD(arg0,u16*,0xB2);}}

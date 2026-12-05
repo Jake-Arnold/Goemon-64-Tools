@@ -1,0 +1,17 @@
+{
+  "base_commit": "36e6921b4c1c5964a9e93eca716c102f1a9f27a0",
+  "source_archive_artifact": 15938423822,
+  "source_archive_exact_git_tar": true,
+  "predecessor_hashes": {
+    "decomp/manifest.json": "c75e9ef57a0c96a7060ed1cf3951bef479de7d1053cbc5183e576797b67beb71",
+    "decomp/regions/japan_0.json": "3094dca4e7344fff0200043f71afa70456ae58157b53556df2aea78bc669535b",
+    "decomp/results/combined.json": "13b49eb29ad3a78eb3dbd61baef16f5875aea34d732cb8313fd6bbcd57b75090",
+    "decomp/results/inventory.json": "421422915666dbd1e1c35f6cecf18f43bae2ca8dcb2431271e086b0deb93cbe8",
+    "decomp/batches/registry.json": "0d1f25aa4dc2d246fa0770497835c6227292e1b7c7fb0463f64d496c2698575a"
+  },
+  "overlap_audit": {
+    "open_pr_count": 42,
+    "pr_mentions": {},
+    "tracked_research": {}
+  }
+}
