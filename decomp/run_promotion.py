@@ -21,6 +21,7 @@ import traceback
 
 from decomp import batch_registry as regmod
 from decomp.research.neighbor6_20261205.sdk_scope import sdk_o3_allowed
+from decomp.research.neighbor7_20261205.sdk_scope import sdk_o3_audio_allowed
 from decomp.research.neighbor4_20261205.flags_scope import (
     USA_MIXED_OWNERS, sdk_flags_allowed, with_original_o32_flags,
 )
@@ -153,7 +154,7 @@ def run_single_region_trial(
 
         for x in resolved_rows:
             assert x["region"] == region
-            assert x["flags"] == FLAGS or (x.get("nonstandard_sdk_flags") and (x["flags"] in ALLOWED_SDK_FLAGS or sdk_flags_allowed(namespace, namespace, region, x, FLAGS) or sdk_o3_allowed(namespace, namespace, region, x, FLAGS)))
+            assert x["flags"] == FLAGS or (x.get("nonstandard_sdk_flags") and (x["flags"] in ALLOWED_SDK_FLAGS or sdk_flags_allowed(namespace, namespace, region, x, FLAGS) or sdk_o3_allowed(namespace, namespace, region, x, FLAGS) or sdk_o3_audio_allowed(namespace, namespace, region, x, FLAGS)))
             assert _sha(Path(x["source"]).read_bytes()) == x["source_sha256"]
             assert _sha(Path(x["negative_source"]).read_bytes()) == x["negative_sha256"]
             assert _sha(rom[x["rom_offset"] : x["rom_offset"] + x["original_bytes"]]) == x["code_sha256"]
@@ -320,6 +321,9 @@ def run_single_region_trial(
             if namespace == "neighbor122" and region == "usa":
                 from decomp.research.neighbor6_20261205.inline_label import restore_usa_label
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_usa_label)
+            elif namespace == "neighbor34" and region == "usa":
+                from decomp.research.neighbor7_20261205.inherited_label import restore_inherited_usa_label
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_usa_label)
             else:
                 finish(region, co, base, w, uv, jobs, d, doc)
         if neighbor and region == "japan_0":
