@@ -1,0 +1,80 @@
+"""Original IDO -O3 settings for the eight identified SDK wrappers only."""
+KEYS = (
+    "name", "rom_offset", "vma", "original_bytes", "owner",
+    "source_sha256", "negative_sha256", "code_sha256",
+)
+SCOPE = {'japan_0': (('guAlign',
+              280640,
+              2147761216,
+              80,
+              'nonmatchings/libultra/gu/align/guAlign.s',
+              '20d793ab8eecbaef4009db8b990fd70d054cb56383b786518a1073bb77158f91',
+              '8d43ef16c0fd18ee5786ee9d0d2750de2f01a427b1c70f0309c3a0e1f114bdad',
+              '9472ad4bfc90d6908f5e8f7a354738ed31e7a72dc7e6b91fa7541163554eb1f3'),
+             ('guFrustum',
+              276004,
+              2147756580,
+              104,
+              'nonmatchings/libultra/gu/frustum/guFrustum.s',
+              '82f201797e80c44e7a2a7506c8aafc76119d77342c1db62faa4c01ab3170ead8',
+              'c1201623655c9b51c01acc11d2d6a6323b3160343d429d320a662c3798ba5f0d',
+              '98f46717fab19e880eea6560c90e24072911dd47200b05840b640980a359fdc4'),
+             ('guLookAt',
+              292312,
+              2147772888,
+              120,
+              'nonmatchings/libultra/gu/lookat/guLookAt.s',
+              'fe1fa55361e43d0cf3744cac9c3129d19f28aef690862a8f41b752967a540630',
+              'c5b0cddc533250c95d362e1e77d935bc7f115bbcbbae22c332810c77c85385fb',
+              '6b44d88fe49e7c2299f22e1e28303f40a3e558729db4103c43b00c581b6bb87a'),
+             ('guPosition',
+              291504,
+              2147772080,
+              104,
+              'nonmatchings/libultra/gu/position/guPosition.s',
+              '990a70d22a0d24928640db2b105ebf2a2c394916487b06865015ffbae01372e8',
+              '21a4f83e5173dddcc3c93897b40774f27c5ac6eb717cb20aaadc9bfa044e2014',
+              'd8c80522535991f8be32706dc210ade99695a91fe469aec76ab8a5c037c789ac')),
+ 'usa': (('guAlign',
+          281296,
+          2147761872,
+          80,
+          'libultra.s',
+          '20d793ab8eecbaef4009db8b990fd70d054cb56383b786518a1073bb77158f91',
+          '8d43ef16c0fd18ee5786ee9d0d2750de2f01a427b1c70f0309c3a0e1f114bdad',
+          '3525e04e4f1d70376ca5af52c6bca20919e1bc621c94c76fcc5ecca1114cf06d'),
+         ('guFrustum',
+          276724,
+          2147757300,
+          104,
+          'libultra.s',
+          '82f201797e80c44e7a2a7506c8aafc76119d77342c1db62faa4c01ab3170ead8',
+          'c1201623655c9b51c01acc11d2d6a6323b3160343d429d320a662c3798ba5f0d',
+          '2b6800a42e6ed290ec0ffe4a738fee0aac4c5f6349175744bb7e99260f8a83a4'),
+         ('guLookAt',
+          293400,
+          2147773976,
+          120,
+          'libultra.s',
+          'fe1fa55361e43d0cf3744cac9c3129d19f28aef690862a8f41b752967a540630',
+          'c5b0cddc533250c95d362e1e77d935bc7f115bbcbbae22c332810c77c85385fb',
+          'a30a997eb7b6d5af54ba2d46664d0d9b2c6e4ee163848ee72889fbda2c0f3289'),
+         ('guPosition',
+          292592,
+          2147773168,
+          104,
+          'libultra.s',
+          '990a70d22a0d24928640db2b105ebf2a2c394916487b06865015ffbae01372e8',
+          '21a4f83e5173dddcc3c93897b40774f27c5ac6eb717cb20aaadc9bfa044e2014',
+          'fa5e6148dcb71907be54e446bef53f0ae625d4921077606922e8fa8d20ddea2d'))}
+
+
+def sdk_o3_allowed(batch_id, namespace, region, row, standard_flags):
+    return (
+        batch_id == namespace == "neighbor122"
+        and row.get("region") == region
+        and row.get("flags") == [
+            "-O3" if flag == "-O2" else flag for flag in standard_flags
+        ]
+        and tuple(row.get(key) for key in KEYS) in SCOPE.get(region, ())
+    )
