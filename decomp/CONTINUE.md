@@ -1,5 +1,19 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 5 December 2026: 64-function follow-up sweep
+
+Native G2 against published #342 adds **31 USA / 3,940 bytes** and
+**33 Japan-0 / 6,600 bytes**. Candidate totals: USA **4,323 C /
+418,168 bytes / 3,040 ASM**, Japan-0 **4,472 C / 449,276 bytes / 2,904 ASM**.
+Both complete expanded and retail ROMs are byte-exact. All 64 compiled
+behavior negatives fail; the named relocation multisets, 7,376 original
+ELF function identities per region, stable globals and strict ownership
+remain exact. Full hosted ROM-free regression and branch routing at the
+exact merge revision are required for publication.
+
+[Sources and replay](research/neighbor64_20261205/README.md).
+The 350 predecessors are unchanged; no candidate from the next sweep is included.
+
 ## 5 December 2026: 350-function neighbor sweep
 
 Native G2 adds **263 USA / 46,792 bytes** and **87 Japan-0 / 15,660 bytes** over

@@ -480,3 +480,12 @@ object is unchanged, and the complete strict global and relocation
 comparators still pass. This is a scoped source-layout finding, not a
 general IDO code-generation or symbol-type exception. The original IDO
 flags, candidate and control hashes are in the regional manifests.
+
+### Neighbor64 verification (5 December 2026)
+
+Replay on the exact post-#342 predecessor used per-source recorded IDO
+flags (including existing scoped SDK/debug precedents). Each nondefault
+flag set rejected its compiled default-flag control. Existing guarded ABS
+metadata restoration reproduced for five USA and two Japan-0 symbols;
+no text/relocation changes, new guard or generalized compiler finding.
+See the neighbor64 manifests and dated original-ROM G2 proof.

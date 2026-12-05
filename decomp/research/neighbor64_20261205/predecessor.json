@@ -1,0 +1,15 @@
+{
+  "commit": "6326a5f1fd33bf879440ef86b58b747889832934",
+  "artifact": 15947376585,
+  "tree": "effafff4d20ad801df038c509e73e94aa16e20af",
+  "archive_exact": true,
+  "predecessor_hashes": {
+    "decomp/manifest.json": "64d325572c30898f388279febfb3b4f92b2481174ee77314d42a5fe8c5381451",
+    "decomp/batches/registry.json": "9fd89a5c08431602ca7a23712bbdc51b7182d69d1d2db255740c5216fed43a80",
+    "decomp/regions/japan_0.json": "040375921b103d8e38c638eb19a584c6ae6e35cdee3f479135957e23f845b3f8",
+    "decomp/results/combined.json": "e2c9e454ba3e8b620521d4229902eff83b742d26912e84f78b40e7e0ce35d925",
+    "decomp/results/inventory.json": "a44bf835a1658be4e41f8aecd63fa383739410af3bfa6d9cb95b6b0c9de5fb7a"
+  },
+  "open_pr_count": 42,
+  "open_pr_mentions": {}
+}
