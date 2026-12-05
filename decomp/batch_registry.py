@@ -279,6 +279,19 @@ def validate_native_proof(
     if batch["namespace"] == "neighbor350":
         from .research.neighbor350_20261205 import adapter
         adapter.check_proof(region, fs, batch, proof)
+    neighbor200_dual = batch["namespace"] == "neighbor200" and region == "japan_0"
+    if neighbor200_dual:
+        from .research.neighbor200_20261205 import jp_dual
+        prev = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
+        jp_dual.check_registry(batch, fs, proof, prev)
+    if batch["namespace"] == "neighbor200" and region == "usa":
+        from .research.neighbor200_20261205 import mixed
+        evidence = {x["name"]: x for x in proof["native"] if x.get("whole_owner_exact") is True}
+        need(evidence.keys() == mixed.MIXED.keys(), "missing neighbor200 mixed owner proof")
+        indexed = {x["name"]: x for x in fs}
+        for n, item in evidence.items():
+            need(item["owner"] == mixed.MIXED[n] and item["negative_sha256"] == indexed[n]["negative_sha256"]
+                 and 0 <= item["negative_first_byte"] < indexed[n]["original_bytes"], "wrong neighbor200 mixed owner evidence")
     byname = {f["name"]: f for f in fs}
     old = len(prior_names)
     n = cfg["added"]
@@ -311,7 +324,7 @@ def validate_native_proof(
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
     for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
-    if not (cutscene_dual_reference or warp_dual_reference):
+    if not (cutscene_dual_reference or warp_dual_reference or neighbor200_dual):
         need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
         for k in ("relocations_added", "relocations_removed"):
             need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")

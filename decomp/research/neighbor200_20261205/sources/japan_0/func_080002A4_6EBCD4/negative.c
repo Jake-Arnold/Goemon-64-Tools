@@ -1,0 +1,36 @@
+/* Minimal preprocessed MIPS/IDO context. Unknown interfaces are not guessed. */
+typedef signed char s8;
+typedef unsigned char u8;
+typedef short s16;
+typedef unsigned short u16;
+typedef long s32;
+typedef unsigned long u32;
+typedef long long s64;
+typedef unsigned long long u64;
+typedef float f32;
+typedef double f64;
+
+#ifndef NULL
+#define NULL ((void *)0)
+#endif
+typedef int M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+typedef s64 M2C_UNK64;
+#define M2C_FIELD(p,t,d) (*(t)((char*)(p)+(d)))
+
+extern char func_80034E8C_35A8C;
+extern char func_8021E548_5D9AD8;
+extern M2C_UNK func_080002FC_6EBD2C;
+
+void func_080002A4_6EBCD4(void *arg0, M2C_UNK arg1) {
+    u16 temp_v0;
+
+    ((M2C_UNK (*)(void *,s32)) &func_8021E548_5D9AD8)(arg0,8);
+    temp_v0 = M2C_FIELD(arg0, u16 *, 0x8A);
+    M2C_FIELD(arg0, u16 *, 0x8A) = (u16) (temp_v0 - 2);
+    if (!temp_v0) {
+        ((void (*)(M2C_UNK *)) &func_80034E8C_35A8C)(&func_080002FC_6EBD2C);
+    }
+}

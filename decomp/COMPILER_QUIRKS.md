@@ -489,3 +489,19 @@ flag set rejected its compiled default-flag control. Existing guarded ABS
 metadata restoration reproduced for five USA and two Japan-0 symbols;
 no text/relocation changes, new guard or generalized compiler finding.
 See the neighbor64 manifests and dated original-ROM G2 proof.
+
+### Neighbor200: original local PC16 provenance and mixed ownership (5 December 2026)
+
+USA five mixed-input units reuse the existing types/ABI, with strict
+whole-owner bytes, named relocations, extents and changed-behavior replay.
+For Japan-0, the four original branches at 0x08000340 / 0x080007F8 /
+0x08005188 / 0x08003FC8 resolve to local labels in the original Splat forms.
+The predecessor ASM splits globalized those four exact labels, introducing
+four internal R_MIPS_PC16 records. Independently assembling and linking
+both authenticated ASM forms reproduces both complete graphs (80,686 local
+and 80,690 globalized), and the native full Japan link exactly matches the
+local graph. Section-relative aliases preserve original labels and all
+named external references. Removing each alias independently fails the
+link. No text or relocation rewrite and no general comparator exception.
+This reproduces the scoped source-layout precedent, not a new compiler
+optimization or a condition permitting arbitrary PC16 differences.
