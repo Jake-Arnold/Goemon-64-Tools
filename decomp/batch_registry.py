@@ -276,6 +276,9 @@ def validate_native_proof(
         adapter.check_proof(region, fs, batch, proof)
         prev = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
         need(prev == adapter.HEADS[region], "warp named predecessor mismatch")
+    if batch["namespace"] == "neighbor350":
+        from .research.neighbor350_20261205 import adapter
+        adapter.check_proof(region, fs, batch, proof)
     byname = {f["name"]: f for f in fs}
     old = len(prior_names)
     n = cfg["added"]

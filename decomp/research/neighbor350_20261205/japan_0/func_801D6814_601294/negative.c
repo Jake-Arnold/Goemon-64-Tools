@@ -1,0 +1,2 @@
+typedef struct {char pad0[0xc];float y;} Pos;typedef struct {char pad[0x18]; Pos *p;} Obj; typedef struct {char pad[0x10];float y;char padb[0x18]; Obj *o;} Sub;typedef struct {char pad[0x178];Sub sub;} State;extern State *D_80214600_63F080;extern void func_80034B44_35744(Obj *);
+void func_801D6814_601294(int p,int q){Sub *s=&D_80214600_63F080->sub;Obj *o=s->o;Pos *dst;if(!o){func_80034B44_35744(o);return;}dst=o->p;dst->y=s->y-31.0f;}
