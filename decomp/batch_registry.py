@@ -18,6 +18,7 @@ import sys
 
 from . import consolidated_batch_promotion as native
 from . import promo36_promotion as base_stage
+from .research.neighbor4_20261205.flags_scope import USA_MIXED_OWNERS, sdk_flags_allowed
 
 ROOT = Path(__file__).resolve().parent
 REGISTRY_PATH = Path("batches/registry.json")
@@ -116,7 +117,7 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
         expected_flags = sdk_flags.get(n, native.FLAGS)
         need(f["flags"] == expected_flags, f"flags {n}")
         if n in sdk_flags:
-            need(f["flags"] in ALLOWED_NONSTANDARD_FLAGS and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
+            need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
         else:
             need(not f.get("nonstandard_sdk_flags"), f"unexpected nonstandard flag {n}")
         need(f["compiler_quirk_outcome"] in ALLOWED_OUTCOMES, f"compiler outcome {n}")
@@ -293,6 +294,12 @@ def validate_native_proof(
             need(item["owner"] == mixed.MIXED[n] and item["negative_sha256"] == indexed[n]["negative_sha256"]
                  and 0 <= item["negative_first_byte"] < indexed[n]["original_bytes"], "wrong neighbor200 mixed owner evidence")
     byname = {f["name"]: f for f in fs}
+    if batch["namespace"] == batch["id"] == "neighbor91" and region == "usa":
+        evidence = {x["name"]: x for x in proof["native"] if x.get("whole_owner_exact") is True}
+        need(evidence.keys() == USA_MIXED_OWNERS.keys(), "missing neighbor91 mixed owner proof")
+        for name, item in evidence.items():
+            need(item["owner"] == USA_MIXED_OWNERS[name] and item["negative_sha256"] == byname[name]["negative_sha256"]
+                 and 0 <= item["negative_first_byte"] < byname[name]["original_bytes"], "wrong neighbor91 mixed owner evidence")
     old = len(prior_names)
     n = cfg["added"]
     new = old + n
@@ -347,6 +354,13 @@ def validate_native_proof(
         )
         if f.get("nonstandard_sdk_flags"):
             need(x.get("default_flags_rejected") is True, f"{batch['id']} {region} sdk default control {f['name']}")
+        if sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS):
+            need(x.get("sdk_o32_abi") == {
+                "before": "0x20000000", "original": "0x20001101", "after": "0x20001100",
+                "header_only": True, "native_bytes_and_relocations_unchanged": True,
+            }, f"{batch['id']} {region} SDK O32 ABI witness {f['name']}")
+        else:
+            need("sdk_o32_abi" not in x, f"{batch['id']} {region} unexpected SDK ABI witness {f['name']}")
     expected_abs = sorted(tuple(pair) for pair in cfg.get("guarded_abs", []))
     actual_abs = sorted((x["object"], x["symbol"]) for x in proof["guarded_abs_restorations"])
     need(actual_abs == expected_abs, f"{batch['id']} {region} guarded ABS mismatch: {actual_abs} != {expected_abs}")

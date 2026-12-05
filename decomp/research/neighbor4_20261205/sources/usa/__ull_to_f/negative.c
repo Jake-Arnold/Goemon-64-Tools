@@ -1,0 +1,1 @@
+float __ull_to_f(unsigned long long a) { return 0; }

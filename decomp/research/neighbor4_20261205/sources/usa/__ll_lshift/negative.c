@@ -1,0 +1,1 @@
+long long __ll_lshift(long long a,long long b) { return 0; }

@@ -20,6 +20,9 @@ import sys
 import traceback
 
 from decomp import batch_registry as regmod
+from decomp.research.neighbor4_20261205.flags_scope import (
+    USA_MIXED_OWNERS, sdk_flags_allowed, with_original_o32_flags,
+)
 from decomp import native251_promotion as native
 from decomp import usa_short72_promotion as short72
 from decomp.consolidated_batch_promotion import (
@@ -90,6 +93,12 @@ def run_single_region_trial(
     if neighbor233_mixed:
         from decomp.research.neighbor200_20261205 import mixed as batch233
 
+    neighbor91_mixed = namespace == "neighbor91" and region == "usa"
+    if namespace == "neighbor91" and base_commit != "1e86204930fa1c4dcb590e9dc5cade7b1532fbe2":
+        raise ValueError("neighbor91 requires its exact published #344 base")
+    if neighbor91_mixed:
+        from decomp.research.neighbor200_20261205 import mixed as batch233
+
     co = checkout.resolve()
     base = pristine.resolve()
     w = work.resolve()
@@ -137,7 +146,7 @@ def run_single_region_trial(
 
         for x in resolved_rows:
             assert x["region"] == region
-            assert x["flags"] == FLAGS or (x.get("nonstandard_sdk_flags") and x["flags"] in ALLOWED_SDK_FLAGS)
+            assert x["flags"] == FLAGS or (x.get("nonstandard_sdk_flags") and (x["flags"] in ALLOWED_SDK_FLAGS or sdk_flags_allowed(namespace, namespace, region, x, FLAGS)))
             assert _sha(Path(x["source"]).read_bytes()) == x["source_sha256"]
             assert _sha(Path(x["negative_source"]).read_bytes()) == x["negative_sha256"]
             assert _sha(rom[x["rom_offset"] : x["rom_offset"] + x["original_bytes"]]) == x["code_sha256"]
@@ -161,6 +170,8 @@ def run_single_region_trial(
                        if neighbor and region == "usa" else resolved_rows)
         if neighbor233_mixed:
             staged_rows = [x for x in resolved_rows if x["name"] not in batch233.MIXED]
+        if neighbor91_mixed:
+            staged_rows = [x for x in resolved_rows if x["name"] not in USA_MIXED_OWNERS]
         doc = (mixed[0].staged(co, region, resolved_rows) if mixed else
                stage_with_prefix(co, region, candidates=staged_rows, namespace=namespace))
         d["blocked"] = doc["blocked"]
@@ -223,6 +234,16 @@ def run_single_region_trial(
                     _run([co / "tools/ido-5.3/cc", *FLAGS, "-I" + str(inc), "-o", default_o, co / f["staged_path"]], co, w / (n + ".default.log"))
                     rec["default_flags_rejected"] = not exact(default_o, ref, f)
                     assert rec["default_flags_rejected"], "default flags also exact; use standard flags"
+                if sdk_flags_allowed(namespace, namespace, region, f, FLAGS):
+                    native_bits = obj.read_bytes()
+                    abi_bits = with_original_o32_flags(native_bits, ref.read_bytes())
+                    assert native_bits[:36] == abi_bits[:36] and native_bits[40:] == abi_bits[40:]
+                    obj.write_bytes(abi_bits)
+                    assert exact(obj, ref, f), "scoped ABI header restoration changed native instructions or relocs"
+                    rec["sdk_o32_abi"] = {
+                        "before": "0x20000000", "original": "0x20001101", "after": "0x20001100",
+                        "header_only": True, "native_bytes_and_relocations_unchanged": True,
+                    }
                 rec["flags"] = f["flags"]
             except (ValueError, AssertionError, KeyError, OSError, subprocess.CalledProcessError) as exc:
                 rec["error"] = str(exc)
@@ -255,6 +276,11 @@ def run_single_region_trial(
             obj, before = neighbor_adapter.retain_entry(co, w, uv, jobs, prior)
         if neighbor233_mixed:
             new_native, errors = batch233.apply(co, w, uv, jobs, resolved_rows, doc)
+            assert not errors
+            d["native"].extend(new_native)
+            d["staged"] = len(doc["functions"])
+        if neighbor91_mixed:
+            new_native, errors = batch233.apply(co, w, uv, jobs, resolved_rows, doc, owners=USA_MIXED_OWNERS)
             assert not errors
             d["native"].extend(new_native)
             d["staged"] = len(doc["functions"])

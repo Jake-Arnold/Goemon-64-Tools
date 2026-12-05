@@ -26,12 +26,12 @@ def render(template,n,code,pat):
         code=re.sub(r'^f32 func_80003E(?:10_4A10|A0_4AA0)[^\n]*$','',code,flags=re.M)
     return re.sub(pat,lambda _:code.strip(),template,count=1)
 
-def apply(co,w,uv,jobs,rows,doc,diagnose=False):
+def apply(co,w,uv,jobs,rows,doc,diagnose=False,*,owners=MIXED):
     w.mkdir(parents=True,exist_ok=True)
     ld=(co/".splat/usa/mnsg.ld").read_text()
     out=[];errors=[]
     mapping={x["name"]:x for x in rows}
-    for n,owner in MIXED.items():
+    for n,owner in owners.items():
         row=mapping[n];src=co/owner;obj=co/"build/usa"/(owner+".o")
         template=src.read_text();objdata=obj.read_bytes()
         before=object_evidence(obj)

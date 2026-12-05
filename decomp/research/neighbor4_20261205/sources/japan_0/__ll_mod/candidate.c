@@ -1,0 +1,1 @@
+long long __ll_mod(long long a,long long b) { long long r=a%b; if ((r<0 && b>0)||(r>0 && b<0)) r+=b; return r; }

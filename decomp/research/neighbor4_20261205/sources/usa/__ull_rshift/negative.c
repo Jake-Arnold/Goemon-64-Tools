@@ -1,0 +1,1 @@
+unsigned long long __ull_rshift(unsigned long long a,long long b) { return 0; }

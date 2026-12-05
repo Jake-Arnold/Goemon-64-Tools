@@ -1,5 +1,24 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 5 December 2026: 91-function fourth neighbor sweep
+
+Native G2 over published #344 adds **53 USA / 6,516 bytes** and
+**38 Japan-0 / 6,144 bytes**. Candidate totals: **4,511 C / 450,484 B /
+2,852 ASM** in USA; **4,608 C / 471,676 B / 2,768 ASM** in Japan-0.
+
+Both complete expanded and retail ROMs, all 7,376 original ELF function
+identities per region, named relocations, global symbols and exact ownership
+passed. All 91 changed-behavior controls were rejected. Two USA dialogue
+handlers preserve their entire original translation unit. Thirty SDK
+arithmetic helpers are scoped to the original MIPS3 flags; only the two
+independently verified ELF O32 ABI bits are restored for linking.
+No change to global flags, native instructions, relocations or comparison.
+The fifth sweep and the separate USA counterpart attempt are not included.
+
+[Sweep evidence and replay](decomp/research/neighbor4_20261205/README.md).
+Full hosted regression and branch routing on the exact tested merge tree
+remain required for publication.
+
 ## 5 December 2026: 233-function neighbor sweep
 
 Native G2 on published #343 adds **135 USA / 25,800 bytes** and **98

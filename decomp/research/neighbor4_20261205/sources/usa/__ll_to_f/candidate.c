@@ -1,0 +1,1 @@
+float __ll_to_f(long long a) { return (float)a; }
