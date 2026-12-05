@@ -72,6 +72,9 @@ def run_single_region_trial(
     uv: str,
     jobs: int,
 ) -> dict:
+    if namespace == "warp_literal_pools_20261205":
+        from decomp.research.warp_literal_pools_20261205 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "cutscene17k_dual_ref":
         from decomp.research.cutscene17k_20261204 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf)
@@ -261,6 +264,14 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    warp_dual_reference = args.namespace == "warp_literal_pools_20261205"
+    if warp_dual_reference:
+        from decomp.research.warp_literal_pools_20261205 import adapter
+        if not (args.batch_id == adapter.NAMESPACE and args.research_dir == adapter.RESEARCH_DIR
+                and args.base_commit == adapter.BASE and args.usa_snapshot and args.usa_pristine
+                and args.jp_snapshot and args.jp_pristine
+                and all((bdir / f"{r}-candidates.json").is_file() for r in adapter.SCOPE)):
+            parser.error("The fixed warp batch requires both exact original-region inputs")
     cutscene_dual_reference = args.namespace == "cutscene17k_dual_ref"
     if cutscene_dual_reference:
         from decomp.research.cutscene17k_20261204 import adapter
@@ -318,7 +329,7 @@ def main() -> None:
             "proof": proof_rel,
             "sdk_flags": sdk_flags,
         }
-        if cutscene_dual_reference:
+        if cutscene_dual_reference or warp_dual_reference:
             entry[region].update(relocs_before=proof["semantic_relocations_before"],
                                  relocs_after=proof["semantic_relocations_after"],
                                  relocation_sha=proof["semantic_relocation_sha256"])

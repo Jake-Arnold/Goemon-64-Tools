@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 5 December 2026: six verified warp helpers
+
+Three USA and three Japan-0 routines (356 original bytes per region) passed native current-baseline whole-ROM replay. Both retail and expanded images are byte-exact. Independently assembled named and local-pool references account for the six specific HI16/LO16 replacements in each region; all other relocations, function identities, and global metadata are unchanged. The six control sets rejected all 24 wrong input variants.
+
+Candidate totals: USA 4,029 C / 367,436 B / 3,334 ASM; Japan-0 4,352 C / 427,016 B / 3,024 ASM. Hosted full regression and branch routing are required before merge.
+
 ## 4 December 2026: fourteen cutscene direct callees on refreshed stable
 
 USA +10 (2,328 original bytes), Japan-0 +4 (844). Rebuilt both current regional predecessors, then replayed all fourteen pinned native IDO candidates and behavior-negative controls. Exact expanded and recompressed retail ROMs, 7,376 ELF function identities in each region, unchanged full named relocation sets, stable globals, and one-to-one ownership changes all verified. No compiler, acceptance or toolkit changes.

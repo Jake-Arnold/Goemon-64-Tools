@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 1330,
-    "accepted_original_C": 4349,
-    "accepted_original_bytes": 426660,
-    "asm_remaining": 3027,
+    "new_original_C": 1333,
+    "accepted_original_C": 4352,
+    "accepted_original_bytes": 427016,
+    "asm_remaining": 3024,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1390,7 +1390,8 @@
       "pr_cleanup_japan1",
       "cutscene17k_dual_ref",
       "texture_loader_dual_20261204",
-      "cutscene_callees14_20261204"
+      "cutscene_callees14_20261204",
+      "warp_literal_pools_20261205"
     ]
   }
 }
