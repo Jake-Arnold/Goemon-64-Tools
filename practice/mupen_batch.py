@@ -28,6 +28,7 @@ MAX_STEPS = 600
 MAX_CASES = 256
 MAX_STATE_BYTES = 32 * 1024 * 1024
 PATH_KEYS = ('rom', 'core', 'gfx', 'audio', 'input', 'rsp', 'data')
+CASE_ROLES = ('experiment', 'reference', 'control', 'candidate')
 
 
 def verify_state(path, rom):
@@ -119,7 +120,7 @@ def prepare_plan(plan, region):
     cases = list(raw_cases)
     if 'sweep' in plan:
         sweep = plan['sweep']
-        if not isinstance(sweep, dict) or not {'first','last','input'} <= set(sweep) or set(sweep)-{'first','last','input','assertions'}:
+        if not isinstance(sweep, dict) or not {'first','last','input'} <= set(sweep) or set(sweep)-{'first','last','input','assertions','role'}:
             raise ValueError('Sweep requires first, last and input')
         first,last = sweep['first'],sweep['last']
         if type(first) is not int or type(last) is not int or not 1 <= first <= last <= steps:
@@ -128,14 +129,14 @@ def prepare_plan(plan, region):
             raise ValueError('Sweep input must be buttons x y')
         sweep_rules=check_rules(sweep.get('assertions',common),names,steps)
         cases.extend({'name':f'sweep-{i}', 'timeline':[f'{i} {sweep["input"]}'],
-                      'assertions':sweep_rules} for i in range(first,last+1))
+                      'assertions':sweep_rules, 'role':sweep.get('role','experiment')} for i in range(first,last+1))
     if not 1 <= len(cases) <= MAX_CASES:
         raise ValueError('Expected 1..256 cases')
     import re
     result = []
     used = set()
     for case in cases:
-        if not isinstance(case, dict) or set(case)-{'name','timeline','assertions'}:
+        if not isinstance(case, dict) or set(case)-{'name','timeline','assertions','role'}:
             raise ValueError('Invalid case fields')
         name = case.get('name')
         if not isinstance(name,str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,63}',name) or name in used:
@@ -150,7 +151,10 @@ def prepare_plan(plan, region):
         rules=check_rules(case.get('assertions',common),names,steps)
         if not rules:
             raise ValueError('Every case requires outcome assertions')
-        result.append(dict(name=name, inputs=inputs, assertions=rules))
+        role=case.get('role','experiment')
+        if role not in CASE_ROLES:
+            raise ValueError('Unknown case role: expected experiment, reference, control or candidate')
+        result.append(dict(name=name, inputs=inputs, assertions=rules, role=role))
     return dict(region=region, watches=watches, initial=initial, cases=result)
 
 
@@ -310,9 +314,14 @@ def run_suite(args):
             except (subprocess.TimeoutExpired, OSError, ValueError, RuntimeError, TypeError, KeyError) as exc:
                 result=dict(status='error',error=str(exc))
             result['case']=case['name'];result['seconds']=round(time.monotonic()-started,3)
-            result['inputs']=case['inputs'];result['assertions']=case['assertions']
+            result['inputs']=case['inputs'];result['assertions']=case['assertions'];result['role']=case['role']
             (output/(case['name']+'.json')).write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
-            summary['cases'].append({k:result[k] for k in ('case','status','seconds')})
+            entry={k:result[k] for k in ('case','status','seconds','role')}
+            failures=result.get('failures',[])
+            entry['failure_count']=len(failures)
+            if failures:entry['first_failure']=failures[0]
+            if result['status']=='error':entry['error']=str(result.get('error','Unknown execution error'))[:500]
+            summary['cases'].append(entry)
             if result['status']!='error':
                 key=json.dumps(case['inputs'],sort_keys=True)
                 # Core frame numbers may differ between executions. Compare
@@ -324,7 +333,9 @@ def run_suite(args):
                     summary['repeat_checks'].append(dict(first=earlier,second=case['name'],identical=prior==digest))
                 else:
                     previous[key]=(case['name'],digest)
-            (output/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+            pending=output/'summary.json.tmp'
+            pending.write_text(json.dumps(summary,indent=2,allow_nan=False)+'\n')
+            pending.replace(output/'summary.json')
             print(case['name'],result['status'],flush=True)
     return 0 if (all(c['status']=='passed' for c in summary['cases'])
                  and all(c['identical'] for c in summary['repeat_checks'])) else 1

@@ -71,6 +71,14 @@ class BatchTests(unittest.TestCase):
                             ('assertions',[dict(step=1,watch='missing',equals=0)])]:
             p=plan();p[field]=value
             with self.subTest(field=field),self.assertRaises(ValueError):prepare_plan(p,'japan')
+    def test_explicit_case_roles_and_legacy_default(self):
+        p=plan()
+        self.assertEqual(prepare_plan(p,'japan')['cases'][0]['role'],'experiment')
+        p['cases'][0]['role']='control';p['sweep']['role']='candidate'
+        self.assertEqual([c['role'] for c in prepare_plan(p,'japan')['cases']],['control','candidate','candidate'])
+        p['sweep']['role']='confirmed'
+        with self.assertRaises(ValueError):prepare_plan(p,'japan')
+
     def test_state_header_region_and_hash(self):
         rom=b'\x80\x37\x12\x40'+bytes(12)
         with tempfile.TemporaryDirectory() as d:
@@ -129,6 +137,9 @@ class BatchTests(unittest.TestCase):
             self.assertEqual(state.read_bytes(),source)
             summary=json.loads((root/'results/summary.json').read_text())
             self.assertEqual([c['status'] for c in summary['cases']],['passed','error','passed'])
+            self.assertEqual([c['role'] for c in summary['cases']],['experiment']*3)
+            self.assertIn('error',summary['cases'][1])
+            self.assertFalse((root/'results/summary.json.tmp').exists())
             self.assertTrue(all(not p.exists() for p in configs))
 
     def test_all_and_missing_watch_fail_closed(self):

@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from practice.mupen_batch import PATH_KEYS
-from practice.mupen_batch_ui import BatchDialog, batch_command, default_state, sweep_plan, state_directory
+from practice.mupen_batch_ui import BatchDialog, batch_command, default_state, sweep_plan, state_directory, result_label, result_detail
 
 
 def example_plan():
@@ -20,6 +20,14 @@ def example_plan():
 
 
 class BatchLauncherTests(unittest.TestCase):
+    def test_labels_distinguish_evidence_and_errors(self):
+        for role, label in [('control','Control passed'),('reference','Reference matched'),('candidate','Candidate matched'),('experiment','Assertions passed')]:
+            self.assertEqual(result_label(dict(role=role,status='passed')),label)
+        self.assertEqual(result_label(dict(role='candidate',status='passed'),True),'Repeat mismatch')
+        self.assertEqual(result_label(dict(role='candidate',status='error')),'Execution error')
+        self.assertIn('not proof',result_detail(dict(status='passed')))
+        self.assertIn('observed 1',result_detail(dict(status='assertion_failed',first_failure=dict(watch='counter',step=5,expected=0,actual=1))))
+
     def test_sweep_retains_reference_and_initial_assertions(self):
         source = example_plan()
         plan, count = sweep_plan(source, '2', '6')
@@ -92,6 +100,8 @@ class BatchLauncherTests(unittest.TestCase):
                     popen.return_value.poll.return_value = 1
                     dialog.poll()
                     self.assertEqual(len(dialog.table.get_children()), 1)
+                    dialog.table.selection_set('reference');dialog.show_case()
+                    self.assertIn('not proof',dialog.case_detail.get())
                     self.assertIn('failed assertions', dialog.status.get())
                 dialog.win.destroy()
         finally:

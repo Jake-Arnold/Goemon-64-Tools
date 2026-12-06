@@ -51,6 +51,30 @@ def sweep_plan(plan, first, last):
     return result, len(prepared['cases'])
 
 
+def result_label(case, repeat_mismatch=False):
+    """Display evidence strength without claiming a verified gameplay outcome."""
+    if case['status'] == 'error':
+        return 'Execution error'
+    if repeat_mismatch:
+        return 'Repeat mismatch'
+    passed = case['status'] == 'passed'
+    labels = {'control': ('Control passed', 'Control failed'),
+              'reference': ('Reference matched', 'Reference mismatch'),
+              'candidate': ('Candidate matched', 'Candidate not matched')}
+    return labels.get(case.get('role'), ('Assertions passed', 'Assertions failed'))[not passed]
+
+
+def result_detail(case):
+    if case.get('error'):
+        return str(case['error'])
+    failure = case.get('first_failure')
+    if failure:
+        return (f"{case.get('failure_count', 1)} failed assertion(s). First: "
+                f"{failure['watch']} at step {failure['step']}: expected "
+                f"{failure['expected']}, observed {failure['actual']}")
+    return 'Assertions matched; not proof of a gameplay skip.' if case['status'] == 'passed' else 'See the case JSON for details.'
+
+
 class BatchDialog:
     def __init__(self, inspector):
         self.inspector = inspector
@@ -62,6 +86,7 @@ class BatchDialog:
         self.cancelled = False
         self.cancel_deadline = None
         self.case_count = 0
+        self.case_results = {}
         self.win = tk.Toplevel(inspector.root)
         self.win.title('Batch Experiments')
         self.win.transient(inspector.root)
@@ -89,10 +114,10 @@ class BatchDialog:
             entry.pack(side='left')
         self.details = ttk.Label(body, text='', wraplength=640)
         self.details.grid(row=4, column=0, columnspan=3, sticky='w')
-        self.table = ttk.Treeview(body, columns=('case', 'status', 'seconds'), show='headings', height=10)
-        for key in ('case', 'status', 'seconds'):
+        self.table = ttk.Treeview(body, columns=('case', 'role', 'status', 'seconds'), show='headings', height=10)
+        for key in ('case', 'role', 'status', 'seconds'):
             self.table.heading(key, text=key.title())
-            self.table.column(key, width=180 if key == 'case' else 120)
+            self.table.column(key, width={'case':160,'role':100,'status':190,'seconds':85}[key])
         self.table.grid(row=5, column=0, columnspan=2, sticky='nsew')
         scrollbar = ttk.Scrollbar(body, orient='vertical', command=self.table.yview)
         scrollbar.grid(row=5, column=2, sticky='ns')
@@ -101,8 +126,11 @@ class BatchDialog:
         self.output = tk.StringVar()
         ttk.Entry(body, textvariable=self.output, state='readonly').grid(row=6, column=0, columnspan=3, sticky='ew')
         ttk.Label(body, textvariable=self.status, wraplength=640).grid(row=7, column=0, columnspan=3, sticky='w')
+        self.case_detail = tk.StringVar(value='Select a case to inspect its assertion result.')
+        ttk.Label(body, textvariable=self.case_detail, wraplength=640).grid(row=8, column=0, columnspan=3, sticky='w')
+        self.table.bind('<<TreeviewSelect>>', self.show_case)
         actions = ttk.Frame(body)
-        actions.grid(row=8, column=0, columnspan=3, sticky='w')
+        actions.grid(row=9, column=0, columnspan=3, sticky='w')
         self.run_button = ttk.Button(actions, text='Run experiments', command=self.run)
         self.run_button.pack(side='left')
         self.cancel_button = ttk.Button(actions, text='Cancel run', command=self.cancel, state='disabled')
@@ -111,6 +139,11 @@ class BatchDialog:
         if self.plan_path.get():
             self.load_plan(self.plan_path.get())
         self.win.grab_set()
+
+    def show_case(self, event=None):
+        selected = self.table.selection()
+        case = self.case_results.get(selected[0]) if selected else None
+        self.case_detail.set(result_detail(case) if case else 'Select a case to inspect its assertion result.')
 
     def choose_state(self):
         if self.process is not None:
@@ -166,7 +199,9 @@ class BatchDialog:
             self.case_count = count
             self.run_button.configure(state='disabled')
             self.cancel_button.configure(state='normal')
+            self.case_results.clear()
             self.table.delete(*self.table.get_children())
+            self.show_case()
             self.status.set(f'Running {count} independent cases; native validation is experimental.')
             self.poll()
         except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError) as exc:
@@ -179,9 +214,15 @@ class BatchDialog:
         code = self.process.poll()
         try:
             summary = read_json(self.run_dir / 'results' / 'summary.json')
-            self.table.delete(*self.table.get_children())
+            mismatches = {name for check in summary.get('repeat_checks',[]) if not check['identical']
+                          for name in (check['first'],check['second'])}
             for case in summary['cases']:
-                self.table.insert('', 'end', values=(case['case'], case['status'], case['seconds']))
+                name = case['case']
+                self.case_results[name] = case
+                values = (name,case.get('role','experiment'),result_label(case,name in mismatches),case['seconds'])
+                if self.table.exists(name):self.table.item(name,values=values)
+                else:self.table.insert('', 'end', iid=name, values=values)
+            self.show_case()
             if code is None and not self.cancelled:
                 self.status.set(f"Completed {len(summary['cases'])}/{self.case_count} cases…")
         except (OSError, ValueError, KeyError, TypeError):
@@ -198,9 +239,9 @@ class BatchDialog:
         if self.cancelled:
             self.status.set('Run cancelled. Completed results retained; incomplete cases are not successes.')
         elif code == 0:
-            self.status.set('All plan assertions and repeat checks passed. Compare against gameplay evidence.')
+            self.status.set('All plan assertions and repeat checks passed. Candidate matches still require gameplay confirmation.')
         elif code == 1:
-            self.status.set('Finished with failed assertions, repeat differences or errors. Review individual cases.')
+            self.status.set('Finished with failed assertions, repeat differences or errors. Nonmatching sweep cases are expected; select a case for details.')
         else:
             detail = ''
             try:

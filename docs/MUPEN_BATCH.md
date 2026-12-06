@@ -1,4 +1,4 @@
-# Experimental native savestate batch replay (v0.11.100)
+# Experimental native savestate batch replay (v0.11.101)
 
 Phase 1 of automated glitch research. Source mode on Linux/macOS with the same Mupen64Plus **2.6.0** native core, graphics/audio/RSP libraries, shared data and compiled Goemon input plugin as [the native Frame Inspector](MUPEN_NATIVE.md). Uses its pure interpreter and disabled PI/SI randomization. The CLI starts a new process for each case; it neither attaches to nor alters a running GUI session. No Controller Pak, arbitrary RAM writes, headless graphics, parallelism or execution breakpoints in this phase.
 
@@ -9,7 +9,7 @@ Phase 1 of automated glitch research. Source mode on Linux/macOS with the same M
 3. Browse to your existing private JSON plan, such as a previously prepared bomb-skip plan. The region, case count, step count and existing sweep input are displayed. Adjust the inclusive first/last timing bounds if desired; the original common timeline, reference/control cases and all assertions are preserved. Do not shift frame-specific assertions implicitly.
 4. Press **Run experiments**. The private runner validates ROM/state/plan and starts a fresh process for each case. See incremental case status and duration in the table; cancel to stop the private process group. Completed results stay in the displayed private output folder beneath the selected configuration directory. The original state is not overwritten.
 
-A passed reference or control means its own assertions passed, not necessarily a successful skip. The launcher imports plans; it does not yet author arbitrary watches and assertions graphically or remember plan paths across toolkit restarts. Keep the configuration and experiment files outside the repository. No terminal commands are required for an imported plan. Native calibration is still outstanding.
+Select a result row to inspect the first failed assertion, failure count or execution error. Explicit plan roles distinguish controls, references and candidate matches; an identical-input repeat mismatch takes priority over an assertion match. A passed reference or control means its own assertions passed, not necessarily a successful skip. A candidate match is not a confirmed gameplay outcome. The launcher imports plans; it does not yet author arbitrary watches and assertions graphically or remember plan paths across toolkit restarts. Keep the configuration and experiment files outside the repository. No terminal commands are required for an imported plan. Native calibration is still outstanding.
 
 ## Inputs and reproducibility
 
@@ -25,12 +25,12 @@ An experiment plan is a JSON object. Example with illustrative read-only watch (
   "initial": [{"watch": "example", "equals": 0}],
   "timeline": ["20 A 0 0"],
   "assertions": [{"watch": "example", "step": "all", "equals": 0}],
-  "cases": [{"name": "neutral-control", "timeline": ["20 - 0 0"]}],
-  "sweep": {"first": 40, "last": 45, "input": "START 0 0"}
+  "cases": [{"name": "neutral-control", "role": "control", "timeline": ["20 - 0 0"]}],
+  "sweep": {"first": 40, "last": 45, "input": "START 0 0", "role": "candidate"}
 }
 ```
 
-The same watch syntax and input validation as the native inspector apply. Timeline entries are one-based, one core-frame sample each (not held until the next entry); all unspecified input is neutral. Cases overlay the common timeline at explicit steps, and may replace its assertions. `sweep` adds one case for each inclusive step, overlaying a single input; optional sweep-specific assertions may replace common assertions. Maximum 256 cases, 600 samples per case, 64 watches. Require at least one initial loaded-state assertion and at least one outcome assertion per case. Assertions use exact numeric equality at a specific sample, all samples (`all`), or at least one sample (`any`). An unavailable watch fails the assertion; a failed load, initial mismatch, extra callbacks, timeout or process exit is an error, not a skip. The `passed` status only means all specified assertions matched, not a verified speedrun outcome.
+The same watch syntax and input validation as the native inspector apply. Timeline entries are one-based, one core-frame sample each (not held until the next entry); all unspecified input is neutral. Cases overlay the common timeline at explicit steps, and may replace its assertions. `sweep` adds one case for each inclusive step, overlaying a single input; optional sweep-specific assertions may replace common assertions. Maximum 256 cases, 600 samples per case, 64 watches. Require at least one initial loaded-state assertion and at least one outcome assertion per case. Assertions use exact numeric equality at a specific sample, all samples (`all`), or at least one sample (`any`). An unavailable watch fails the assertion; a failed load, initial mismatch, extra callbacks, timeout or process exit is an error, not a skip. The `passed` status only means all specified assertions matched, not a verified speedrun outcome. Each explicit case and sweep may specify `role`: `control`, `reference`, `candidate` or `experiment` (default for legacy plans). These roles affect presentation only, not assertions or exit codes. The summary includes role, failure count and first failed assertion, and is atomically replaced after each case; all failures remain in the case JSON.
 
 Validate without native libraries:
 

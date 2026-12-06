@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.100 — Graphical native batch experiments
+# Goemon Speedrun Tools v0.11.101 — Native batch result classification
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.101 — Distinguish experiment candidates, controls and execution errors
+
+Batch plans may explicitly label cases and sweeps as `control`, `reference`, `candidate` or `experiment` (legacy default). Results display separate labels, repeat mismatches, and first failed assertion details. The incremental summary is replaced atomically; individual case reports retain every assertion. No candidate is declared a confirmed gameplay skip. First user-supplied Linux Japan-0 batch evidence: all eight cases completed; three identical timelines produced identical monitored values/polls, and only step 68 of 65–69 reached the alternative script. Gameplay confirmation and a repeat at step 68 remain outstanding.
 
 ## v0.11.100 — Batch Experiments in Frame Inspector (experimental)
 
