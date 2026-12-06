@@ -1,0 +1,102 @@
+"""ROM-free launcher tests; no Mupen core is launched."""
+import json
+from pathlib import Path
+import tempfile
+import tkinter as tk
+from types import SimpleNamespace
+import unittest
+from unittest.mock import patch
+
+from practice.mupen_batch import PATH_KEYS
+from practice.mupen_batch_ui import BatchDialog, batch_command, default_state, sweep_plan, state_directory
+
+
+def example_plan():
+    return dict(region='japan', steps=10, watches='example u32 80001000',
+                initial=[dict(watch='example', equals=0)],
+                assertions=[dict(watch='example', step='all', equals=0)],
+                timeline=['1 A 0 0'], cases=[dict(name='reference')],
+                sweep=dict(first=3, last=5, input='START 0 0'))
+
+
+class BatchLauncherTests(unittest.TestCase):
+    def test_sweep_retains_reference_and_initial_assertions(self):
+        source = example_plan()
+        plan, count = sweep_plan(source, '2', '6')
+        self.assertEqual(count, 6)
+        self.assertEqual(plan['initial'], source['initial'])
+        self.assertEqual(plan['assertions'], source['assertions'])
+        self.assertEqual(plan['cases'], source['cases'])
+        self.assertEqual(source['sweep']['first'], 3)
+        with self.assertRaises(ValueError):
+            sweep_plan(source, '0', '6')
+
+    def test_slot_preselection_and_cli_inheritance(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            directory = state_directory(root)
+            directory.mkdir(parents=True)
+            state = directory / 'Game.st4'
+            state.touch()
+            self.assertEqual(default_state(root, 4), str(state))
+            (directory / 'Other.st4').touch()
+            self.assertEqual(default_state(root, 4), '')
+            paths = {}
+            for key in PATH_KEYS:
+                p = root / key
+                p.touch()
+                paths[key] = str(p)
+            plan = root / 'plan.json'
+            plan.write_text(json.dumps(example_plan()))
+            command = batch_command(paths, str(state), str(plan), root / 'results')
+            for key in PATH_KEYS:
+                self.assertEqual(command[command.index('--' + key) + 1], paths[key])
+            self.assertNotIn('--config', command)
+            self.assertFalse((root / 'results').exists())
+
+    def test_dialog_import_run_and_results(self):
+        try:
+            root = tk.Tk()
+        except tk.TclError as exc:
+            self.skipTest(str(exc))
+        try:
+            root.withdraw()
+            with tempfile.TemporaryDirectory() as tmp:
+                directory = Path(tmp)
+                paths = dict(config=tk.StringVar(value=tmp))
+                for key in PATH_KEYS:
+                    p = directory / key
+                    p.touch()
+                    paths[key] = tk.StringVar(value=str(p))
+                state = directory / 'test.st0'
+                state.touch()
+                plan = directory / 'plan.json'
+                plan.write_text(json.dumps(example_plan()))
+                inspector = SimpleNamespace(root=root, paths=paths, process=None)
+                dialog = BatchDialog(inspector)
+                dialog.state.set(str(state))
+                dialog.load_plan(str(plan))
+                dialog.first.set('2')
+                dialog.last.set('4')
+                with patch('practice.mupen_batch_ui.subprocess.Popen') as popen:
+                    popen.return_value.poll.return_value = None
+                    dialog.run()
+                    self.assertIsNotNone(dialog.process)
+                    self.assertTrue(popen.call_args.kwargs['start_new_session'])
+                    saved = json.loads((dialog.run_dir / 'plan.json').read_text())
+                    self.assertEqual(saved['sweep']['first'], 2)
+                    results = dialog.run_dir / 'results'
+                    results.mkdir()
+                    (results / 'summary.json').write_text(json.dumps(dict(cases=[dict(case='reference', status='passed', seconds=1)])))
+                    dialog.win.after_cancel(dialog.timer)
+                    popen.return_value.poll.return_value = 1
+                    dialog.poll()
+                    self.assertEqual(len(dialog.table.get_children()), 1)
+                    self.assertIn('failed assertions', dialog.status.get())
+                dialog.win.destroy()
+        finally:
+            root.destroy()
+
+
+if __name__ == '__main__':
+    unittest.main()

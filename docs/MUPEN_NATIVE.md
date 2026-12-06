@@ -66,4 +66,4 @@ Pause and stop recording. Choose slot 0–9 (default 0); **Save state (F5)** or 
 
 ## Automated batch experiments
 
-See [native batch replay](MUPEN_BATCH.md). Batch execution stays isolated and scripted-only; physical provider, GUI writes and managed state jobs are not used in batch experiments.
+After saving a native state and stopping the interactive emulator, click **Batch Experiments** beside the state controls. Select an existing private plan and state, adjust the sweep bounds if needed, and run. The GUI reuses the configured native library paths and displays case results. See [native batch replay](MUPEN_BATCH.md). Batch execution stays isolated and scripted-only; physical provider, GUI writes and managed state jobs are not used in batch experiments.

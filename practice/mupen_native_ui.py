@@ -16,6 +16,7 @@ from tkinter import ttk, filedialog, messagebox
 
 from practice.mupen_native import write_trace, MAX_NATIVE_STEPS, MAX_TRACE_ROWS, MAX_WATCHES
 from practice.live_movement_ui import open_live_movement
+from practice.mupen_batch_ui import open_batch_dialog
 from practice.native_trace_wire import TraceReader
 from practice.mupen_input_build import default_input_path, request_input_build
 from practice.native_inspector_preferences import (inspector_preferences_path, load_editor_preferences,
@@ -118,6 +119,7 @@ class NativeFrameUi:
         ttk.Button(statebar,style='Inspector.TButton',text='Save state (F5)',command=lambda:self.state_action('save_state')).pack(side='left')
         ttk.Button(statebar,style='Inspector.TButton',text='Load state (F7)',command=lambda:self.state_action('load_state')).pack(side='left')
         ttk.Button(statebar,style='Inspector.TButton',text='Recover latest trace',command=self.copy_recovered).pack(side='left')
+        ttk.Button(statebar,style='Inspector.TButton',text='Batch Experiments',command=lambda:open_batch_dialog(self)).pack(side='left')
         self.state_bindings=[(key,self.root.bind(key,lambda e,op=op:self.state_hotkey(e,op),add='+')) for key,op in (('<F5>','save_state'),('<F7>','load_state'))]
         ttk.Label(body,textvariable=self.status,wraplength=990).pack(anchor='w')
         self.buttons={b:tk.BooleanVar() for b in BUTTONS}
@@ -258,6 +260,9 @@ class NativeFrameUi:
 
     def start(self):
         if self.closed or self.process is not None:return
+        batch = getattr(self, 'batch_dialog', None)
+        if batch is not None and batch.win.winfo_exists():
+            self.status.set('Close Batch Experiments before launching the interactive emulator');return
         try:
             if self._using_default_input():
                 future=request_input_build()
@@ -647,6 +652,11 @@ class NativeFrameUi:
         # Tk can destroy the parent without invoking a window protocol.
         # This is idempotent and leaves an unrelated toolkit root untouched.
         if self.closed:return
+        batch = getattr(self, 'batch_dialog', None)
+        if batch is not None:
+            try:
+                if batch.win.winfo_exists():batch.win.destroy()
+            except tk.TclError:pass
         self.save_editor_settings()
         self._cancel_render()
         self.closed=True

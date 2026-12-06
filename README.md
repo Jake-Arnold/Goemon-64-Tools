@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.99 — Integrated native experiments and direct frame controls
+# Goemon Speedrun Tools v0.11.100 — Graphical native batch experiments
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.100 — Batch Experiments in Frame Inspector (experimental)
+
+Save a native state, stop the interactive emulator, and open **Batch Experiments** beside the state controls. The launcher inherits ROM/core/plugin paths, preselects a unique managed slot, imports an existing private JSON experiment plan, permits editing its timing-sweep bounds and displays completed case results. No terminal command or repeat emulator setup is required. Initial-state guards, reference/control cases and outcome assertions remain intact. Private results and logs are written beneath the selected config directory. The CLI remains available; this is a launcher, not a full graphical assertion editor. Live native replay calibration is still outstanding. See [batch replay](docs/MUPEN_BATCH.md).
 
 ## v0.11.99 — Direct next-frame input and live mapped Unlocks (experimental)
 
