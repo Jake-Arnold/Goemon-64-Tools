@@ -1,0 +1,2 @@
+typedef struct{char a[0x64];unsigned char blink;} Pose; typedef struct{char pad[0x18];Pose *p;char pad1[0x14];unsigned char flags;char pad2[0xa3];unsigned char ticks;} Actor;extern unsigned short D_800C7A78;
+int func_801D9CE8_595BF8(Actor *a){Pose *p=a->p;if(a->ticks){a->flags&=~1;a->flags|=4;if(!(D_800C7A78&1))p->blink=0;else p->blink=1;if(--a->ticks<=0){a->ticks=0;a->flags&=~4;a->flags|=1;p->blink=0;}return 1;}return 0;}
