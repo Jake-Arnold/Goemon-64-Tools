@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.90 — Unified Frame Inspector
+# Goemon Speedrun Tools v0.11.91 — Experimental native batch replay
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.91 — Experimental native batch replay
+
+The source-mode `practice.mupen_batch` CLI runs isolated Mupen64Plus 2.6.0 native v1.9 savestate experiments with typed initial-state checks, 1–600 core frames, explicit input timelines, single-input timing sweeps and per-case assertions. Fresh private process/config for every case; no arbitrary memory writes or change to the interactive Frame Inspector. See [batch replay](docs/MUPEN_BATCH.md). Synthetic verification is not a live emulator acceptance result.
 
 ## v0.11.90 — Unified Frame Inspector
 

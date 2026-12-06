@@ -1,3 +1,8 @@
+## 6 December 2026 — v0.11.91 experimental native batch replay
+
+- Source-only toolkit candidate from authenticated `stable/toolkit@16356a1f98769a055fbd0a2dfa9d6c9ca9e0a6ea`, workflow archive 15926787487. CLI supports native v1.9 state/ROM identity guard, load-completion callback, initial read-only assertions, one fresh process/config per attempt, 600 core-frame samples, 256 cases, single-input sweeps, exact/all/any assertions, private per-case reports, bounded process timeout and provenance hashes. No new RAM fields or writes; existing GUI unchanged. No parallel/headless claims. Upstream 2.6.0 code confirms interrupt-driven asynchronous loads; no paused reload or unrecorded warm-up frame.
+- Local tests: 29 focused batch/native/version/Project64 tests and 9 native Tk tests under Xvfb passed; actual private Japan retail ROM and original slot-4 state header/8 initial fields checked; both known-replay inputs and assertions and the broader step-67 sweep rules agree with the prior 360-sample no-Pak recording (offline comparison, not a new replay); source-only plan validation, Python compilation and whitespace check passed. Parent validates child trace completeness and compares identical input trials; mock timeout recovers and preserves original state. Live native core/plugins unavailable in this environment; original gameplay replay, speed, and same-session configuration parity NOT TESTED. Shell GitHub DNS unavailable. Next: publish candidate for review, run hosted checks, compare exact known Bomb Skip timeline twice and negative controls on user's Linux core. Keep private states and traces outside Git. No decomp change.
+
 ## 30 November 2026 — Google Drive source archive mirror
 
 ## 5 December 2026: make the Toolkit address import reproducible
