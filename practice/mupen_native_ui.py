@@ -27,6 +27,7 @@ JP_CONTROLLER_WATCHES = '\n'.join(f'{name} {kind} @research:controller_japan_{na
     ('combined_magnitude','f32'),('combined_x','f32'),('combined_y','f32')))
 
 from practice.pj64_frame_control import BUTTONS, controller_input, parse_inputs
+from practice.frame_step_buttons import build_frame_input_controls, next_input
 from practice.version import DISPLAY_VERSION
 
 
@@ -108,7 +109,6 @@ class NativeFrameUi:
         extra=ttk.Frame(body);extra.pack(fill='x')
         for label,op in [('Record / stop','record'),('Clear trace','clear')]:
             ttk.Button(extra,style='Inspector.TButton',text=label,command=lambda op=op:self.control(op)).pack(side='left')
-        self.mini_button=ttk.Button(extra,style='Inspector.TButton',text='Unlock Mini Ebisumaru (JP)',command=self.unlock_mini,state='disabled');self.mini_button.pack(side='left')
         ttk.Button(extra,style='Inspector.TButton',text='Copy trace',command=self.copy_trace).pack(side='left')
         ttk.Button(extra,style='Inspector.TButton',text='Movement Inspector',command=self.open_movement).pack(side='left')
         statebar=ttk.Frame(body);statebar.pack(fill='x')
@@ -120,14 +120,13 @@ class NativeFrameUi:
         ttk.Button(statebar,style='Inspector.TButton',text='Recover latest trace',command=self.copy_recovered).pack(side='left')
         self.state_bindings=[(key,self.root.bind(key,lambda e,op=op:self.state_hotkey(e,op),add='+')) for key,op in (('<F5>','save_state'),('<F7>','load_state'))]
         ttk.Label(body,textvariable=self.status,wraplength=990).pack(anchor='w')
-        row=ttk.Frame(body); row.pack(fill='x')
         self.buttons={b:tk.BooleanVar() for b in BUTTONS}
-        for b,var in self.buttons.items():ttk.Checkbutton(row,style='Inspector.TCheckbutton',text=b,variable=var).pack(side='left')
+        self.next_buttons=build_frame_input_controls(body,self.buttons,self.step_once)
         row=ttk.Frame(body);row.pack(fill='x')
         self.x=tk.StringVar(value='0');self.y=tk.StringVar(value='0');self.n=tk.StringVar(value='1')
         for name,var in [('X',self.x),('Y',self.y),('Steps',self.n)]:
             ttk.Label(row,text=name).pack(side='left');ttk.Entry(row,style='Inspector.TEntry',textvariable=var,width=5).pack(side='left')
-        ttk.Button(row,style='Inspector.TButton',text='Step +1',command=lambda:self.step(1)).pack(side='left')
+        ttk.Button(row,style='Inspector.TButton',text='Step defaults +1',command=lambda:self.step(1)).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Run timeline',command=self.step).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Export CSV / JSON',command=self.export).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Compare JSON',command=self.compare).pack(side='left')
@@ -364,18 +363,6 @@ class NativeFrameUi:
         if op=='load_state' and not messagebox.askyesno('Load savestate?', 'Restore this slot? Current gameplay and the active trace will be replaced. The latest trace checkpoint remains recoverable. Applied watches are retained; relocated or ambiguous player presets require Locate Player again.',parent=self.root):return
         self.control(op,slot=slot,confirm=True)
 
-    def unlock_mini(self):
-        r=self.report
-        if not self.process or not r or not r.get('capabilities',{}).get('mini_unlock'):
-            self.status.set('Mini Ebisumaru unlock requires Japan-0 and Mupen64Plus 2.6.0');return
-        if r['state']!=3 or r['recording']:
-            self.status.set('Pause and stop recording before unlocking');return
-        if r['rows']:
-            self.status.set('Export and clear the trace before unlocking');return
-        if messagebox.askyesno('Unlock Mini Ebisumaru',
-                'Only use this after entering normal gameplay. Advance one neutral core frame and grant the miniature ability? This changes the in-game unlock, not the active form.',parent=self.root):
-            self.control('unlock_mini',confirm=True)
-
     def controller_preset(self):
         if self.report and self.process and self.report['region']!='japan':
             self.status.set('JP controller preset requires Japan-0');return
@@ -413,6 +400,15 @@ class NativeFrameUi:
             replace=messagebox.askyesno('Replace watch set?', 'Export the trace first. Locate Player and replace watches and clear trace?',parent=self.root)
             if not replace:return
         self.control('locate_player',replace_trace=replace)
+
+    def step_once(self,button):
+        """Direct input always advances exactly one paused core boundary."""
+        if not self.process or not self.report or self.report.get('state')!=3:
+            self.status.set('Pause before sending a next-frame input');return
+        try:
+            sample=next_input(button,self.x.get(),self.y.get())
+            self.control('step',inputs=[sample])
+        except ValueError as exc:self.status.set(str(exc))
 
     def step(self,n=None):
         try:
@@ -540,7 +536,7 @@ class NativeFrameUi:
                 completed=self.inflight
                 self.busy=False;self.inflight=None
                 if kind=='exit':
-                    self.process=None;self.managed_ram=None;self.session_rom=None;self.pending=None;self.protocol_failed=False;self.start_button.state(['!disabled']);self.mini_button.state(['disabled']);self.watches.configure(state='normal');self.set_setup_visible(True);self.status.set(self.last_error or payload)
+                    self.process=None;self.managed_ram=None;self.session_rom=None;self.pending=None;self.protocol_failed=False;self.start_button.state(['!disabled']);self.watches.configure(state='normal');self.set_setup_visible(True);self.status.set(self.last_error or payload)
                 elif not payload['ok']:
                     self.last_error=payload['error']
                     if 'report' in payload:
@@ -563,10 +559,6 @@ class NativeFrameUi:
                         self.save_editor_settings()
                     if previous and previous['watches']!=r['watches']:
                         self.reference=None;self.last_render=None
-                    can_unlock=r.get('capabilities',{}).get('mini_unlock') and r['state']==3 and not r['recording']
-                    self.mini_button.state(['!disabled'] if can_unlock else ['disabled'])
-                    unlocked=r.get('mini_unlock')
-                    notice=('Mini Ebisumaru ability granted (verified RAM readback)' if unlocked and unlocked['changed'] else 'Mini Ebisumaru ability already unlocked' if unlocked else '')
                     state={1:'Starting / stopped',2:'Running',3:'Paused'}.get(r['state'],'Unknown')
                     errors=r.get('watch_errors',{})
                     diagnostic=(f"{len(errors)} watch(s) unavailable: "+'; '.join(f'{k}: {v}' for k,v in list(errors.items())[:2])) if errors else ''
@@ -575,7 +567,7 @@ class NativeFrameUi:
                         diagnostic='Saved player watches: pause and Locate Player again.'
                     job_notice=('Unacknowledged savestate job; stop and relaunch' if r.get('state_job_pending') else r.get('state_job_notice',''))
                     recovery_notice=('Trace checkpoint failed: '+r['recovery_error'] if r.get('recovery_error') else '')
-                    self.status.set(f"{r['region']} | {state} | core callback {r['serial']} | {len(r['watches'])}/{MAX_WATCHES} watches | {len(r['rows'])}/{MAX_TRACE_ROWS} captured | {r.get('input_mode','scripted')} input | recording {r['recording']}{player} | {r.get('ram_reader','')} | {self.last_error or r['error'] or job_notice or diagnostic or notice or recovery_notice}");self.render()
+                    self.status.set(f"{r['region']} | {state} | core callback {r['serial']} | {len(r['watches'])}/{MAX_WATCHES} watches | {len(r['rows'])}/{MAX_TRACE_ROWS} captured | {r.get('input_mode','scripted')} input | recording {r['recording']}{player} | {r.get('ram_reader','')} | {self.last_error or r['error'] or job_notice or diagnostic or recovery_notice}");self.render()
         except queue.Empty:pass
         if self.process and self.busy and not self.protocol_failed and not self.stalled and self.last_activity and time.monotonic()-self.last_activity>20:
             self.stalled=True;self.pending=None
@@ -603,7 +595,7 @@ class NativeFrameUi:
         loop or other UI callbacks). Status polling may already be in flight.
         A bounded wait never retries a command whose outcome is unknown.
         """
-        if op not in ('live_edit','scene_reload'):
+        if op not in ('live_edit','scene_reload','mapped_unlocks'):
             raise ValueError('Unknown managed action')
         owner=self.process; generation=self.generation
         if not owner or self.closed or self.stalled or self.protocol_failed or self.pending:

@@ -64,6 +64,38 @@ def execute_action(core, action):
         if before != data:
             ram.write_guest(address, data)
         return {'changed': before != data}
+    if action.get('op') == 'mapped_unlocks':
+        # Reuse the ordinary Unlocks tab's reviewed mappings, normalization
+        # and byte/bit readback. No guest address is supplied by the client.
+        from practice.unlocks import UNLOCKS
+        from practice.region_unlocks import (japan_unlock_lead,
+            japan_unlock_wire_value, write_japan_unlock)
+        if set(action) != {'op', 'changes'}:
+            raise ValueError('Invalid mapped unlock fields')
+        changes = action['changes']
+        if not isinstance(changes, list) or not 1 <= len(changes) <= len(UNLOCKS):
+            raise ValueError('Invalid mapped unlock count')
+        by_slug = {item.slug: item for item in UNLOCKS}
+        validated = []
+        seen = set()
+        for change in changes:
+            if (not isinstance(change, list) or len(change) != 2
+                    or not isinstance(change[0], str) or type(change[1]) is not int):
+                raise ValueError('Expected mapped unlock name and integer value')
+            slug, target = change
+            if slug not in by_slug or slug in seen:
+                raise ValueError('Unknown or duplicate mapped unlock')
+            seen.add(slug)
+            item = by_slug[slug]
+            lead = japan_unlock_lead(item)
+            if lead is None or lead.width != 1:
+                raise ValueError('Unmapped Japanese unlock')
+            japan_unlock_wire_value(item, target)
+            ram.read_guest(lead.address, 1)
+            validated.append((item, target))
+        changed = sum(write_japan_unlock(ram, item, target)
+                      for item, target in validated)
+        return dict(changed=changed, total=len(validated))
     if action.get('op') == 'scene_reload':
         if set(action) != {'op','destination','context','spawn','target_character'}:
             raise ValueError('Invalid scene reload fields')

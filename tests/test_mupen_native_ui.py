@@ -91,13 +91,36 @@ class NativeUiTests(unittest.TestCase):
         ui.report=dict(watches=[],rows=[]);ui.reference={'rows':[]};ui.generation=1
         ui.events.put((1,'report',{'ok':True,'report':dict(watches=[dict(name='raw_x')],rows=[],region='japan',state=3,serial=1,recording=False,error='')}))
         ui.drain();self.assertIsNone(ui.reference)
-    def test_mini_unlock_confirmation_and_command(self):
+    def test_next_buttons_advance_one_frame_without_timeline_or_held_defaults(self):
         ui=self.ui;stream=io.StringIO();ui.process=SimpleNamespace(stdin=stream)
-        ui.report=dict(state=3,recording=False,rows=[],capabilities=dict(mini_unlock=True))
-        with patch('practice.mupen_native_ui.messagebox.askyesno',return_value=False):ui.unlock_mini()
-        self.assertEqual(stream.getvalue(),'')
-        with patch('practice.mupen_native_ui.messagebox.askyesno',return_value=True):ui.unlock_mini()
-        self.assertEqual(json.loads(stream.getvalue()),dict(op='unlock_mini',confirm=True));ui.process=None
+        ui.report=dict(state=3,recording=True)
+        ui.timeline.insert('1.0','not a valid timeline')
+        ui.buttons['Z'].set(True);ui.x.set('40');ui.y.set('-20')
+        self.assertFalse(hasattr(ui,'mini_button'))
+        ui.next_buttons['A'].invoke()
+        self.assertEqual(json.loads(stream.getvalue()),dict(op='step',inputs=[dict(NEUTRAL,buttons=0x8000,x=40,y=-20)]))
+        self.assertTrue(ui.busy)
+        ui.busy=False;ui.inflight=None
+        ui.next_buttons[None].invoke()
+        self.assertEqual(json.loads(stream.getvalue().splitlines()[-1]),dict(op='step',inputs=[NEUTRAL]))
+        ui.busy=False;ui.inflight=None;ui.report['state']=2
+        ui.next_buttons['START'].invoke()
+        self.assertEqual(len(stream.getvalue().splitlines()),2)
+        self.assertIn('Pause',ui.status.get());ui.process=None
+
+    def test_project64_next_button_uses_current_boundary_token(self):
+        from practice.pj64_frame_ui import PJ64FrameUiMixin
+        calls=[]
+        ui=SimpleNamespace(frame_last=dict(ready=True,epoch=2,count=10,generation=3),
+            frame_x=SimpleNamespace(get=lambda:'0'),frame_y=SimpleNamespace(get=lambda:'0'),
+            frame_status=SimpleNamespace(set=lambda value:None),
+            _frame_request=lambda op,**fields:calls.append((op,fields)))
+        PJ64FrameUiMixin._frame_step_once(ui,'START')
+        self.assertEqual(calls,[('step',dict(epoch=2,count=10,generation=3,
+            inputs=[dict(NEUTRAL,buttons=0x1000)]))])
+        ui.frame_last['ready']=False
+        PJ64FrameUiMixin._frame_step_once(ui,'A')
+        self.assertEqual(len(calls),1)
 
     def test_locate_player_populates_editor_and_shows_read_diagnostics(self):
         ui=self.ui;stream=io.StringIO();ui.process=SimpleNamespace(stdin=stream)
@@ -152,7 +175,7 @@ class NativeUiTests(unittest.TestCase):
         self.assertEqual(len(ui.table.get_children()),100);self.assertIsNotNone(ui.render_job)
         ui.select_all_trace();ui.copy_trace(selected=True)
         clip=self.root.clipboard_get().splitlines()
-        self.assertEqual(len(clip),601);self.assertEqual(clip[0],'serial\tframe\tpolls\tbuttons\tx\ty\taction')
+        self.assertEqual(len(clip),601);self.assertEqual(clip[0],'serial\tframe\tpolls\tbuttons\tx\ty\tinput_source\taction')
         self.assertEqual(clip[-1].split('\t')[:2],['600','599'])
         previous=ui.table.get_children();ui.report=dict(watches=[w],rows=[row(i) for i in range(650)]);ui.render()
         self.assertEqual(ui.table.get_children()[:100],previous)

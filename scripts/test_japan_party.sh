@@ -51,6 +51,8 @@ esac
   tests.test_mupen_native \
   tests.test_mupen_batch \
   tests.test_native_live_actions \
+  tests.test_native_mapped_unlocks \
+  tests.test_frame_step_buttons \
   tests.test_movement_diagnostics \
   tests.test_live_movement \
   tests.test_native_trace_wire \
@@ -131,6 +133,7 @@ fi
 if command -v xvfb-run >/dev/null 2>&1; then
   xvfb-run -a timeout --signal=TERM --kill-after=5s "${GUI_TIMEOUT_SECONDS}s" "${PYTHON}" -m tests.gui_smoke_runner \
     tests.test_mupen_native_ui \
+    tests.test_frame_step_buttons \
     tests.test_japanese_fields_ui \
     tests.test_japanese_scene_probe_ui \
     tests.test_japanese_party_controls_ui \

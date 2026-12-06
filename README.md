@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.98 — Integrated native experiments and Frame Inspector usability
+# Goemon Speedrun Tools v0.11.99 — Integrated native experiments and direct frame controls
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.99 — Direct next-frame input and live mapped Unlocks (experimental)
+
+Click A, B, Start, a direction or another controller button to submit exactly one paused boundary; Neutral releases both buttons and stick. Held/combination defaults remain under an expandable control, and the timeline remains available. Project64 steps are bridge boundaries, not necessarily native game frames. Linux managed Japan-0 Unlocks now uses the existing mapped writes at the next core callback while running, with recording stopped. The dedicated Mini Ebisumaru shortcut is removed from Frame Inspector; use the normal Unlocks tab. No new memory addresses or automatic writes. Live validation pending.
 
 ## v0.11.98 — Consolidated native experiments (experimental)
 
@@ -36,7 +40,7 @@ Core 2.6.0 uses its native RDRAM word API regardless of debugger capability. Pau
 
 ## v0.11.91 — Physical controller and managed Japan RAM (experimental)
 
-The source toolkit automatically builds or refreshes the bundled Goemon input plugin at startup using the installed SDK/compiler. Discover the stock SDL input provider, then use **Play with controller** for ordinary gameplay. Pause and Step/Run timeline to return to exclusive scripted input. Linux Japan-0 sessions with core 2.6.0 can use Dashboard → Connect to game (Mupen64Plus or Auto, PID blank) to attach the inspector-owned child without external PID discovery. One-shot Live Memory edits and Scene Explorer warps are supported at native frame boundaries with recording stopped; mapped unlock edits still require pause, and continuous freezes remain unavailable. USA and macOS Dashboard attachment are not implemented. See [native setup](docs/MUPEN_NATIVE.md).
+The source toolkit automatically builds or refreshes the bundled Goemon input plugin at startup using the installed SDK/compiler. Discover the stock SDL input provider, then use **Play with controller** for ordinary gameplay. Pause and Step/Run timeline to return to exclusive scripted input. Linux Japan-0 sessions with core 2.6.0 can use Dashboard → Connect to game (Mupen64Plus or Auto, PID blank) to attach the inspector-owned child without external PID discovery. One-shot Live Memory edits and Scene Explorer warps are supported at native frame boundaries with recording stopped; mapped Unlocks also support running callback-side edits in v0.11.99; continuous freezes remain unavailable. USA and macOS Dashboard attachment are not implemented. See [native setup](docs/MUPEN_NATIVE.md).
 
 ## v0.11.90 — Unified Frame Inspector
 

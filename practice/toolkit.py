@@ -854,6 +854,16 @@ class Toolkit(DialogueRegionMixin, DialogueMixin, UpdaterMixin, ReportsMixin, Ja
         for item, _target in changes:
             if japan_unlock_lead(item) is None:
                 raise ValueError(f'{item.label}: Japanese address unknown')
+        process = getattr(self, 'process', None)
+        if isinstance(process, ManagedNativeRam):
+            ui = getattr(self, 'native_frame_ui', None)
+            if ui is None or ui.process is not process.owner:
+                raise RuntimeError('Managed native session changed; reconnect')
+            if not ui.manual_edits_paused():
+                self._japan_writable_reader(process, self.jp_rdram)
+                result = ui.request_live_action('mapped_unlocks',
+                    changes=[[item.slug, target] for item, target in changes])
+                return result['changed'], result['total']
         host = self._open_japan_manual_writer()
         try:
             attached = self.jp_rdram

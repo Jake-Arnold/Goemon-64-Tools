@@ -468,7 +468,7 @@ class Inspector:
         self.state_job_notice=''
         if op in ('save_state','load_state'):
             run_state_job(self,op,q.get('slot'),q.get('confirm',False))
-        elif op in ('live_edit','scene_reload'):
+        elif op in ('live_edit','scene_reload','mapped_unlocks'):
             run_action(self,q)
         elif op=='pause':
             if self.state!=PAUSED: self.core.cmd(PAUSE); self.wait(lambda:self.state==PAUSED)
