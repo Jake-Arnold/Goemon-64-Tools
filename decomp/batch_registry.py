@@ -319,6 +319,9 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "neighbor26" and region == "usa":
         from .research.neighbor8_20261205.inherited_label import validate_published_label
         validate_published_label(root, byname.values(), proof)
+    if batch["id"] == batch["namespace"] == "stock145" and region == "usa":
+        from .research.stock145_20261206.inherited_label import validate_stock145_label
+        validate_stock145_label(root, byname.values(), proof)
     old = len(prior_names)
     n = cfg["added"]
     new = old + n

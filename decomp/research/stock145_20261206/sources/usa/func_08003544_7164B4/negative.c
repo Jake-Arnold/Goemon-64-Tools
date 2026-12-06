@@ -1,0 +1,2 @@
+typedef unsigned char U8; typedef unsigned short U16; typedef struct { U8 pad[8]; float x,y,z; U16 pitch,yaw; } Pose; typedef struct { U8 head[0x18]; Pose *p; U8 rest[0xd4-0x1c]; U16 spanZ,spanX; } Actor; extern double D_08003F10_716E80;
+void func_08003544_7164B4(Actor *obj,Pose *out,int i){ Pose *p=obj->p; out->x=p->x + (obj->spanX*3 - 0x300)*1.5 - ((obj->spanX-0x100)*i)*1.5; out->y=p->y+(i*D_08003F10_716E80)*100.0; out->z=p->z + (obj->spanZ*3 - 0x300)*1.5 - ((obj->spanZ-0x100)*i)*1.5; out->yaw=(i*48)&511;}

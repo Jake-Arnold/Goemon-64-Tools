@@ -1,5 +1,19 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 6 December 2026: 145-function USA verified batch
+
+Native G2 against published #349 adds **145 USA / 31,804 bytes**.
+Candidate totals: **4,809 C / 516,876 B / 2,554 ASM** USA. Japan-0
+is unchanged at **4,681 C / 489,376 B / 2,695 ASM**.
+
+USA retail and expanded ROMs are byte-exact. Function identities, named
+semantic relocations, stable globals and exact ownership match. All 145
+changed-source controls reject. One USA function with an interior symbol
+type change remains ASM, and the Japan-0 candidates are not part of this
+batch. Hosted ROM-free regression and branch routing remain required.
+
+[Sources and verification](decomp/research/stock145_20261206/README.md).
+
 ## 5 December 2026: 26-function eighth neighbor sweep
 
 Native G2 against published #348 adds **16 USA / 4,548 bytes** and

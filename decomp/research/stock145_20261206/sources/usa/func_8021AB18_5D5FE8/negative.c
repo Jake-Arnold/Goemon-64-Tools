@@ -1,0 +1,2 @@
+typedef struct {char p[0x4c];unsigned char kind;} Contact; typedef struct {char p[0x18];void *position;char more[0x1c];Contact *contact;} Actor; extern void func_80038BC8_397C8(unsigned int); extern char func_8000F420_10020[];extern char D_8020CBF0_5C8B00[];
+void func_8021AB18_5D5FE8(Actor *a){Contact *h=a->contact; void *pos=a->position; int k; if(h){ k=h->kind; if(k==0x19||k==0x23||k==0x24||k==0x1a){ func_80038BC8_397C8(0x222);}else{((void (*)(int,void *,void *,float))func_8000F420_10020)(0x24f,D_8020CBF0_5C8B00,pos,400.0f);}}}
