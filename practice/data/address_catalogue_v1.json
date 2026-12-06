@@ -10209,6 +10209,85 @@
       "width": 1
     },
     {
+      "address": "0x80201514",
+      "aliases": [],
+      "category": "engine_state",
+      "confidence": "research_observed",
+      "confidence_sources": [
+        {
+          "confidence": "research_observed",
+          "evidence": "Independent original ROM MIPS references: 801D0DA0-B0, 801D1374, 80019650.",
+          "source_id": "research:movement_japan_task_slot_20261129"
+        }
+      ],
+      "context": "Player overlay pointer slot; value is dynamic and lifecycle/overlay identity must be validated.",
+      "control": null,
+      "counterpart": "0x801FC604",
+      "data_type": "u32",
+      "discovered": "2026-11-29",
+      "endian": "big",
+      "evidence": "Independent original ROM MIPS references: 801D0DA0-B0, 801D1374, 80019650.",
+      "id": "research:movement_japan_task_slot_20261129",
+      "id_aliases": [],
+      "live_readable": false,
+      "mask": null,
+      "mips_refs": [
+        "801D0DA0-B0",
+        "801D1374",
+        "80019650"
+      ],
+      "name": "Player task pointer slot (japan)",
+      "owner": "Player overlay movement research",
+      "region": "japan",
+      "revision": "NG5J-0",
+      "signed": false,
+      "source_revision": "e1b813d8ca7300d8d161a10e1ea56f0f5e1f7c72",
+      "sources": [
+        "decomp/research/movement_field_evidence_20261129/README.md"
+      ],
+      "updated": "2026-11-29",
+      "width": 4
+    },
+    {
+      "address": "0x8020151C",
+      "aliases": [],
+      "category": "engine_state",
+      "confidence": "research_observed",
+      "confidence_sources": [
+        {
+          "confidence": "research_observed",
+          "evidence": "Independent original ROM MIPS references: 801D0DDC-E8, 801D1BD8.",
+          "source_id": "research:movement_japan_object_slot_20261129"
+        }
+      ],
+      "context": "Player overlay pointer slot; value is dynamic and lifecycle/overlay identity must be validated.",
+      "control": null,
+      "counterpart": "0x801FC60C",
+      "data_type": "u32",
+      "discovered": "2026-11-29",
+      "endian": "big",
+      "evidence": "Independent original ROM MIPS references: 801D0DDC-E8, 801D1BD8.",
+      "id": "research:movement_japan_object_slot_20261129",
+      "id_aliases": [],
+      "live_readable": false,
+      "mask": null,
+      "mips_refs": [
+        "801D0DDC-E8",
+        "801D1BD8"
+      ],
+      "name": "Player object pointer slot (japan)",
+      "owner": "Player overlay movement research",
+      "region": "japan",
+      "revision": "NG5J-0",
+      "signed": false,
+      "source_revision": "e1b813d8ca7300d8d161a10e1ea56f0f5e1f7c72",
+      "sources": [
+        "decomp/research/movement_field_evidence_20261129/README.md"
+      ],
+      "updated": "2026-11-29",
+      "width": 4
+    },
+    {
       "address": "0x80000000",
       "aliases": [],
       "category": "research_reference",
@@ -25801,6 +25880,86 @@
       "width": null
     },
     {
+      "address": "0x801FC604",
+      "aliases": [],
+      "category": "engine_state",
+      "confidence": "research_observed",
+      "confidence_sources": [
+        {
+          "confidence": "research_observed",
+          "evidence": "Independent original ROM MIPS references: 801CB670-80, 801CBC44, 80019AC0.",
+          "source_id": "research:movement_usa_task_slot_20261129"
+        }
+      ],
+      "context": "Player overlay pointer slot; value is dynamic and lifecycle/overlay identity must be validated.",
+      "control": null,
+      "counterpart": "0x80201514",
+      "data_type": "u32",
+      "discovered": "2026-11-29",
+      "endian": "big",
+      "evidence": "Independent original ROM MIPS references: 801CB670-80, 801CBC44, 80019AC0.",
+      "id": "research:movement_usa_task_slot_20261129",
+      "id_aliases": [],
+      "live_readable": false,
+      "mask": null,
+      "mips_refs": [
+        "801CB670-80",
+        "801CBC44",
+        "80019AC0"
+      ],
+      "name": "Player task pointer slot (usa)",
+      "owner": "Player overlay movement research",
+      "region": "usa",
+      "revision": "NG5E-0",
+      "signed": false,
+      "source_revision": "e1b813d8ca7300d8d161a10e1ea56f0f5e1f7c72",
+      "sources": [
+        "decomp/research/movement_field_evidence_20261129/README.md"
+      ],
+      "updated": "2026-11-29",
+      "width": 4
+    },
+    {
+      "address": "0x801FC60C",
+      "aliases": [],
+      "category": "engine_state",
+      "confidence": "research_observed",
+      "confidence_sources": [
+        {
+          "confidence": "research_observed",
+          "evidence": "Independent original ROM MIPS references: 801CB6AC-B8, 801CC4D8.",
+          "source_id": "research:movement_usa_object_slot_20261129"
+        }
+      ],
+      "context": "Player overlay pointer slot; value is dynamic and lifecycle/overlay identity must be validated.",
+      "control": null,
+      "counterpart": "0x8020151C",
+      "data_type": "u32",
+      "discovered": "2026-11-29",
+      "endian": "big",
+      "evidence": "Independent original ROM MIPS references: 801CB6AC-B8, 801CC4D8.",
+      "id": "research:movement_usa_object_slot_20261129",
+      "id_aliases": [],
+      "live_readable": false,
+      "mask": null,
+      "mips_refs": [
+        "801CB6AC-B8",
+        "801CC4D8"
+      ],
+      "name": "Player object pointer slot (usa)",
+      "owner": "Player overlay movement research",
+      "region": "usa",
+      "revision": "NG5E-0",
+      "signed": false,
+      "source_revision": "e1b813d8ca7300d8d161a10e1ea56f0f5e1f7c72",
+      "sources": [
+        "decomp/research/movement_field_evidence_20261129/README.md",
+        "docs/USA_JAPAN_MEMORY_CROSSWALK_2026-11-16.md:85@main"
+      ],
+      "updated": "2026-11-29",
+      "width": 4
+    },
+    {
       "address": "0x80204156",
       "aliases": [],
       "category": "overlay_patch",
@@ -26206,6 +26365,7 @@
     "decomp/docs/GOEMON_START_DIALOGUE_SKIP_CONTROL_FLOW_20261120.md",
     "decomp/docs/GOEMON_VM_TWO_G2_PROMOTION_20261121.md",
     "decomp/research/jp_cright_reset16_20261123/crosswalk.json",
+    "decomp/research/movement_field_evidence_20261129/README.md",
     "decomp/research/usa_unique_three_20261122/crosswalk.json",
     "docs/EBISUMARU_TRANSFORMATION_RUNTIME_FINDINGS_2026-11-14.md",
     "docs/EBISUMARU_TRANSFORMATION_RUNTIME_FINDINGS_2026-11-14.md:103@main",

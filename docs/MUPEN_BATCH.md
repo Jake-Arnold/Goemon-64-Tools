@@ -1,4 +1,4 @@
-# Experimental native savestate batch replay (v0.11.91)
+# Experimental native savestate batch replay (v0.11.98)
 
 Phase 1 of automated glitch research. Source mode on Linux/macOS with the same Mupen64Plus **2.6.0** native core, graphics/audio/RSP libraries, shared data and compiled Goemon input plugin as [the native Frame Inspector](MUPEN_NATIVE.md). Uses its pure interpreter and disabled PI/SI randomization. The CLI starts a new process for each case; it neither attaches to nor alters a running GUI session. No Controller Pak, arbitrary RAM writes, headless graphics, parallelism or execution breakpoints in this phase.
 
@@ -21,7 +21,7 @@ An experiment plan is a JSON object. Example with illustrative read-only watch (
 }
 ```
 
-The same watch syntax and input validation as the native inspector apply. Timeline entries are one-based, one core-frame sample each (not held until the next entry); all unspecified input is neutral. Cases overlay the common timeline at explicit steps, and may replace its assertions. `sweep` adds one case for each inclusive step, overlaying a single input; optional sweep-specific assertions may replace common assertions. Maximum 256 cases, 600 samples per case, 24 watches. Require at least one initial loaded-state assertion and at least one outcome assertion per case. Assertions use exact numeric equality at a specific sample, all samples (`all`), or at least one sample (`any`). An unavailable watch fails the assertion; a failed load, initial mismatch, extra callbacks, timeout or process exit is an error, not a skip. The `passed` status only means all specified assertions matched, not a verified speedrun outcome.
+The same watch syntax and input validation as the native inspector apply. Timeline entries are one-based, one core-frame sample each (not held until the next entry); all unspecified input is neutral. Cases overlay the common timeline at explicit steps, and may replace its assertions. `sweep` adds one case for each inclusive step, overlaying a single input; optional sweep-specific assertions may replace common assertions. Maximum 256 cases, 600 samples per case, 64 watches. Require at least one initial loaded-state assertion and at least one outcome assertion per case. Assertions use exact numeric equality at a specific sample, all samples (`all`), or at least one sample (`any`). An unavailable watch fails the assertion; a failed load, initial mismatch, extra callbacks, timeout or process exit is an error, not a skip. The `passed` status only means all specified assertions matched, not a verified speedrun outcome.
 
 Validate without native libraries:
 
