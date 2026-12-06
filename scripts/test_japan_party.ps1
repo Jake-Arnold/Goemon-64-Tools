@@ -54,6 +54,8 @@ $backendTests = @(
     'tests.test_japan_auto_attach',
     'tests.test_pj64_frame_control',
     'tests.test_mupen_native',
+    'tests.test_movement_diagnostics',
+    'tests.test_live_movement',
     'tests.test_japan_pid_restart_watch',
     'tests.test_gui_smoke_runner',
     'tests.test_toolkit_version',
