@@ -1,0 +1,49 @@
+# Experimental native savestate batch replay (v0.11.91)
+
+Phase 1 of automated glitch research. Source mode on Linux/macOS with the same Mupen64Plus **2.6.0** native core, graphics/audio/RSP libraries, shared data and compiled Goemon input plugin as [the native Frame Inspector](MUPEN_NATIVE.md). Uses its pure interpreter and disabled PI/SI randomization. The CLI starts a new process for each case; it neither attaches to nor alters a running GUI session. No Controller Pak, arbitrary RAM writes, headless graphics, parallelism or execution breakpoints in this phase.
+
+## Inputs and reproducibility
+
+Use your own exact USA/Japan rev-0 retail ROM and your own native gzip Mupen v1.9 savestate (`.st0` etc.). The original ROM's canonical MD5 is compared with the native state header before execution; the core must also acknowledge successful loading. The parent makes one private temporary copy of the state, and each attempt uses a fresh config/SRAM directory. Original files are not overwritten. Keep the state, plan, logs and output directory outside the repository; never commit original game data or raw traces. Reproduce the same core/plugin versions and configuration; fresh defaults may differ from an interactive session. Capture a control and repeat a known successful timeline to establish equivalence before trusting a sweep.
+
+An experiment plan is a JSON object. Example with illustrative read-only watch (replace with a validated regional watch and real expectations):
+
+```json
+{
+  "region": "japan",
+  "steps": 120,
+  "watches": "example u32 80001000",
+  "initial": [{"watch": "example", "equals": 0}],
+  "timeline": ["20 A 0 0"],
+  "assertions": [{"watch": "example", "step": "all", "equals": 0}],
+  "cases": [{"name": "neutral-control", "timeline": ["20 - 0 0"]}],
+  "sweep": {"first": 40, "last": 45, "input": "START 0 0"}
+}
+```
+
+The same watch syntax and input validation as the native inspector apply. Timeline entries are one-based, one core-frame sample each (not held until the next entry); all unspecified input is neutral. Cases overlay the common timeline at explicit steps, and may replace its assertions. `sweep` adds one case for each inclusive step, overlaying a single input; optional sweep-specific assertions may replace common assertions. Maximum 256 cases, 600 samples per case, 24 watches. Require at least one initial loaded-state assertion and at least one outcome assertion per case. Assertions use exact numeric equality at a specific sample, all samples (`all`), or at least one sample (`any`). An unavailable watch fails the assertion; a failed load, initial mismatch, extra callbacks, timeout or process exit is an error, not a skip. The `passed` status only means all specified assertions matched, not a verified speedrun outcome.
+
+Validate without native libraries:
+
+```sh
+python3 -m practice.mupen_batch --rom /private/game.z64 --state /private/input.st4 \
+  --plan /private/plan.json --validate-only
+```
+
+Use the exact library paths shown in the existing Frame Inspector setup:
+
+```sh
+python3 -m practice.mupen_batch --rom /private/game.z64 --state /private/input.st4 \
+  --plan /private/plan.json --output /private/new-result-directory \
+  --core /path/to/libmupen64plus.so.2 --gfx /path/to/video.so \
+  --audio /path/to/audio.so --rsp /path/to/rsp.so \
+  --input "$PWD/build/goemon_mupen_input.so" --data /path/to/mupen64plus-data
+```
+
+Output directory must not exist. Each case produces a private JSON report (initial sampled state, input sequence, assertion failures, rows and elapsed seconds), log, and the incrementally written summary including ROM/state/plan and native library hashes. Identical input timelines are additionally compared across all watched values and poll counts (ignoring absolute core-frame and serial numbers). Exit 0 if all assertions and repeat comparisons pass, 1 if any fail or error, 2 for invalid setup. `--timeout` caps each child process (default 180 s). Batch continues after a failed case, including timeout. Exit 1 is expected when negative controls deliberately fail success assertions.
+
+## Native timing and limits
+
+Core 2.6.0 `CoreDoCommand(M64CMD_STATE_LOAD)` queues a load, not a synchronous RAM replacement. `src/device/r4300/interrupt.c` services it at a safe CPU interrupt; `src/main/savestates.c` emits `M64CORE_STATE_LOADCOMPLETE` before returning. The native child's load-completion callback verifies initial watches on the emulator thread, sets the first P1 input and requests `M64CMD_ADVANCE_FRAME`. Ignore pre-load callbacks. The remaining inputs reuse existing bounded Inspector stepping, waiting for exactly one callback and paused state per request; no hidden warm-up frame is counted. Frame callbacks are rendered core-frame boundaries, not guaranteed game updates. Poll counts and requested inputs are not proof of consumption. Initial reads in the load callback are new and require actual native calibration. No attempt to reload a paused core, because its pause loop does not service CPU interrupt jobs. See upstream 2.6.0 [frontend API](https://github.com/mupen64plus/mupen64plus-core/blob/2.6.0/src/api/frontend.c), [interrupt scheduling](https://github.com/mupen64plus/mupen64plus-core/blob/2.6.0/src/device/r4300/interrupt.c), [savestates](https://github.com/mupen64plus/mupen64plus-core/blob/2.6.0/src/main/savestates.c), and [frame/pause loop](https://github.com/mupen64plus/mupen64plus-core/blob/2.6.0/src/main/main.c).
+
+First live acceptance: same private pre-bomb state and watch schema, repeat the established A40/Start67/Start188 sequence, compare the watched cursor/phase/flags and checkpoint against the earlier Inspector trace, and run neutral/early/late controls. Do not assume startup replay matches manual stepping until measured. Keep all raw evidence local. No automatic save-prompt override or state modification. Subsequent work: calibrated reload within one process, optional configuration snapshot, headless/parallel performance, richer conditions and GUI integration.

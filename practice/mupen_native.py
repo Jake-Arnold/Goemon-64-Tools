@@ -26,6 +26,7 @@ from practice.pj64_frame_control import controller_input, parse_inputs
 PREFIX = 'GOEMON_NATIVE '
 STOPPED, RUNNING, PAUSED = 1, 2, 3
 ROM_OPEN, ROM_CLOSE, EXECUTE, STOP, PAUSE, RESUME, QUERY = 1, 2, 5, 6, 7, 8, 9
+STATE_LOAD, LOAD_COMPLETE = 10, 10
 FRAME_CALLBACK, ADVANCE = 15, 20
 WIDTHS = {'u8': 1, 's8': 1, 'u16': 2, 's16': 2, 'u32': 4, 's32': 4, 'f32': 4}
 MAX_WATCHES = 24
@@ -115,7 +116,7 @@ def write_trace(path, report):
 
 class NativeCore:
     """One isolated native session. Calls validated against the public 2.x API."""
-    def __init__(self, args, on_state, on_frame, data=None):
+    def __init__(self, args, on_state, on_frame, data=None, on_load=None):
         if data is None: data = Path(args.rom).read_bytes()
         self.region = identify_rom(data).key
         self.rom = C.create_string_buffer(canonical_rom(data))
@@ -123,7 +124,10 @@ class NativeCore:
         self.plugins = []
         self.started = self.opened = False
         self.log = DebugCB(lambda ctx, level, msg: print(msg.decode('utf-8', 'replace'), file=sys.stderr) if msg else None)
-        self.state_cb = StateCB(lambda ctx, param, value: on_state(value) if param == 1 else None)
+        def state_callback(ctx, param, value):
+            if param == 1: on_state(value)
+            elif param == LOAD_COMPLETE and on_load is not None: on_load(value)
+        self.state_cb = StateCB(state_callback)
         self.frame_cb = FrameCB(on_frame)
         self.command = bind(self.core, 'CoreDoCommand', C.c_int, C.c_int, C.c_int, C.c_void_p)
         try:
@@ -177,6 +181,13 @@ class NativeCore:
 
     def cmd(self, op):
         checked(self.command(op,0,None), f'Core command {op}')
+
+    def queue_state_load(self, path):
+        # Core 2.6.0 queues the job even before EXECUTE; the actual load and
+        # completion callback occur at a safe original CPU interrupt boundary.
+        if self.core_version != 0x020600:
+            raise RuntimeError("Batch state replay requires core 2.6.0")
+        checked(self.command(STATE_LOAD, 0, C.c_char_p(os.fsencode(path))), "Queue state load")
 
     def read_word(self, addr, width):
         # Validate every dereference before either debugger API or native RAM access.
