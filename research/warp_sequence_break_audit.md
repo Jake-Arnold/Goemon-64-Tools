@@ -3,6 +3,11 @@
 > [!IMPORTANT]
 > **Purpose of this document:** A persistent, disassembly-verified engineering ledger of every warp, room-transition, door-table, flag, script, overlay, allocator, graphics-buffer, and save-file subsystem audited in *Mystical Ninja Starring Goemon* (N64, **USA** and **Japan-0**) in pursuit of sequence breaks to **Outer Space**, the **Final Boss**, or a **Direct Credit Warp**. Every claim below was verified directly against the pristine USA and Japan-0 disassemblies/ROMs so future research does not duplicate work.
 
+**Primary Reference Baselines**
+- Pristine USA disassembly/ROM: `/home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/`
+- Pristine Japan-0 disassembly/ROM: `/home/jake/.gemini/antigravity/scratch/goemon-native-work/jp-3547-work-pristine/`
+- Decomp repo: `/home/jake/.gemini/antigravity/scratch/goemon-decomp/` (`decomp/pemopemo-native` at `fd6ebd09`; this audit committed on `decomp/warp-sequence-break-audit` in `research/warp_sequence_break_audit.md`)
+
 ---
 
 ## 1. Executive Summary
@@ -53,7 +58,7 @@
 
 ### 2.3 Top-Level Game Mode Table (`D_80058908_59508`, indexed by `D_3ADD4` at `0x800C7A94`)
 
-Dispatched in `asm/usa/2C40.s`, table at `asm/usa/data/main.data.s` (`D_80058908_59508`):
+Dispatched in [2C40.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/2C40.s), table at [main.data.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/data/main.data.s#L4323-L4342):
 
 | Mode | Handler | Role |
 | :---: | :--- | :--- |
@@ -74,7 +79,7 @@ Dispatched in `asm/usa/2C40.s`, table at `asm/usa/data/main.data.s` (`D_80058908
 
 ## 3. RDRAM Memory Map Around Golden Targets
 
-`g_system` (`D_8008CCC0_8D8C0`, size `0xCF908`, zeroed by `4D70.s:func_80004170_4D70`) spans `0x8008CCC0 .. 0x8015C5C8`.
+`g_system` (`D_8008CCC0_8D8C0`, size `0xCF908`, zeroed by [4D70.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/4D70.s#L16-L24)) spans `0x8008CCC0 .. 0x8015C5C8`.
 
 ```text
 0x8008CCC0 (+0x000000) ──┬─ FRAME GRAPHICS BUFFER #0 (size 0x1D6D8 = 120,536 B; Frame 0)
@@ -134,7 +139,7 @@ Dispatched in `asm/usa/2C40.s`, table at `asm/usa/data/main.data.s` (`D_80058908
 
 > [!CAUTION]
 > **Highest-priority RTA memory-corruption surface found in both USA and Japan-0.**
-> Every single frame, `main.s` (`0x80000E44..0x80000E84`) and `17550.s` (`func_80016950_17550`, identical in Japan-0 `main_1050.s` / `main_170E0.s`) select one of two `0x1D6D8`-byte graphics buffers inside `g_system` (`0x8008CCC0 + frame * 0x1D6D8`, where `frame = D_3ADB2 ∈ {0, 1}`).
+> Every single frame, [main.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/main.s#L703-L720) and [17550.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/17550.s#L13-L100) (`func_80016950_17550`, identical in Japan-0 `main_1050.s` / `main_170E0.s`) select one of two `0x1D6D8`-byte graphics buffers inside `g_system` (`0x8008CCC0 + frame * 0x1D6D8`, where `frame = D_3ADB2 ∈ {0, 1}`).
 >
 > **Frame 1 ends at `0x8008CCC0 + 2 * 0x1D6D8 = 0x800C7A70` — literally `0` bytes before the Core Engine Globals, `0x24` bytes before `D_3ADD4` (`0x800C7A94` = Game Mode, where `0x0A` opens the retail Debug Stage Select), and `0x230` bytes before `D_3AFE0` (`0x800C7CA0` = Warp Target Room ID).**
 >
@@ -149,15 +154,52 @@ Dispatched in `asm/usa/2C40.s`, table at `asm/usa/data/main.data.s` (`D_80058908
 | **`D_80168508` (`LookAt*`) & `D_8016850C` (`Hilite*`)** | `+0x1D618..+0x1D698` & `+0x1D698..+0x1D6D8` | **ONLY `4` × `0x20` B & `4` × `0x10` B** | **`+0x24` (`Hilite` #7 writes `0x800C7A90..9F`, hitting `D_3ADD4`!)** | **`+0x230` (`Hilite` #39)** | `func_800176F0` & `func_80017D8C` (`guLookAtHilite`, `+0x20` / `+0x10`) — **0 bounds checks** | **`>4` `guLookAtHilite` calls in 1 frame overflows directly into `0x800C7A70`!** |
 
 > [!TIP]
-> **Exact Per-Node Consumption Math (`17550.s:func_80016C44_17844` — verified):**
-> `func_80016C44_17844` dispatches every scene-graph node by the 3-bit tag in `node->0x2C & 0x70000000`:
-> - **`0x00000000` / `0x10000000` (Skeletal / Jointed 3D Model):** Recurses bones via `func_80018B28_19728` → `func_800192D0` + `func_800196F0` (**1–2 `Mtx` per bone**). **Constraint:** Allocates 1 Pool-2 node (`func_80036448_37048`, cap `192`) per bone and does **not** NULL-check the return (`17550.s:2388`: `sw $zero, 0x94($v0)` → instant crash at 193 Pool-2 nodes).
-> - **`0x40000000` (Simple / Billboarded 3D Object — coins, smoke, sparks, flames, projectiles):** Calls `func_80019D40_1A940` (**+1 `Mtx`, or +2 `Mtx` when `rot == 0x8000` billboard mode**, `17550.s:3723-3740`) **PLUS** `func_800196F0_1A2F0` (**+1 `Mtx` unconditionally**, `17550.s:3580-3587`) = **up to 3 `Mtx` per node!**
->   - **Overflow proof:** `192` Pool-2 nodes × `3 Mtx` = **`576` matrices** — exceeding the `540`-matrix buffer by **`+36` matrices (`0x900` bytes)** while staying within Pool 2's `192`-node ceiling! That crosses **`D_3ADD4` (`0x800C7A94` = Game Mode) at matrix #554** and **`D_3AFE0` (`0x800C7CA0` = Warp Target Room ID) at matrix #563**.
-> - **`0x20000000` (Camera Node):** Calls `func_800176F0` / `func_80017D8C` (**+4 `Mtx`**, **+1 `Vp`**, **+1 `LookAt`**, **+1 `Hilite`** — only `4` `Hilite` slots before `0x800C7A70`, `#7` hits `D_3ADD4`).
-> - **`0x50000000` (Ambient/Light-Group Node):** Calls `func_800184B4_190B4` (**+`0x78` B** in `D_801684A8` — only `5` slots, `#7` hits `D_3ADD4`).
->
-> **Testing takeaway:** To trigger a Frame-1 `Mtx*` overflow without hitting Pool 2's `192`-node NULL crash first, maximize **billboarded `0x40000000` objects/effects (`3 Mtx/node`) + camera nodes (`4 Mtx/node`)** rather than plain skeletal limbs (`1–2 Mtx/node`), watching `D_80168504` (`0x80168504`) approach `0x800C7718` in an emulator.
+> **Exact Per-Node Consumption Math (`17550.s:func_80016C44_17844` — verified, USA & Japan-0):**
+> `func_80016C44_17844` dispatches every scene-graph node by the 3-bit tag in `node->0x2C & 0x70000000` (and sets `D_8016852D = 1` if bit 0 of `node->0x2C` is 0, else `0`):
+> - **`0x00000000` / `0x10000000` (Skeletal / Jointed 3D Model) — BYPASSES the 192 Pool-2 node cap!**
+>   - Each skeletal character/enemy/NPC consumes only **1 Pool-2 node** at the root (`func_80018B28_19728` at `17550.s:2388` allocates 1 Pool-2 node via `func_80036448_37048` **without a `NULL` check**, crashing at `sw $zero, 0x94($v0)` if Pool 2 hits 193).
+>   - Both recursive bone walkers (`func_80018718` → `func_80018908_19508`, and `func_80018B28` → `func_80018CA0_198A0`) traverse **every bone** in the skeleton **without allocating Pool-2 nodes**, emitting **+1 `Mtx`** per bone in `func_800192D0_19ED0` (`L2982`) — or **+2 `Mtx`** (`L3131` + `L3152`) on `guAlignF`-aligned billboarded bones — when `D_8016852D == 1`, OR **+1 `Mtx`** per drawn bone mesh in `func_800196F0_1A2F0` (`L3580`) when `D_8016852D == 0` and the CPU float matrix stack is non-empty (`D_80168530 >= D_80168539`, `L3498-3504`).
+>   - **Why this matters:** A single animated character/enemy skeleton with 12–20 bones consumes **12–20+ `Mtx`** for only **1 Pool-2 node**. Only **~25–35 skeletal actors/enemies/NPCs rendered simultaneously** (plus player + weapon/effect nodes) can push `D_80168504` past `540` (`0x800C7718`) — crossing **`D_3ADD4` (`0x800C7A94` = Game Mode) at matrix #554** and **`D_3AFE0` (`0x800C7CA0` = Warp Target Room ID) at matrix #563** — without approaching Pool 2's 192-node crash limit!
+> - **`0x40000000` (Standalone Direct-DL / Billboarded Object — coins, smoke, sparks, projectiles):**
+>   - Calls `func_80019D40_1A940` (**+1 `Mtx`**, or **+2 `Mtx`** when `rot == 0x8000` billboard mode, `17550.s:3723-3740`). *(Refinement: `func_800196F0:L3580` is skipped for standalone root objects because `D_8016852D == 1` and `D_80168530 < D_80168539`, so standalone billboards consume **2 `Mtx`/node**; 192 standalone billboards alone cap at `384 Mtx`.)*
+> - **`0x20000000` (Camera Node):** Calls `func_800176F0` / `func_80017D8C` (**+4 `Mtx`**, **+1 `Vp`**, **+1 `LookAt`**, **+1 `Hilite`** — unconditionally increments `D_8016850C` by `0x10` with zero bounds checks; **only `4` `Hilite` slots before `0x800C7A70`, `#5` spills into Core Globals, `#7` hits `D_3ADD4`**).
+> - **`0x50000000` (Ambient/Light-Group Node):** Calls `func_800184B4_190B4` (**+`0x78` B** in `D_801684A8` whenever `D_801684F8 < 0` — only `5` slots, `#7` hits `D_3ADD4`).
+> - **`glistp` (`D_8015C5CC`, cap `10,640` GBI cmds):** Each bone emits ~3–6 GBI commands (`gSPMatrix`, `gSPDisplayList`, `gSPPopMatrix`), so even at `540` matrices `glistp` uses ~2,000–4,000 cmds. **`D_80168504` (`Mtx*`) and `D_8016850C` (`Hilite*`) are the two buffers closest to exhaustion in live gameplay.**
+
+### 4.2 In-Game Spawner Census, Densest Rooms & Concrete Emulator Test Recipes
+
+1. **Strict `0x50000000` (Lights, cap = 5) & `0x20000000` (Camera / `Hilite*`, cap = 4) Spawner Audit:**
+   - **Lights (`0x50000000`) — Not reachable in normal gameplay:** Only **4** strict `0x50000000` node writers exist in the entire ROM (`10D80.s:func_800114B8_120B8` and three menu/sub-screen routines in `66C250.s`: `func_8020F170`, `func_8020F3B8`, `func_802160A0`), so 6+ simultaneous `0x50000000` nodes do not occur normally.
+   - **Cameras (`0x20000000`, `Hilite*` cap = 4) — High-Value Stacking Test:**
+     - `12760.s:func_80012940_13540` spawns a `0x20000000` Camera actor with **no active-camera cap** (called in `66C250.s`, `676C80.s`, `694CA0.s`, `69CBD0.s`, and 28 `file_*.s` overlays via PIC `jalr $t9`).
+     - Multi-call sites in `file_57.s:func_08001B44` are mutually exclusive switch cases (`1` camera), **but** `66C250.s:func_802160A0` (Pause/Map/Sub-screen, layer 0 + layer 4), `694CA0.s:func_80213C08` (layer 0 + layer 6), and `file_69.s:func_080014E8` (layer 0 + layer 9 via `func_800114B8`) each allocate **2 cameras simultaneously**.
+     - **Emulator Recipe A (Camera/`Hilite*` Stack Test):** Watch `0x8016850C` (`D_8016850C`; Frame-1 spill threshold = **`0x800C7A70`**, `D_3ADD4` hit = **`0x800C7A94`**) while opening Pause / Map / Sub-screens (`66C250.s`) on top of 3D gameplay, character switches, dialogue/cutscene cameras (`file_69`, `file_29`, `file_57`), or Impact/HUD transitions (`694CA0.s`). Any frame with **5+ active cameras** immediately writes past `0x800C7A70`.
+
+2. **Player Weapon / Effect Multi-Node Budget (`587370.s:func_801E8964_5A4874`, 42 IDs):**
+   - Every player weapon/projectile in `587370.s` is strictly instance-capped via `func_801E8C44_5A4B54`:
+     - **ID `0x16` (`func_801EDC08_5A9B18`):** Loops twice spawning **2 × 7 = 14 Pool-2 nodes** (cap `< 2`, `L40338`, called from `func_801E75D4:L32927`).
+     - **IDs `0x17..0x19` (`func_801EE824` + `func_801EE980`) & `0x1D..0x1F` (`func_801F0F84` + `func_801EE980`):** **3 + 6 = 9 Pool-2 nodes/shot**, combined cap `< 3` (`func_801EE8D8:L41350`) → **up to 27 Pool-2 nodes simultaneously**.
+     - **IDs `0x0E..0x10` (`func_801EBCE8`), `0x1A` (`func_801EF87C`), `0x1B` (`func_801F0408`):** **3 nodes/shot**, cap `< 3` → **9 nodes each**.
+     - **ID `0x22` (`func_801F11F0` → `func_801F13B0`):** Billboarded `rot == 0x8000` `0x40000000` (`2 Mtx`/node).
+     - **Impact overlay (`63A2B0.s:func_801CE0D0_63CF20`):** Allocates **22 Pool-2 nodes** in a single call.
+   - **Takeaway:** Player attacks alone add ~**25–45 Pool-2 nodes** (~**30–70 `Mtx*`**) — valuable as an additive booster on top of a dense multi-bone room, not sufficient in an empty room.
+
+3. **Top Densest 3D Rooms in Decompressed USA ROM (Ranked by Non-Door Visible Actors, excluding `0x8C`/`0x8E`/`0x3CC`):**
+   | Rank | Room ID | Area / Stage Name | Visible Actors (Total) | Dominant Repeated Actors |
+   | :--- | :--- | :--- | :---: | :--- |
+   | 1 | `0x032` (50) | Ghost Toys Castle | **24** (27) | `21× 0x3CA`, `2× 0x321`, `1× 0x35E` |
+   | 2 | `0x12C` (300) | **Kai Highway** *(early-game)* | **22** (27) | `9× 0x28B`, `3× 0x242`, `2× 0x287` |
+   | 3 | `0x12D` (301) | **Musashi / Highway** *(early-game)* | **21** (30) | `8× 0x103`, `2× 0x12D`, `2× 0x3E0` |
+   | 4 | `0x091` (145) | Gourmet Submarine Castle (Elly Fant hub) | **20** (31) | `5× 0x32F`, `3× 0x287`, `2× 0x1FC`, `2× 0x330` |
+   | 5 | `0x06F` (111) | Festival Temple (North Fish Kite Waterfall) | **20** (23) | `4× 0x320`, `2× 0x31F`, `2× 0x287` |
+   | 6 | `0x034` (52) | Ghost Toys Castle | **20** (23) | `11× 0x3CA`, `2× 0x321` |
+   | 7 | `0x150` (336) | Northeast Tunnel to Festival Village 2 | **19** (23) | `5× 0x228`, `2× 0xFD` |
+   | 8 | `0x152` (338) | Mutsu–Uzen Tunnel | **17** (21) | `4× 0x287`, `2× 0x242` |
+   | 9 | `0x0B6` (182) | Musical Castle (Big Aquarium Room) | **17** (20) | `6× 0x324`, `2× 0x23F` |
+   - **Emulator Recipe B (`Mtx*` High-Water-Mark Test):** Watch `0x80168504` (`D_80168504`; Frame-1 base `0x800BF018`, overflow threshold **`0x800C7718`**, `D_3ADD4` hit = `0x800C7A94`) in **Kai Highway (`0x12C`)**, **Musashi (`0x12D`)**, **Ghost Toys Castle (`0x032`)**, **Gourmet Sub (`0x091`)**, or **Oedo Town (`0x160`/`0x161`/`0x16C`/`0x17A`)**:
+     1. Pull/herd the maximum number of multi-bone enemies/NPCs into the camera frustum simultaneously (keep them alive so their full bone trees render).
+     2. Trigger max simultaneous multi-node player weapons/trails (`0x16` 14-node burst + 3× `0x17..19`/`0x1D..1F` 9-node projectiles) while enemies fire projectiles / spawn hit sparks / coins / death smoke.
+     3. Measure peak `(D_80168504 - 0x800BF018) / 0x40` on odd frames (`Frame 1`) to see exact headroom remaining to `540` (`0x800C7718`).
 
 ---
 
@@ -166,7 +208,7 @@ Dispatched in `asm/usa/2C40.s`, table at `asm/usa/data/main.data.s` (`D_80058908
 Every subsystem below was audited at the MIPS instruction or decompressed-ROM binary level and verified **NOT** to provide a standalone sequence break in either USA or Japan-0.
 
 ### 5.1 Full-ROM Door Graph Audit (All 374 Active 3D Rooms, 594 Doors)
-- **Method:** Decoded the exact room metadata table (`D_80231300_5EC7D0`, ROM `0x5EC7D0`), 1-indexed file table (`0x57FD8`, `index = file_id - 1`), direct VRAM actor lists (`0x00($s0)`), file always-spawned lists (`0x08($s0)`), and 3D spatial grids (`0x0C($s0)` / `0x10($s0)`, dims `u16 nx, ny, nz` at `hdr+0x14..0x18`) in decompressed USA ROM.
+- **Method:** Decoded the exact room metadata table (`D_80231300_5EC7D0`, ROM `0x5EC7D0`), 1-indexed file table (`0x57FD8`, `index = file_id - 1`), direct VRAM actor lists (`0x00($s0)`), file always-spawned lists (`0x08($s0)`), and 3D spatial grids (`0x0C($s0)` / `0x10($s0)`, dims `u16 nx, ny, nz` at `hdr+0x14..0x18`) in `baserom.decompressed.z64`.
 - **Door Actor IDs Verified (`D_802287C0_5E3C90`, 1-indexed):**
   - `0x8C` (`func_802151E0_5D06B0` → `func_80215230_5D0700`): **594 doors** across 374 rooms (all in `always` lists; 0 in spatial grid cells).
   - `0x8D` (`func_802157C4_5D0C94` → `func_80215830_5D0D00`): **0 placements** in ROM.
@@ -176,14 +218,14 @@ Every subsystem below was audited at the MIPS instruction or decompressed-ROM bi
   - **Room `0x000` (Oedo Castle Lobby):** Targeted by `0x005`, `0x009` (legitimate connections) and two zeroed stub doors (`dpos=(0,0,0), p2=0`) in `0x01A` and `0x086`.
 
 ### 5.2 Pemo Pemo Space Warp Dispatcher (`file_67.s`)
-- Verified in USA & Japan-0 (100% isolated-exact native C under IDO 5.3).
+- Verified in USA & Japan-0 (`decomp/pemopemo-native`, 100% matched native C).
 - Strictly checks all 4 Miracle Item words (`0x8015C858`, `0x8015C85C`, `0x8015C860`, `0x8015C864`) for non-zero before triggering `func_801FA4FC_5B640C(0x00A8, ...)`.
 - `file_67.s` is the **only** actor overlay in the entire game whose warp call targets Outer Space (`0x00A8`).
 
 ### 5.3 `file_60.s` (Overlay `0x3C`) — NOT a Debug Menu
 - `file_60.s` is the **Ending Staff Roll / Recorded Demo Replay overlay** (`"Congratulations on completing the game!"`, Fortune Doll tally, Large Boss Mode unlock).
 - Preloaded in 17 normal rooms solely because those rooms are replayed as credits-flashback backdrops.
-- `func_08001BC4_71F394` (which writes all 4 Miracle Items = `1`) only runs when `D_80167C70 <= 0`, and `D_80167C70` is written **exclusively** by the Ending controller (`676C80.s:func_8021F9CC_6893AC`).
+- `func_08001BC4_71F394` (which writes all 4 Miracle Items = `1`) only runs when `D_80167C70 <= 0`, and `D_80167C70` is written **exclusively** by the Ending controller ([676C80.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/676C80.s) `func_8021F9CC_6893AC`).
 
 ### 5.4 Event Flags, Castle Map Bitset, Warp Song, Cutscenes, & Script VM
 - **Event flags** (`func_80024038_24C38`, `func_800240DC_24CDC`): index masked `andi 0xFF` (cannot reach `+0x250` Miracle Items).
@@ -200,10 +242,10 @@ Every call to `func_801FA420`, `func_801FA4A4`, `func_801FA4FC`, `func_801FA5D4`
 - **Dynamic `D_3ADFC` return targets:** `file_47`, `file_48`, `file_61` (see Section 6.3).
 
 ### 5.6 Safe Allocators & CRC-Protected Controller Pak Saves
-- **Task / Actor Pool (`35280.s`):** `79` fixed `0xF0`-byte slots at `0x80168FB0`; `func_80034B58_35758` cleanly returns `NULL` on exhaustion.
-- **Graphics-Node Pools (`36750.s`):** 5 fixed free-lists (capacities `24, 192, 2, 64, 2` from `D_8006D350`); `func_80035DFC` & `func_80035EEC` bounds-check `max - count < req` and return `NULL`.
-- **Room Heap Allocator (`wave_uty/func_800148F0_154F0.s`):** 64-byte-aligned doubly-linked footer allocator over `0x802F7000..0x80301000` (`0xA000` B); bounds-checks and cleanly returns `NULL` on OOM.
-- **Controller Pak Save Loader (`23DE0.s`):** Protected by bitwise XOR-polynomial CRC (`func_80023A1C_2461C`).
+- **Task / Actor Pool ([35280.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/35280.s)):** `79` fixed `0xF0`-byte slots at `0x80168FB0`; `func_80034B58_35758` cleanly returns `NULL` on exhaustion.
+- **Graphics-Node Pools ([36750.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/36750.s)):** 5 fixed free-lists (capacities `24, 192, 2, 64, 2` from `D_8006D350`); `func_80035DFC` & `func_80035EEC` bounds-check `max - count < req` and return `NULL`.
+- **Room Heap Allocator ([func_800148F0_154F0.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/nonmatchings/wave_uty/func_800148F0_154F0.s)):** 64-byte-aligned doubly-linked footer allocator over `0x802F7000..0x80301000` (`0xA000` B); bounds-checks and cleanly returns `NULL` on OOM.
+- **Controller Pak Save Loader ([23DE0.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/23DE0.s)):** Protected by bitwise XOR-polynomial CRC (`func_80023A1C_2461C`).
 
 ### 5.7 USA vs. Japan-0 Parity Verification
 Normalized opcode-level diff confirmed **100% identical logic** across `37C00.s`/`main_37870.s`, `249F0.s`/`main_246B0.s`, `204B0.s`/`main_20180.s`, `6790.s`/`main_6640.s`, `17550.s`/`main_170E0.s` (`0x1D6D8` frame buffers), `D_8005BA30` Continue table, Warp Song clamp, `587370`/`5C8770` doors & transitions, Final Impact → `0x240`, Area 7 Ending dispatcher, Miracle Item writers, and Script VM `0x800B`. Zero Japan-only debug/warp strings exist in decompressed ROM `< 0x800000`. The only non-localization code differences are USA's food auto-revive on void-out (`BEA0.s:func_8000B51C_C11C` → `func_801E5274_5A1184`), Mode `0x0F` fade polish, and `C1D0.s:func_8000B8B0_C4B0`.
@@ -212,10 +254,10 @@ Normalized opcode-level diff confirmed **100% identical logic** across `37C00.s`
 
 ## 6. Other Real Code Quirks & Unchecked Primitives (Verified, Not Yet Exploited)
 
-1. **`func_80037548_38148` (`37C00.s:442-525`):**
+1. **`func_80037548_38148` ([37C00.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/37C00.s#L442-L525)):**
    - **Unchecked OOB write adjacent to Miracle Items:** When `D_3ADE4 != 4`, writes `((u32*)0x8015C840)[D_3ADF4] = 1` with no bounds check; indices `6..9` (`+0x18..+0x24`) are the 4 Miracle Items (`0x8015C858..64`).
    - **Stale `D_3AFE0`:** For `D_3ADF4 == 0`, `3` (`0x223`), or `>= 4`, enters Mode `0x0C` **without writing `D_3AFE0`**, warping to whatever stale room ID was already in `D_3AFE0`.
-2. **`func_8000B718_C318` (`C1D0.s:110-160`):**
+2. **`func_8000B718_C318` ([C1D0.s](file:///home/jake/.gemini/antigravity/scratch/goemon-native-work/usa-pristine-baseline/asm/usa/C1D0.s#L110-L160)):**
    - Unchecked `D_8005BA30_5C630[*(u32*)0x8015C808]` lookup on Game Over → Continue (`[16] = 0x00B7` Space midpoint, `[17] = 0x023B` Area 7 launch).
 3. **Persistent / Uninitialized `D_3ADFC` (`func_801FA6E4_5B65F4`, `file_47`/`48`/`61`):**
    - `D_3ADFC` (`0x800C7ABC`) is only updated during normal in-area 3D transitions (`func_801F7E1C_5B3D2C`) and is **never cleared on save load (`BEA0.s`) or Warp Song**. Enables Wrong-Return Warping across Warp Song or save reloads (and carries Space room IDs across save files in the same power cycle).
@@ -228,10 +270,9 @@ Normalized opcode-level diff confirmed **100% identical logic** across `37C00.s`
 
 ## 7. Concrete Next Research Steps (Zero Duplication)
 
-1. **Emulator Stress-Test of the `17550.s` Frame Graphics Buffer Overflows (Priority #1):**
-   - Set memory watchpoints on `D_80168504` (`0x80168504`, Mtx cursor; overflow threshold `0x800C7718` in Frame 1), `D_801684A8` (`0x801684A8`, Lights cursor; threshold `0x800C79B0`), `D_8016850C` (`0x8016850C`, Hilite cursor; threshold `0x800C7A70`), and `D_8015C5CC` (`0x8015C5CC`, `glistp`; threshold `0x800BF018`).
-   - Measure peak `Mtx*` (`D_80168504`) and `Lights*` (`D_801684A8`) consumption in the densest rooms (e.g. Oedo Town, Festival Temple, multi-enemy + projectile + smoke/coin rooms, pause/HUD overlays, 2D-over-3D effects) to see how close normal gameplay gets to the `540`-matrix / `5`-Lights / `4`-Hilite limits.
-   - Audit `17550.s:func_80016C44_17844` to identify which exact actor/effect node types emit **multiple `Mtx` allocations** (`func_800192D0` / `func_800196F0` / `func_80019D40`) or **new `Lights` structs** (`func_800184B4`) per frame.
+1. **Emulator Stress-Test of Recipes A (`Hilite*` Camera Stack) & B (`Mtx*` Skeletal/Weapon Stack) (Priority #1):**
+   - Watch **`D_8016850C` (`0x8016850C`, Hilite cursor; Frame-1 spill `0x800C7A70`, `D_3ADD4` hit `0x800C7A94`)** during Pause/Map/Sub-screen (`66C250.s`), character switches, cutscene/dialogue cameras (`file_69`, `file_29`, `file_57`), and Impact transitions (`694CA0.s`) — Recipe A in Section 4.2.
+   - Watch **`D_80168504` (`0x80168504`, Mtx cursor; Frame-1 spill `0x800C7718`, `D_3ADD4` hit `0x800C7A94`)** in **Kai Highway (`0x12C`)**, **Musashi (`0x12D`)**, **Ghost Toys Castle (`0x032`)**, **Gourmet Sub (`0x091`)**, and **Oedo Town (`0x160`/`0x161`/`0x16C`/`0x17A`)** while herding live multi-bone enemies/NPCs and layering `587370.s` multi-node weapons (`0x16` + 3× `0x17..19`/`0x1D..1F`) — Recipe B in Section 4.2.
 2. **Audit Unchecked `NULL` Callers of `func_80034B58_35758` (Task Pool) & `func_800148F0_154F0` (Room Heap):**
    - Both allocators cleanly return `0` on exhaustion; check if any caller skips the `beqz $v0` check and leaves a partially initialized state or corrupts globals.
 3. **Audit Actor-Level Memory Safety & `D_3ADFC` Speedrun Routes:**
