@@ -13,6 +13,10 @@ bash scripts/build_mupen_input.sh /path/to/mupen64plus-sdk
 bash Run-Mac.sh
 ```
 
+## USA native scene reload (v0.11.105, experimental)
+
+In **Frame Inspector → Mupen64Plus (native)**, launch a managed **USA retail** session with the original Mupen64Plus 2.6.0 core. Stop recording and resume normal gameplay, save a disposable native savestate as a backup, then select **USA Room Warp**. Choose a room and one of the original-ROM verified entrances. The picker prioritises the graphics-buffer stress-test rooms and displays the shared scene names: 0x12D is Mt. Fuji; 0x130 is Musashi. A read-only source probe must observe stable gameplay mode 0x0D/phase 1 and no active loading/exit; confirm the exact destination and spawn. At the next emulator-owned callback the six source fields are rechecked against the probe, the entrance bytes are validated against the running retail USA ROM atlas, and only the pending 12-byte destination/entrance and 0x0C engine state are written with readback. The game then owns the area transition. This does not attach an externally running USA Mupen process, repair a missing player, or write the active scene ID; raw direct-scene hacks remain disabled. Only **request accepted**, not verified gameplay, is reported. After the new room fully loads and the character is playable, pause, save a native slot, stop the emulator, and run the matching USA read-only batch plan. If loading stalls, restore the original savestate; do not repeatedly send the request blindly. No live USA warp acceptance claim yet.
+
 ## Linux (source mode, integrated toolkit)
 
 On Debian/Ubuntu with Mupen64Plus 2.6.0 packages available:

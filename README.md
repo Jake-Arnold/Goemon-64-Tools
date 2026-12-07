@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.104 — Background batch execution
+# Goemon Speedrun Tools v0.11.105 — Native USA room reload
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.105 — Guarded USA room reload from native Frame Inspector (experimental)
+
+In the managed USA Mupen64Plus 2.6.0 session, **USA Room Warp** opens a room-and-entrance picker derived from the verified retail USA ROM entrance atlas. The requested entry is independently checked against the running ROM inside the emulator-owned callback. An initial read-only source probe and immediate six-field replay guard require stable original-gameplay mode, scene, character and loading/exit state; the callback stages only the original 12-byte pending entrance and requests the original game's 0x0C area loader. No external USA attachment, raw current-map write, exit-flag hack, guessed coordinates, player-pointer overwrite or automatic post-load placement. The game may fail to spawn a playable actor even when staging was acknowledged; verify the loaded room manually before saving a native state. This is a live-game **untested** convenience for collecting original-USA room savestates and subsequent read-only graphics-buffer telemetry. See [native inspector](docs/MUPEN_NATIVE.md).
 
 ## v0.11.104 — Background batch execution (experimental)
 

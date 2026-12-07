@@ -17,6 +17,7 @@ from tkinter import ttk, filedialog, messagebox
 from practice.mupen_native import write_trace, MAX_NATIVE_STEPS, MAX_TRACE_ROWS, MAX_WATCHES
 from practice.live_movement_ui import open_live_movement
 from practice.mupen_batch_ui import open_batch_dialog
+from practice.usa_native_scene_ui import open_usa_native_scene_dialog
 from practice.native_trace_wire import TraceReader
 from practice.mupen_input_build import default_input_path, request_input_build
 from practice.native_inspector_preferences import (inspector_preferences_path, load_editor_preferences,
@@ -120,6 +121,7 @@ class NativeFrameUi:
         ttk.Button(statebar,style='Inspector.TButton',text='Load state (F7)',command=lambda:self.state_action('load_state')).pack(side='left')
         ttk.Button(statebar,style='Inspector.TButton',text='Recover latest trace',command=self.copy_recovered).pack(side='left')
         ttk.Button(statebar,style='Inspector.TButton',text='Batch Experiments',command=lambda:open_batch_dialog(self)).pack(side='left')
+        ttk.Button(statebar,style='Inspector.TButton',text='USA Room Warp',command=lambda:open_usa_native_scene_dialog(self)).pack(side='left')
         self.state_bindings=[(key,self.root.bind(key,lambda e,op=op:self.state_hotkey(e,op),add='+')) for key,op in (('<F5>','save_state'),('<F7>','load_state'))]
         ttk.Label(body,textvariable=self.status,wraplength=990).pack(anchor='w')
         self.buttons={b:tk.BooleanVar() for b in BUTTONS}
@@ -600,7 +602,7 @@ class NativeFrameUi:
         loop or other UI callbacks). Status polling may already be in flight.
         A bounded wait never retries a command whose outcome is unknown.
         """
-        if op not in ('live_edit','scene_reload','mapped_unlocks'):
+        if op not in ('live_edit','scene_reload','mapped_unlocks','usa_scene_probe','usa_scene_reload'):
             raise ValueError('Unknown managed action')
         owner=self.process; generation=self.generation
         if not owner or self.closed or self.stalled or self.protocol_failed or self.pending:

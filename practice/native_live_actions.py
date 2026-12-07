@@ -1,4 +1,4 @@
-"""One-shot Japan-0 managed actions at an emulator-owned frame boundary.
+"""One-shot region-gated managed actions at an emulator-owned frame boundary.
 
 The command thread only queues an action. All RAM reads/writes are performed
 by the native core callback, never by the running external process writer.
@@ -9,6 +9,7 @@ import time
 from dataclasses import asdict
 from practice.entrances import Spawn
 from practice.japan_direct_scene_reload import stage_japan_direct_reload
+from practice.usa_native_scene_reload import usa_native_scene_probe, stage_usa_native_scene_reload
 
 BASE, END = 0x80000000, 0x80400000
 RUNNING, PAUSED, RESUME = 2, 3, 8
@@ -16,8 +17,8 @@ RUNNING, PAUSED, RESUME = 2, 3, 8
 
 class CallbackRam:
     def __init__(self, core):
-        if core.region != 'japan' or core.core_version != 0x020600:
-            raise RuntimeError('Managed actions require Japan-0 and core 2.6.0')
+        if core.region not in ('japan', 'usa') or core.core_version != 0x020600:
+            raise RuntimeError('Managed actions require original USA/Japan and core 2.6.0')
         self.base = core.rdram_pointer(1)
         if not self.base or self.base % 4:
             raise RuntimeError('Native RDRAM unavailable')
@@ -47,7 +48,37 @@ class CallbackRam:
 
 
 def execute_action(core, action):
+    op = action.get('op')
+    if core.region == 'usa' and op not in ('usa_scene_probe', 'usa_scene_reload'):
+        raise RuntimeError('This live action is supported only in Japan-0')
+    if core.region == 'japan' and op in ('usa_scene_probe', 'usa_scene_reload'):
+        raise RuntimeError('USA room reload requires the original USA ROM')
     ram = CallbackRam(core)
+    if op == 'usa_scene_probe':
+        if set(action) != {'op'}:
+            raise ValueError('Invalid USA probe fields')
+        return usa_native_scene_probe(ram)
+    if op == 'usa_scene_reload':
+        if set(action) != {'op', 'destination', 'context', 'spawn'}:
+            raise ValueError('Invalid USA reload fields')
+        from practice.entrances import extract_atlas, incoming, spawn_from_entry
+        if not isinstance(action['spawn'], dict) or not hasattr(core, 'rom'):
+            raise ValueError('Verified original USA ROM and entrance required')
+        requested = Spawn(**action['spawn']).validate()
+        if type(action['destination']) is not int or requested.destination != action['destination']:
+            raise ValueError('USA destination/entrance mismatch')
+        # Validate the selected native entrance against the *running* retail ROM,
+        # not just a UI-supplied structure. No cached or client-defined XYZ.
+        atlas = extract_atlas(core.rom.raw[:-1])
+        matching = [entry for entry in incoming(atlas, requested.destination)
+                    if entry['id'] == requested.entrance_id]
+        if len(matching) != 1:
+            raise ValueError('Entrance not present in current original USA ROM')
+        trusted = spawn_from_entry(matching[0])
+        if requested.pending_bytes() != trusted.pending_bytes():
+            raise ValueError('Entrance coordinates disagree with original USA ROM')
+        return stage_usa_native_scene_reload(ram, action['destination'],
+              expected_context=action['context'], spawn=trusted)
     if action.get('op') == 'live_edit':
         if set(action) != {'op','address','data','expected'}:
             raise ValueError('Invalid live edit fields')
@@ -124,14 +155,16 @@ def finish_at_boundary(inspector):
 
 
 def run_action(inspector, action, timeout=5):
-    if inspector.region != 'japan' or getattr(inspector.core, 'core_version', None) != 0x020600:
-        raise RuntimeError('Managed actions require Japan-0 and core 2.6.0')
+    allowed = (inspector.region == 'japan' and action['op'] in ('live_edit', 'scene_reload', 'mapped_unlocks')
+               or inspector.region == 'usa' and action['op'] in ('usa_scene_probe', 'usa_scene_reload'))
+    if not allowed or getattr(inspector.core, 'core_version', None) != 0x020600:
+        raise RuntimeError('Managed action/region mismatch or native core is not 2.6.0')
     with inspector.cv:
         if (inspector.finished or inspector.recording or inspector.stepping
                 or inspector.state_job_expected is not None or inspector.live_action is not None
                 or inspector.state not in (RUNNING, PAUSED)):
             raise RuntimeError('Stop recording/stepping and finish any state job before editing')
-        if inspector.state == PAUSED and action['op'] != 'scene_reload':
+        if inspector.state == PAUSED and action['op'] not in ('scene_reload', 'usa_scene_reload'):
             raise RuntimeError('Paused edits use the existing managed writer')
         resume = inspector.state == PAUSED
         inspector.live_action = dict(action)

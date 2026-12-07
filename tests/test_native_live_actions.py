@@ -58,3 +58,54 @@ class NativeLiveActionTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError,'timeout'):run_action(ins,dict(action,expected='01',data='02'))
         with ins.cv: finish_at_boundary(ins)
         self.assertEqual(self.ram.read_guest(0x80000100,1),b'\x01')
+
+    def test_usa_scene_actions_use_verified_rom_entry_only(self):
+        from practice.backends.memory import SYS_POINTER_ADDR, SYS_EXPECTED_PTR, CHARACTER_ID_ADDR, LOADING_FLAG_ADDR
+        from practice.checkpoints import STATE_ADDR, MAP_ADDR, PHASE_ADDR, SUBMODE_ADDR, EXIT_ADDR
+        from practice.scene_controls import PENDING_MAP_ADDR
+        from practice.entrances import spawn_from_entry
+        from dataclasses import asdict
+        self.core.region = 'usa'
+        self.core.rom = C.create_string_buffer(b'fake-original-rom')
+        self.ram = CallbackRam(self.core)
+        for address, width, value in (
+                (SYS_POINTER_ADDR,4,SYS_EXPECTED_PTR),(STATE_ADDR,1,13),
+                (MAP_ADDR,2,0x161),(PHASE_ADDR,1,1),
+                (CHARACTER_ID_ADDR,4,1),(LOADING_FLAG_ADDR,1,0),
+                (SUBMODE_ADDR,1,0),(EXIT_ADDR,1,0)):
+            self.ram.write_guest(address,value.to_bytes(width,'big'))
+        entry=dict(id='default:300',kind='default',source_map=None,
+                   definition=300,destination=0x12C,position=[10,20,30],
+                   heading=256,mode=16)
+        atlas=dict(payload=dict(rooms=[0x12C],entries=[entry]))
+        self.assertEqual(execute_action(self.core,dict(op='usa_scene_probe'))['context'],
+                         [13,0x161,1,0,0,0])
+        action=dict(op='usa_scene_reload',destination=0x12C,
+                    context=[13,0x161,1,0,0,0],spawn=asdict(spawn_from_entry(entry)))
+        with patch('practice.entrances.extract_atlas',return_value=atlas):
+            wrong=dict(action,spawn=dict(action['spawn'],position=[80,90,100]))
+            with self.assertRaisesRegex(ValueError,'coordinates disagree'):
+                execute_action(self.core,wrong)
+            self.assertEqual(self.ram.read_guest(PENDING_MAP_ADDR,12),bytes(12))
+            good=execute_action(self.core,action)
+            self.assertEqual(good['status'],'reload_requested_playability_unverified')
+            self.assertEqual(self.ram.read_guest(PENDING_MAP_ADDR,12),
+                             spawn_from_entry(entry).pending_bytes())
+            self.assertEqual(self.ram.read_guest(STATE_ADDR,1),b'\x0c')
+            self.assertEqual(self.ram.read_guest(MAP_ADDR,2),b'\x01\x61')
+            with self.assertRaises(RuntimeError):
+                execute_action(self.core,action)
+        with self.assertRaises(RuntimeError):
+            execute_action(self.core,dict(op='live_edit',address=0x80000100,
+                                          data='01',expected='00'))
+
+    def test_usa_actions_reject_wrong_region_and_unavailable_native_rom(self):
+        with self.assertRaisesRegex(RuntimeError,'original USA'):
+            execute_action(self.core,dict(op='usa_scene_probe'))
+        self.core.region = 'usa'
+        self.ram = CallbackRam(self.core)
+        with self.assertRaises(ValueError):
+            execute_action(self.core,dict(op='usa_scene_reload',destination=0x12C,
+                context=[13,0x161,1,0,0,0],
+                spawn=dict(destination=0x12C,position=[0,0,0],entrance_id='invented')))
+
