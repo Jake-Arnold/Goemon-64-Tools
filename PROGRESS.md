@@ -1,8 +1,13 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
-## 7 December 2026: Pemo Pemo native matching checkpoint (research-only)
+## 7 December 2026: Pemo Pemo native matching checkpoint (research-only; both dispatchers isolated-exact)
 
-Preserve six prior isolated-exact USA/Japan-0 supporting callbacks (1,416 B), source/negative controls and replay evidence in [Pemo Pemo research](decomp/research/pemopemo_native_20261207/README.md). Pointer-lifetime finding independently reproduced across two callbacks in both regions; camera literal-pool named provenance remains pending. Fresh original ROM hashes and stock IDO checked against base f7463a07cc6d442c6a13ab1fe3227acd916bec8f. USA dispatcher retry restores the original 72-byte frame and spill offsets 0x30/0x40, improving 535 to 548/648 sequence-aligned words (only 6 positional; 20-byte exact prefix). First mismatch +0x14; no full match. Alternate arg1 source regresses. Keep canonical ASM and counts unchanged. Whole-unit, G2, inventory, promotion integrity and candidate hosted CI NOT_RUN; no controller-input exploit. Source-only research branch, not a promotion.
+Both regional Pemo Pemo main dispatchers are now **ISOLATED_EXACT** under authentic SGI IDO 5.3 (`-O2 -mips2`) alongside the six preserved supporting callbacks (1,416 B), bringing the research kit to **8 isolated-exact functions (6,532 B `.text` + 144 B `.rodata`)** in [Pemo Pemo research](decomp/research/pemopemo_native_20261207/README.md):
+- **USA `func_08000090_729630`**: `2,592 B` `.text` (648/648 insns exact) + `68 B` `.rodata` (`jtbl` + 3× `1.15f`), 154 named external + 8 local `.rodata` `.rel.text` + 14 `.rel.rodata` relocs verified against pristine Splat ASM; 2 negative controls rejected.
+- **Japan-0 `func_08000090_72DA50`**: `2,524 B` `.text` (631/631 insns exact) + `68 B` `.rodata` (`jtbl` + 3× `1.15f`), 150 named external + 8 local `.rodata` `.rel.text` + 14 `.rel.rodata` relocs verified against pristine Splat ASM; 1 negative control rejected.
+- **Reproducible IDO 5.3 quirk (`NEW_REPRODUCIBLE_QUIRK`)**: Declaring overlay far-call targets as real `extern` functions (`extern void func_...(...)`) and casting the function designator (instead of `extern char` + `&`) enables IDO 5.3 CSE spilling of repeated far calls to `0x30($sp)` via `$v0`, recovering the exact `0x48` stack frame naturally (falsified by `controls/usa_dispatcher_char_addr_negative.c`, which collapses the frame to `0x38` and shrinks `.text` by 12 B). Combined with `f32` `0.0f` prototypes, `if (s->timer--) { break; }`, `PemoWork *s` declared before `effect`, and restoring case 0's `arg0->work` argument to `free`, both regional dispatchers match 100% natively.
+
+Canonical ASM ownership and counts remain unchanged (`4,809` USA / `4,827` Japan-0). Whole-unit `.rodata` dual-reference provenance, full-ROM G2, and strict inventory promotion remain next steps. Source-only research branch, not a promotion.
 
 ## 7 December 2026: 146-function Japan-0 verified batch
 
