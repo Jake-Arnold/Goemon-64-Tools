@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.102 — Regional batch experiment libraries
+# Goemon Speedrun Tools v0.11.103 — Live batch experiment progress
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.103 — Live batch experiment progress
+
+Batch Experiments shows the current case name and index, native state loading, measured replay sample count, assertion/shutdown phase, overall progress, elapsed time and an approximate remaining time after the first case completes. A waiting message appears after 15 seconds without a new progress update; this is not a replay failure or a new timeout. Explicit case plans now show their case count instead of `sweep: none`. Progress is advisory and reported at existing stepping boundaries without altering input schedules or result assertions.
 
 ## v0.11.102 — Regional batch experiment libraries
 

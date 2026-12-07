@@ -15,6 +15,7 @@ from tkinter import filedialog, messagebox, ttk
 
 from practice.mupen_batch import PATH_KEYS, prepare_plan, read_json
 from practice.mupen_batch_library import BatchFilePicker
+from practice.mupen_batch_progress import describe_progress, duration, plan_mode
 
 
 def state_directory(config):
@@ -88,6 +89,9 @@ class BatchDialog:
         self.cancel_deadline = None
         self.case_count = 0
         self.case_results = {}
+        self.started_at = None
+        self.last_progress_at = None
+        self.progress_marker = None
         self.win = tk.Toplevel(inspector.root)
         self.win.title('Batch Experiments')
         self.win.transient(inspector.root)
@@ -128,8 +132,12 @@ class BatchDialog:
         self.case_detail = tk.StringVar(value='Select a case to inspect its assertion result.')
         ttk.Label(body, textvariable=self.case_detail, wraplength=640).grid(row=8, column=0, columnspan=3, sticky='w')
         self.table.bind('<<TreeviewSelect>>', self.show_case)
+        self.progress_text = tk.StringVar(value='No batch running.')
+        self.progress_bar = ttk.Progressbar(body, mode='determinate', maximum=1)
+        self.progress_bar.grid(row=9, column=0, columnspan=3, sticky='ew', pady=(4, 0))
+        ttk.Label(body, textvariable=self.progress_text, wraplength=640).grid(row=10, column=0, columnspan=3, sticky='w')
         actions = ttk.Frame(body)
-        actions.grid(row=9, column=0, columnspan=3, sticky='w')
+        actions.grid(row=11, column=0, columnspan=3, sticky='w')
         self.run_button = ttk.Button(actions, text='Run experiments', command=self.run)
         self.run_button.pack(side='left')
         self.cancel_button = ttk.Button(actions, text='Cancel run', command=self.cancel, state='disabled')
@@ -167,7 +175,7 @@ class BatchDialog:
                 entry.configure(state='normal' if sweep else 'disabled')
             self.plan = plan
             self.plan_path.set(path)
-            self.details.configure(text=f"{plan['region']} | {plan['steps']} core frames | {len(prepared['cases'])} cases | sweep: {sweep['input'] if sweep else 'none'}")
+            self.details.configure(text=f"{plan['region']} | {plan['steps']} core frames | {len(prepared['cases'])} cases | {plan_mode(plan)}")
             self.status.set('Plan loaded. Original assertions and control cases retained.')
         except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError, RecursionError) as exc:
             self.first.set('')
@@ -201,6 +209,12 @@ class BatchDialog:
             self.cancelled = False
             self.cancel_deadline = None
             self.case_count = count
+            self.started_at = self.last_progress_at = time.monotonic()
+            self.progress_marker = None
+            self.progress_bar.configure(maximum=count, value=0)
+            self.progress_text.set('Validating inputs and starting first case…')
+            for entry in self.bounds:
+                entry.configure(state='disabled')
             self.run_button.configure(state='disabled')
             self.cancel_button.configure(state='normal')
             self.case_results.clear()
@@ -210,6 +224,32 @@ class BatchDialog:
             self.poll()
         except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError) as exc:
             self.status.set(f'Cannot run experiment: {exc}')
+
+    def update_progress(self, active):
+        now = time.monotonic()
+        elapsed = max(0, now - self.started_at)
+        completed = len(self.case_results)
+        snapshot = None
+        try:
+            snapshot = read_json(self.run_dir / 'results' / 'progress.json')
+        except (OSError, ValueError, TypeError):
+            pass
+        marker = (completed, snapshot)
+        if marker != self.progress_marker:
+            self.last_progress_at = now
+            self.progress_marker = marker
+        if active:
+            value, text = describe_progress(snapshot, completed, self.case_count, elapsed,
+                                            now - self.last_progress_at)
+            if snapshot is None and not completed:
+                text = 'Validating inputs / starting emulator | ' + text
+            if self.cancelled:
+                text = 'Cancelling | ' + text
+        else:
+            value = completed
+            text = f'Run ended | Completed {completed}/{self.case_count} cases | Elapsed {duration(elapsed)}'
+        self.progress_bar.configure(value=value)
+        self.progress_text.set(text)
 
     def poll(self):
         self.timer = None
@@ -231,6 +271,7 @@ class BatchDialog:
                 self.status.set(f"Completed {len(summary['cases'])}/{self.case_count} cases…")
         except (OSError, ValueError, KeyError, TypeError):
             pass  # Runner may be replacing the incremental summary.
+        self.update_progress(code is None)
         if code is None:
             if self.cancel_deadline is not None and time.monotonic() >= self.cancel_deadline:
                 self.signal_group(signal.SIGKILL)
@@ -239,6 +280,8 @@ class BatchDialog:
             return
         self.process = None
         self.picker.set_enabled(True)
+        for entry in self.bounds:
+            entry.configure(state='normal' if self.plan and 'sweep' in self.plan else 'disabled')
         self.run_button.configure(state='normal')
         self.cancel_button.configure(state='disabled')
         if self.cancelled:

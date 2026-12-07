@@ -96,7 +96,10 @@ class BatchTests(unittest.TestCase):
         p=prepare_plan(plan(),'japan');case=p['cases'][1];cores=[]
         def factory(*args,**kwargs):
             c=FakeCore(*args,**kwargs);cores.append(c);return c
-        r=replay(SimpleNamespace(initial=0,load=1,extra=False),p,case,'private.st4',factory)
+        updates=[]
+        r=replay(SimpleNamespace(initial=0,load=1,extra=False),p,case,'private.st4',factory,
+                 progress=lambda frames,phase:updates.append((frames,phase)))
+        self.assertEqual(updates,[(1,'replaying'),(61,'replaying'),(121,'replaying'),(125,'replaying'),(125,'finalizing')])
         self.assertEqual(r['status'],'passed',r)
         self.assertEqual(r['initial'],{'counter':0})
         self.assertEqual([row['counter'] for row in r['rows']],list(range(1,126)))
@@ -127,6 +130,8 @@ class BatchTests(unittest.TestCase):
                 from subprocess import CompletedProcess, TimeoutExpired
                 config=Path(cmd[cmd.index('--config')+1]);configs.append(config)
                 self.assertEqual(Path(cmd[cmd.index('--state')+1]).read_bytes(),source)
+                telemetry=json.loads(Path(cmd[cmd.index('--progress')+1]).read_text())
+                self.assertEqual((telemetry['case_index'],telemetry['case_count'],telemetry['frames'],telemetry['steps'],telemetry['phase']),(len(configs),3,0,125,'starting'))
                 if len(configs)==2:raise TimeoutExpired(cmd,10)
                 result=Path(cmd[cmd.index('--result')+1]);spec=json.loads(Path(cmd[cmd.index('--worker')+1]).read_text());rows=[dict(serial=i+1,counter=i+1,**sample) for i,sample in enumerate(spec['case']['inputs'])];result.write_text(json.dumps(dict(status='passed',rows=rows,initial={'counter':0})))
                 return CompletedProcess(cmd,0)

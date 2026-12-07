@@ -23,6 +23,7 @@ from practice.game_versions import identify_rom
 from practice.mupen_native import (ADVANCE, EXECUTE, STOP, PAUSED, NEUTRAL,
                                    Inspector, NativeCore, parse_watches)
 from practice.pj64_frame_control import parse_inputs
+from practice.mupen_batch_progress import publish_progress
 
 MAX_STEPS = 600
 MAX_CASES = 256
@@ -174,7 +175,7 @@ def compare_rules(rules, rows):
     return failures
 
 
-def replay(args, prepared, case, state_path, core_factory=NativeCore):
+def replay(args, prepared, case, state_path, core_factory=NativeCore, progress=None):
     """Execute a single attempt in the native child's main thread.
 
     The load-complete hook samples initial RAM and arms ADVANCE on the core
@@ -225,10 +226,13 @@ def replay(args, prepared, case, state_path, core_factory=NativeCore):
             if ins.serial!=1 or ins.error:
                 raise RuntimeError(ins.error or 'Extra callback at load boundary')
             ins.stepping=False
+            if progress: progress(ins.serial, 'replaying')
             for i in range(1,len(inputs),60):
                 ins.control(dict(op='step',inputs=inputs[i:i+60]))
+                if progress: progress(ins.serial, 'replaying')
             if ins.serial!=len(inputs) or len(ins.rows)!=len(inputs) or ins.error:
                 raise RuntimeError('Incomplete or extra callback trace')
+            if progress: progress(ins.serial, 'finalizing')
             failures=compare_rules(case['assertions'],ins.rows)
             result.update(status='assertion_failed' if failures else 'passed', failures=failures,
                           initial=initial, rows=list(ins.rows))
@@ -283,12 +287,16 @@ def run_suite(args):
     with tempfile.TemporaryDirectory(prefix='goemon-batch-') as temp:
         root=Path(temp)
         snapshot=root/'input.st0';snapshot.write_bytes(state_bytes)
-        for case in prepared['cases']:
+        for index, case in enumerate(prepared['cases'], 1):
             started=time.monotonic()
+            progress_path=output/'progress.json'
+            telemetry=dict(case_index=index,case_count=len(prepared['cases']),case=case['name'],
+                           steps=len(case['inputs']),frames=0,phase='starting')
+            publish_progress(progress_path,telemetry)
             work=root/case['name'];work.mkdir()
-            spec=work/'spec.json';spec.write_text(json.dumps(dict(prepared={k:v for k,v in prepared.items() if k!='cases'},case=case)))
+            spec=work/'spec.json';spec.write_text(json.dumps(dict(prepared={k:v for k,v in prepared.items() if k!='cases'},case=case,telemetry=telemetry)))
             report=work/'result.json'
-            cmd=[sys.executable,'-m','practice.mupen_batch','--worker',str(spec),'--result',str(report),'--state',str(snapshot),'--config',str(work)]
+            cmd=[sys.executable,'-m','practice.mupen_batch','--worker',str(spec),'--result',str(report),'--state',str(snapshot),'--config',str(work),'--progress',str(progress_path)]
             for key in PATH_KEYS:
                 cmd.extend(['--'+key,str(Path(getattr(args,key)).expanduser().resolve())])
             try:
@@ -347,7 +355,7 @@ def main(argv=None):
         p.add_argument('--'+key,required=key in ('rom','state'))
     p.add_argument('--validate-only',action='store_true',help='verify ROM/state/plan without launching a core')
     p.add_argument('--plan');p.add_argument('--output');p.add_argument('--timeout',type=int,default=180)
-    p.add_argument('--worker',help=argparse.SUPPRESS);p.add_argument('--result',help=argparse.SUPPRESS);p.add_argument('--config',help=argparse.SUPPRESS)
+    p.add_argument('--progress',help=argparse.SUPPRESS);p.add_argument('--worker',help=argparse.SUPPRESS);p.add_argument('--result',help=argparse.SUPPRESS);p.add_argument('--config',help=argparse.SUPPRESS)
     args=p.parse_args(argv)
     try:
         if args.validate_only:
@@ -369,7 +377,10 @@ def main(argv=None):
             if identify_rom(rom).key!=spec['prepared']['region']:
                 raise ValueError('Worker ROM region mismatch')
             verify_state(args.state,rom)
-            result=replay(args,spec['prepared'],spec['case'],args.state)
+            def progress(frames,phase):
+                if args.progress:
+                    publish_progress(args.progress,dict(spec['telemetry'],frames=frames,phase=phase))
+            result=replay(args,spec['prepared'],spec['case'],args.state,progress=progress if args.progress else None)
             Path(args.result).write_text(json.dumps(result,allow_nan=False))
             return 0
         if not args.plan or not args.output or not 1<=args.timeout<=3600:

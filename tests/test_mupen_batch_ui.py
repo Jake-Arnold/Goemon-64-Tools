@@ -105,11 +105,21 @@ class BatchLauncherTests(unittest.TestCase):
                     self.assertEqual(saved['sweep']['first'], 2)
                     results = dialog.run_dir / 'results'
                     results.mkdir()
+                    (results / 'progress.json').write_text(json.dumps(dict(
+                        case_index=1, case_count=4, case='reference', frames=6, steps=10, phase='replaying')))
+                    dialog.win.after_cancel(dialog.timer)
+                    dialog.poll()
+                    self.assertIn('Frame 6/10', dialog.progress_text.get())
+                    self.assertAlmostEqual(float(dialog.progress_bar.cget('value')), .6)
+                    self.assertTrue(all(str(e.cget('state')) == 'disabled' for e in dialog.bounds))
                     (results / 'summary.json').write_text(json.dumps(dict(cases=[dict(case='reference', status='passed', seconds=1)])))
                     dialog.win.after_cancel(dialog.timer)
                     popen.return_value.poll.return_value = 1
                     dialog.poll()
                     self.assertTrue(dialog.picker.enabled)
+                    self.assertIn('Run ended | Completed 1/4', dialog.progress_text.get())
+                    self.assertEqual(float(dialog.progress_bar.cget('value')), 1)
+                    self.assertTrue(all(str(e.cget('state')) == 'normal' for e in dialog.bounds))
                     self.assertEqual(len(dialog.table.get_children()), 1)
                     dialog.table.selection_set('reference');dialog.show_case()
                     self.assertIn('not proof',dialog.case_detail.get())
