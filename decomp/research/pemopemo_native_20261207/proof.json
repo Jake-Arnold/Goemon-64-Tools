@@ -1,0 +1,136 @@
+[
+  {
+    "region": "usa",
+    "source": "fade_pre_call.c",
+    "name": "func_08000F7C_72A51C",
+    "rom_offset": "0x72a51c",
+    "vma": "0x8000f7c",
+    "bytes": 276,
+    "original_sha256": "b6a932a9b325171d63739f4a4ff8c763b827fc6e285681c3150ade276e4e3546",
+    "source_sha256": "f245a5c3b4cae50ba90fe978663ad2d0872376b924ec2a0943321a17b32d1436",
+    "relocations": [
+      {
+        "offset": "0x10",
+        "type": "R_MIPS_26",
+        "symbol": "func_08001310_72A8B0"
+      },
+      {
+        "offset": "0x20",
+        "type": "R_MIPS_HI16",
+        "symbol": "D_8021A26C"
+      },
+      {
+        "offset": "0x34",
+        "type": "R_MIPS_LO16",
+        "symbol": "D_8021A26C"
+      },
+      {
+        "offset": "0x54",
+        "type": "R_MIPS_HI16",
+        "symbol": "D_80034ED4"
+      },
+      {
+        "offset": "0x58",
+        "type": "R_MIPS_LO16",
+        "symbol": "D_80034ED4"
+      }
+    ],
+    "raw_text_and_relocation_addends_equal": true,
+    "linked_text_equal": true,
+    "changed_behavior_negative": "REJECTED",
+    "status": "ISOLATED_EXACT"
+  },
+  {
+    "region": "usa",
+    "source": "motion_usa.c",
+    "name": "func_08000CE0_72A280",
+    "rom_offset": "0x72a280",
+    "vma": "0x8000ce0",
+    "bytes": 196,
+    "original_sha256": "6fb8f89579883a2613c1ea33815662f0d2654070cb95ac6a3efa894a73cb84fa",
+    "source_sha256": "8b57bd65e3d96307e2e123a374bc7bf4b24f50097ae5dbe7bb7922f56d1ae811",
+    "relocations": [
+      {
+        "offset": "0x10",
+        "type": "R_MIPS_HI16",
+        "symbol": "D_802268A8"
+      },
+      {
+        "offset": "0x14",
+        "type": "R_MIPS_LO16",
+        "symbol": "D_802268A8"
+      }
+    ],
+    "raw_text_and_relocation_addends_equal": true,
+    "linked_text_equal": true,
+    "changed_behavior_negative": "REJECTED",
+    "status": "ISOLATED_EXACT"
+  },
+  {
+    "region": "jp",
+    "source": "fade_jp.c",
+    "name": "func_08000F38_72E8F8",
+    "rom_offset": "0x72e8f8",
+    "vma": "0x8000f38",
+    "bytes": 276,
+    "original_sha256": "04bd7e10ae9936a0e0bf7e5bbd374e0790989fc7ce7e1b44625a1764e29a64e2",
+    "source_sha256": "d66285494e5c695633837520183250fa278906a1bc10c919bcf529f572867431",
+    "relocations": [
+      {
+        "offset": "0x10",
+        "type": "R_MIPS_26",
+        "symbol": "func_080012CC_72EC8C"
+      },
+      {
+        "offset": "0x20",
+        "type": "R_MIPS_HI16",
+        "symbol": "D_8021EFDC"
+      },
+      {
+        "offset": "0x34",
+        "type": "R_MIPS_LO16",
+        "symbol": "D_8021EFDC"
+      },
+      {
+        "offset": "0x54",
+        "type": "R_MIPS_HI16",
+        "symbol": "D_80034B44"
+      },
+      {
+        "offset": "0x58",
+        "type": "R_MIPS_LO16",
+        "symbol": "D_80034B44"
+      }
+    ],
+    "raw_text_and_relocation_addends_equal": true,
+    "linked_text_equal": true,
+    "changed_behavior_negative": "REJECTED",
+    "status": "ISOLATED_EXACT"
+  },
+  {
+    "region": "jp",
+    "source": "motion_jp.c",
+    "name": "func_08000C9C_72E65C",
+    "rom_offset": "0x72e65c",
+    "vma": "0x8000c9c",
+    "bytes": 196,
+    "original_sha256": "7eb5579107e1b3b7a00dc51e5e15af433325af59573b95c0fa90c293fe259567",
+    "source_sha256": "b4b2e698e58473e5db64c145b8e4e6823c363529305592918e934104b051b666",
+    "relocations": [
+      {
+        "offset": "0x10",
+        "type": "R_MIPS_HI16",
+        "symbol": "D_8022B618"
+      },
+      {
+        "offset": "0x14",
+        "type": "R_MIPS_LO16",
+        "symbol": "D_8022B618"
+      }
+    ],
+    "raw_text_and_relocation_addends_equal": true,
+    "linked_text_equal": true,
+    "changed_behavior_negative": "REJECTED",
+    "status": "ISOLATED_EXACT"
+  }
+]

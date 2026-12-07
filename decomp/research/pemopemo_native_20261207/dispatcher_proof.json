@@ -1,0 +1,88 @@
+{
+  "status": "ISOLATED_EXACT",
+  "classification": "NEW_REPRODUCIBLE_QUIRK",
+  "compiler": "SGI IDO 5.3",
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "upstream_commit": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "flags": "-c -G 0 -non_shared -Xfullwarn -Xcpluscomm -Iinclude -Ilibultra/include -Ilibultra/include/PR -Isrc -I. -Wab,-r4300_mul -woff 649,838,712 -D_LANGUAGE_C -D_FINALROM -DF3DEX_GBI -D__sgi -DNDEBUG -O2 -mips2",
+  "targets": [
+    {
+      "region": "usa",
+      "name": "func_08000090_729630",
+      "source": "candidates/usa_dispatcher.c",
+      "source_sha256": "840983cfa9b7c24058dee2f1f113b23412b8dc84ac37797df32721b602840750",
+      "text_rom_offset": "0x729630",
+      "text_vma": "0x08000090",
+      "text_bytes": 2592,
+      "original_text_sha256": "38866b8a25897d7d4ba301a53457845a9480c082954afec74ad2399eb50136d5",
+      "rodata_rom_offset": "0x72a9d0",
+      "rodata_vma": "0x08001430",
+      "rodata_bytes": 68,
+      "original_rodata_sha256": "42a8fbf465bf2a837395980381a5919250fc64904ffda1dcb5bbe65a1e694447",
+      "stack_frame": 72,
+      "rel_text_count": 162,
+      "named_external_relocs": 154,
+      "local_rodata_relocs": 8,
+      "rel_rodata_count": 14,
+      "rodata_symbols": [
+        "jtbl_08001430_72A9D0",
+        "D_08001468_72AA08",
+        "D_0800146C_72AA0C",
+        "D_08001470_72AA10"
+      ],
+      "negative_controls": [
+        {
+          "source": "controls/usa_dispatcher_negative.c",
+          "source_sha256": "2a6906ac303d42a67a0560b018fa084ecdaf821a327956790c52622a780cb890",
+          "size": 2592,
+          "stack_frame": 72,
+          "first_mismatch_offset": 2512,
+          "rejected": true
+        },
+        {
+          "source": "controls/usa_dispatcher_char_addr_negative.c",
+          "source_sha256": "48d02f40c557c958ff8825331990cb95f9fa87e0376058f515baf332389400ac",
+          "size": 2580,
+          "stack_frame": 56,
+          "first_mismatch_offset": 0,
+          "rejected": true
+        }
+      ]
+    },
+    {
+      "region": "jp",
+      "name": "func_08000090_72DA50",
+      "source": "candidates/japan_dispatcher.c",
+      "source_sha256": "e95844bea7de441747698aef7938cfa5917746e101fb51bef014e313ab2a06ca",
+      "text_rom_offset": "0x72da50",
+      "text_vma": "0x08000090",
+      "text_bytes": 2524,
+      "original_text_sha256": "46e814cb860454e91f63dd18f2b59dd476a64d4b6b9dc97c12d1fc6627a57974",
+      "rodata_rom_offset": "0x72edb0",
+      "rodata_vma": "0x080013f0",
+      "rodata_bytes": 68,
+      "original_rodata_sha256": "49e9c7dc1b770fdae4a17011f691aceee2ab8676ffd45a6b8430fc7af7db4b04",
+      "stack_frame": 72,
+      "rel_text_count": 158,
+      "named_external_relocs": 150,
+      "local_rodata_relocs": 8,
+      "rel_rodata_count": 14,
+      "rodata_symbols": [
+        "jtbl_080013F0_72EDB0",
+        "D_08001428_72EDE8",
+        "D_0800142C_72EDEC",
+        "D_08001430_72EDF0"
+      ],
+      "negative_controls": [
+        {
+          "source": "controls/japan_dispatcher_negative.c",
+          "source_sha256": "6a0be5fa00e1d4ab6d71376cb6b4f50723182811970c875e14d73bf5c76db4fa",
+          "size": 2524,
+          "stack_frame": 72,
+          "first_mismatch_offset": 2444,
+          "rejected": true
+        }
+      ]
+    }
+  ]
+}
