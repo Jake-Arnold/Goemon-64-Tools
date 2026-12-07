@@ -1,0 +1,5 @@
+func_08000F7C_72A51C 276 PASS: bytes, extent, named .rel.text, raw addends, independent reference link and negative control
+func_08000CE0_72A280 196 PASS: bytes, extent, named .rel.text, raw addends, independent reference link and negative control
+func_08000F38_72E8F8 276 PASS: bytes, extent, named .rel.text, raw addends, independent reference link and negative control
+func_08000C9C_72E65C 196 PASS: bytes, extent, named .rel.text, raw addends, independent reference link and negative control
+ISOLATED_EXACT only; full-unit, G2, strict inventory, hosted candidate CI and publication NOT_RUN

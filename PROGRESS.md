@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 7 December 2026: Pemo Pemo native matching checkpoint (research-only)
+
+Preserve six prior isolated-exact USA/Japan-0 supporting callbacks (1,416 B), source/negative controls and replay evidence in [Pemo Pemo research](decomp/research/pemopemo_native_20261207/README.md). Pointer-lifetime finding independently reproduced across two callbacks in both regions; camera literal-pool named provenance remains pending. Fresh original ROM hashes and stock IDO checked against base f7463a07cc6d442c6a13ab1fe3227acd916bec8f. USA dispatcher retry restores the original 72-byte frame and spill offsets 0x30/0x40, improving 535 to 548/648 sequence-aligned words (only 6 positional; 20-byte exact prefix). First mismatch +0x14; no full match. Alternate arg1 source regresses. Keep canonical ASM and counts unchanged. Whole-unit, G2, inventory, promotion integrity and candidate hosted CI NOT_RUN; no controller-input exploit. Source-only research branch, not a promotion.
+
 ## 7 December 2026: 146-function Japan-0 verified batch
 
 Native G2 against published #352 adds **146 Japan-0 / 31,932 bytes**.
