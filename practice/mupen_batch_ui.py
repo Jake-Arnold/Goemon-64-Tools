@@ -14,6 +14,7 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
 from practice.mupen_batch import PATH_KEYS, prepare_plan, read_json
+from practice.mupen_batch_library import BatchFilePicker
 
 
 def state_directory(config):
@@ -97,15 +98,13 @@ class BatchDialog:
         body.columnconfigure(1, weight=1)
         ttk.Label(body, text='Replay a private savestate using the existing native emulator setup.').grid(row=0, column=0, columnspan=3, sticky='w')
         slot = inspector.slot.get() if hasattr(inspector, 'slot') else '0'
-        self.state = tk.StringVar(value=default_state(self.paths['config'], slot))
-        self.plan_path = tk.StringVar(value=getattr(inspector, 'batch_plan_path', ''))
         self.first = tk.StringVar()
         self.last = tk.StringVar()
-        self.status = tk.StringVar(value='Choose a savestate and import an experiment plan.')
-        for row, label, var, choose in ((1, 'Savestate', self.state, self.choose_state), (2, 'Experiment plan', self.plan_path, self.choose_plan)):
-            ttk.Label(body, text=label).grid(row=row, column=0, sticky='w')
-            ttk.Entry(body, textvariable=var, width=62, state='readonly').grid(row=row, column=1, sticky='ew')
-            ttk.Button(body, text='Browse', command=choose).grid(row=row, column=2)
+        self.status = tk.StringVar(value='Choose a game region, savestate and experiment plan.')
+        self.picker = BatchFilePicker(body, self.paths, slot, self.status, self.load_plan)
+        self.picker.frame.grid(row=1, column=0, columnspan=3, rowspan=2, sticky='ew')
+        self.state = self.picker.state
+        self.plan_path = self.picker.plan_path
         sweep = ttk.Frame(body)
         sweep.grid(row=3, column=0, columnspan=3, sticky='w')
         ttk.Label(sweep, text='Sweep first / last frame:').pack(side='left')
@@ -136,8 +135,7 @@ class BatchDialog:
         self.cancel_button = ttk.Button(actions, text='Cancel run', command=self.cancel, state='disabled')
         self.cancel_button.pack(side='left')
         ttk.Button(actions, text='Close', command=self.close).pack(side='left')
-        if self.plan_path.get():
-            self.load_plan(self.plan_path.get())
+        self.picker.refresh()
         self.win.grab_set()
 
     def show_case(self, event=None):
@@ -145,34 +143,37 @@ class BatchDialog:
         case = self.case_results.get(selected[0]) if selected else None
         self.case_detail.set(result_detail(case) if case else 'Select a case to inspect its assertion result.')
 
-    def choose_state(self):
-        if self.process is not None:
-            return
-        path = filedialog.askopenfilename(parent=self.win, initialdir=state_directory(self.paths['config']))
-        if path:
-            self.state.set(path)
-
-    def choose_plan(self):
-        if self.process is not None:
-            return
-        path = filedialog.askopenfilename(parent=self.win, filetypes=[('Experiment plan', '*.json')])
-        if path:
-            self.load_plan(path)
-
     def load_plan(self, path):
+        if self.process is not None:
+            return
+        previous = self.plan
+        self.plan = None
+        self.details.configure(text='')
+        if not path:
+            self.first.set('')
+            self.last.set('')
+            for entry in self.bounds:
+                entry.configure(state='disabled')
+            self.status.set('Choose a matching experiment plan.')
+            return
         try:
             plan = read_json(path)
-            prepared = prepare_plan(plan, plan['region'])
+            prepared = prepare_plan(plan, self.picker.key)
             sweep = plan.get('sweep')
-            self.first.set(str(sweep['first']) if sweep else '')
-            self.last.set(str(sweep['last']) if sweep else '')
+            if plan != previous:
+                self.first.set(str(sweep['first']) if sweep else '')
+                self.last.set(str(sweep['last']) if sweep else '')
             for entry in self.bounds:
                 entry.configure(state='normal' if sweep else 'disabled')
             self.plan = plan
             self.plan_path.set(path)
             self.details.configure(text=f"{plan['region']} | {plan['steps']} core frames | {len(prepared['cases'])} cases | sweep: {sweep['input'] if sweep else 'none'}")
             self.status.set('Plan loaded. Original assertions and control cases retained.')
-        except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError) as exc:
+        except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError, RecursionError) as exc:
+            self.first.set('')
+            self.last.set('')
+            for entry in self.bounds:
+                entry.configure(state='disabled')
             self.status.set(f'Invalid experiment plan: {exc}')
 
     def run(self):
@@ -181,6 +182,9 @@ class BatchDialog:
         try:
             if self.plan is None:
                 raise ValueError('Import an experiment plan first')
+            paths = self.picker.checked_paths()
+            if self.plan.get('region') != self.picker.key:
+                raise ValueError('Loaded experiment plan is for another region')
             plan, count = sweep_plan(self.plan, self.first.get(), self.last.get())
             parent = Path(self.paths['config']).expanduser().resolve() / 'goemon-batches'
             parent.mkdir(parents=True, exist_ok=True)
@@ -188,11 +192,11 @@ class BatchDialog:
             plan_path = run_dir / 'plan.json'
             plan_path.write_text(json.dumps(plan, indent=2, allow_nan=False) + '\n', encoding='utf-8')
             output = run_dir / 'results'
-            cmd = batch_command(self.paths, self.state.get(), plan_path, output)
+            cmd = batch_command(paths, self.state.get(), plan_path, output)
             with (run_dir / 'launcher.log').open('wb') as log:
                 self.process = subprocess.Popen(cmd, cwd=Path(__file__).resolve().parents[1], stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
             self.run_dir = run_dir
-            self.inspector.batch_plan_path = self.plan_path.get()
+            self.picker.set_enabled(False)
             self.output.set(str(run_dir))
             self.cancelled = False
             self.cancel_deadline = None
@@ -234,6 +238,7 @@ class BatchDialog:
             self.timer = self.win.after(300, self.poll)
             return
         self.process = None
+        self.picker.set_enabled(True)
         self.run_button.configure(state='normal')
         self.cancel_button.configure(state='disabled')
         if self.cancelled:

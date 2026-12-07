@@ -8,6 +8,8 @@ import unittest
 from unittest.mock import patch
 
 from practice.mupen_batch import PATH_KEYS
+from tests.test_mupen_batch_library import JP, state_file
+from practice.mupen_batch_library import save_library
 from practice.mupen_batch_ui import BatchDialog, batch_command, default_state, sweep_plan, state_directory, result_label, result_detail
 
 
@@ -62,7 +64,8 @@ class BatchLauncherTests(unittest.TestCase):
             self.assertNotIn('--config', command)
             self.assertFalse((root / 'results').exists())
 
-    def test_dialog_import_run_and_results(self):
+    @patch('practice.mupen_batch_library.rom_identity', return_value=('japan', JP))
+    def test_dialog_import_run_and_results(self, identify):
         try:
             root = tk.Tk()
         except tk.TclError as exc:
@@ -77,19 +80,26 @@ class BatchLauncherTests(unittest.TestCase):
                     p.touch()
                     paths[key] = tk.StringVar(value=str(p))
                 state = directory / 'test.st0'
-                state.touch()
+                state_file(state, JP)
                 plan = directory / 'plan.json'
                 plan.write_text(json.dumps(example_plan()))
+                save_library(directory / 'goemon-batches/library.json', {'japan': {'rom': paths['rom'].get(), 'state_dir': tmp, 'plan_dir': tmp}})
                 inspector = SimpleNamespace(root=root, paths=paths, process=None)
                 dialog = BatchDialog(inspector)
+                self.assertEqual(dialog.picker.key, 'japan')
+                self.assertEqual(dialog.state.get(), str(state))
+                self.assertEqual(dialog.plan_path.get(), str(plan))
                 dialog.state.set(str(state))
                 dialog.load_plan(str(plan))
                 dialog.first.set('2')
                 dialog.last.set('4')
+                dialog.picker.refresh()
+                self.assertEqual((dialog.first.get(), dialog.last.get()), ('2', '4'))
                 with patch('practice.mupen_batch_ui.subprocess.Popen') as popen:
                     popen.return_value.poll.return_value = None
                     dialog.run()
                     self.assertIsNotNone(dialog.process)
+                    self.assertFalse(dialog.picker.enabled)
                     self.assertTrue(popen.call_args.kwargs['start_new_session'])
                     saved = json.loads((dialog.run_dir / 'plan.json').read_text())
                     self.assertEqual(saved['sweep']['first'], 2)
@@ -99,6 +109,7 @@ class BatchLauncherTests(unittest.TestCase):
                     dialog.win.after_cancel(dialog.timer)
                     popen.return_value.poll.return_value = 1
                     dialog.poll()
+                    self.assertTrue(dialog.picker.enabled)
                     self.assertEqual(len(dialog.table.get_children()), 1)
                     dialog.table.selection_set('reference');dialog.show_case()
                     self.assertIn('not proof',dialog.case_detail.get())

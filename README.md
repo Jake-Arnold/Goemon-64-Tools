@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.101 — Native batch result classification
+# Goemon Speedrun Tools v0.11.102 — Regional batch experiment libraries
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.102 — Regional batch experiment libraries
+
+Batch Experiments now explicitly selects USA or Japan (JP), reuses the configured ROM if its retail identity matches, and remembers independent ROM, savestate folder, plan folder and last selections for each region. Dropdowns list filenames from those folders, filtering native savestates by their ROM MD5 header and plans by their declared region; Browse and Refresh remain available. Full ROM, plan and native load validation still applies. Settings stay in `goemon-batches/library.json` beneath the private config directory. Scans are nonrecursive and limited to 1024 directory entries. The interactive emulator must still be stopped before opening Batch Experiments. See [batch replay](docs/MUPEN_BATCH.md).
 
 ## v0.11.101 — Distinguish experiment candidates, controls and execution errors
 
