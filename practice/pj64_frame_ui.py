@@ -5,6 +5,9 @@ import secrets
 import threading
 import tkinter as tk
 from tkinter import filedialog, ttk, messagebox
+from practice.frame_step_buttons import build_frame_input_controls, next_input
+from practice.live_movement import attached_movement
+from practice.live_movement_ui import open_live_movement
 from pathlib import Path
 
 from practice.pj64_frame_control import BUTTONS, controller_input, export_script, parse_inputs, request, trace_rows, export_trace, append_trace, parse_watches, parse_trap, TRACE_COLUMNS, TRACE_METADATA
@@ -39,9 +42,8 @@ class PJ64FrameUiMixin:
         for caption, callback in [('Export script', self._frame_export), ('Refresh', lambda:self._frame_request('status')), ('Pause at boundary', lambda:self._frame_request('pause')), ('Resume', lambda:self._frame_request('resume')), ('Cancel', lambda:self._frame_request('cancel'))]:
             b=ttk.Button(row,style='Inspector.TButton',text=caption,command=callback); b.pack(side='left',padx=2); self.frame_controls.append(b)
         ttk.Label(page,textvariable=self.frame_status,wraplength=850).pack(anchor='w',pady=2)
-        buttons=ttk.Frame(page); buttons.pack(fill='x',pady=2)
-        for name,var in self.frame_buttons.items():
-            ttk.Checkbutton(buttons,style='Inspector.TCheckbutton',text=name,variable=var).pack(side='left')
+        self.frame_next_buttons=build_frame_input_controls(page,self.frame_buttons,self._frame_step_once,boundary='boundary')
+        self.frame_controls.extend(self.frame_next_buttons.values())
         self.frame_x=tk.StringVar(value='0'); self.frame_y=tk.StringVar(value='0'); self.frame_n=tk.StringVar(value='1')
         row=ttk.Frame(page); row.pack(fill='x',pady=2)
         for label,var in [('Stick X',self.frame_x),('Stick Y',self.frame_y),('Steps',self.frame_n)]:
@@ -61,6 +63,7 @@ class PJ64FrameUiMixin:
         row=ttk.Frame(page); row.pack(fill='x')
         ttk.Button(row,style='Inspector.TButton',text='Export trace CSV/JSON',command=self._frame_save_trace).pack(side='left')
         ttk.Button(row,style='Inspector.TButton',text='Compare saved JSON',command=self._frame_compare_trace).pack(side='left')
+        ttk.Button(row,style='Inspector.TButton',text='Movement Inspector',command=lambda:open_live_movement(self.root, lambda:attached_movement(self), self._frame_display_trace, boundary='Attached RAM polling (not frame-synchronised)')).pack(side='left')
         self.frame_reference=None
         self.frame_comparison=tk.StringVar(value='Latest batch; comparison off')
         ttk.Label(page,textvariable=self.frame_comparison).pack(anchor='w')
@@ -100,6 +103,14 @@ class PJ64FrameUiMixin:
                 self._frame_stop_record(); self.frame_last=None
                 self.frame_status.set('Run exported script from Project64 Debugger > Scripts; use Interpreter core.')
         except (OSError,ValueError,KeyError) as exc:self.frame_status.set(str(exc))
+
+    def _frame_step_once(self,button):
+        try:
+            s=self.frame_last
+            if not s or not s.get('ready'): raise ValueError('Refresh after pausing at a bridge boundary')
+            sample=next_input(button,self.frame_x.get(),self.frame_y.get())
+            self._frame_request('step',epoch=s['epoch'],count=s['count'],generation=s['generation'],inputs=[sample])
+        except (ValueError,KeyError) as exc:self.frame_status.set(str(exc))
 
     def _frame_step(self,n=None):
         try:

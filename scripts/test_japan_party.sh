@@ -50,6 +50,16 @@ esac
   tests.test_pj64_frame_control \
   tests.test_mupen_native \
   tests.test_mupen_batch \
+  tests.test_mupen_batch_progress \
+  tests.test_mupen_batch_display \
+  tests.test_native_live_actions \
+  tests.test_usa_native_scene_reload \
+  tests.test_native_mapped_unlocks \
+  tests.test_frame_step_buttons \
+  tests.test_movement_diagnostics \
+  tests.test_live_movement \
+  tests.test_native_trace_wire \
+  tests.test_native_state_control \
   tests.test_scripted_trace \
   tests.test_new_address_research \
   tests.test_japan_pid_restart_watch \
@@ -126,6 +136,10 @@ fi
 if command -v xvfb-run >/dev/null 2>&1; then
   xvfb-run -a timeout --signal=TERM --kill-after=5s "${GUI_TIMEOUT_SECONDS}s" "${PYTHON}" -m tests.gui_smoke_runner \
     tests.test_mupen_native_ui \
+    tests.test_usa_native_scene_ui \
+    tests.test_mupen_batch_ui \
+    tests.test_mupen_batch_library \
+    tests.test_frame_step_buttons \
     tests.test_japanese_fields_ui \
     tests.test_japanese_scene_probe_ui \
     tests.test_japanese_party_controls_ui \

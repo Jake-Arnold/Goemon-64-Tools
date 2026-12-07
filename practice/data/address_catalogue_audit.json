@@ -4,7 +4,7 @@
     "code_vma": 6,
     "dynamic_field": 9,
     "engine_input": 20,
-    "engine_state": 11,
+    "engine_state": 15,
     "external_cheat_lead": 26,
     "fixed_global": 73,
     "inventory": 72,
@@ -24,22 +24,22 @@
     "mixed_evidence": 6,
     "observed": 5,
     "reference_only": 60,
-    "research_observed": 199,
+    "research_observed": 203,
     "usa_source": 21,
     "user-confirmed": 37,
     "user_observed": 42
   },
   "by_region": {
-    "japan": 267,
+    "japan": 269,
     "unknown": 60,
-    "usa": 313
+    "usa": 315
   },
   "disputed": 3,
   "experimental_japan_flags": 142,
   "format": "goemon-address-catalogue-audit-v1",
   "live_readable": 442,
-  "research_only": 198,
-  "total_records": 640,
-  "unique_region_address": 400,
+  "research_only": 202,
+  "total_records": 644,
+  "unique_region_address": 404,
   "unknown_width": 109
 }

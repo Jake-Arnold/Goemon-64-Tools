@@ -1,6 +1,6 @@
 # Experimental Project64 frame control
 
-Use Project64 with the documented 2022.01.12 JavaScript debugger API and Interpreter core (CPU execution hooks require it). Enable debugger; open Debugger > Scripts and the scripts directory. In Goemon Toolkit, open Frame Inspector > Project64, choose region, export the script there, and start it in Project64. Use a disposable save. Refresh, Pause at boundary, select input, Step +1. Step +5/+60 hold default input unless a relative timeline row overrides it. Example timeline:
+Use Project64 with the documented 2022.01.12 JavaScript debugger API and Interpreter core (CPU execution hooks require it). Enable debugger; open Debugger > Scripts and the scripts directory. In Goemon Toolkit, open Frame Inspector > Project64, choose region, export the script there, and start it in Project64. Use a disposable save. Refresh and Pause at boundary, then click a Next boundary button to submit exactly one controller sample. The button uses the selected X/Y, ignores timeline and held defaults, and Neutral sends zero buttons and stick. Expand Show held / combo defaults for combinations and timeline defaults. A Project64 boundary may be a controller poll or a configured instruction, not a guaranteed game frame. Step +1/+5/+60 retain the existing timeline/default-input behavior; use the direct buttons for a single explicit sample. Example timeline:
 
 ```
 1 A 0 0

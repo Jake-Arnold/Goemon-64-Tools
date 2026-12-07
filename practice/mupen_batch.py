@@ -23,11 +23,13 @@ from practice.game_versions import identify_rom
 from practice.mupen_native import (ADVANCE, EXECUTE, STOP, PAUSED, NEUTRAL,
                                    Inspector, NativeCore, parse_watches)
 from practice.pj64_frame_control import parse_inputs
+from practice.mupen_batch_progress import publish_progress
 
 MAX_STEPS = 600
 MAX_CASES = 256
 MAX_STATE_BYTES = 32 * 1024 * 1024
 PATH_KEYS = ('rom', 'core', 'gfx', 'audio', 'input', 'rsp', 'data')
+CASE_ROLES = ('experiment', 'reference', 'control', 'candidate')
 
 
 def verify_state(path, rom):
@@ -119,7 +121,7 @@ def prepare_plan(plan, region):
     cases = list(raw_cases)
     if 'sweep' in plan:
         sweep = plan['sweep']
-        if not isinstance(sweep, dict) or not {'first','last','input'} <= set(sweep) or set(sweep)-{'first','last','input','assertions'}:
+        if not isinstance(sweep, dict) or not {'first','last','input'} <= set(sweep) or set(sweep)-{'first','last','input','assertions','role'}:
             raise ValueError('Sweep requires first, last and input')
         first,last = sweep['first'],sweep['last']
         if type(first) is not int or type(last) is not int or not 1 <= first <= last <= steps:
@@ -128,14 +130,14 @@ def prepare_plan(plan, region):
             raise ValueError('Sweep input must be buttons x y')
         sweep_rules=check_rules(sweep.get('assertions',common),names,steps)
         cases.extend({'name':f'sweep-{i}', 'timeline':[f'{i} {sweep["input"]}'],
-                      'assertions':sweep_rules} for i in range(first,last+1))
+                      'assertions':sweep_rules, 'role':sweep.get('role','experiment')} for i in range(first,last+1))
     if not 1 <= len(cases) <= MAX_CASES:
         raise ValueError('Expected 1..256 cases')
     import re
     result = []
     used = set()
     for case in cases:
-        if not isinstance(case, dict) or set(case)-{'name','timeline','assertions'}:
+        if not isinstance(case, dict) or set(case)-{'name','timeline','assertions','role'}:
             raise ValueError('Invalid case fields')
         name = case.get('name')
         if not isinstance(name,str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,63}',name) or name in used:
@@ -150,7 +152,10 @@ def prepare_plan(plan, region):
         rules=check_rules(case.get('assertions',common),names,steps)
         if not rules:
             raise ValueError('Every case requires outcome assertions')
-        result.append(dict(name=name, inputs=inputs, assertions=rules))
+        role=case.get('role','experiment')
+        if role not in CASE_ROLES:
+            raise ValueError('Unknown case role: expected experiment, reference, control or candidate')
+        result.append(dict(name=name, inputs=inputs, assertions=rules, role=role))
     return dict(region=region, watches=watches, initial=initial, cases=result)
 
 
@@ -170,7 +175,7 @@ def compare_rules(rules, rows):
     return failures
 
 
-def replay(args, prepared, case, state_path, core_factory=NativeCore):
+def replay(args, prepared, case, state_path, core_factory=NativeCore, progress=None):
     """Execute a single attempt in the native child's main thread.
 
     The load-complete hook samples initial RAM and arms ADVANCE on the core
@@ -221,10 +226,13 @@ def replay(args, prepared, case, state_path, core_factory=NativeCore):
             if ins.serial!=1 or ins.error:
                 raise RuntimeError(ins.error or 'Extra callback at load boundary')
             ins.stepping=False
+            if progress: progress(ins.serial, 'replaying')
             for i in range(1,len(inputs),60):
                 ins.control(dict(op='step',inputs=inputs[i:i+60]))
+                if progress: progress(ins.serial, 'replaying')
             if ins.serial!=len(inputs) or len(ins.rows)!=len(inputs) or ins.error:
                 raise RuntimeError('Incomplete or extra callback trace')
+            if progress: progress(ins.serial, 'finalizing')
             failures=compare_rules(case['assertions'],ins.rows)
             result.update(status='assertion_failed' if failures else 'passed', failures=failures,
                           initial=initial, rows=list(ins.rows))
@@ -279,12 +287,16 @@ def run_suite(args):
     with tempfile.TemporaryDirectory(prefix='goemon-batch-') as temp:
         root=Path(temp)
         snapshot=root/'input.st0';snapshot.write_bytes(state_bytes)
-        for case in prepared['cases']:
+        for index, case in enumerate(prepared['cases'], 1):
             started=time.monotonic()
+            progress_path=output/'progress.json'
+            telemetry=dict(case_index=index,case_count=len(prepared['cases']),case=case['name'],
+                           steps=len(case['inputs']),frames=0,phase='starting')
+            publish_progress(progress_path,telemetry)
             work=root/case['name'];work.mkdir()
-            spec=work/'spec.json';spec.write_text(json.dumps(dict(prepared={k:v for k,v in prepared.items() if k!='cases'},case=case)))
+            spec=work/'spec.json';spec.write_text(json.dumps(dict(prepared={k:v for k,v in prepared.items() if k!='cases'},case=case,telemetry=telemetry)))
             report=work/'result.json'
-            cmd=[sys.executable,'-m','practice.mupen_batch','--worker',str(spec),'--result',str(report),'--state',str(snapshot),'--config',str(work)]
+            cmd=[sys.executable,'-m','practice.mupen_batch','--worker',str(spec),'--result',str(report),'--state',str(snapshot),'--config',str(work),'--progress',str(progress_path)]
             for key in PATH_KEYS:
                 cmd.extend(['--'+key,str(Path(getattr(args,key)).expanduser().resolve())])
             try:
@@ -310,9 +322,14 @@ def run_suite(args):
             except (subprocess.TimeoutExpired, OSError, ValueError, RuntimeError, TypeError, KeyError) as exc:
                 result=dict(status='error',error=str(exc))
             result['case']=case['name'];result['seconds']=round(time.monotonic()-started,3)
-            result['inputs']=case['inputs'];result['assertions']=case['assertions']
+            result['inputs']=case['inputs'];result['assertions']=case['assertions'];result['role']=case['role']
             (output/(case['name']+'.json')).write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
-            summary['cases'].append({k:result[k] for k in ('case','status','seconds')})
+            entry={k:result[k] for k in ('case','status','seconds','role')}
+            failures=result.get('failures',[])
+            entry['failure_count']=len(failures)
+            if failures:entry['first_failure']=failures[0]
+            if result['status']=='error':entry['error']=str(result.get('error','Unknown execution error'))[:500]
+            summary['cases'].append(entry)
             if result['status']!='error':
                 key=json.dumps(case['inputs'],sort_keys=True)
                 # Core frame numbers may differ between executions. Compare
@@ -324,7 +341,9 @@ def run_suite(args):
                     summary['repeat_checks'].append(dict(first=earlier,second=case['name'],identical=prior==digest))
                 else:
                     previous[key]=(case['name'],digest)
-            (output/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+            pending=output/'summary.json.tmp'
+            pending.write_text(json.dumps(summary,indent=2,allow_nan=False)+'\n')
+            pending.replace(output/'summary.json')
             print(case['name'],result['status'],flush=True)
     return 0 if (all(c['status']=='passed' for c in summary['cases'])
                  and all(c['identical'] for c in summary['repeat_checks'])) else 1
@@ -336,7 +355,7 @@ def main(argv=None):
         p.add_argument('--'+key,required=key in ('rom','state'))
     p.add_argument('--validate-only',action='store_true',help='verify ROM/state/plan without launching a core')
     p.add_argument('--plan');p.add_argument('--output');p.add_argument('--timeout',type=int,default=180)
-    p.add_argument('--worker',help=argparse.SUPPRESS);p.add_argument('--result',help=argparse.SUPPRESS);p.add_argument('--config',help=argparse.SUPPRESS)
+    p.add_argument('--progress',help=argparse.SUPPRESS);p.add_argument('--worker',help=argparse.SUPPRESS);p.add_argument('--result',help=argparse.SUPPRESS);p.add_argument('--config',help=argparse.SUPPRESS)
     args=p.parse_args(argv)
     try:
         if args.validate_only:
@@ -358,7 +377,10 @@ def main(argv=None):
             if identify_rom(rom).key!=spec['prepared']['region']:
                 raise ValueError('Worker ROM region mismatch')
             verify_state(args.state,rom)
-            result=replay(args,spec['prepared'],spec['case'],args.state)
+            def progress(frames,phase):
+                if args.progress:
+                    publish_progress(args.progress,dict(spec['telemetry'],frames=frames,phase=phase))
+            result=replay(args,spec['prepared'],spec['case'],args.state,progress=progress if args.progress else None)
             Path(args.result).write_text(json.dumps(result,allow_nan=False))
             return 0
         if not args.plan or not args.output or not 1<=args.timeout<=3600:

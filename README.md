@@ -1,10 +1,70 @@
-# Goemon Speedrun Tools v0.11.91 — Experimental native batch replay
+# Goemon Speedrun Tools v0.11.105 — Native USA room reload
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
 
-## v0.11.91 — Experimental native batch replay
+## v0.11.105 — Guarded USA room reload from native Frame Inspector (experimental)
 
-The source-mode `practice.mupen_batch` CLI runs isolated Mupen64Plus 2.6.0 native v1.9 savestate experiments with typed initial-state checks, 1–600 core frames, explicit input timelines, single-input timing sweeps and per-case assertions. Fresh private process/config for every case; no arbitrary memory writes or change to the interactive Frame Inspector. See [batch replay](docs/MUPEN_BATCH.md). Synthetic verification is not a live emulator acceptance result.
+In the managed USA Mupen64Plus 2.6.0 session, **USA Room Warp** opens a room-and-entrance picker derived from the verified retail USA ROM entrance atlas. The requested entry is independently checked against the running ROM inside the emulator-owned callback. An initial read-only source probe and immediate six-field replay guard require stable original-gameplay mode, scene, character and loading/exit state; the callback stages only the original 12-byte pending entrance and requests the original game's 0x0C area loader. No external USA attachment, raw current-map write, exit-flag hack, guessed coordinates, player-pointer overwrite or automatic post-load placement. The game may fail to spawn a playable actor even when staging was acknowledged; verify the loaded room manually before saving a native state. This is a live-game **untested** convenience for collecting original-USA room savestates and subsequent read-only graphics-buffer telemetry. See [native inspector](docs/MUPEN_NATIVE.md).
+
+## v0.11.104 — Background batch execution (experimental)
+
+Batch Experiments defaults to **Background execution** on Linux. Install `xvfb` and `xauth` (Ubuntu/Debian: `sudo apt install xvfb xauth`). One private authenticated Xvfb display serves the entire batch; the emulator's SDL/X11 windows are not on the desktop. No silent visible fallback if dependencies are missing. Disable the checkbox for visual verification or graphics troubleshooting. Progress, case isolation, process-group cancellation and assertions are retained. macOS and interactive Frame Inspector are unchanged. Native Glide64mk2 replay on the private display remains unverified; software rendering may change performance. See [batch replay](docs/MUPEN_BATCH.md).
+
+## v0.11.103 — Live batch experiment progress
+
+Batch Experiments shows the current case name and index, native state loading, measured replay sample count, assertion/shutdown phase, overall progress, elapsed time and an approximate remaining time after the first case completes. A waiting message appears after 15 seconds without a new progress update; this is not a replay failure or a new timeout. Explicit case plans now show their case count instead of `sweep: none`. Progress is advisory and reported at existing stepping boundaries without altering input schedules or result assertions.
+
+## v0.11.102 — Regional batch experiment libraries
+
+Batch Experiments now explicitly selects USA or Japan (JP), reuses the configured ROM if its retail identity matches, and remembers independent ROM, savestate folder, plan folder and last selections for each region. Dropdowns list filenames from those folders, filtering native savestates by their ROM MD5 header and plans by their declared region; Browse and Refresh remain available. Full ROM, plan and native load validation still applies. Settings stay in `goemon-batches/library.json` beneath the private config directory. Scans are nonrecursive and limited to 1024 directory entries. The interactive emulator must still be stopped before opening Batch Experiments. See [batch replay](docs/MUPEN_BATCH.md).
+
+## v0.11.101 — Distinguish experiment candidates, controls and execution errors
+
+Batch plans may explicitly label cases and sweeps as `control`, `reference`, `candidate` or `experiment` (legacy default). Results display separate labels, repeat mismatches, and first failed assertion details. The incremental summary is replaced atomically; individual case reports retain every assertion. No candidate is declared a confirmed gameplay skip. First user-supplied Linux Japan-0 batch evidence: all eight cases completed; three identical timelines produced identical monitored values/polls, and only step 68 of 65–69 reached the alternative script. Gameplay confirmation and a repeat at step 68 remain outstanding.
+
+## v0.11.100 — Batch Experiments in Frame Inspector (experimental)
+
+Save a native state, stop the interactive emulator, and open **Batch Experiments** beside the state controls. The launcher inherits ROM/core/plugin paths, preselects a unique managed slot, imports an existing private JSON experiment plan, permits editing its timing-sweep bounds and displays completed case results. No terminal command or repeat emulator setup is required. Initial-state guards, reference/control cases and outcome assertions remain intact. Private results and logs are written beneath the selected config directory. The CLI remains available; this is a launcher, not a full graphical assertion editor. Live native replay calibration is still outstanding. See [batch replay](docs/MUPEN_BATCH.md).
+
+## v0.11.99 — Direct next-frame input and live mapped Unlocks (experimental)
+
+Click A, B, Start, a direction or another controller button to submit exactly one paused boundary; Neutral releases both buttons and stick. Held/combination defaults remain under an expandable control, and the timeline remains available. Project64 steps are bridge boundaries, not necessarily native game frames. Linux managed Japan-0 Unlocks now uses the existing mapped writes at the next core callback while running, with recording stopped. The dedicated Mini Ebisumaru shortcut is removed from Frame Inspector; use the normal Unlocks tab. No new memory addresses or automatic writes. Live validation pending.
+
+## v0.11.98 — Consolidated native experiments (experimental)
+
+Physical controller play and recording can run together; the updated input bridge supplies the last physical provider poll, and trace rows label their input source. Stop recording before a one-shot Live Memory edit or Scene Explorer warp. Linux Japan-0 managed sessions now queue these at the next native core-frame boundary, with readback/source guards. Existing paused mapped edits remain available. Managed warps resume paused gameplay and do not apply automatic post-load XYZ correction. The original game still owns loading. See [native setup](docs/MUPEN_NATIVE.md) and [automated batch replay](docs/MUPEN_BATCH.md). Batch mode still uses fresh scripted-only processes and private savestates. Live validation outstanding.
+
+## v0.11.97 — Unified native controller and movement research (experimental)
+
+Both toolkit topic histories are integrated. **Play with controller**, 64 native watches, persistent watch/timeline drafts, managed F5/F7 savestates and trace recovery are retained. Open **Movement Inspector** from either Frame Inspector for live values, independent Start/Stop/Save capture JSON and separate capture analysis. Native captures include session generation, load epoch and last requested scripted input (not game consumption); attached-memory captures remain unsynchronised polls. Physical stick values are not recorded by the movement monitor. See [movement diagnostics](docs/MOVEMENT_DIAGNOSTICS.md). Prior topic release numbers overlap; this is the first combined candidate.
+
+## v0.11.91 — Movement capture analysis (experimental)
+
+Open **Movement Inspector** from either Frame Inspector backend to analyse the current recording or an existing JSON export. It adds movement magnitude/limit comparisons, sample displacement, angular calibration, X/Z plots, manual wall-tangent projection and JSON/CSV/TSV export without new game-memory reads or writes. Manual watch names and captured pointer equality do not establish live player identity; raw sample differences are explicitly unverified, not native updates. Automatic player resolution, overlay scratch watches and instruction tracing are not enabled. See [Movement diagnostics](docs/MOVEMENT_DIAGNOSTICS.md).
+
+## v0.11.96 — 64 native watches and visible rejection errors
+
+The native Frame Inspector accepts up to 64 typed watches and displays the active count. Invalid changes show a dialog without replacing the previous watch schema or capture. Existing frame, text, pointer and packet bounds remain unchanged.
+
+## v0.11.95 — Preserve applied watches across savestate loads
+
+F7 and Load state retain the active watch definitions (including all 24 custom watches). Old trace rows and comparison are cleared, and intermediate load frames are not sampled. Literal guest addresses remain literal; pointer chains resolve afresh on the next sample. A previously located Japan player preset resumes only if a unique structural candidate is found at its previous root. If the task moved or is ambiguous, its reads remain unavailable until Locate Player is used again. This is not proof of a manually entered object's identity.
+
+## v0.11.94 — Native trace transfer and managed savestates
+
+Dedicated protocol output keeps native/plugin logs out of trace records. Incremental bounded packets, background reassembly, local automatic trace checkpoints and a stalled-response watchdog preserve evidence without replaying full buffers. **Recover latest trace** copies the most recent checkpoint. Pause and choose state slot 0–9; use inspector F5/F7 or Save/Load state buttons (core 2.6.0). In v0.11.94 restore cleared active watches and trace; v0.11.95 retains watch definitions as described above. Managed state jobs advance neutral core boundaries and wait for completion; exact zero-frame restore and live freeze resolution are not yet verified. See [native setup](docs/MUPEN_NATIVE.md).
+
+## v0.11.93 — Persistent and responsive native trace capture
+
+Native watch/timeline editor drafts and batch size persist locally, with fresh locator validation before using saved generated player watches. Frame ranges (`1-120 - 80 0`) reduce repetitive input lines; Step +1 uses the manual controls rather than the retained timeline. Long batches show progress, trace table updates append in small chunks, and **Copy trace** or Ctrl+A/Ctrl+C (Cmd+A/Cmd+C on macOS) copies the original captured rows as TSV. The trace itself is not persisted. See [native setup](docs/MUPEN_NATIVE.md).
+
+## v0.11.92 — Native watch repair and Ebi Slide capture
+
+Core 2.6.0 uses its native RDRAM word API regardless of debugger capability. Pause in normal Japanese gameplay, click **Locate Player (JP)** to populate the callback-pair candidate and Ebi Slide watches, then verify action and motion by stepping. Up to 600 scripted frames per batch and 3,600 recorded frames; individual failed watch reads report reasons. macOS startup build compatibility corrected. See [native setup](docs/MUPEN_NATIVE.md).
+
+## v0.11.91 — Physical controller and managed Japan RAM (experimental)
+
+The source toolkit automatically builds or refreshes the bundled Goemon input plugin at startup using the installed SDK/compiler. Discover the stock SDL input provider, then use **Play with controller** for ordinary gameplay. Pause and Step/Run timeline to return to exclusive scripted input. Linux Japan-0 sessions with core 2.6.0 can use Dashboard → Connect to game (Mupen64Plus or Auto, PID blank) to attach the inspector-owned child without external PID discovery. One-shot Live Memory edits and Scene Explorer warps are supported at native frame boundaries with recording stopped; mapped Unlocks also support running callback-side edits in v0.11.99; continuous freezes remain unavailable. USA and macOS Dashboard attachment are not implemented. See [native setup](docs/MUPEN_NATIVE.md).
 
 ## v0.11.90 — Unified Frame Inspector
 
