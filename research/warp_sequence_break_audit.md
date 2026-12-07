@@ -201,6 +201,36 @@ Dispatched in [2C40.s](file:///home/jake/.gemini/antigravity/scratch/goemon-nati
      2. Trigger max simultaneous multi-node player weapons/trails (`0x16` 14-node burst + 3× `0x17..19`/`0x1D..1F` 9-node projectiles) while enemies fire projectiles / spawn hit sparks / coins / death smoke.
      3. Measure peak `(D_80168504 - 0x800BF018) / 0x40` on odd frames (`Frame 1`) to see exact headroom remaining to `540` (`0x800C7718`).
 
+### 4.3 Empirical Mupen64Plus USA Telemetry Results (13 Dense Rooms + 6 Targeted Stress Probes)
+
+Executed deterministic headless Mupen64Plus (`libmupen64plus.so.2.0.0`, `sha256: 3ae04e66...`, `goemon-native-batch-v1` + `analyse_render.py`) across all **13 densest 3D rooms** (117 runs × 240 frames, `0` unclassified frames, `0` invalid samples, `idle == idle-repeat` verified) plus **6 targeted high-stress probes** (Impact bosses, Space, Credits, and subweapon/character-swap bursts):
+
+| Room / Scenario | Peak `Mtx*` (`/540`) | `Mtx*` Headroom | Peak `Hilite*` (`/4`) | Peak `Lights*` (`/5`) | Peak `glistp` (`/10,640`) | Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **`0x21C` Impact Boss 1** *(stress probe)* | **`248`** (`45.9%`) | `292` | `1` | `0` | `1,472` | **Highest observed `Mtx*` peak** |
+| **`0x06F` Festival Temple** *(9-case batch)* | **`218`** (`40.4%`) | `322` | `1` | `0` | `1,754` | Highest normal 3D room (`back-attack@s139`) |
+| **`0x150` NE Tunnel** *(batch + subweapons)* | **`214`** (`39.6%`) | `326` | `1` | `0` | `2,042` | `212` batch / `214` with subweapon bursts |
+| **`0x0B7` Space (Gorgeous My Stage)** *(probe)* | **`190`** (`35.2%`) | `350` | `1` | `0` | `1,908` | Outer Space midpoint |
+| **`0x12C` Kai Highway** *(9-case batch)* | **`178`** (`33.0%`) | `362` | `1` | `0` | `2,234` | Confirmed `14 Mtx` per flickering skeletal actor; Pause drops `166 → 7` |
+| **`0x160` Oedo** *(9-case batch)* | **`175`** (`32.4%`) | `365` | `1` | `0` | `2,238` | Multi-bone NPC town |
+| **`0x091` Gourmet Sub** *(9-case batch)* | **`167`** (`30.9%`) | `373` | `1` | `0` | `1,435` | Top total-actor room (31 total / 20 visible) |
+| **`0x034` Ghost Toys Castle** *(9-case batch)* | **`157`** (`29.1%`) | `383` | `1` | `0` | `1,401` | — |
+| **`0x12D` Musashi** *(9-case batch)* | **`152`** (`28.1%`) | `388` | `1` | `0` | `2,031` | — |
+| **`0x152` Mutsu–Uzen Tunnel** *(9-case batch)* | **`141`** (`26.1%`) | `399` | `1` | `0` | **`2,290`** | Highest `glistp` peak (`21.5%`) |
+| **`0x161` Oedo** *(9-case batch)* | **`133`** (`24.6%`) | `407` | `1` | `0` | `2,119` | — |
+| **`0x0B6` Musical Castle Aquarium** *(batch)* | **`131`** (`24.3%`) | `409` | `1` | `0` | `1,401` | — |
+| **`0x17A` Oedo** *(9-case batch)* | **`128`** (`23.7%`) | `412` | `1` | `0` | `2,069` | — |
+| **`0x032` Ghost Toys Castle** *(9-case batch)* | **`112`** (`20.7%`) | `428` | `1` | `0` | `1,401` | — |
+| **`0x16C` Oedo** *(9-case batch)* | **`107`** (`19.8%`) | `433` | `1` | `0` | `1,963` | — |
+| **`0x224` Impact Final Boss** *(probe)* | **`84`** (`15.6%`) | `456` | `1` | **`1`** | `1,524` | Only tested scene allocating a dynamic `Lights*` slot |
+| **`0x240` Ending Staff Roll** *(probe)* | **`37`** (`6.9%`) | `503` | **`2`** | `0` | `208` | Only tested scene allocating 2 simultaneous `Hilite*`/Cameras |
+
+> [!NOTE]
+> **Empirical Verdict on `17550.s` Frame Buffers:**
+> - **Pause does NOT stack cameras or matrices:** Opening Pause (`START`) suspends the 3D scene (`166 → 7 Mtx*`, `Hilite*` stays `1`).
+> - **Ordinary room density + normal attacks stay well below all 4 caps:** Peak `Mtx*` reached **`248 / 540`** (`45.9%`, `292` headroom), `Hilite*` reached **`2 / 4`** (`50%`), `Lights*` reached **`1 / 5`** (`20%`), and `glistp` reached **`2,290 / 10,640`** (`21.5%`).
+> - **Implication:** Reaching `540+ Mtx*` or `5+ Hilite*` in gameplay would require a **duplication / persistence / infinite-spawner glitch** (e.g., leaking ~20+ extra multi-bone actors or leaking `func_80012940_13540` camera actors across frames/transitions) rather than simply walking into a dense room and attacking.
+
 ---
 
 ## 5. Exhaustive Dead-End Ledger ("Do Not Re-Check")
