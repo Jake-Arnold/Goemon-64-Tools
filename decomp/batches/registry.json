@@ -8296,6 +8296,50 @@
         "relocs_after": 82118,
         "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
       }
+    },
+    {
+      "id": "stock146",
+      "namespace": "stock146",
+      "base_commit": "2350aadba27cf2a5d8e8a644187ece88f6e71e44",
+      "research_dir": "research/stock146_20261207",
+      "japan_0": {
+        "added": 146,
+        "bytes": 31932,
+        "manifest_sha256": "4e77156a5240899dedcd39d0032c9a88eb5615a6870aa8200afc32e5382f66ec",
+        "prior_elf_sha256": "6d50d40585006169d2228ca972e2d6ff68b9b030762179573652481f8cfbe0f3",
+        "elf_sha256": "2824a5e121b0999024de828f175312af2d99533bada90e408735962211028a46",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/stock146/func_08005948_6D25C8.c.o",
+            "D_CF8A2"
+          ],
+          [
+            "build/japan_0/src/stock146/func_80216C84_680374.c.o",
+            "D_3ADF4"
+          ],
+          [
+            "build/japan_0/src/stock146/func_80222030_68B720.c.o",
+            "D_8016970"
+          ],
+          [
+            "build/japan_0/src/stock146/func_80222F34_68C624.c.o",
+            "D_80175A0"
+          ],
+          [
+            "build/japan_0/src/stock146/func_802230F4_68C7E4.c.o",
+            "D_8016D80"
+          ],
+          [
+            "build/japan_0/src/stock146/func_80228964_692054.c.o",
+            "D_3ADCA"
+          ]
+        ],
+        "proof": "results/japan_0_stock146_g2_20261207.json",
+        "sdk_flags": {},
+        "relocs_before": 80686,
+        "relocs_after": 80686,
+        "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
+      }
     }
   ],
   "frozen_usa_before_registry": {

@@ -1,0 +1,2 @@
+typedef struct { char pad[0x16]; unsigned short turn; } Pose; typedef struct {char pad[0x18]; Pose *pose;} Actor;
+int func_80222718_5DDCA8(Actor *a,unsigned short target,int step) { Pose *p=a->pose; int current=p->turn; int delta=current-target; if ( ((current-target)<0 ? -(current-target) : current-target) <= step) { p->turn=target; return 1; } if (((target-current)&0x3ff)>=0x200) p->turn=(current-step)&0x3ff; else p->turn=(current+step)&0x3ff; return 0; }

@@ -1,0 +1,3 @@
+typedef struct Actor Actor; typedef void (*Update)(Actor *,void*); struct Actor {char pad[12];Update update; char more[0xac]; unsigned char flags; char pp[0xf]; unsigned short cooldown;};
+extern void func_801DBDD4_597DA4(Actor *,void *);extern void func_801DBD20_597CF0(Actor *,void *);extern void func_801D8738_594708(Actor *); extern void func_801D840C_5943DC(Actor *,void *,int,unsigned short);
+int func_801D8284_594254(Actor *a,void *x){if (a->update==func_801DBDD4_597DA4) func_801D8738_594708(a); if (a->update==func_801DBDD4_597DA4 || a->update==func_801DBD20_597CF0) {a->cooldown=0; func_801D840C_5943DC(a,x,0,(a->flags&7)<<7);return 1;} return 0;}

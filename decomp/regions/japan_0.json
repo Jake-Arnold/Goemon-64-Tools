@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 1662,
-    "accepted_original_C": 4681,
-    "accepted_original_bytes": 489376,
-    "asm_remaining": 2695,
+    "new_original_C": 1808,
+    "accepted_original_C": 4827,
+    "accepted_original_bytes": 521308,
+    "asm_remaining": 2549,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1399,7 +1399,8 @@
       "neighbor44",
       "neighbor122",
       "neighbor34",
-      "neighbor26"
+      "neighbor26",
+      "stock146"
     ]
   }
 }

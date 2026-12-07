@@ -1,0 +1,2 @@
+typedef struct {char pad[0x4c]; unsigned char kind;} Contact; typedef struct {char pad[0x38]; Contact *hit; char extra[0x24]; unsigned int flags;} Actor; extern void func_80038838_39438(unsigned int);
+int func_8021F900_5DAE90(Actor *a) { Contact *h=a->hit; unsigned int k; if(!h) return 1; if (a->flags & 0x40000) { k=h->kind; if (k==0x19 || k==0x23 || k==0x24 || k==0x1a) { func_80038838_39438(0x222); return 0; } } return 1; }
