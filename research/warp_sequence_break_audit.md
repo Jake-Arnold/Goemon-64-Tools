@@ -149,8 +149,15 @@ Dispatched in `asm/usa/2C40.s`, table at `asm/usa/data/main.data.s` (`D_80058908
 | **`D_80168508` (`LookAt*`) & `D_8016850C` (`Hilite*`)** | `+0x1D618..+0x1D698` & `+0x1D698..+0x1D6D8` | **ONLY `4` × `0x20` B & `4` × `0x10` B** | **`+0x24` (`Hilite` #7 writes `0x800C7A90..9F`, hitting `D_3ADD4`!)** | **`+0x230` (`Hilite` #39)** | `func_800176F0` & `func_80017D8C` (`guLookAtHilite`, `+0x20` / `+0x10`) — **0 bounds checks** | **`>4` `guLookAtHilite` calls in 1 frame overflows directly into `0x800C7A70`!** |
 
 > [!TIP]
-> **Why `Mtx*` (`D_80168504`) and `Lights*` (`D_801684A8`) are the #1 testable targets:**
-> - Unlike the Task Pool (`79` slots) and Graphics-Node Pools (`36750.s`), which both bounds-check and return `NULL`, the **dynamic `Mtx*` pool (`540` slots)** is strictly smaller than `192` Type-2 3D nodes × `3..4` matrices/node (e.g., multi-limb/hierarchical models, camera transforms, billboards, particles). Testing whether a dense room + spawned projectiles/enemies/effects/pause-menu can push `D_80168504` past `0x800C7718` (`+540` matrices) in Frame 1 is immediately verifiable in an emulator with a single memory watchpoint on `D_80168504` (`0x80168504`) and `D_801684A8` (`0x801684A8`).
+> **Exact Per-Node Consumption Math (`17550.s:func_80016C44_17844` — verified):**
+> `func_80016C44_17844` dispatches every scene-graph node by the 3-bit tag in `node->0x2C & 0x70000000`:
+> - **`0x00000000` / `0x10000000` (Skeletal / Jointed 3D Model):** Recurses bones via `func_80018B28_19728` → `func_800192D0` + `func_800196F0` (**1–2 `Mtx` per bone**). **Constraint:** Allocates 1 Pool-2 node (`func_80036448_37048`, cap `192`) per bone and does **not** NULL-check the return (`17550.s:2388`: `sw $zero, 0x94($v0)` → instant crash at 193 Pool-2 nodes).
+> - **`0x40000000` (Simple / Billboarded 3D Object — coins, smoke, sparks, flames, projectiles):** Calls `func_80019D40_1A940` (**+1 `Mtx`, or +2 `Mtx` when `rot == 0x8000` billboard mode**, `17550.s:3723-3740`) **PLUS** `func_800196F0_1A2F0` (**+1 `Mtx` unconditionally**, `17550.s:3580-3587`) = **up to 3 `Mtx` per node!**
+>   - **Overflow proof:** `192` Pool-2 nodes × `3 Mtx` = **`576` matrices** — exceeding the `540`-matrix buffer by **`+36` matrices (`0x900` bytes)** while staying within Pool 2's `192`-node ceiling! That crosses **`D_3ADD4` (`0x800C7A94` = Game Mode) at matrix #554** and **`D_3AFE0` (`0x800C7CA0` = Warp Target Room ID) at matrix #563**.
+> - **`0x20000000` (Camera Node):** Calls `func_800176F0` / `func_80017D8C` (**+4 `Mtx`**, **+1 `Vp`**, **+1 `LookAt`**, **+1 `Hilite`** — only `4` `Hilite` slots before `0x800C7A70`, `#7` hits `D_3ADD4`).
+> - **`0x50000000` (Ambient/Light-Group Node):** Calls `func_800184B4_190B4` (**+`0x78` B** in `D_801684A8` — only `5` slots, `#7` hits `D_3ADD4`).
+>
+> **Testing takeaway:** To trigger a Frame-1 `Mtx*` overflow without hitting Pool 2's `192`-node NULL crash first, maximize **billboarded `0x40000000` objects/effects (`3 Mtx/node`) + camera nodes (`4 Mtx/node`)** rather than plain skeletal limbs (`1–2 Mtx/node`), watching `D_80168504` (`0x80168504`) approach `0x800C7718` in an emulator.
 
 ---
 
