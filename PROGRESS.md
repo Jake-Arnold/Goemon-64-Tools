@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 7 December 2026: USA & Japan-0 sequence-break and direct-warp audit (research-only)
+
+Added [research/warp_sequence_break_audit.md](research/warp_sequence_break_audit.md) on topic branch `decomp/warp-sequence-break-audit` (branched from `origin/stable/decomp` `f7463a07`) documenting a disassembly- and ROM-verified audit of Outer Space (`0x0A8`/`0x0B7`), Final Boss (`0x0C1`/`0x224`), and Direct Credit Warp (`0x240..0x24B`) avenues across USA and Japan-0:
+- **Verified clean / dead ends:** Pemo Pemo (`file_67.s`), `file_60.s` (Ending Staff Roll / demo replay overlay), Event Flags (`& 0xFF`), Castle Map bitset, Warp Song cursor clamp, Script VM `0x800B` callbacks, all 80 actor overlay warp callers, all 594 ROM doors across 374 active 3D rooms (Reverse BFS proves Space `0x0A8..0x0C1` is isolated to its 4 internal shops `0x194`/`0x19E`/`0x19F`/`0x1A5`), Task/Graphics-Node/Room-Heap allocators (all cleanly return `NULL`), Controller Pak CRC (`23DE0.s`), and USA vs. Japan-0 logic parity.
+- **New discoveries recorded:** Retail-intact **Mode `0x0A` Debug Stage Select** (`21330.s:func_80020730_21330`, `D_3ADD4 = 0x0A` at `0x800C7A94`); **5 unchecked double-buffered frame graphics pools (`17550.s`, `0x1D6D8 × 2`) ending at `0x800C7A70`** — `0x24` B before `D_3ADD4` and `0x230` B before `D_3AFE0` (`glistp`, 540-slot `Mtx*`, 4-slot `Vp*`, 5-slot `Lights*`, 4-slot `LookAt*`/`Hilite*`, identical in USA & Japan-0); plus `func_80037548_38148`, `func_8000B718_C318`, `D_3ADFC`, and `D_3AE29` quirks.
+
+Research documentation only; canonical ASM/C ownership and ROM counts are unchanged (`4,809` USA / `4,827` Japan-0).
+
 ## 7 December 2026: 146-function Japan-0 verified batch
 
 Native G2 against published #352 adds **146 Japan-0 / 31,932 bytes**.
