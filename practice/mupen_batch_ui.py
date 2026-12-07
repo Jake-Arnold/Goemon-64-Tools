@@ -16,6 +16,7 @@ from tkinter import filedialog, messagebox, ttk
 from practice.mupen_batch import PATH_KEYS, prepare_plan, read_json
 from practice.mupen_batch_library import BatchFilePicker
 from practice.mupen_batch_progress import describe_progress, duration, plan_mode
+from practice.mupen_batch_display import background_command
 
 
 def state_directory(config):
@@ -92,6 +93,9 @@ class BatchDialog:
         self.started_at = None
         self.last_progress_at = None
         self.progress_marker = None
+        self.run_background = False
+        self.background_supported = sys.platform.startswith('linux')
+        self.background = tk.BooleanVar(master=inspector.root, value=self.background_supported)
         self.win = tk.Toplevel(inspector.root)
         self.win.title('Batch Experiments')
         self.win.transient(inspector.root)
@@ -136,8 +140,12 @@ class BatchDialog:
         self.progress_bar = ttk.Progressbar(body, mode='determinate', maximum=1)
         self.progress_bar.grid(row=9, column=0, columnspan=3, sticky='ew', pady=(4, 0))
         ttk.Label(body, textvariable=self.progress_text, wraplength=640).grid(row=10, column=0, columnspan=3, sticky='w')
+        self.background_check = ttk.Checkbutton(body, text='Background execution (private display; Linux/Xvfb)', variable=self.background)
+        self.background_check.grid(row=11, column=0, columnspan=3, sticky='w')
+        if not self.background_supported:
+            self.background_check.configure(state='disabled')
         actions = ttk.Frame(body)
-        actions.grid(row=11, column=0, columnspan=3, sticky='w')
+        actions.grid(row=12, column=0, columnspan=3, sticky='w')
         self.run_button = ttk.Button(actions, text='Run experiments', command=self.run)
         self.run_button.pack(side='left')
         self.cancel_button = ttk.Button(actions, text='Cancel run', command=self.cancel, state='disabled')
@@ -201,8 +209,12 @@ class BatchDialog:
             plan_path.write_text(json.dumps(plan, indent=2, allow_nan=False) + '\n', encoding='utf-8')
             output = run_dir / 'results'
             cmd = batch_command(paths, self.state.get(), plan_path, output)
+            background = bool(self.background.get())
+            cmd, env = background_command(cmd, background, run_dir)
             with (run_dir / 'launcher.log').open('wb') as log:
-                self.process = subprocess.Popen(cmd, cwd=Path(__file__).resolve().parents[1], stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
+                self.process = subprocess.Popen(cmd, cwd=Path(__file__).resolve().parents[1], env=env, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
+            self.run_background = background
+            self.background_check.configure(state='disabled')
             self.run_dir = run_dir
             self.picker.set_enabled(False)
             self.output.set(str(run_dir))
@@ -242,14 +254,14 @@ class BatchDialog:
             value, text = describe_progress(snapshot, completed, self.case_count, elapsed,
                                             now - self.last_progress_at)
             if snapshot is None and not completed:
-                text = 'Validating inputs / starting emulator | ' + text
+                text = ('Starting private display / validating inputs | ' if self.run_background else 'Validating inputs / starting emulator | ') + text
             if self.cancelled:
                 text = 'Cancelling | ' + text
         else:
             value = completed
             text = f'Run ended | Completed {completed}/{self.case_count} cases | Elapsed {duration(elapsed)}'
         self.progress_bar.configure(value=value)
-        self.progress_text.set(text)
+        self.progress_text.set(('Background | ' if self.run_background else '') + text)
 
     def poll(self):
         self.timer = None
@@ -280,6 +292,7 @@ class BatchDialog:
             return
         self.process = None
         self.picker.set_enabled(True)
+        self.background_check.configure(state='normal' if self.background_supported else 'disabled')
         for entry in self.bounds:
             entry.configure(state='normal' if self.plan and 'sweep' in self.plan else 'disabled')
         self.run_button.configure(state='normal')
@@ -288,7 +301,7 @@ class BatchDialog:
             self.status.set('Run cancelled. Completed results retained; incomplete cases are not successes.')
         elif code == 0:
             self.status.set('All plan assertions and repeat checks passed. Candidate matches still require gameplay confirmation.')
-        elif code == 1:
+        elif code == 1 and len(self.case_results) == self.case_count:
             self.status.set('Finished with failed assertions, repeat differences or errors. Nonmatching sweep cases are expected; select a case for details.')
         else:
             detail = ''
@@ -298,6 +311,8 @@ class BatchDialog:
                     detail = log.read().decode('utf-8', errors='replace').strip()[-400:]
             except OSError:
                 pass
+            if self.run_background:
+                detail += ' See launcher.log and display.log for private-display diagnostics.'
             self.status.set(f'Batch stopped (exit {code}). {detail or "See launcher.log."}')
 
     def signal_group(self, sig):

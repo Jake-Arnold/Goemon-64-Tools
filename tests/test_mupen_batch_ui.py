@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import tempfile
+import sys
 import tkinter as tk
 from types import SimpleNamespace
 import unittest
@@ -95,12 +96,19 @@ class BatchLauncherTests(unittest.TestCase):
                 dialog.last.set('4')
                 dialog.picker.refresh()
                 self.assertEqual((dialog.first.get(), dialog.last.get()), ('2', '4'))
-                with patch('practice.mupen_batch_ui.subprocess.Popen') as popen:
+                self.assertEqual(dialog.background.get(), sys.platform.startswith('linux'))
+                dialog.background.set(True)
+                with patch('practice.mupen_batch_ui.background_command', return_value=(['private-display-probe'], {'SDL_VIDEODRIVER':'x11'})) as wrapper, \
+                     patch('practice.mupen_batch_ui.subprocess.Popen') as popen:
                     popen.return_value.poll.return_value = None
                     dialog.run()
                     self.assertIsNotNone(dialog.process)
                     self.assertFalse(dialog.picker.enabled)
                     self.assertTrue(popen.call_args.kwargs['start_new_session'])
+                    self.assertEqual(popen.call_args.args[0], ['private-display-probe'])
+                    self.assertEqual(popen.call_args.kwargs['env'], {'SDL_VIDEODRIVER':'x11'})
+                    self.assertTrue(wrapper.call_args.args[1])
+                    self.assertEqual(str(dialog.background_check.cget('state')), 'disabled')
                     saved = json.loads((dialog.run_dir / 'plan.json').read_text())
                     self.assertEqual(saved['sweep']['first'], 2)
                     results = dialog.run_dir / 'results'
@@ -117,13 +125,15 @@ class BatchLauncherTests(unittest.TestCase):
                     popen.return_value.poll.return_value = 1
                     dialog.poll()
                     self.assertTrue(dialog.picker.enabled)
-                    self.assertIn('Run ended | Completed 1/4', dialog.progress_text.get())
+                    self.assertIn('Background | Run ended | Completed 1/4', dialog.progress_text.get())
+                    self.assertEqual(str(dialog.background_check.cget('state')), 'normal' if sys.platform.startswith('linux') else 'disabled')
                     self.assertEqual(float(dialog.progress_bar.cget('value')), 1)
                     self.assertTrue(all(str(e.cget('state')) == 'normal' for e in dialog.bounds))
                     self.assertEqual(len(dialog.table.get_children()), 1)
                     dialog.table.selection_set('reference');dialog.show_case()
                     self.assertIn('not proof',dialog.case_detail.get())
-                    self.assertIn('failed assertions', dialog.status.get())
+                    self.assertIn('Batch stopped (exit 1)', dialog.status.get())
+                    self.assertIn('display.log', dialog.status.get())
                 dialog.win.destroy()
         finally:
             root.destroy()

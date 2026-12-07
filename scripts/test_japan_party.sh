@@ -51,6 +51,7 @@ esac
   tests.test_mupen_native \
   tests.test_mupen_batch \
   tests.test_mupen_batch_progress \
+  tests.test_mupen_batch_display \
   tests.test_native_live_actions \
   tests.test_native_mapped_unlocks \
   tests.test_frame_step_buttons \

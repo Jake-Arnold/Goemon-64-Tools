@@ -1,6 +1,10 @@
-# Goemon Speedrun Tools v0.11.103 — Live batch experiment progress
+# Goemon Speedrun Tools v0.11.104 — Background batch execution
 
 > **Repository branch policy (23 November 2026):** Toolkit development uses `stable/toolkit` → `toolkit/<topic>` → PR to `stable/toolkit`. Decomp work uses `stable/decomp` → `decomp/<topic>` → PR to `stable/decomp`. `main` and `chatgptweb/decomp` are legacy names, not new baselines. Read [BRANCHES.md](BRANCHES.md). Never merge the entire branches together.
+
+## v0.11.104 — Background batch execution (experimental)
+
+Batch Experiments defaults to **Background execution** on Linux. Install `xvfb` and `xauth` (Ubuntu/Debian: `sudo apt install xvfb xauth`). One private authenticated Xvfb display serves the entire batch; the emulator's SDL/X11 windows are not on the desktop. No silent visible fallback if dependencies are missing. Disable the checkbox for visual verification or graphics troubleshooting. Progress, case isolation, process-group cancellation and assertions are retained. macOS and interactive Frame Inspector are unchanged. Native Glide64mk2 replay on the private display remains unverified; software rendering may change performance. See [batch replay](docs/MUPEN_BATCH.md).
 
 ## v0.11.103 — Live batch experiment progress
 
