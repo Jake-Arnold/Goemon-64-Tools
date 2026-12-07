@@ -280,6 +280,13 @@ Every call to `func_801FA420`, `func_801FA4A4`, `func_801FA4FC`, `func_801FA5D4`
 ### 5.7 USA vs. Japan-0 Parity Verification
 Normalized opcode-level diff confirmed **100% identical logic** across `37C00.s`/`main_37870.s`, `249F0.s`/`main_246B0.s`, `204B0.s`/`main_20180.s`, `6790.s`/`main_6640.s`, `17550.s`/`main_170E0.s` (`0x1D6D8` frame buffers), `D_8005BA30` Continue table, Warp Song clamp, `587370`/`5C8770` doors & transitions, Final Impact → `0x240`, Area 7 Ending dispatcher, Miracle Item writers, and Script VM `0x800B`. Zero Japan-only debug/warp strings exist in decompressed ROM `< 0x800000`. The only non-localization code differences are USA's food auto-revive on void-out (`BEA0.s:func_8000B51C_C11C` → `func_801E5274_5A1184`), Mode `0x0F` fade polish, and `C1D0.s:func_8000B8B0_C4B0`.
 
+### 5.8 Camera Lifecycle, Overlay Spawners, Allocator `NULL` Callers, & `D_3ADFC` Closure
+- **Camera Spawner Lifecycle (`12760.s:func_80012940_13540`):** Every multi-call overlay audited (`file_29.s`, `file_57.s`, `file_69.s`, `66C250.s`, `676C80.s`, `694CA0.s`). `file_29.s` disables the main gameplay camera (`D_801FC628->0x64 = 1`) before spawning cutscene cameras as child tasks, and `file_57.s`'s 4 sites are mutually exclusive cases paired 1-to-1 with `func_80012304_12F04`. No repeatable camera-leak path was found.
+- **Actor/Task Spawners (`func_80034E08_35A08`):** Only 2 functions in `5C8770.s` (`func_8020D724_5C8BF4` room loader and `func_80218F30_5D4400`) and at most 5 sites in `file_60.s` (Ending Staff Roll) spawn child tasks across all 80 `file_*.s` overlays — no uncapped enemy-duplication loop was found.
+- **Allocator `NULL` Callers:** `func_80034B58_35758` (Task Pool) has **0** unchecked callers. `func_800148F0_154F0` (Room Heap) has only one direct dereference (`file_73.s:L34`, `sw $zero, 0x0($v0)`), which triggers a clean N64 address exception on OOM rather than altering game state.
+- **`D_3ADFC` (`0x800C7ABC`) Return-Warp Rooms (`file_47`/`file_48`/`file_61`):** Decoded all room `hdr[6]` preload tables: `file_47` = `0x1E2`, `file_48` = `0x1E0`, `file_61` = 10 shop/inn/dojo rooms (`0x1D1`, `0x1D6..0x1DC`, `0x1E2`, `0x1E3`). Every reachable entrance (`0x8C` door `0x161 → 0x1D1`, or `func_801FA4FC_5B640C` via `file_27` / `37C00.s:func_800370E8` / `func_800371B4`) runs `func_801F7E1C_5B3D2C`, which refreshes `D_3ADFC = current_room`. None of the 18 Continue/Save spawn entries (`D_8005BA30_5C630`) land inside `0x1D1..0x1E3`, closing `D_3ADFC` as a standalone single-segment sequence break.
+- **Indexed Writes near Core Globals (`0x800C7A00..7D00`) & Save Struct (`0x8015C5D0..C910`):** Full codebase scan found only `37C00.s:func_80037548_38148` (already cataloged in Section 6.1).
+
 ---
 
 ## 6. Other Real Code Quirks & Unchecked Primitives (Verified, Not Yet Exploited)
@@ -298,12 +305,13 @@ Normalized opcode-level diff confirmed **100% identical logic** across `37C00.s`
 
 ---
 
-## 7. Concrete Next Research Steps (Zero Duplication)
+## 7. Reusable Research Scripts & Remaining Open Avenues
 
-1. **Emulator Stress-Test of Recipes A (`Hilite*` Camera Stack) & B (`Mtx*` Skeletal/Weapon Stack) (Priority #1):**
-   - Watch **`D_8016850C` (`0x8016850C`, Hilite cursor; Frame-1 spill `0x800C7A70`, `D_3ADD4` hit `0x800C7A94`)** during Pause/Map/Sub-screen (`66C250.s`), character switches, cutscene/dialogue cameras (`file_69`, `file_29`, `file_57`), and Impact transitions (`694CA0.s`) — Recipe A in Section 4.2.
-   - Watch **`D_80168504` (`0x80168504`, Mtx cursor; Frame-1 spill `0x800C7718`, `D_3ADD4` hit `0x800C7A94`)** in **Kai Highway (`0x12C`)**, **Musashi (`0x12D`)**, **Ghost Toys Castle (`0x032`)**, **Gourmet Sub (`0x091`)**, and **Oedo Town (`0x160`/`0x161`/`0x16C`/`0x17A`)** while herding live multi-bone enemies/NPCs and layering `587370.s` multi-node weapons (`0x16` + 3× `0x17..19`/`0x1D..1F`) — Recipe B in Section 4.2.
-2. **Audit Unchecked `NULL` Callers of `func_80034B58_35758` (Task Pool) & `func_800148F0_154F0` (Room Heap):**
-   - Both allocators cleanly return `0` on exhaustion; check if any caller skips the `beqz $v0` check and leaves a partially initialized state or corrupts globals.
-3. **Audit Actor-Level Memory Safety & `D_3ADFC` Speedrun Routes:**
-   - Test `file_47`/`48`/`61` `D_3ADFC` persistence with Warp Song / save-reload for intermediate dungeon skips, and scan actor overlays for unchecked stack/array writes.
+### Committed Automation Tools (`research/scripts/`)
+- `research/scripts/gen_savestates.py` — Generates settled native Mupen64Plus `.st` savestates for any USA room ID(s) using `practice/entrances.py` ROM entrance coordinates (`--rom`, `--donor`, `--out-dir`).
+- `research/scripts/run_all_telemetry.py` — Matches `USA_*.st` savestates to `USA_*.json` plans and executes parallel headless `practice.mupen_batch` sweeps under `xvfb-run`.
+- `research/scripts/run_stress_probe.py` — Runs targeted headless Mupen64Plus graphics-pool probes for subweapon/character-swap bursts, Impact boss fights (`0x21C`/`0x224`), Space (`0x0B7`), and Ending (`0x240`).
+
+### Remaining Open Avenues (If Continuing Research Later)
+1. **Dynamic / Glitch-Driven Actor Persistence or Room-Transition Desyncs:** Normal gameplay peaks at `248 / 540` `Mtx*` and `2 / 4` `Hilite*`, and no static single-overlay loop leaks cameras or enemies. Reaching `540+ Mtx*`, `5+ Hilite*`, or bypassing `func_801F7E1C` into a `file_61`/`file_47`/`file_48` room would require an interactive physics/cutscene/transition desync (e.g., triggering a `D_3AE29 = 0x80` transition simultaneously with a door or death event).
+2. **Script VM & Collision/OOB Physics Triggers:** Full audit of room-specific cutscene/dialogue scripts and out-of-bounds collision loading-zone geometry (not yet mapped beyond door actor `0x8C` tables).
