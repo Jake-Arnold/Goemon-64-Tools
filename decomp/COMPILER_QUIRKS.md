@@ -604,3 +604,14 @@ optimization or a condition permitting arbitrary PC16 differences.
   source, negative, extent, owner and original code digests; no global flags
   change. The existing File 32 label guard rebases on exact #348 proof and
   parent ELF, preserving its one original symbol-info byte only.
+
+### 8 December 2026: four USA donors in two active compiler owners
+
+NO_NEW_COMPILER_FINDING for all four native owner attempts, independently
+tested against #360. The controls change bytes within their respective
+owners' targets. EXISTING_QUIRK_REPRODUCED for the guarded zero-size
+linked ABS/NOTYPE identity: IDO labels `D_3AFE0`, `D_800C7AFA_C86FA` and
+`D_800C7AFC_C86FC` as undefined OBJECT in the state owner. Existing guarded
+restoration touches only one symbol type byte per record and leaves
+code/relocations unchanged. No new generalized compiler rule. See the
+[USA donor proofs](research/usadonor4_20261208/README.md).

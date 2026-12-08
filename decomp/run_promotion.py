@@ -109,6 +109,10 @@ def run_single_region_trial(
         from decomp.research.neighbor5_20261205.scope import USA_MIXED_OWNERS_44
         from decomp.research.neighbor5_20261205 import us1952
 
+    donor4 = namespace == "usadonor4_20261208"
+    if donor4:
+        from decomp.research.usadonor4_20261208 import adapter as donor
+
     co = checkout.resolve()
     base = pristine.resolve()
     w = work.resolve()
@@ -117,6 +121,8 @@ def run_single_region_trial(
     manifest_bytes = manifest_path.read_bytes()
     manifest_sha = _sha(manifest_bytes)
     rows = json.loads(manifest_bytes.decode("utf-8"))
+    if donor4:
+        donor.validate_scope(region, rows, base_commit, expected_prior_elf)
     neighbor = namespace == "neighbor350"
     if neighbor:
         from decomp.research.neighbor350_20261205 import adapter as neighbor_adapter
@@ -184,6 +190,8 @@ def run_single_region_trial(
             staged_rows = [x for x in resolved_rows if x["name"] not in USA_MIXED_OWNERS]
         if neighbor44_mixed:
             staged_rows = [x for x in resolved_rows if x["name"] not in USA_MIXED_OWNERS_44]
+        if donor4:
+            staged_rows = []
         doc = (mixed[0].staged(co, region, resolved_rows) if mixed else
                stage_with_prefix(co, region, candidates=staged_rows, namespace=namespace))
         d["blocked"] = doc["blocked"]
@@ -306,6 +314,9 @@ def run_single_region_trial(
             assert not errors
             d["native"].extend(new_native)
             d["staged"] = len(doc["functions"])
+        if donor4:
+            d["native"].extend(donor.apply(co, w, uv, jobs, resolved_rows, doc))
+            d["staged"] = len(doc["functions"])
         if neighbor233_dual:
             # Stock omission is a negative control; no other link failure is excused.
             try:
@@ -320,7 +331,9 @@ def run_single_region_trial(
             local = pc16.prove(co, base, w / "dual_reference", prior, report, manifest_path, uv)
             d = pc16.canonical(local)
         else:
-            if namespace == "neighbor122" and region == "usa":
+            if donor4:
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "neighbor122" and region == "usa":
                 from decomp.research.neighbor6_20261205.inline_label import restore_usa_label
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_usa_label)
             elif namespace == "neighbor34" and region == "usa":
