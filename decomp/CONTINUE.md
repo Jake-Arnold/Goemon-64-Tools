@@ -1,5 +1,17 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 8 December 2026: ten USA scene and actor helpers
+
+Native G2 on published #356 adds **10 USA / 1,816 bytes**. Candidate
+totals: **4,844 C / 525,084 bytes / 2,519 ASM** USA; Japan-0 unchanged.
+
+The expanded and retail ROMs, original function identities, named relocations,
+globals and exact inventory ownership pass. Each changed-source control rejects.
+The original File 32 label annotation remains intact. Hosted CI is required
+before merge.
+
+[Matching sources and verification](research/usascene10_20261208/README.md).
+
 ## 5 December 2026: 26-function eighth neighbor sweep
 
 Native G2 against published #348 adds **16 USA / 4,548 bytes** and
