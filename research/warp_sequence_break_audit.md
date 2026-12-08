@@ -569,3 +569,29 @@ To determine whether *any* actor, enemy, boss, player ability, or minigame can d
 4. **Dialogue / Cutscene Script VM Audit (`3DBA0.s`):**
    - All **4** jump tables (`jtbl_8007CF94` size `7`, `jtbl_8007CFB0` size `0x1F`, `jtbl_8007D02C` size `0xF`, `jtbl_8007D068` size `0x28`) are strictly bounds-checked with `sltiu`.
    - The VM has **zero warp/mode/room-ID opcodes** and **never polls `START`** (`func_8003E3EC` and `func_8003E888` only poll `A = 0x8000` and `B = 0x4000`, with `B`-cancel gated on script flag `D_80077858`). No bytecode overflow, arbitrary jump, or hidden cutscene-skip opcode exists.
+
+---
+
+## 12. 3D Collision & Mini-Ebisu Skip Audit (All 5 Dungeons + Live Mupen64Plus Probes)
+
+To test the final non-movement skip frontier—whether **Mini-Ebisu** (Zazen Town minigame) or additional castle key doors/rooms can be bypassed via 3D collision clips, Ebi-slides, or scene-ceiling pops—we extracted the full static collision brush geometry (`parse_brushes`) and room exit graphs for all 5 dungeons (`0x000..0x0C1`) and ran **23 live headless Mupen64Plus collision probes** with full-size Goemon (all story flags & keys = `0`):
+
+### 12.1 Player Collision Cylinder (`587370.s`)
+- In `func_801DF028_59AF38` (`587370.s:L22658`) and `func_801E2458_59E368` (`587370.s:L26752`), **only `func_801E7DE8_5A3CF8` (Mini-Ebisu)** shrinks the player's collision bounds (`10.0f → 4.0f` and `3.0f → 1.0f`). Crouching and Ebi-sliding do **not** reduce player height/radius to fit inside `14u`-tall Mini-Ebisu vents.
+
+### 12.2 Gourmet Sub Mini-Ebisu Vents (`0x091`, `0x083`, `0x082`) — Exact Geometry & Live Probes
+All Mini-Ebisu-height (`14u × 9u`) `0x11` static loading zones across all 5 dungeons reside exclusively in **Gourmet Sub (`0x091`, `0x083`, `0x082`)** (the co-located `0x330` actors in `file_30.s:func_08004BDC` have `0x60 = 0x002006E1`, bit `0x80000000 = 0`, so they are purely visual door lights, not solid gates):
+
+| Target Vent (`0x11` Brush AABB) | Surrounding Wall & Ceiling Geometry | Live Full-Size Goemon Probe Result (NO Mini-Ebisu) |
+| :--- | :--- | :--- |
+| **`0x091 → 0x083`** (`idx=5182`, `X=[-104..-90]`, `Y=[-202..-188]`, `Z=[-302..-293]`) | Recessed `7u` inside `44u`-thick wall `idx=4681` (`X=[-127..-83]`, `23u` solid behind it) + solid deck overhead up to `Y = -105` | **Walk:** stopped at `X = -68.6` (`21.4u` short). **Jump:** stopped at `X = -73.6` (`16.4u` short). **Spawned `1u` inside (`X = -91`):** ejected backward to `-77.5`. **Spawned `8u`/`12u` deep (`X = -98/-102`) or dropped from `Y = -160`:** ejected **+93u upward onto overhead deck (`Y = -105.0`)** with `0x11` never firing. |
+| **`0x082 → 0x083`** (`idx=766`, `X=[168..184]`, `Y=[28..42]`, `Z=[-182..-173]`) | Recessed `10u` inside `44u`-thick wall `idx=561` (`X=[158..202]`, `18u` behind it) + thin overhang `idx=520` (`Y=[38..92]`) + roof at `Y = 110` | **Walk (`X=135`):** stopped at `X = 143.6` and popped onto roof (`Y = 110.0`). **Spawned `1u`/`8u`/`14u` deep (`X = 169/176/182`) or dropped from `Y = 70`:** ejected straight onto room roof (`Y = 110.0`) every time; `0x11` never fired. |
+| **`0x083 → 0x082`** (`idx=506`, `X=[-69..-55]`, `Y=[78..92]`) & **`0x083 → 0x091`** (`idx=537`, `X=[55..69]`, `Y=[78..92]`) | Recessed `7u` inside `44u`-thick walls `idx=341`/`228` (`X = ±48..±92`) under full-width roof `idx=0` (`Y=[118..162]`) | **Walk:** stopped at `X = ±38.6` (`16.4u` short). **Spawned `1u`/`7u` deep (`X = -56/-62`) or dropped from `Y = 130`:** ejected back (`-43.9`) or straight onto roof (`Y = 160.0`). **Only** teleporting `19u` deep to `X = -67` (`2u` from back of `idx=506`) triggered `0x083 → 0x082` (`f=49`) without Mini-Ebisu (`X = +67` east still popped to `Y = 160.0`). |
+
+### 12.3 Musical Castle 1 (`0x0B2 → 0x0B5` Lower `0x11` Exit) & Dungeon Thin-Wall Scan
+- **`0x0B2` (`idx=1494`, `X=[-222..-198]`, `Y=[-132..-58]`, `Z=[73..107]`):** Although `0x0B2` has both a Diamond Key door (`0x23E` at `(-185, -25, 0)`) and an unlocked lower `0x11` exit (`(-201, -95, 89) → 0x0B5`), `idx=0` (`X=[-202..-178]`, `24u` thick) seals it from the `0x0B2` side. Live probes with 0 keys stopped at `X = -172.5` (from `X = -170/-180`), ejected back to `-193.9` (at `X = -190/-199`), snapped upward to `Y = -60.0` with `surf = 0x0` (at `X = -201..-215, Y = -90..-115`), or fell into the void (`Y = -936` at `Y = -125`) — **`0 / 8` triggered `0x0B2 → 0x0B5`**.
+- **Thin-Wall Dungeon Census (`0x000..0x0C1`):** Full scan for walls `<= 10u` thick found interior decorative/divider walls in Ghost Toys (`0x039`/`0x03B`, `4u`), Festival Temple (`0x05A..0x070`, `9u` railings/dividers), and Gourmet Sub (`0x082` vent overhang `9u`, `0x087`/`0x08C` `7u` room partitions, `0x08D`/`0x091` `9u`), **none** of which sit directly in front of a `0x23E` key door with a live `0x11` exit behind them.
+
+### 12.4 Final Overall Verdict
+- **Mini-Ebisu Skip:** Even though Mini-Ebisu has zero code/flag lock, the `14u`-tall Gourmet Sub vents (`0x091 → 0x083` and `0x082 → 0x083`) are buried `7–10u` inside `44u`-thick walls with overhead geometry that aggressively ejects full-size characters backward or straight up onto the room roof (`Y = -105` / `Y = 110` / `Y = 160`) before `0x11` can ever trigger.
+- With memory corruption, ACE, wrong-warps, Task UAF, spatial-grid duplication, dynamic spawners, JP 1.0 diffs/C-Right, boss combat, the dialogue VM, dungeon `0x11` bypasses, and Mini-Ebisu vent clips all audited and closed, **Mystical Ninja Starring Goemon Any% is effectively solved structurally — remaining improvements are down to movement, micro-routing, and execution.**
