@@ -1,5 +1,20 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 8 December 2026: four USA mixed-owner donor functions
+
+The verified original compiler owners now include four additional native
+functions (580 original bytes). All four changed-source controls differ
+inside the intended original function. Both USA expanded and retail ROMs
+are byte-exact; FUNC identities, named relocations, globals and exact
+ownership pass against published #360. The original File 32 label is
+preserved, plus three guarded type-only restorations on the state owner.
+
+Candidate totals: **4,886 USA / 531,944 bytes / 2,477 ASM**.
+Japan-0 unchanged at **4,872 / 530,096 bytes / 2,504 ASM**.
+The exact hosted regression remains a merge gate.
+
+[Sources and verification](decomp/research/usadonor4_20261208/README.md).
+
 ## 8 December 2026: sixteen original empty callbacks
 
 Full native G2 on published #359 adds eight USA and eight Japan-0
