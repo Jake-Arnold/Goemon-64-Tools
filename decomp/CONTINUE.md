@@ -1,5 +1,16 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 8 December 2026: 57 USA and Japan-0 scene and actor helpers
+
+Native G2 against published #357 adds **30 USA / 6,152 B** and
+**27 Japan-0 / 6,756 B**. Candidate totals: **4,874 USA / 531,236 B /
+2,489 ASM** and **4,854 Japan-0 / 528,064 B / 2,522 ASM**.
+
+Both regions preserve original expanded and retail ROMs, ELF identities,
+named relocations, globals, and exact C ownership. All 57 changed-source
+controls reject. Each regional receipt was rebuilt against the same exact
+published baseline. Hosted checks are required before merge.
+
 ## 8 December 2026: ten USA scene and actor helpers
 
 Native G2 on published #356 adds **10 USA / 1,816 bytes**. Candidate
