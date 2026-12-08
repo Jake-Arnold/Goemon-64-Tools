@@ -1,5 +1,17 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 8 December 2026: ten Japan-0 donor functions
+
+Native G2 on published #358 adds **10 Japan-0 functions / 1,904 bytes**.
+Candidate Japan-0 totals: **4,864 C / 529,968 bytes / 2,512 ASM**.
+USA is unchanged. Both original ROMs, all function identities, named
+relocations, globals and exact C ownership pass. All ten changed-source
+controls reject; there are no new compiler or ELF metadata exceptions.
+The remaining eight Japan callbacks are outside this batch. Hosted CI is
+required before merge.
+
+[Matching sources and proof](research/jpdonors10_20261208/README.md).
+
 ## 8 December 2026: 57 USA and Japan-0 scene and actor helpers
 
 Native G2 against published #357 adds **30 USA / 6,152 B** and
