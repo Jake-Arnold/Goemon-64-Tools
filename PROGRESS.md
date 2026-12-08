@@ -1,5 +1,16 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 8 December 2026: 17 further USA scene functions
+
+Adds **17 functions / 4,628 bytes** on top of the eight-function batch below.
+Candidate USA totals: **4,834 C / 523,268 bytes / 2,529 ASM**. Japan-0 unchanged.
+
+Both original ROM forms, 7,376 identities, named relocations, globals
+and exact ownership passed; all 17 changed-source controls reject.
+Hosted CI is required before merge.
+
+[Matching sources and verification](decomp/research/warpdec8b_20261208/README.md).
+
 ## 8 December 2026: eight USA scene and gameplay matches
 
 Eight original functions (1,764 bytes) passed native G2 against the
