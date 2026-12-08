@@ -1,5 +1,19 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 8 December 2026: eight USA scene and gameplay matches
+
+Eight original functions (1,764 bytes) passed native G2 against the
+published #353 USA baseline. Candidate USA totals are **4,817 C /
+518,640 bytes / 2,546 ASM**; Japan-0 is unchanged.
+
+Both expanded and retail ROMs, all 7,376 ELF function identities, named
+relocations and stable globals are byte- or identity-exact. All eight
+changed-source controls reject; only the intended eight functions move to C.
+Preserve the inherited original File 32 symbol on relink.
+Hosted CI remains necessary before merge.
+
+[Matching sources and verification](decomp/research/warpdec8a_20261208/README.md).
+
 ## 7 December 2026: 146-function Japan-0 verified batch
 
 Native G2 against published #352 adds **146 Japan-0 / 31,932 bytes**.
