@@ -8419,6 +8419,61 @@
         "relocs_after": 82118,
         "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
       }
+    },
+    {
+      "id": "usaactors30",
+      "namespace": "usaactors30",
+      "base_commit": "7bbf34e249d9689d44ea88da96002510c9833a7f",
+      "research_dir": "research/usaactors30_20261208",
+      "usa": {
+        "added": 30,
+        "bytes": 6152,
+        "manifest_sha256": "7522e75ead4190b311b94379eae10a6c632c14b650883674fdef071f56e5d39d",
+        "prior_elf_sha256": "a6d183be45eb471eea8fcd303b9738cac22eef7d942a439fc2a925bddd17f925",
+        "elf_sha256": "8577c3d23c546c448edf86707327f8e609d72df6c350763aef03978917db64d1",
+        "guarded_abs": [],
+        "proof": "results/usa_usaactors30_g2_20261208.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      }
+    },
+    {
+      "id": "scenejp27",
+      "namespace": "scenejp27",
+      "base_commit": "7bbf34e249d9689d44ea88da96002510c9833a7f",
+      "research_dir": "research/warp_scene_jp27_canonical_20261208",
+      "japan_0": {
+        "added": 27,
+        "bytes": 6756,
+        "manifest_sha256": "a494b837e950977b793467fa1848bd144db3ae6e60b57e0235b6ffb6b96c2782",
+        "prior_elf_sha256": "2824a5e121b0999024de828f175312af2d99533bada90e408735962211028a46",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/scenejp27/func_08001454_6F44C4.c.o",
+            "D_80039E0"
+          ],
+          [
+            "build/japan_0/src/scenejp27/func_08003838_73C378.c.o",
+            "D_9000000"
+          ],
+          [
+            "build/japan_0/src/scenejp27/func_800200A4_20CA4.c.o",
+            "D_80212090"
+          ],
+          [
+            "build/japan_0/src/scenejp27/func_800200A4_20CA4.c.o",
+            "func_801D0B90"
+          ]
+        ],
+        "sdk_flags": {},
+        "elf_sha256": "87817ffa04d17d642a9d9ded2e8190e794299b1d4d958503d92e99d1d60e6296",
+        "relocs_before": 80686,
+        "relocs_after": 80686,
+        "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0",
+        "proof": "results/japan_0_scenejp27_g2_20261208.json"
+      }
     }
   ],
   "frozen_usa_before_registry": {

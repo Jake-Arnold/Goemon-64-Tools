@@ -328,6 +328,9 @@ def run_single_region_trial(
             elif namespace == "neighbor26" and region == "usa":
                 from decomp.research.neighbor8_20261205.inherited_label import restore_published_label
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_published_label)
+            elif namespace == "usaactors30" and region == "usa":
+                from decomp.research.usaactors30_20261208.inherited_label import restore_inherited_label
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
             elif namespace == "usascene10" and region == "usa":
                 from decomp.research.usascene10_20261208.inherited_label import restore_inherited_label
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)

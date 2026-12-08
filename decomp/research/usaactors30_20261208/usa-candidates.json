@@ -1,0 +1,3177 @@
+[
+  {
+    "name": "func_0800042C_6E957C",
+    "region": "usa",
+    "owner": "file_40.s",
+    "vma": 134218796,
+    "rom_offset": 7247228,
+    "original_bytes": 220,
+    "source": "matched/func_0800042C_6E957C/candidate.c",
+    "negative_source": "matched/func_0800042C_6E957C/negative.c",
+    "source_sha256": "0fb14cb85f5e6c0e8d2adc9d4c1aceda33f5c8c7a0851eb9a5dd6f78f9420a06",
+    "negative_sha256": "26d8e89d583519caa20b270aa86cf7bddded74157b2c68adc262ab0936195eba",
+    "code_sha256": "97bafa132f8ed5500089bb5a74ec8daee629afaae5a6878ffc287e359cee1540",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 12,
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "func_08000950_6E9AA0"
+      ],
+      [
+        40,
+        6,
+        "func_08000950_6E9AA0"
+      ],
+      [
+        68,
+        5,
+        "func_8021DF60_5D9430"
+      ],
+      [
+        72,
+        6,
+        "func_8021DF60_5D9430"
+      ],
+      [
+        104,
+        5,
+        "func_80216E1C_5D22EC"
+      ],
+      [
+        112,
+        6,
+        "func_80216E1C_5D22EC"
+      ],
+      [
+        132,
+        5,
+        "D_0800540C_6EE55C"
+      ],
+      [
+        136,
+        6,
+        "D_0800540C_6EE55C"
+      ],
+      [
+        168,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        172,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        176,
+        5,
+        "func_08000508_6E9658"
+      ],
+      [
+        180,
+        6,
+        "func_08000508_6E9658"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/asw1kc_064_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_0800308C_6EC1DC",
+    "region": "usa",
+    "owner": "file_40.s",
+    "vma": 134230156,
+    "rom_offset": 7258588,
+    "original_bytes": 220,
+    "source": "matched/func_0800308C_6EC1DC/candidate.c",
+    "negative_source": "matched/func_0800308C_6EC1DC/negative.c",
+    "source_sha256": "dfd4b67657ba94d02b7c6ecffd895c947875ec3111e10735165a0d92cdc8bc54",
+    "negative_sha256": "95df1caad40a61f02ffd5febf622ac237c27cce3203f47767c0a779fdb92a2c5",
+    "code_sha256": "fc5e816636479859cb928915888befc0060a5cd7176f86a13e26f26e499face6",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 6,
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_08003168_6EC2B8"
+      ],
+      [
+        40,
+        5,
+        "func_802171A8_5D2678"
+      ],
+      [
+        44,
+        6,
+        "func_802171A8_5D2678"
+      ],
+      [
+        48,
+        6,
+        "func_08003168_6EC2B8"
+      ],
+      [
+        116,
+        5,
+        "func_800141C4_14DC4"
+      ],
+      [
+        124,
+        6,
+        "func_800141C4_14DC4"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/exb019_040_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000ED4_6EF834",
+    "region": "usa",
+    "owner": "file_41.s",
+    "vma": 134221524,
+    "rom_offset": 7272500,
+    "original_bytes": 192,
+    "source": "matched/func_08000ED4_6EF834/candidate.c",
+    "negative_source": "matched/func_08000ED4_6EF834/negative.c",
+    "source_sha256": "b66829f4e132ada4fd0b811d27567d787f7e0997dd796396f5f275476784fb76",
+    "negative_sha256": "3c1f9efed41656849b5b5498dcf9d976767ba793e06cbee906b9ce06032f8c4d",
+    "code_sha256": "c957c61015282f805c233545d48935100ccbf9f85bf76fc4f44a915882e81b6b",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 10,
+    "named_text_relocs": [
+      [
+        40,
+        5,
+        "func_8021A26C_5D573C"
+      ],
+      [
+        48,
+        6,
+        "func_8021A26C_5D573C"
+      ],
+      [
+        72,
+        5,
+        "D_08001898_6F01F8"
+      ],
+      [
+        76,
+        6,
+        "D_08001898_6F01F8"
+      ],
+      [
+        84,
+        5,
+        "D_080018A0_6F0200"
+      ],
+      [
+        108,
+        6,
+        "D_080018A0_6F0200"
+      ],
+      [
+        112,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        116,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        152,
+        5,
+        "func_80034ED4_35AD4"
+      ],
+      [
+        156,
+        6,
+        "func_80034ED4_35AD4"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/astra_sweep2k_015_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08001570_6F1780",
+    "region": "usa",
+    "owner": "file_42.s",
+    "vma": 134223216,
+    "rom_offset": 7280512,
+    "original_bytes": 220,
+    "source": "matched/func_08001570_6F1780/candidate.c",
+    "negative_source": "matched/func_08001570_6F1780/negative.c",
+    "source_sha256": "2b07975cbacdbcd7a5ce6e6b4903b1058464999b051a2bc06f28305a8661f19b",
+    "negative_sha256": "49d51e19275e1ecc66fda02c093d9ee23ba0679e3216f3474ca1b0c7016d9036",
+    "code_sha256": "3be49c77876ffc4e9a6b8207491f5007f53be726da3e6b62de0effd863f08781",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 8,
+    "named_text_relocs": [
+      [
+        88,
+        5,
+        "func_800133D4_13FD4"
+      ],
+      [
+        96,
+        6,
+        "func_800133D4_13FD4"
+      ],
+      [
+        128,
+        5,
+        "func_800135D4_141D4"
+      ],
+      [
+        132,
+        6,
+        "func_800135D4_141D4"
+      ],
+      [
+        160,
+        5,
+        "func_08001318_6F1528"
+      ],
+      [
+        164,
+        6,
+        "func_08001318_6F1528"
+      ],
+      [
+        188,
+        5,
+        "func_80038B98_39798"
+      ],
+      [
+        192,
+        6,
+        "func_80038B98_39798"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/promo251_073_002.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_0800000C_6F34EC",
+    "region": "usa",
+    "owner": "file_43.s",
+    "vma": 134217740,
+    "rom_offset": 7288044,
+    "original_bytes": 256,
+    "source": "matched/func_0800000C_6F34EC/candidate.c",
+    "negative_source": "matched/func_0800000C_6F34EC/negative.c",
+    "source_sha256": "0eb09203df471181cbd9f78fdfd14abcc2d7799639953eee9d792e344ffcbc60",
+    "negative_sha256": "9faca2e8ca2f1dcdca34114a38c1874fbd49bc642ae3a2ba4c8f74d774bfb0d1",
+    "code_sha256": "1c2282b33484988f85a2abf7c4a8a1a7df335a8eed972a43c84b41b5f14ba2c1",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 14,
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "D_08007B74_6FB054"
+      ],
+      [
+        48,
+        6,
+        "D_08007B74_6FB054"
+      ],
+      [
+        52,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        56,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        84,
+        5,
+        "D_08007B78_6FB058"
+      ],
+      [
+        88,
+        6,
+        "D_08007B78_6FB058"
+      ],
+      [
+        140,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        144,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        172,
+        5,
+        "D_08007B7C_6FB05C"
+      ],
+      [
+        176,
+        6,
+        "D_08007B7C_6FB05C"
+      ],
+      [
+        216,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        220,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        224,
+        5,
+        "func_0800010C_6F35EC"
+      ],
+      [
+        232,
+        6,
+        "func_0800010C_6F35EC"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/neighbor350_131_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080023EC_6F58CC",
+    "region": "usa",
+    "owner": "file_43.s",
+    "vma": 134226924,
+    "rom_offset": 7297228,
+    "original_bytes": 200,
+    "source": "matched/func_080023EC_6F58CC/candidate.c",
+    "negative_source": "matched/func_080023EC_6F58CC/negative.c",
+    "source_sha256": "affa800e43d9e01696993776da2c57d02339e1af7f37688c9e4a7df3d9e46d67",
+    "negative_sha256": "3f914bb14ff147d6a89bd576394c69b4655a2c7b57d8793f38031baac7dc2fc7",
+    "code_sha256": "c5c3fed291abd92e1715352a22bd202761e6f9ca65459eac5188dcc119524104",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 12,
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        36,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        72,
+        5,
+        "func_80218D90_5D4260"
+      ],
+      [
+        76,
+        6,
+        "func_80218D90_5D4260"
+      ],
+      [
+        104,
+        5,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        108,
+        6,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        132,
+        5,
+        "D_08007BE0_6FB0C0"
+      ],
+      [
+        136,
+        6,
+        "D_08007BE0_6FB0C0"
+      ],
+      [
+        148,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        152,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        156,
+        5,
+        "func_080024B4_6F5994"
+      ],
+      [
+        160,
+        6,
+        "func_080024B4_6F5994"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/file_43_after_6F36FC_w132_01_w109_00_wr140_03_w233_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080038A8_6F6D88",
+    "region": "usa",
+    "owner": "file_43.s",
+    "vma": 134232232,
+    "rom_offset": 7302536,
+    "original_bytes": 228,
+    "source": "matched/func_080038A8_6F6D88/candidate.c",
+    "negative_source": "matched/func_080038A8_6F6D88/negative.c",
+    "source_sha256": "1ca497a2698a8ed84420bf62e25786e0eabf556e17eeec7ccdd0fd95f9cf5522",
+    "negative_sha256": "53e7b93e844f141e6c7f6f9035a41298ae1454c29db1dba097bb9ab2ca4ea039",
+    "code_sha256": "69a02cafcbdc0b4008b608e3809e3234a5fcee08c1acab2dd069fcf1442f517d",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 16,
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "D_08007C50_6FB130"
+      ],
+      [
+        48,
+        6,
+        "D_08007C50_6FB130"
+      ],
+      [
+        52,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        56,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        80,
+        5,
+        "D_08007C54_6FB134"
+      ],
+      [
+        84,
+        6,
+        "D_08007C54_6FB134"
+      ],
+      [
+        124,
+        5,
+        "D_08007C58_6FB138"
+      ],
+      [
+        128,
+        6,
+        "D_08007C58_6FB138"
+      ],
+      [
+        132,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        136,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        156,
+        5,
+        "D_08007C5C_6FB13C"
+      ],
+      [
+        160,
+        6,
+        "D_08007C5C_6FB13C"
+      ],
+      [
+        188,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        192,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        196,
+        5,
+        "func_0800398C_6F6E6C"
+      ],
+      [
+        204,
+        6,
+        "func_0800398C_6F6E6C"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/promo367_124_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080045D4_6F7AB4",
+    "region": "usa",
+    "owner": "file_43.s",
+    "vma": 134235604,
+    "rom_offset": 7305908,
+    "original_bytes": 244,
+    "source": "matched/func_080045D4_6F7AB4/candidate.c",
+    "negative_source": "matched/func_080045D4_6F7AB4/negative.c",
+    "source_sha256": "54b59f3fe618114ba0b91541e026ced3e2fda1afabf0a945245a1939e4ef6112",
+    "negative_sha256": "c50da686b27915308e728e0074ee0f92581474dac6dcb65bdd99b9a3bfb988fe",
+    "code_sha256": "d858e517b60510dc4715f3fbe1412dcac49512e0fd8acf2b4bca41a1ca88a6ee",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 18,
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "D_08007C84_6FB164"
+      ],
+      [
+        48,
+        6,
+        "D_08007C84_6FB164"
+      ],
+      [
+        52,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        56,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        80,
+        5,
+        "D_08007C88_6FB168"
+      ],
+      [
+        84,
+        6,
+        "D_08007C88_6FB168"
+      ],
+      [
+        112,
+        5,
+        "D_08007C8C_6FB16C"
+      ],
+      [
+        116,
+        6,
+        "D_08007C8C_6FB16C"
+      ],
+      [
+        132,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        136,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        156,
+        5,
+        "D_08007C90_6FB170"
+      ],
+      [
+        160,
+        6,
+        "D_08007C90_6FB170"
+      ],
+      [
+        168,
+        5,
+        "D_80237B58_5F3028"
+      ],
+      [
+        172,
+        6,
+        "D_80237B58_5F3028"
+      ],
+      [
+        204,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        208,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        212,
+        5,
+        "func_080046C8_6F7BA8"
+      ],
+      [
+        220,
+        6,
+        "func_080046C8_6F7BA8"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/neighbor350_171_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080063C0_6F98A0",
+    "region": "usa",
+    "owner": "file_43.s",
+    "vma": 134243264,
+    "rom_offset": 7313568,
+    "original_bytes": 208,
+    "source": "matched/func_080063C0_6F98A0/candidate.c",
+    "negative_source": "matched/func_080063C0_6F98A0/negative.c",
+    "source_sha256": "c58e542a72850230682e4b3f370abe9620e46dce8431dc253b28ea54204421fa",
+    "negative_sha256": "27a4029278fbd1827c974d72a2ddd540c7015b9e4ef65d4388bd75207a25c05c",
+    "code_sha256": "22997d49387a26204b339c79889a06f398577c07dbb36c356a2a355d0c1b2e63",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 16,
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_08007D04_6FB1E4"
+      ],
+      [
+        8,
+        6,
+        "D_08007D04_6FB1E4"
+      ],
+      [
+        28,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        44,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        80,
+        5,
+        "D_08007D08_6FB1E8"
+      ],
+      [
+        84,
+        6,
+        "D_08007D08_6FB1E8"
+      ],
+      [
+        96,
+        5,
+        "func_800240DC_24CDC"
+      ],
+      [
+        100,
+        6,
+        "func_800240DC_24CDC"
+      ],
+      [
+        128,
+        5,
+        "func_08006490_6F9970"
+      ],
+      [
+        136,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        140,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        144,
+        5,
+        "func_0800651C_6F99FC"
+      ],
+      [
+        160,
+        6,
+        "func_0800651C_6F99FC"
+      ],
+      [
+        172,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        176,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        184,
+        6,
+        "func_08006490_6F9970"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/promo367_074_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000318_6FB518",
+    "region": "usa",
+    "owner": "file_44.s",
+    "vma": 134218520,
+    "rom_offset": 7320856,
+    "original_bytes": 136,
+    "source": "matched/func_08000318_6FB518/candidate.c",
+    "negative_source": "matched/func_08000318_6FB518/negative.c",
+    "source_sha256": "1543e7bb8c2c550ed4f729bf68a289256f12fd9f2647a92799aea394510805e6",
+    "negative_sha256": "25d10aecad8ae3d4d1d0bca82b3768904a377825a4108887543479d98abe4764",
+    "code_sha256": "6bbd85638a1346b4a8f3d8771be87ee3f5ccbad22bfa451725ad66e8bf177282",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 12,
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "func_800240DC_24CDC"
+      ],
+      [
+        32,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        36,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        40,
+        5,
+        "func_080002A0_6FB4A0"
+      ],
+      [
+        48,
+        6,
+        "func_080002A0_6FB4A0"
+      ],
+      [
+        60,
+        6,
+        "func_800240DC_24CDC"
+      ],
+      [
+        80,
+        5,
+        "func_802176C4_5D2B94"
+      ],
+      [
+        84,
+        6,
+        "func_802176C4_5D2B94"
+      ],
+      [
+        100,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        104,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        108,
+        5,
+        "func_080002A0_6FB4A0"
+      ],
+      [
+        116,
+        6,
+        "func_080002A0_6FB4A0"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/pendingusa69_043_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080010A8_6FC2A8",
+    "region": "usa",
+    "owner": "file_44.s",
+    "vma": 134221992,
+    "rom_offset": 7324328,
+    "original_bytes": 244,
+    "source": "matched/func_080010A8_6FC2A8/candidate.c",
+    "negative_source": "matched/func_080010A8_6FC2A8/negative.c",
+    "source_sha256": "670cfd6526b935d3efa39e3053f342877edc884ebb35603c831d00163819a9b3",
+    "negative_sha256": "e2ef4881487832a5f80cf189b87b96af6322381e80ec4ceb9df393c045c0c896",
+    "code_sha256": "bcef8382efb7385179ef6d3b9180a9f840c54c5b7810e33b0e907544f3106c13",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 4,
+    "named_text_relocs": [
+      [
+        148,
+        5,
+        "func_0800119C_6FC39C"
+      ],
+      [
+        152,
+        6,
+        "func_0800119C_6FC39C"
+      ],
+      [
+        188,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        192,
+        6,
+        "func_8003521C_35E1C"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/aswusa26_005_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000324_6FED54",
+    "region": "usa",
+    "owner": "file_45.s",
+    "vma": 134218532,
+    "rom_offset": 7335252,
+    "original_bytes": 236,
+    "source": "matched/func_08000324_6FED54/candidate.c",
+    "negative_source": "matched/func_08000324_6FED54/negative.c",
+    "source_sha256": "df6e2476d69188a0b8b40377d8059e52053ade371f04892f50c87a24431194f0",
+    "negative_sha256": "2d445a92df1965a6f330159c3e70cb6f8623353c1014e789cc89d9f992a4df99",
+    "code_sha256": "c5f1b704b8da68bf66f0f97d2ae30e42a06a63001b678b545d152cce4a82d7ed",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 13,
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "func_80013B14_14714"
+      ],
+      [
+        24,
+        6,
+        "func_80013B14_14714"
+      ],
+      [
+        40,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        52,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        84,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        88,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        136,
+        4,
+        "func_0800078C_6FF1BC"
+      ],
+      [
+        152,
+        5,
+        "D_080025D8_701008"
+      ],
+      [
+        156,
+        6,
+        "D_080025D8_701008"
+      ],
+      [
+        176,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        184,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        188,
+        5,
+        "func_08000410_6FEE40"
+      ],
+      [
+        196,
+        6,
+        "func_08000410_6FEE40"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/file_45_wr140_00.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_0800078C_6FF1BC",
+    "region": "usa",
+    "owner": "file_45.s",
+    "vma": 134219660,
+    "rom_offset": 7336380,
+    "original_bytes": 176,
+    "source": "matched/func_0800078C_6FF1BC/candidate.c",
+    "negative_source": "matched/func_0800078C_6FF1BC/negative.c",
+    "source_sha256": "a1b648f26ab8881a0e0cb8938c2c257c1de9a32951ea0c1d459f132bb0a6c01a",
+    "negative_sha256": "4b9c765826efbc05469be195c99a395d89c49b5451b8e8f3882f48b45de2a5d7",
+    "code_sha256": "46fcd9e0fc733679a0dda702767e7895f1ca757d61868a24a7aaa7138c266286",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 4,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_8006DA80_6E680"
+      ],
+      [
+        28,
+        6,
+        "D_8006DA80_6E680"
+      ],
+      [
+        116,
+        5,
+        "osWritebackDCache"
+      ],
+      [
+        124,
+        6,
+        "osWritebackDCache"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/file_45_wr140_00.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000FAC_6FF9DC",
+    "region": "usa",
+    "owner": "file_45.s",
+    "vma": 134221740,
+    "rom_offset": 7338460,
+    "original_bytes": 188,
+    "source": "matched/func_08000FAC_6FF9DC/candidate.c",
+    "negative_source": "matched/func_08000FAC_6FF9DC/negative.c",
+    "source_sha256": "3c76a15c3f8723aafc0c434b96fd0a3a459f417fca5747fa8b593345f39ad820",
+    "negative_sha256": "6ec7f6d7abe24b6da473ede64ed1585439887876ec2113a8799c3f1f0a677f9b",
+    "code_sha256": "edbb268c0812ead03298c03bf28af5bf74076b101673ff21d8d3ade56ef84233",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 14,
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_801FC628_5B8538"
+      ],
+      [
+        4,
+        6,
+        "D_801FC628_5B8538"
+      ],
+      [
+        32,
+        5,
+        "func_80012940_13540"
+      ],
+      [
+        44,
+        6,
+        "func_80012940_13540"
+      ],
+      [
+        64,
+        5,
+        "func_80012878_13478"
+      ],
+      [
+        68,
+        6,
+        "func_80012878_13478"
+      ],
+      [
+        84,
+        5,
+        "func_80035020_35C20"
+      ],
+      [
+        88,
+        6,
+        "func_80035020_35C20"
+      ],
+      [
+        124,
+        5,
+        "D_801FC628_5B8538"
+      ],
+      [
+        128,
+        6,
+        "D_801FC628_5B8538"
+      ],
+      [
+        140,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        148,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        152,
+        5,
+        "func_08001068_6FFA98"
+      ],
+      [
+        160,
+        6,
+        "func_08001068_6FFA98"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/file_45_wr140_00.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000000_70C820",
+    "region": "usa",
+    "owner": "file_50.s",
+    "vma": 134217728,
+    "rom_offset": 7391264,
+    "original_bytes": 236,
+    "source": "matched/func_08000000_70C820/candidate.c",
+    "negative_source": "matched/func_08000000_70C820/negative.c",
+    "source_sha256": "3779690f9489910c6300350b550a3f8d4a768b259cca52b376a7e4ff315dcf04",
+    "negative_sha256": "db455b1d453ca04d4d2b9e72aecba3a53e772db056a74fccacff31c82eb9ed4e",
+    "code_sha256": "a9ca3c72e971ccbd60f1468152e8a4f1a8ab00582c7062b8f63f4edf0962223d",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 18,
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        28,
+        6,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        52,
+        5,
+        "D_08000EF8_70D718"
+      ],
+      [
+        56,
+        6,
+        "D_08000EF8_70D718"
+      ],
+      [
+        68,
+        5,
+        "func_8021C654_5D7B24"
+      ],
+      [
+        72,
+        6,
+        "func_8021C654_5D7B24"
+      ],
+      [
+        100,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        104,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        132,
+        5,
+        "func_080000EC_70C90C"
+      ],
+      [
+        140,
+        6,
+        "func_080000EC_70C90C"
+      ],
+      [
+        160,
+        5,
+        "func_080003B8_70CBD8"
+      ],
+      [
+        168,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        172,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        180,
+        6,
+        "func_080003B8_70CBD8"
+      ],
+      [
+        200,
+        5,
+        "func_08000644_70CE64"
+      ],
+      [
+        204,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        208,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        216,
+        6,
+        "func_08000644_70CE64"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/exb020_049_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000590_70CDB0",
+    "region": "usa",
+    "owner": "file_50.s",
+    "vma": 134219152,
+    "rom_offset": 7392688,
+    "original_bytes": 180,
+    "source": "matched/func_08000590_70CDB0/candidate.c",
+    "negative_source": "matched/func_08000590_70CDB0/negative.c",
+    "source_sha256": "c3040681542a8497ae3071ee0099839c08e46da1c077ee439986f1b8bd93c73a",
+    "negative_sha256": "055043cedc6cbff2da2b836ae19889e61055db28c34ece9c4163a7e5d781873d",
+    "code_sha256": "f4a2343b2486beea8dfff2ca0950f548a3888f8b3872668038860491c43f5458",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 10,
+    "named_text_relocs": [
+      [
+        48,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        52,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        80,
+        5,
+        "D_08000F04_70D724"
+      ],
+      [
+        84,
+        6,
+        "D_08000F04_70D724"
+      ],
+      [
+        96,
+        5,
+        "func_80023E40_24A40"
+      ],
+      [
+        100,
+        6,
+        "func_80023E40_24A40"
+      ],
+      [
+        132,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        136,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        140,
+        5,
+        "func_080003B8_70CBD8"
+      ],
+      [
+        156,
+        6,
+        "func_080003B8_70CBD8"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/neighbor122_050_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000B34_711194",
+    "region": "usa",
+    "owner": "file_54.s",
+    "vma": 134220596,
+    "rom_offset": 7410068,
+    "original_bytes": 216,
+    "source": "matched/func_08000B34_711194/candidate.c",
+    "negative_source": "matched/func_08000B34_711194/negative.c",
+    "source_sha256": "43b025ff81cb01c836aefd5575ecb8612eb6c23ca6f63de1dff1b0715064184d",
+    "negative_sha256": "6f782bbd6609d1645717295a1bc098205e4dfd8c13ebc15968fb71eee47697c0",
+    "code_sha256": "825b49e65185326778a0d509ce32627b81e9c47bddaa04398d97677d861066a8",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 14,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_80219E70_5D5340"
+      ],
+      [
+        28,
+        6,
+        "func_80219E70_5D5340"
+      ],
+      [
+        56,
+        5,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        60,
+        6,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        84,
+        5,
+        "func_80221C0C_5DD0DC"
+      ],
+      [
+        88,
+        6,
+        "func_80221C0C_5DD0DC"
+      ],
+      [
+        116,
+        5,
+        "D_8015CC30_15D830"
+      ],
+      [
+        120,
+        6,
+        "D_8015CC30_15D830"
+      ],
+      [
+        128,
+        5,
+        "D_08001470_711AD0"
+      ],
+      [
+        132,
+        6,
+        "D_08001470_711AD0"
+      ],
+      [
+        148,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        164,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        168,
+        5,
+        "func_08000C0C_71126C"
+      ],
+      [
+        192,
+        6,
+        "func_08000C0C_71126C"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/exb022_023_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000D2C_71138C",
+    "region": "usa",
+    "owner": "file_54.s",
+    "vma": 134221100,
+    "rom_offset": 7410572,
+    "original_bytes": 212,
+    "source": "matched/func_08000D2C_71138C/candidate.c",
+    "negative_source": "matched/func_08000D2C_71138C/negative.c",
+    "source_sha256": "b42ead870e08897731854282b6e09ecf13bcb18621bde3196bd266cc47a227f3",
+    "negative_sha256": "8cddb2d1de6ac25f2c098d4c1d5ea1e319f604e9fb17e2c6cd2de726f2a4b2f2",
+    "code_sha256": "9d2ee2bffe7d5db2ff0a508342fce1787db2e55c9269c6067c447b80ad4dc881",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 14,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_80219E70_5D5340"
+      ],
+      [
+        28,
+        6,
+        "func_80219E70_5D5340"
+      ],
+      [
+        56,
+        5,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        60,
+        6,
+        "func_80218D7C_5D424C"
+      ],
+      [
+        84,
+        5,
+        "func_80221C0C_5DD0DC"
+      ],
+      [
+        88,
+        6,
+        "func_80221C0C_5DD0DC"
+      ],
+      [
+        112,
+        5,
+        "D_8015CC30_15D830"
+      ],
+      [
+        116,
+        6,
+        "D_8015CC30_15D830"
+      ],
+      [
+        124,
+        5,
+        "D_08001478_711AD8"
+      ],
+      [
+        128,
+        6,
+        "D_08001478_711AD8"
+      ],
+      [
+        144,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        160,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        164,
+        5,
+        "func_08000E00_711460"
+      ],
+      [
+        188,
+        6,
+        "func_08000E00_711460"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/promo367_132_001.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_0800102C_71168C",
+    "region": "usa",
+    "owner": "file_54.s",
+    "vma": 134221868,
+    "rom_offset": 7411340,
+    "original_bytes": 212,
+    "source": "matched/func_0800102C_71168C/candidate.c",
+    "negative_source": "matched/func_0800102C_71168C/negative.c",
+    "source_sha256": "935f53428769fecf03ab3d73c8fde78a1561034c4acb31a3feea02b828099862",
+    "negative_sha256": "4312bc851b81c82f927f4cd5fae8a28f995a1f4e9b1f51f0ce14da7922a9b72a",
+    "code_sha256": "55fc085a4a7a43ddd36ddaae8b0f2673b618e3d97abd9c794a98e0c9ebaf3d00",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 20,
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_80216E1C_5D22EC"
+      ],
+      [
+        36,
+        6,
+        "func_80216E1C_5D22EC"
+      ],
+      [
+        56,
+        5,
+        "D_08001480_711AE0"
+      ],
+      [
+        60,
+        6,
+        "D_08001480_711AE0"
+      ],
+      [
+        68,
+        5,
+        "func_80035214_35E14"
+      ],
+      [
+        72,
+        6,
+        "func_80035214_35E14"
+      ],
+      [
+        76,
+        5,
+        "func_8021925C_5D472C"
+      ],
+      [
+        80,
+        6,
+        "func_8021925C_5D472C"
+      ],
+      [
+        104,
+        5,
+        "func_80035244_35E44"
+      ],
+      [
+        108,
+        6,
+        "func_80035244_35E44"
+      ],
+      [
+        112,
+        5,
+        "func_80218F30_5D4400"
+      ],
+      [
+        116,
+        6,
+        "func_80218F30_5D4400"
+      ],
+      [
+        128,
+        5,
+        "D_8015CC30_15D830"
+      ],
+      [
+        132,
+        6,
+        "D_8015CC30_15D830"
+      ],
+      [
+        140,
+        5,
+        "func_8021A310_5D57E0"
+      ],
+      [
+        144,
+        6,
+        "func_8021A310_5D57E0"
+      ],
+      [
+        172,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        176,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        180,
+        5,
+        "func_08001100_711760"
+      ],
+      [
+        188,
+        6,
+        "func_08001100_711760"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/promo367_133_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000DC4_713D34",
+    "region": "usa",
+    "owner": "file_56.s",
+    "vma": 134221252,
+    "rom_offset": 7421236,
+    "original_bytes": 240,
+    "source": "matched/func_08000DC4_713D34/candidate.c",
+    "negative_source": "matched/func_08000DC4_713D34/negative.c",
+    "source_sha256": "825a2f90eed372a256b0ed30b35f621fce25da47204eec17d2c829e988965124",
+    "negative_sha256": "c9827a6a03f07f87d0a4b4f2e7e150b76311997ad6f0c2575f6de9a9fbdc305b",
+    "code_sha256": "f65480b2261895acff2cab18c447435e8248fd0b015b56e38d16b2e37b2f06ce",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 16,
+    "named_text_relocs": [
+      [
+        48,
+        4,
+        "func_08000F40_713EB0"
+      ],
+      [
+        76,
+        4,
+        "func_08001294_714204"
+      ],
+      [
+        112,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        116,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        128,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        132,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        136,
+        5,
+        "func_08000EB4_713E24"
+      ],
+      [
+        144,
+        6,
+        "func_08000EB4_713E24"
+      ],
+      [
+        156,
+        5,
+        "func_800240DC_24CDC"
+      ],
+      [
+        160,
+        6,
+        "func_800240DC_24CDC"
+      ],
+      [
+        180,
+        5,
+        "func_80024088_24C88"
+      ],
+      [
+        184,
+        6,
+        "func_80024088_24C88"
+      ],
+      [
+        200,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        204,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        208,
+        5,
+        "func_08000F00_713E70"
+      ],
+      [
+        216,
+        6,
+        "func_08000F00_713E70"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/exb008_031_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080032C4_716234",
+    "region": "usa",
+    "owner": "file_56.s",
+    "vma": 134230724,
+    "rom_offset": 7430708,
+    "original_bytes": 204,
+    "source": "matched/func_080032C4_716234/candidate.c",
+    "negative_source": "matched/func_080032C4_716234/negative.c",
+    "source_sha256": "6595e30308cafdf77b96009a608c8e93a0d4d374e4bef0305e2a18da308b2f36",
+    "negative_sha256": "61dbe27078ba3164b829ab8decd481716ab4c4bc22e79e2b909ed87d0845d179",
+    "code_sha256": "c140f463b34913c6a38e707f3c54ae2555a6ca7302103f57245ef4d3122cf1b2",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 6,
+    "named_text_relocs": [
+      [
+        64,
+        4,
+        "func_08003648_7165B8"
+      ],
+      [
+        108,
+        4,
+        "func_08003544_7164B4"
+      ],
+      [
+        136,
+        5,
+        "func_08003390_716300"
+      ],
+      [
+        140,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        160,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        168,
+        6,
+        "func_08003390_716300"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/promo367_086_000.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080007B4_717654",
+    "region": "usa",
+    "owner": "file_57.s",
+    "vma": 134219700,
+    "rom_offset": 7435860,
+    "original_bytes": 200,
+    "source": "matched/func_080007B4_717654/candidate.c",
+    "negative_source": "matched/func_080007B4_717654/negative.c",
+    "source_sha256": "b8f365658b84d492bef508d0017429ec1f170944aae0d28c06521d99a6ed103f",
+    "negative_sha256": "3a7be07b046675c50a6d30037fc23ba8146cbdc74b9c6ac49a1e0284838262b2",
+    "code_sha256": "dd3e5a695aeff20784f39268addf62e8835183b0a4d43f61b37dd3d85ff6e5a4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 12,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        24,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        56,
+        5,
+        "func_80220410_5DB8E0"
+      ],
+      [
+        60,
+        6,
+        "func_80220410_5DB8E0"
+      ],
+      [
+        64,
+        5,
+        "func_08002C78_719B18"
+      ],
+      [
+        68,
+        6,
+        "func_08002C78_719B18"
+      ],
+      [
+        104,
+        5,
+        "func_800141C4_14DC4"
+      ],
+      [
+        112,
+        6,
+        "func_800141C4_14DC4"
+      ],
+      [
+        156,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        160,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        164,
+        5,
+        "func_0800087C_71771C"
+      ],
+      [
+        168,
+        6,
+        "func_0800087C_71771C"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/neighbor122_021_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080009C0_717860",
+    "region": "usa",
+    "owner": "file_57.s",
+    "vma": 134220224,
+    "rom_offset": 7436384,
+    "original_bytes": 180,
+    "source": "matched/func_080009C0_717860/candidate.c",
+    "negative_source": "matched/func_080009C0_717860/negative.c",
+    "source_sha256": "69f6bff47d73542e4e866a65cc83facf3019cacde8fe5dde2d8dd591336f8703",
+    "negative_sha256": "016f1934dfc1a1c147daec657e06cf018f70d196a40be9f73de2dfe557a49b54",
+    "code_sha256": "dadda60e82df078c95501e2d979926edd9d37e7205c124663d70be8178bf0d89",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 12,
+    "named_text_relocs": [
+      [
+        40,
+        5,
+        "func_8021804C_5D351C"
+      ],
+      [
+        44,
+        6,
+        "func_8021804C_5D351C"
+      ],
+      [
+        76,
+        5,
+        "func_80034EF8_35AF8"
+      ],
+      [
+        88,
+        6,
+        "func_80034EF8_35AF8"
+      ],
+      [
+        100,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        104,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        116,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        120,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        144,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        148,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        152,
+        5,
+        "func_08000A74_717914"
+      ],
+      [
+        160,
+        6,
+        "func_08000A74_717914"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/neighbor122_021_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08002C78_719B18",
+    "region": "usa",
+    "owner": "file_57.s",
+    "vma": 134229112,
+    "rom_offset": 7445272,
+    "original_bytes": 232,
+    "source": "matched/func_08002C78_719B18/candidate.c",
+    "negative_source": "matched/func_08002C78_719B18/negative.c",
+    "source_sha256": "08a47f5d63b6266cb10ef196caead2a4f5108683c2c3375d4fb9df0ee7462e75",
+    "negative_sha256": "8db5b8765baae53d8c8b13eeedfa2a47ece9d02851c96260a93a95bd4f8166e6",
+    "code_sha256": "4dde324c8fc7bdce8fbd2ff9db3c9197354a4e12f48f5646122a69eaf5ad482c",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 20,
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        28,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        68,
+        5,
+        "func_80219E70_5D5340"
+      ],
+      [
+        72,
+        6,
+        "func_80219E70_5D5340"
+      ],
+      [
+        92,
+        5,
+        "D_08003650_71A4F0"
+      ],
+      [
+        96,
+        6,
+        "D_08003650_71A4F0"
+      ],
+      [
+        104,
+        5,
+        "func_80035214_35E14"
+      ],
+      [
+        108,
+        6,
+        "func_80035214_35E14"
+      ],
+      [
+        112,
+        5,
+        "func_8021925C_5D472C"
+      ],
+      [
+        116,
+        6,
+        "func_8021925C_5D472C"
+      ],
+      [
+        140,
+        5,
+        "func_80035244_35E44"
+      ],
+      [
+        144,
+        6,
+        "func_80035244_35E44"
+      ],
+      [
+        148,
+        5,
+        "func_80218F30_5D4400"
+      ],
+      [
+        152,
+        6,
+        "func_80218F30_5D4400"
+      ],
+      [
+        164,
+        5,
+        "D_8015CC30_15D830"
+      ],
+      [
+        168,
+        6,
+        "D_8015CC30_15D830"
+      ],
+      [
+        176,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        180,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        192,
+        5,
+        "func_08002D60_719C00"
+      ],
+      [
+        196,
+        6,
+        "func_08002D60_719C00"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/exb008_029_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_080000E4_7245E4",
+    "region": "usa",
+    "owner": "file_63.s",
+    "vma": 134217956,
+    "rom_offset": 7488996,
+    "original_bytes": 152,
+    "source": "matched/func_080000E4_7245E4/candidate.c",
+    "negative_source": "matched/func_080000E4_7245E4/negative.c",
+    "source_sha256": "14def4d4ec7315bca39690ebcf392d69893b704a43f559a924273b46b430c048",
+    "negative_sha256": "5423741104e44f68b8034c9c0ae87283714bb4edd20bc58e809b9a57a76cd935",
+    "code_sha256": "6a167bcdbe52a369ec276527ec997f20c0785760f7571a6c8334db87d9e3a7d3",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 12,
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_801FC628_5B8538"
+      ],
+      [
+        4,
+        6,
+        "D_801FC628_5B8538"
+      ],
+      [
+        32,
+        5,
+        "func_80012940_13540"
+      ],
+      [
+        44,
+        6,
+        "func_80012940_13540"
+      ],
+      [
+        64,
+        5,
+        "func_80012878_13478"
+      ],
+      [
+        68,
+        6,
+        "func_80012878_13478"
+      ],
+      [
+        92,
+        5,
+        "D_801FC628_5B8538"
+      ],
+      [
+        96,
+        6,
+        "D_801FC628_5B8538"
+      ],
+      [
+        104,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        116,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        120,
+        5,
+        "func_0800017C_72467C"
+      ],
+      [
+        124,
+        6,
+        "func_0800017C_72467C"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/pendingusa69_008_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_0800037C_724F8C",
+    "region": "usa",
+    "owner": "file_64.s",
+    "vma": 134218620,
+    "rom_offset": 7491468,
+    "original_bytes": 176,
+    "source": "matched/func_0800037C_724F8C/candidate.c",
+    "negative_source": "matched/func_0800037C_724F8C/negative.c",
+    "source_sha256": "63318cba2eb4fc5ec61d615f68fba186197f7bd3013542347c981ff3209da720",
+    "negative_sha256": "265adce06730c5a2cf61eaf20725c618622ee2c5fc0dd16610e666617995228e",
+    "code_sha256": "83dbbaeefe88483e9674fd2d3ef4bd07328031bdbddc5ac5a415fe81be2c627e",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 12,
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_801FC628_5B8538"
+      ],
+      [
+        36,
+        6,
+        "D_801FC628_5B8538"
+      ],
+      [
+        68,
+        5,
+        "func_80012940_13540"
+      ],
+      [
+        72,
+        6,
+        "func_80012940_13540"
+      ],
+      [
+        92,
+        5,
+        "func_80012878_13478"
+      ],
+      [
+        96,
+        6,
+        "func_80012878_13478"
+      ],
+      [
+        116,
+        5,
+        "D_801FC628_5B8538"
+      ],
+      [
+        120,
+        6,
+        "D_801FC628_5B8538"
+      ],
+      [
+        132,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        136,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        140,
+        5,
+        "func_0800042C_72503C"
+      ],
+      [
+        148,
+        6,
+        "func_0800042C_72503C"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/file_64_wr140_00_w233_001.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000220_7266B0",
+    "region": "usa",
+    "owner": "file_66.s",
+    "vma": 134218272,
+    "rom_offset": 7497392,
+    "original_bytes": 168,
+    "source": "matched/func_08000220_7266B0/candidate.c",
+    "negative_source": "matched/func_08000220_7266B0/negative.c",
+    "source_sha256": "3a7d7cf36396410d5a046aa77c798330919560f9513cbafb8a35c27c000b90bf",
+    "negative_sha256": "2530c07d5eb2dd3ffb5237b2a14a6c552ac4deed3094fea7f8435b4555a427c4",
+    "code_sha256": "f6be2e8108b307b9c11b4f035dd8e2d99e520709d7592815db0a7440e3890acd",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 6,
+    "named_text_relocs": [
+      [
+        72,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        76,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        124,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        132,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        136,
+        5,
+        "func_080002C8_726758"
+      ],
+      [
+        148,
+        6,
+        "func_080002C8_726758"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/promo367_143_001.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08002428_7288B8",
+    "region": "usa",
+    "owner": "file_66.s",
+    "vma": 134226984,
+    "rom_offset": 7506104,
+    "original_bytes": 212,
+    "source": "matched/func_08002428_7288B8/candidate.c",
+    "negative_source": "matched/func_08002428_7288B8/negative.c",
+    "source_sha256": "361492fb43cf35781730931a6004b8701b104f467e42043615065053b6413c30",
+    "negative_sha256": "900bed28300c2da036da7b00db1bf9e9585cf87375de38506b2c4ff6eeb09d84",
+    "code_sha256": "1b64a5a28c20a889504b788dbb34531f7eb7fa03492b0df39b721c82fe982241",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 18,
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "func_80216E1C_5D22EC"
+      ],
+      [
+        36,
+        6,
+        "func_80216E1C_5D22EC"
+      ],
+      [
+        64,
+        5,
+        "func_80035214_35E14"
+      ],
+      [
+        68,
+        6,
+        "func_80035214_35E14"
+      ],
+      [
+        72,
+        5,
+        "func_8021925C_5D472C"
+      ],
+      [
+        76,
+        6,
+        "func_8021925C_5D472C"
+      ],
+      [
+        88,
+        5,
+        "func_80035244_35E44"
+      ],
+      [
+        92,
+        6,
+        "func_80035244_35E44"
+      ],
+      [
+        96,
+        5,
+        "func_80218F30_5D4400"
+      ],
+      [
+        100,
+        6,
+        "func_80218F30_5D4400"
+      ],
+      [
+        112,
+        5,
+        "D_8015CC30_15D830"
+      ],
+      [
+        116,
+        6,
+        "D_8015CC30_15D830"
+      ],
+      [
+        124,
+        5,
+        "D_08003100_729590"
+      ],
+      [
+        128,
+        6,
+        "D_08003100_729590"
+      ],
+      [
+        144,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        160,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        164,
+        5,
+        "func_080024FC_72898C"
+      ],
+      [
+        168,
+        6,
+        "func_080024FC_72898C"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/file_66_wr140_01.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08002B30_728FC0",
+    "region": "usa",
+    "owner": "file_66.s",
+    "vma": 134228784,
+    "rom_offset": 7507904,
+    "original_bytes": 140,
+    "source": "matched/func_08002B30_728FC0/candidate.c",
+    "negative_source": "matched/func_08002B30_728FC0/negative.c",
+    "source_sha256": "0ebad9e8011a9b132cab8edc9a03ccaa38f813d96131d7ad3498a43d7f1f67a4",
+    "negative_sha256": "2dc8a1bc1cd4736720678124d7142cdc0894dacc4222ade6d079f5e10a3801e1",
+    "code_sha256": "42537edce9f6715d6936ef255defdb5302ee0573abb22fea06e8dc7a8e278648",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 6,
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_08002C70_729100"
+      ],
+      [
+        4,
+        6,
+        "D_08002C70_729100"
+      ],
+      [
+        40,
+        5,
+        "func_8021ADD0_5D62A0"
+      ],
+      [
+        52,
+        6,
+        "func_8021ADD0_5D62A0"
+      ],
+      [
+        72,
+        5,
+        "D_801FC604_5B8514"
+      ],
+      [
+        76,
+        6,
+        "D_801FC604_5B8514"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/exb010_031_tail.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  },
+  {
+    "name": "func_08000380_73C990",
+    "region": "usa",
+    "owner": "file_79.s",
+    "vma": 134218624,
+    "rom_offset": 7588240,
+    "original_bytes": 224,
+    "source": "matched/func_08000380_73C990/candidate.c",
+    "negative_source": "matched/func_08000380_73C990/negative.c",
+    "source_sha256": "fb81fafa5af5c96e60fa5673bdb37b4fe02299016648e4bc05e8071cbb162255",
+    "negative_sha256": "8861ef589b6066c27018aa03bf4a29f0784df4c60d0822f58bd259b18b69de37",
+    "code_sha256": "cd83f1feb161bbfcefd01a00b6c72e60aed3285710c8a987d9c19e32a72f3b4e",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "include_dir": "decomp/research/usaactors30_20261208",
+    "headers_sha256": {},
+    "negative_rejected": true,
+    "relocation_count": 4,
+    "named_text_relocs": [
+      [
+        64,
+        5,
+        "func_8021B988_5D6E58"
+      ],
+      [
+        68,
+        6,
+        "func_8021B988_5D6E58"
+      ],
+      [
+        128,
+        5,
+        "D_08000D98_73D3A8"
+      ],
+      [
+        144,
+        6,
+        "D_08000D98_73D3A8"
+      ]
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "current_active_object": "build/usa/asm/usa/file_79_wr140_00_wm15_00_wa33_00.s.o",
+    "verified_baseline": "9a3fa0d2ff54590537453f9560de46dc13509abf",
+    "evidence_level": "isolated_not_full_G2"
+  }
+]
