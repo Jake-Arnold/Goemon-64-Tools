@@ -328,6 +328,9 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "warpdec8b" and region == "usa":
         from .research.warpdec8b_20261208.inherited_label import validate_next_label
         validate_next_label(root, byname.values(), proof)
+    if batch["id"] == batch["namespace"] == "usascene10" and region == "usa":
+        from .research.usascene10_20261208.inherited_label import validate_inherited_label
+        validate_inherited_label(root, byname.values(), proof)
     old = len(prior_names)
     n = cfg["added"]
     new = old + n
