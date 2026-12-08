@@ -21,6 +21,7 @@ from . import promo36_promotion as base_stage
 from .research.neighbor6_20261205.sdk_scope import sdk_o3_allowed
 from .research.neighbor7_20261205.sdk_scope import sdk_o3_audio_allowed
 from .research.neighbor8_20261205.sdk_scope import sdk_o0_callback_allowed
+from decomp.research.emptycallbacks16_20261208.sdk_scope import sdk_donor_o0_allowed
 from .research.neighbor4_20261205.flags_scope import USA_MIXED_OWNERS, sdk_flags_allowed
 
 ROOT = Path(__file__).resolve().parent
@@ -120,7 +121,7 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
         expected_flags = sdk_flags.get(n, native.FLAGS)
         need(f["flags"] == expected_flags, f"flags {n}")
         if n in sdk_flags:
-            need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o0_callback_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
+            need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o0_callback_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_donor_o0_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
         else:
             need(not f.get("nonstandard_sdk_flags"), f"unexpected nonstandard flag {n}")
         need(f["compiler_quirk_outcome"] in ALLOWED_OUTCOMES, f"compiler outcome {n}")
@@ -328,6 +329,9 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "warpdec8b" and region == "usa":
         from .research.warpdec8b_20261208.inherited_label import validate_next_label
         validate_next_label(root, byname.values(), proof)
+    if batch["id"] == batch["namespace"] == "emptycallbacks16_20261208" and region == "usa":
+        from .research.emptycallbacks16_20261208.inherited_label import validate_inherited_label
+        validate_inherited_label(root, byname.values(), proof)
     if batch["id"] == batch["namespace"] == "usaactors30" and region == "usa":
         from .research.usaactors30_20261208.inherited_label import validate_inherited_label
         validate_inherited_label(root, byname.values(), proof)

@@ -1,0 +1,1 @@
+extern volatile unsigned char D_80168188_168D88;void func_0800138C_730C1C(void) { D_80168188_168D88 = 1; }
