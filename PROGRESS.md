@@ -1,5 +1,29 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 8 December 2026: 17 further USA scene functions
+
+Adds **17 functions / 4,628 bytes** on top of the eight-function batch below.
+Candidate USA totals: **4,834 C / 523,268 bytes / 2,529 ASM**. Japan-0 unchanged.
+
+Both original ROM forms, 7,376 identities, named relocations, globals
+and exact ownership passed; all 17 changed-source controls reject.
+Hosted CI is required before merge.
+
+[Matching sources and verification](decomp/research/warpdec8b_20261208/README.md).
+
+## 8 December 2026: eight USA scene and gameplay matches
+
+Eight original functions (1,764 bytes) passed native G2 against the
+published #353 USA baseline. Candidate USA totals are **4,817 C /
+518,640 bytes / 2,546 ASM**; Japan-0 is unchanged.
+
+Both expanded and retail ROMs, all 7,376 ELF function identities, named
+relocations and stable globals are byte- or identity-exact. All eight
+changed-source controls reject; only the intended eight functions move to C.
+Preserve the inherited original File 32 symbol on relink.
+Hosted CI remains necessary before merge.
+
+[Matching sources and verification](decomp/research/warpdec8a_20261208/README.md).
 ## 7 December 2026: USA & Japan-0 sequence-break and direct-warp audit (research-only)
 
 Added [research/warp_sequence_break_audit.md](research/warp_sequence_break_audit.md) on topic branch `decomp/warp-sequence-break-audit` (branched from `origin/stable/decomp` `f7463a07`) documenting a disassembly- and ROM-verified audit of Outer Space (`0x0A8`/`0x0B7`), Final Boss (`0x0C1`/`0x224`), and Direct Credit Warp (`0x240..0x24B`) avenues across USA and Japan-0:

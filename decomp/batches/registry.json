@@ -8340,6 +8340,66 @@
         "relocs_after": 80686,
         "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
       }
+    },
+    {
+      "id": "warpdec8a",
+      "namespace": "warpdec8a",
+      "base_commit": "f7463a07cc6d442c6a13ab1fe3227acd916bec8f",
+      "research_dir": "research/warpdec8a_20261208",
+      "usa": {
+        "added": 8,
+        "bytes": 1764,
+        "manifest_sha256": "85df364ae000c7d8cb6ad1c35f708aac6965a5aa5a9e159ff94fd19b464ec967",
+        "prior_elf_sha256": "b42e6a478d3e1b1f1db6a8de85e658ad8ca5ca07f6f02e841ef0f667fc874d9f",
+        "elf_sha256": "5d6f4201d7efcbb7315c61be15ff5633a543764473bff30e950d53a5a4c5fff8",
+        "guarded_abs": [
+          [
+            "build/usa/src/warpdec8a/func_800203D4_20FD4.c.o",
+            "D_8020D2A0"
+          ],
+          [
+            "build/usa/src/warpdec8a/func_800203D4_20FD4.c.o",
+            "func_801CB460"
+          ]
+        ],
+        "proof": "results/usa_warpdec8a_g2_20261208.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      }
+    },
+    {
+      "id": "warpdec8b",
+      "namespace": "warpdec8b",
+      "base_commit": "a6254900b81dd142fad274d335ccbb480d24b80f",
+      "research_dir": "research/warpdec8b_20261208",
+      "usa": {
+        "added": 17,
+        "bytes": 4628,
+        "manifest_sha256": "7f9c3e8a522c51c36907b852acd3cdb9a066f83007559224862a4672c20bc418",
+        "prior_elf_sha256": "5d6f4201d7efcbb7315c61be15ff5633a543764473bff30e950d53a5a4c5fff8",
+        "elf_sha256": "8112d75031e8d0f3041a2447a40851e66a55f1e2e25141c0941c7b74e6aad7d9",
+        "guarded_abs": [
+          [
+            "build/usa/src/warpdec8b/func_08001454_6EFDB4.c.o",
+            "D_80039E0"
+          ],
+          [
+            "build/usa/src/warpdec8b/func_08003838_737FC8.c.o",
+            "D_80238868"
+          ],
+          [
+            "build/usa/src/warpdec8b/func_08003838_737FC8.c.o",
+            "D_9000000"
+          ]
+        ],
+        "proof": "results/usa_warpdec8b_g2_20261208.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      }
     }
   ],
   "frozen_usa_before_registry": {

@@ -328,6 +328,12 @@ def run_single_region_trial(
             elif namespace == "neighbor26" and region == "usa":
                 from decomp.research.neighbor8_20261205.inherited_label import restore_published_label
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_published_label)
+            elif namespace == "warpdec8b" and region == "usa":
+                from decomp.research.warpdec8b_20261208.inherited_label import restore_next_label
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_next_label)
+            elif namespace == "warpdec8a" and region == "usa":
+                from decomp.research.warpdec8a_20261208.inherited_label import restore_inherited_label
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
             elif namespace == "stock145" and region == "usa":
                 from decomp.research.stock145_20261206.inherited_label import restore_stock145_label
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_stock145_label)
