@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 1845,
-    "accepted_original_C": 4864,
-    "accepted_original_bytes": 529968,
-    "asm_remaining": 2512,
+    "new_original_C": 1853,
+    "accepted_original_C": 4872,
+    "accepted_original_bytes": 530096,
+    "asm_remaining": 2504,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1402,7 +1402,8 @@
       "neighbor26",
       "stock146",
       "scenejp27",
-      "jpdonors10_20261208"
+      "jpdonors10_20261208",
+      "emptycallbacks16_20261208"
     ]
   }
 }
