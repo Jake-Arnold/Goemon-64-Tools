@@ -1,5 +1,23 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 9 December 2026: Japan-0 File 22 scene dispatcher
+
+Native C for the 92-byte function `func_801D0B90_6A2B70` copies two
+callbacks and chooses one based on the game's state byte. This is the Japan-0
+counterpart of the USA dispatcher promoted in #364. No particular scene,
+route effect or in-game warp has been established.
+
+The latest published Japan-0 baseline was rebuilt before this trial. IDO
+5.3 matches all original code and six named text relocations; changing
+the selector is rejected. Both original ROM images, all 80,686
+linked named relocations, stable globals and all ELF function identities
+match. Only this function changes ownership.
+
+Japan-0: **4,908 C / 537,012 bytes / 2,468 ASM**.
+USA unchanged: **4,888 C / 532,164 bytes / 2,475 ASM**.
+
+[Matching source and proof](research/file22dispatchjp_20261209/README.md).
+
 ## 9 December 2026: USA File 22 scene dispatcher
 
 The 92-byte function `func_801CB460_69E080` copies two function pointers
