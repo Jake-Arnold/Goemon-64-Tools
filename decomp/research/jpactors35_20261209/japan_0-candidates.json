@@ -1,0 +1,3576 @@
+[
+  {
+    "region": "japan_0",
+    "name": "func_0800042C_6EDC8C",
+    "owner": "6ED860.s",
+    "vma": 134218796,
+    "rom_offset": 7265420,
+    "original_bytes": 220,
+    "code_sha256": "8d547420265f9ea53fc23738b6b24f539014bcc0070d589401d9ec30cd8317b4",
+    "source": "sources/func_0800042C_6EDC8C/candidate.c",
+    "negative_source": "sources/func_0800042C_6EDC8C/negative.c",
+    "source_sha256": "910efb208312bb7bdddfd81ee2b67cddb7dbabc953e5b7be5e6df60e6aa72f56",
+    "negative_sha256": "26d638b991f64bdaefd3be883a5a1d7708ca4774ca09059cc6a658f2a7da4f95",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_0800042C_6E957C",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "func_08000950_6EE1B0"
+      ],
+      [
+        40,
+        6,
+        "func_08000950_6EE1B0"
+      ],
+      [
+        68,
+        5,
+        "func_80222CD0_5DE260"
+      ],
+      [
+        72,
+        6,
+        "func_80222CD0_5DE260"
+      ],
+      [
+        104,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        112,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        132,
+        5,
+        "D_0800540C_6F2C6C"
+      ],
+      [
+        136,
+        6,
+        "D_0800540C_6F2C6C"
+      ],
+      [
+        168,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        172,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        176,
+        5,
+        "func_08000508_6EDD68"
+      ],
+      [
+        180,
+        6,
+        "func_08000508_6EDD68"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080019F8_6EF258",
+    "owner": "6ED860.s",
+    "vma": 134224376,
+    "rom_offset": 7271000,
+    "original_bytes": 208,
+    "code_sha256": "3c118aa2fd27099bcadca640f315c002630b32ae8686e6582df37985bf99dc04",
+    "source": "sources/func_080019F8_6EF258/candidate.c",
+    "negative_source": "sources/func_080019F8_6EF258/negative.c",
+    "source_sha256": "0152a187805530c7822023b659d15963fca3b83e2df834b0d4e37c27fe403cd3",
+    "negative_sha256": "cd69dfd78210f2006b3020fc362f092a8d4b2c0ba56949b993f6b2be9fb8d91a",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 8,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080019F8_6EAB48",
+    "named_text_relocs": [
+      [
+        24,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        44,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        64,
+        5,
+        "D_08005424_6F2C84"
+      ],
+      [
+        68,
+        6,
+        "D_08005424_6F2C84"
+      ],
+      [
+        108,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        120,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        180,
+        5,
+        "func_08001AC8_6EF328"
+      ],
+      [
+        188,
+        6,
+        "func_08001AC8_6EF328"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08001C48_6EF4A8",
+    "owner": "6ED860.s",
+    "vma": 134224968,
+    "rom_offset": 7271592,
+    "original_bytes": 124,
+    "code_sha256": "45463007b5d583a22a6d6969579b6d272ee135cd6562662309e5444038903ab9",
+    "source": "sources/func_08001C48_6EF4A8/candidate.c",
+    "negative_source": "sources/func_08001C48_6EF4A8/negative.c",
+    "source_sha256": "75f47854da55c155a05610088410f61440a15b91658166349778761356bfb0bb",
+    "negative_sha256": "9a30f6bf4fcf43d0f9f85e9177429d4b502d11dcad01a46fc740ecd91efd47a7",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 8,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08001C48_6EAD98",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        36,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        56,
+        5,
+        "D_08005428_6F2C88"
+      ],
+      [
+        60,
+        6,
+        "D_08005428_6F2C88"
+      ],
+      [
+        72,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        80,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        84,
+        5,
+        "func_08001CC4_6EF524"
+      ],
+      [
+        88,
+        6,
+        "func_08001CC4_6EF524"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800308C_6F08EC",
+    "owner": "6ED860.s",
+    "vma": 134230156,
+    "rom_offset": 7276780,
+    "original_bytes": 220,
+    "code_sha256": "474baf8a4a45b725cba0be3f125599929ac4dd96a2459803de66daf967d2316a",
+    "source": "sources/func_0800308C_6F08EC/candidate.c",
+    "negative_source": "sources/func_0800308C_6F08EC/negative.c",
+    "source_sha256": "eedbe4e763a6d40acb85001e531c8580edbdf2a8c78ba41c0e86c6abbebc8831",
+    "negative_sha256": "fe8a6091e82baeadb5ebb77ff5b0c1398505a24e19e5b75cb0bd8f473f33f910",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 6,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_0800308C_6EC1DC",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_08003168_6F09C8"
+      ],
+      [
+        40,
+        5,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        44,
+        6,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        48,
+        6,
+        "func_08003168_6F09C8"
+      ],
+      [
+        116,
+        5,
+        "func_80013D54_14954"
+      ],
+      [
+        124,
+        6,
+        "func_80013D54_14954"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000ED4_6F3F44",
+    "owner": "6F3070.s",
+    "vma": 134221524,
+    "rom_offset": 7290692,
+    "original_bytes": 192,
+    "code_sha256": "1141491b00882730a8c7496cfa19afcd547c5d489950920901bba371ec5a4ae5",
+    "source": "sources/func_08000ED4_6F3F44/candidate.c",
+    "negative_source": "sources/func_08000ED4_6F3F44/negative.c",
+    "source_sha256": "dd740cb6cdc886edddbba0ff63be17874d80a13963472f9e4daa39e9f970bda5",
+    "negative_sha256": "8cbf19b5b51497783e6e608e6431c76a0a022d203f1900aee95086ba14449d9d",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 10,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000ED4_6EF834",
+    "named_text_relocs": [
+      [
+        40,
+        5,
+        "func_8021EFDC_5DA56C"
+      ],
+      [
+        48,
+        6,
+        "func_8021EFDC_5DA56C"
+      ],
+      [
+        72,
+        5,
+        "D_08001898_6F4908"
+      ],
+      [
+        76,
+        6,
+        "D_08001898_6F4908"
+      ],
+      [
+        84,
+        5,
+        "D_080018A0_6F4910"
+      ],
+      [
+        108,
+        6,
+        "D_080018A0_6F4910"
+      ],
+      [
+        112,
+        5,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        116,
+        6,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        152,
+        5,
+        "func_80034B44_35744"
+      ],
+      [
+        156,
+        6,
+        "func_80034B44_35744"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08001570_6F5E90",
+    "owner": "6F4920.s",
+    "vma": 134223216,
+    "rom_offset": 7298704,
+    "original_bytes": 220,
+    "code_sha256": "94191d5194e7115ee15ffbe9ab872ca405f75732f57b3e8d443625d992d0133e",
+    "source": "sources/func_08001570_6F5E90/candidate.c",
+    "negative_source": "sources/func_08001570_6F5E90/negative.c",
+    "source_sha256": "c94003fee5e174da25157dc3df9bc4f37ab45b65ca3a4f0065cebd37924dea9b",
+    "negative_sha256": "7f4e19330c413f09acacd6199e7a03ea58ec87b8878f91c307fab9a4610c402e",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 8,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08001570_6F1780",
+    "named_text_relocs": [
+      [
+        88,
+        5,
+        "func_80012F64_13B64"
+      ],
+      [
+        96,
+        6,
+        "func_80012F64_13B64"
+      ],
+      [
+        128,
+        5,
+        "func_80013164_13D64"
+      ],
+      [
+        132,
+        6,
+        "func_80013164_13D64"
+      ],
+      [
+        160,
+        5,
+        "func_08001318_6F5C38"
+      ],
+      [
+        164,
+        6,
+        "func_08001318_6F5C38"
+      ],
+      [
+        188,
+        5,
+        "func_80038808_39408"
+      ],
+      [
+        192,
+        6,
+        "func_80038808_39408"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800000C_6F7B9C",
+    "owner": "6F7B90.s",
+    "vma": 134217740,
+    "rom_offset": 7306140,
+    "original_bytes": 256,
+    "code_sha256": "01ff54c0c6d9bdc6d22ce9105431f31d468057adfe7a04d6789968d1eb81db53",
+    "source": "sources/func_0800000C_6F7B9C/candidate.c",
+    "negative_source": "sources/func_0800000C_6F7B9C/negative.c",
+    "source_sha256": "ae059be445f19de84577621dcde1cd4f6751baf663d0e3c955b650132a5eb523",
+    "negative_sha256": "dfbc60b2216ac83891a8e0bbd2a260f9ca87f74af8a41ad67d61e9dcefdb182c",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 14,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_0800000C_6F34EC",
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "D_08007A94_6FF624"
+      ],
+      [
+        48,
+        6,
+        "D_08007A94_6FF624"
+      ],
+      [
+        52,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        56,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        84,
+        5,
+        "D_08007A98_6FF628"
+      ],
+      [
+        88,
+        6,
+        "D_08007A98_6FF628"
+      ],
+      [
+        140,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        144,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        172,
+        5,
+        "D_08007A9C_6FF62C"
+      ],
+      [
+        176,
+        6,
+        "D_08007A9C_6FF62C"
+      ],
+      [
+        216,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        220,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        224,
+        5,
+        "func_0800010C_6F7C9C"
+      ],
+      [
+        232,
+        6,
+        "func_0800010C_6F7C9C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080023E8_6F9F78",
+    "owner": "6F7B90.s",
+    "vma": 134226920,
+    "rom_offset": 7315320,
+    "original_bytes": 200,
+    "code_sha256": "3f0377c04b59d9d2e47d0a63f7243b0978ca77260a3f520262955d632efe090f",
+    "source": "sources/func_080023E8_6F9F78/candidate.c",
+    "negative_source": "sources/func_080023E8_6F9F78/negative.c",
+    "source_sha256": "da0c09e4ca9db4001b01dbd54dfeb48c34a7a3a92059c982a03b0ce1ba6b292e",
+    "negative_sha256": "9fa61c203ba1391ce88e51da5c3706a65d36f8b4e6aa960103276bd2ba6030bd",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080023EC_6F58CC",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        36,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        72,
+        5,
+        "func_8021DB00_5D9090"
+      ],
+      [
+        76,
+        6,
+        "func_8021DB00_5D9090"
+      ],
+      [
+        104,
+        5,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        108,
+        6,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        132,
+        5,
+        "D_08007B00_6FF690"
+      ],
+      [
+        136,
+        6,
+        "D_08007B00_6FF690"
+      ],
+      [
+        148,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        152,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        156,
+        5,
+        "func_080024B0_6FA040"
+      ],
+      [
+        160,
+        6,
+        "func_080024B0_6FA040"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800389C_6FB42C",
+    "owner": "6F7B90.s",
+    "vma": 134232220,
+    "rom_offset": 7320620,
+    "original_bytes": 228,
+    "code_sha256": "2cb3cb41502e53c98a20aef41702973a58050e1a900a2d55639cae74c6890106",
+    "source": "sources/func_0800389C_6FB42C/candidate.c",
+    "negative_source": "sources/func_0800389C_6FB42C/negative.c",
+    "source_sha256": "64ca6c18c58435fb1b206e6bcac0fdc78fa890c0d9cec60700b64356695b3d84",
+    "negative_sha256": "60f948c9b62beb3e3415c5b5399cfc6838ea193dcb22330020d9433c99353ed0",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 16,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080038A8_6F6D88",
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "D_08007B70_6FF700"
+      ],
+      [
+        48,
+        6,
+        "D_08007B70_6FF700"
+      ],
+      [
+        52,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        56,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        80,
+        5,
+        "D_08007B74_6FF704"
+      ],
+      [
+        84,
+        6,
+        "D_08007B74_6FF704"
+      ],
+      [
+        124,
+        5,
+        "D_08007B78_6FF708"
+      ],
+      [
+        128,
+        6,
+        "D_08007B78_6FF708"
+      ],
+      [
+        132,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        136,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        156,
+        5,
+        "D_08007B7C_6FF70C"
+      ],
+      [
+        160,
+        6,
+        "D_08007B7C_6FF70C"
+      ],
+      [
+        188,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        192,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        196,
+        5,
+        "func_08003980_6FB510"
+      ],
+      [
+        204,
+        6,
+        "func_08003980_6FB510"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080045C8_6FC158",
+    "owner": "6F7B90.s",
+    "vma": 134235592,
+    "rom_offset": 7323992,
+    "original_bytes": 244,
+    "code_sha256": "f5df3b767947853f15251b4a0819a5bf23cd01cc0760d928eec60d26b483bbb4",
+    "source": "sources/func_080045C8_6FC158/candidate.c",
+    "negative_source": "sources/func_080045C8_6FC158/negative.c",
+    "source_sha256": "d2d8fabec8ad39b3b758361d840395233595867b23e3abbeb4a4ab45b9f99462",
+    "negative_sha256": "c71753d00b4684ac70ab3ce7e04eaec3dae10ec7276e01016b70cef38fd284a8",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 18,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080045D4_6F7AB4",
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "D_08007BA4_6FF734"
+      ],
+      [
+        48,
+        6,
+        "D_08007BA4_6FF734"
+      ],
+      [
+        52,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        56,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        80,
+        5,
+        "D_08007BA8_6FF738"
+      ],
+      [
+        84,
+        6,
+        "D_08007BA8_6FF738"
+      ],
+      [
+        112,
+        5,
+        "D_08007BAC_6FF73C"
+      ],
+      [
+        116,
+        6,
+        "D_08007BAC_6FF73C"
+      ],
+      [
+        132,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        136,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        156,
+        5,
+        "D_08007BB0_6FF740"
+      ],
+      [
+        160,
+        6,
+        "D_08007BB0_6FF740"
+      ],
+      [
+        168,
+        5,
+        "D_8023C848_5F7DD8"
+      ],
+      [
+        172,
+        6,
+        "D_8023C848_5F7DD8"
+      ],
+      [
+        204,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        208,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        212,
+        5,
+        "func_080046BC_6FC24C"
+      ],
+      [
+        220,
+        6,
+        "func_080046BC_6FC24C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080062E4_6FDE74",
+    "owner": "6F7B90.s",
+    "vma": 134243044,
+    "rom_offset": 7331444,
+    "original_bytes": 208,
+    "code_sha256": "5394cc679c01f7c25ce6fbcd6be0d4fcaedd7da9370efa0835bf7ea2b95bc1fb",
+    "source": "sources/func_080062E4_6FDE74/candidate.c",
+    "negative_source": "sources/func_080062E4_6FDE74/negative.c",
+    "source_sha256": "9a10ae4015a9f2c370246aa55d29bd5ed9167d77b8b3d053f6bd54bc0bd0ccf4",
+    "negative_sha256": "35e1d28ec4623f3561a230429a5ef46efb3fd9a57182a8690b6051204928e221",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 16,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080063C0_6F98A0",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_08007C20_6FF7B0"
+      ],
+      [
+        8,
+        6,
+        "D_08007C20_6FF7B0"
+      ],
+      [
+        28,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        44,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        80,
+        5,
+        "D_08007C24_6FF7B4"
+      ],
+      [
+        84,
+        6,
+        "D_08007C24_6FF7B4"
+      ],
+      [
+        96,
+        5,
+        "func_80023D9C_2499C"
+      ],
+      [
+        100,
+        6,
+        "func_80023D9C_2499C"
+      ],
+      [
+        128,
+        5,
+        "func_080063B4_6FDF44"
+      ],
+      [
+        136,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        140,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        144,
+        5,
+        "func_08006440_6FDFD0"
+      ],
+      [
+        160,
+        6,
+        "func_08006440_6FDFD0"
+      ],
+      [
+        172,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        176,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        184,
+        6,
+        "func_080063B4_6FDF44"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000318_6FFAE8",
+    "owner": "6FF7D0.s",
+    "vma": 134218520,
+    "rom_offset": 7338728,
+    "original_bytes": 136,
+    "code_sha256": "83e43cec26ff59cad2ac7922914ae92aec9b8aff4de35f60dfc9d3b948e38998",
+    "source": "sources/func_08000318_6FFAE8/candidate.c",
+    "negative_source": "sources/func_08000318_6FFAE8/negative.c",
+    "source_sha256": "88582c6cb0f79feb4b3ea15aeb01200770dd951bb02f3ff261f1f31e5dfcc0f3",
+    "negative_sha256": "c0b376ca8b8dc0570758a9a40f73a7b6bdbee46b23b13014654c0c9bd89c0412",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000318_6FB518",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "func_80023D9C_2499C"
+      ],
+      [
+        32,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        36,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        40,
+        5,
+        "func_080002A0_6FFA70"
+      ],
+      [
+        48,
+        6,
+        "func_080002A0_6FFA70"
+      ],
+      [
+        60,
+        6,
+        "func_80023D9C_2499C"
+      ],
+      [
+        80,
+        5,
+        "func_8021C434_5D79C4"
+      ],
+      [
+        84,
+        6,
+        "func_8021C434_5D79C4"
+      ],
+      [
+        100,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        104,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        108,
+        5,
+        "func_080002A0_6FFA70"
+      ],
+      [
+        116,
+        6,
+        "func_080002A0_6FFA70"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080010A8_700878",
+    "owner": "6FF7D0.s",
+    "vma": 134221992,
+    "rom_offset": 7342200,
+    "original_bytes": 244,
+    "code_sha256": "45cff5ef0c8bdc0d1f6b39a8d9b147d8d592706b798f0f091c1ab182470cba69",
+    "source": "sources/func_080010A8_700878/candidate.c",
+    "negative_source": "sources/func_080010A8_700878/negative.c",
+    "source_sha256": "347dae432c4246685af3022f31c31732fb25d655e8223fb4b57f535a54252736",
+    "negative_sha256": "e522f11165855a0b1ed23335e7fa36da04308e8c5eb1866aabd8a063f68de684",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 4,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080010A8_6FC2A8",
+    "named_text_relocs": [
+      [
+        148,
+        5,
+        "func_0800119C_70096C"
+      ],
+      [
+        152,
+        6,
+        "func_0800119C_70096C"
+      ],
+      [
+        188,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        192,
+        6,
+        "func_80034E8C_35A8C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000324_703324",
+    "owner": "703000.s",
+    "vma": 134218532,
+    "rom_offset": 7353124,
+    "original_bytes": 236,
+    "code_sha256": "c414eb0f875de0e108a326db7c9fec6a4332cc36a5464e91d2ab1fd145832ad3",
+    "source": "sources/func_08000324_703324/candidate.c",
+    "negative_source": "sources/func_08000324_703324/negative.c",
+    "source_sha256": "8b6f0a9b5f4134357f467df686714651118fa7aa1c41e98de7736decc10d7e8a",
+    "negative_sha256": "e86514d87344349f918f8a2b77e5d3c98c6609ff259ae6cfbdfba7b351b0f705",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 13,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000324_6FED54",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "func_800136A4_142A4"
+      ],
+      [
+        24,
+        6,
+        "func_800136A4_142A4"
+      ],
+      [
+        40,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        52,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        84,
+        5,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        88,
+        6,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        136,
+        4,
+        "func_0800078C_70378C"
+      ],
+      [
+        152,
+        5,
+        "D_080025A8_7055A8"
+      ],
+      [
+        156,
+        6,
+        "D_080025A8_7055A8"
+      ],
+      [
+        176,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        184,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        188,
+        5,
+        "func_08000410_703410"
+      ],
+      [
+        196,
+        6,
+        "func_08000410_703410"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800078C_70378C",
+    "owner": "703000.s",
+    "vma": 134219660,
+    "rom_offset": 7354252,
+    "original_bytes": 176,
+    "code_sha256": "afde333399d4d8204e7555b1abf90d437327527d8e0e361e4701ccf5e41b204b",
+    "source": "sources/func_0800078C_70378C/candidate.c",
+    "negative_source": "sources/func_0800078C_70378C/negative.c",
+    "source_sha256": "f825517432193d146df1e7694fe54aa8c997e05ca3644ad27dc348dc0187bce7",
+    "negative_sha256": "6e9c01b829a007e139b9fcf84b5ba167bd7a30fcc2eda474c945a8abeff906f5",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 4,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_0800078C_6FF1BC",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_80073560_74160"
+      ],
+      [
+        28,
+        6,
+        "D_80073560_74160"
+      ],
+      [
+        116,
+        5,
+        "osWritebackDCache"
+      ],
+      [
+        124,
+        6,
+        "osWritebackDCache"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000FAC_703FAC",
+    "owner": "703000.s",
+    "vma": 134221740,
+    "rom_offset": 7356332,
+    "original_bytes": 188,
+    "code_sha256": "1c4cc53ecfb065a1f0814feb22535c4d59902e1f380203fbd479cc2318de2c5d",
+    "source": "sources/func_08000FAC_703FAC/candidate.c",
+    "negative_source": "sources/func_08000FAC_703FAC/negative.c",
+    "source_sha256": "0f919729a7d848c640939931d5f1601633b0f9beffb913b107ecbfd3820ff97d",
+    "negative_sha256": "e29f2b61726d50aab680fb149479068e1366bfb9e0cf1b19c2f887b7d48a90a0",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 14,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000FAC_6FF9DC",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_80201538_5BD508"
+      ],
+      [
+        4,
+        6,
+        "D_80201538_5BD508"
+      ],
+      [
+        32,
+        5,
+        "func_800124D0_130D0"
+      ],
+      [
+        44,
+        6,
+        "func_800124D0_130D0"
+      ],
+      [
+        64,
+        5,
+        "func_80012408_13008"
+      ],
+      [
+        68,
+        6,
+        "func_80012408_13008"
+      ],
+      [
+        84,
+        5,
+        "func_80034C90_35890"
+      ],
+      [
+        88,
+        6,
+        "func_80034C90_35890"
+      ],
+      [
+        124,
+        5,
+        "D_80201538_5BD508"
+      ],
+      [
+        128,
+        6,
+        "D_80201538_5BD508"
+      ],
+      [
+        140,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        148,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        152,
+        5,
+        "func_08001068_704068"
+      ],
+      [
+        160,
+        6,
+        "func_08001068_704068"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000144_70E6B4",
+    "owner": "70E570.s",
+    "vma": 134218052,
+    "rom_offset": 7399092,
+    "original_bytes": 88,
+    "code_sha256": "2c20406469485e2513552edc0b53ed583803a5d21787321d6a8345cf498ea6d3",
+    "source": "sources/func_08000144_70E6B4/candidate.c",
+    "negative_source": "sources/func_08000144_70E6B4/negative.c",
+    "source_sha256": "ff7adb8c02ddb6167878e3e5144d3ee38d55d0387997568a19ebaeaf43c6a6f4",
+    "negative_sha256": "91b4b899c6d74327c9ad20dea05f67572049bcd018c4b95261273e8ecaef0500",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 8,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000144_70A184",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "func_800100A0_10CA0"
+      ],
+      [
+        12,
+        6,
+        "func_800100A0_10CA0"
+      ],
+      [
+        16,
+        5,
+        "D_080027E0_710D50"
+      ],
+      [
+        20,
+        6,
+        "D_080027E0_710D50"
+      ],
+      [
+        36,
+        5,
+        "D_080027E4_710D54"
+      ],
+      [
+        40,
+        6,
+        "D_080027E4_710D54"
+      ],
+      [
+        56,
+        5,
+        "D_080027E8_710D58"
+      ],
+      [
+        60,
+        6,
+        "D_080027E8_710D58"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000000_710D50",
+    "owner": "710D50.s",
+    "vma": 134217728,
+    "rom_offset": 7408976,
+    "original_bytes": 236,
+    "code_sha256": "82face6ac76867de9ecc566b9d3ecb67d213b4c28eb4ade3ba0580c93faa0bc9",
+    "source": "sources/func_08000000_710D50/candidate.c",
+    "negative_source": "sources/func_08000000_710D50/negative.c",
+    "source_sha256": "737627c5f37d423b6f58f733375ab6d3a1a4443d53a1bb6d5e4896a288006374",
+    "negative_sha256": "421e8c076efda64a3764db98b4be60803e363b29c26b70bd448d90b64e13f877",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 18,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000000_70C820",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        28,
+        6,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        52,
+        5,
+        "D_08000EF8_711C48"
+      ],
+      [
+        56,
+        6,
+        "D_08000EF8_711C48"
+      ],
+      [
+        68,
+        5,
+        "func_802213C4_5DC954"
+      ],
+      [
+        72,
+        6,
+        "func_802213C4_5DC954"
+      ],
+      [
+        100,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        104,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        132,
+        5,
+        "func_080000EC_710E3C"
+      ],
+      [
+        140,
+        6,
+        "func_080000EC_710E3C"
+      ],
+      [
+        160,
+        5,
+        "func_080003B8_711108"
+      ],
+      [
+        168,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        172,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        180,
+        6,
+        "func_080003B8_711108"
+      ],
+      [
+        200,
+        5,
+        "func_08000644_711394"
+      ],
+      [
+        204,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        208,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        216,
+        6,
+        "func_08000644_711394"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000590_7112E0",
+    "owner": "710D50.s",
+    "vma": 134219152,
+    "rom_offset": 7410400,
+    "original_bytes": 180,
+    "code_sha256": "109fb4dc84a87c9f52e7a8d34fe6f66d1c7b13c197e85fc5ae03f12291743e56",
+    "source": "sources/func_08000590_7112E0/candidate.c",
+    "negative_source": "sources/func_08000590_7112E0/negative.c",
+    "source_sha256": "20cd02473cad909e170ce9aa80d0cfbff612f792ba4a6d7a03fc0f2f6d920792",
+    "negative_sha256": "a81bd6d3323284fee7ad46d40407b1290fed3eef7301c322bb6c090ecf7b4aac",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 10,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000590_70CDB0",
+    "named_text_relocs": [
+      [
+        48,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        52,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        80,
+        5,
+        "D_08000F04_711C54"
+      ],
+      [
+        84,
+        6,
+        "D_08000F04_711C54"
+      ],
+      [
+        96,
+        5,
+        "func_80023B00_24700"
+      ],
+      [
+        100,
+        6,
+        "func_80023B00_24700"
+      ],
+      [
+        132,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        136,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        140,
+        5,
+        "func_080003B8_711108"
+      ],
+      [
+        156,
+        6,
+        "func_080003B8_711108"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000B34_7156C4",
+    "owner": "714B90.s",
+    "vma": 134220596,
+    "rom_offset": 7427780,
+    "original_bytes": 216,
+    "code_sha256": "056364a32fce4377f91aef01fcb1a021b62bd94823bef6b4b684a93643a00677",
+    "source": "sources/func_08000B34_7156C4/candidate.c",
+    "negative_source": "sources/func_08000B34_7156C4/negative.c",
+    "source_sha256": "b9a96f702b7af86fb5af8cdcb6cb9a26b2d5779b8fe791a6ff0b13f95895525a",
+    "negative_sha256": "52169e6f0da8ac69aa5db205620c9b07ffeab6aeb223b00f12a2ffffb1f81a96",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 14,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000B34_711194",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        28,
+        6,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        56,
+        5,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        60,
+        6,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        84,
+        5,
+        "func_8022697C_5E1F0C"
+      ],
+      [
+        88,
+        6,
+        "func_8022697C_5E1F0C"
+      ],
+      [
+        116,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        120,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        128,
+        5,
+        "D_08001470_716000"
+      ],
+      [
+        132,
+        6,
+        "D_08001470_716000"
+      ],
+      [
+        148,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        164,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        168,
+        5,
+        "func_08000C0C_71579C"
+      ],
+      [
+        192,
+        6,
+        "func_08000C0C_71579C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000D2C_7158BC",
+    "owner": "714B90.s",
+    "vma": 134221100,
+    "rom_offset": 7428284,
+    "original_bytes": 212,
+    "code_sha256": "926e877dd2f411b32fdde724048aa920bb3d5d8b08dd4fbee9057f46196636b1",
+    "source": "sources/func_08000D2C_7158BC/candidate.c",
+    "negative_source": "sources/func_08000D2C_7158BC/negative.c",
+    "source_sha256": "8e58ba030ada423bb93edb3aee024aeb3fec5ef51e85759b31310347e63a2132",
+    "negative_sha256": "c17f94831f3332dc5b9597297dd81dd99ef64873cd2806d519462163824548df",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 14,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000D2C_71138C",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        28,
+        6,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        56,
+        5,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        60,
+        6,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        84,
+        5,
+        "func_8022697C_5E1F0C"
+      ],
+      [
+        88,
+        6,
+        "func_8022697C_5E1F0C"
+      ],
+      [
+        112,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        116,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        124,
+        5,
+        "D_08001478_716008"
+      ],
+      [
+        128,
+        6,
+        "D_08001478_716008"
+      ],
+      [
+        144,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        160,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        164,
+        5,
+        "func_08000E00_715990"
+      ],
+      [
+        188,
+        6,
+        "func_08000E00_715990"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08001020_715BB0",
+    "owner": "714B90.s",
+    "vma": 134221856,
+    "rom_offset": 7429040,
+    "original_bytes": 212,
+    "code_sha256": "ecc6114118cd2c31e6c32bda7e87bc21a9dbd27385c766645c2fee1e310fb660",
+    "source": "sources/func_08001020_715BB0/candidate.c",
+    "negative_source": "sources/func_08001020_715BB0/negative.c",
+    "source_sha256": "3e769fe18dc308e7251174313b0d2a9934a221b5cd3185506258f4717340a562",
+    "negative_sha256": "4c504f19f72fd68c6bcff32badba4b5e07ec170a19b3b94e78371d048c0c89a9",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 20,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_0800102C_71168C",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        36,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        56,
+        5,
+        "D_08001480_716010"
+      ],
+      [
+        60,
+        6,
+        "D_08001480_716010"
+      ],
+      [
+        68,
+        5,
+        "func_80034E84_35A84"
+      ],
+      [
+        72,
+        6,
+        "func_80034E84_35A84"
+      ],
+      [
+        76,
+        5,
+        "func_8021DFCC_5D955C"
+      ],
+      [
+        80,
+        6,
+        "func_8021DFCC_5D955C"
+      ],
+      [
+        104,
+        5,
+        "func_80034EB4_35AB4"
+      ],
+      [
+        108,
+        6,
+        "func_80034EB4_35AB4"
+      ],
+      [
+        112,
+        5,
+        "func_8021DCA0_5D9230"
+      ],
+      [
+        116,
+        6,
+        "func_8021DCA0_5D9230"
+      ],
+      [
+        128,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        132,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        140,
+        5,
+        "func_8021F080_5DA610"
+      ],
+      [
+        144,
+        6,
+        "func_8021F080_5DA610"
+      ],
+      [
+        172,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        176,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        180,
+        5,
+        "func_080010F4_715C84"
+      ],
+      [
+        188,
+        6,
+        "func_080010F4_715C84"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000DC4_718264",
+    "owner": "7174A0.s",
+    "vma": 134221252,
+    "rom_offset": 7438948,
+    "original_bytes": 240,
+    "code_sha256": "05c7ca4840c3ad8769369dcd2784c2b35dfa1b2e31d51bf5bfa53dd148164b69",
+    "source": "sources/func_08000DC4_718264/candidate.c",
+    "negative_source": "sources/func_08000DC4_718264/negative.c",
+    "source_sha256": "991f4bde5d7efa894aee5c5f3a1c44ea40e54876fe4a319e4b507ee25863a010",
+    "negative_sha256": "9e6dcff6accea4d90ba07195ecfec594c33414e6ed9fa25e59cba95b276fdaf0",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 16,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000DC4_713D34",
+    "named_text_relocs": [
+      [
+        48,
+        4,
+        "func_08000F40_7183E0"
+      ],
+      [
+        76,
+        4,
+        "func_08001294_718734"
+      ],
+      [
+        112,
+        5,
+        "func_80038838_39438"
+      ],
+      [
+        116,
+        6,
+        "func_80038838_39438"
+      ],
+      [
+        128,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        132,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        136,
+        5,
+        "func_08000EB4_718354"
+      ],
+      [
+        144,
+        6,
+        "func_08000EB4_718354"
+      ],
+      [
+        156,
+        5,
+        "func_80023D9C_2499C"
+      ],
+      [
+        160,
+        6,
+        "func_80023D9C_2499C"
+      ],
+      [
+        180,
+        5,
+        "func_80023D48_24948"
+      ],
+      [
+        184,
+        6,
+        "func_80023D48_24948"
+      ],
+      [
+        200,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        204,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        208,
+        5,
+        "func_08000F00_7183A0"
+      ],
+      [
+        216,
+        6,
+        "func_08000F00_7183A0"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08003768_71AC08",
+    "owner": "7174A0.s",
+    "vma": 134231912,
+    "rom_offset": 7449608,
+    "original_bytes": 120,
+    "code_sha256": "09f4c7a07ee325b51d707c2ce88abad12e686d97b940e72366f3233577e5283e",
+    "source": "sources/func_08003768_71AC08/candidate.c",
+    "negative_source": "sources/func_08003768_71AC08/negative.c",
+    "source_sha256": "f806c4b9d590f01102dad543f14259a33bb1f089db0c7c663f16f27f6315682d",
+    "negative_sha256": "97fdf8fcf91a9ff4f3349f47ed4f88214b0c8dae7675de7368d51f1a749c0709",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 0,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_0800377C_7166EC",
+    "named_text_relocs": []
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080007B4_71BB74",
+    "owner": "71B3C0.s",
+    "vma": 134219700,
+    "rom_offset": 7453556,
+    "original_bytes": 200,
+    "code_sha256": "b168159341599abf222f13d1a77a984e7751bd2c458e1d5ed20c574dae268d27",
+    "source": "sources/func_080007B4_71BB74/candidate.c",
+    "negative_source": "sources/func_080007B4_71BB74/negative.c",
+    "source_sha256": "1b1806c72316590983a1557294df5e57200992cfe6646e6fecb7722b647ee9ba",
+    "negative_sha256": "5b8249d9da74a16524b214f46c32ccd35d95aa489e4596a2b2c949d92d0173e1",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080007B4_717654",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        24,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        56,
+        5,
+        "func_80225180_5E0710"
+      ],
+      [
+        60,
+        6,
+        "func_80225180_5E0710"
+      ],
+      [
+        64,
+        5,
+        "func_08002C30_71DFF0"
+      ],
+      [
+        68,
+        6,
+        "func_08002C30_71DFF0"
+      ],
+      [
+        104,
+        5,
+        "func_80013D54_14954"
+      ],
+      [
+        112,
+        6,
+        "func_80013D54_14954"
+      ],
+      [
+        156,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        160,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        164,
+        5,
+        "func_0800087C_71BC3C"
+      ],
+      [
+        168,
+        6,
+        "func_0800087C_71BC3C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080009C0_71BD80",
+    "owner": "71B3C0.s",
+    "vma": 134220224,
+    "rom_offset": 7454080,
+    "original_bytes": 180,
+    "code_sha256": "b74d96ffccb8059d4a0fa20393e0c141a38f7944c8d6af9c4dc677d4c74e3091",
+    "source": "sources/func_080009C0_71BD80/candidate.c",
+    "negative_source": "sources/func_080009C0_71BD80/negative.c",
+    "source_sha256": "d757e13be6c94a23dc3d0ceb5ff313b3888b0b12be0b55ef194393e271c18f8c",
+    "negative_sha256": "42f8a9fbe15e791e914d9cb26c4629ff45b8070f157da627427b62214aa6b6a7",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080009C0_717860",
+    "named_text_relocs": [
+      [
+        40,
+        5,
+        "func_8021CDBC_5D834C"
+      ],
+      [
+        44,
+        6,
+        "func_8021CDBC_5D834C"
+      ],
+      [
+        76,
+        5,
+        "func_80034B68_35768"
+      ],
+      [
+        88,
+        6,
+        "func_80034B68_35768"
+      ],
+      [
+        100,
+        5,
+        "func_80038838_39438"
+      ],
+      [
+        104,
+        6,
+        "func_80038838_39438"
+      ],
+      [
+        116,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        120,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        144,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        148,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        152,
+        5,
+        "func_08000A74_71BE34"
+      ],
+      [
+        160,
+        6,
+        "func_08000A74_71BE34"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08002C30_71DFF0",
+    "owner": "71B3C0.s",
+    "vma": 134229040,
+    "rom_offset": 7462896,
+    "original_bytes": 232,
+    "code_sha256": "2418cb301f3649a3111d7fff23eccc7edda885645850b71ce89dee931e75cc94",
+    "source": "sources/func_08002C30_71DFF0/candidate.c",
+    "negative_source": "sources/func_08002C30_71DFF0/negative.c",
+    "source_sha256": "1d668f298d8fee0e4be8a9c9c1f537262ae3b45fe7d18adbe7ac684fbc0ca069",
+    "negative_sha256": "bf37e0e97fb7a6dd92e025342066f1084207f94dc10811beeaf218118b46d8b2",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 20,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08002C78_719B18",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        28,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        68,
+        5,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        72,
+        6,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        92,
+        5,
+        "D_08003610_71E9D0"
+      ],
+      [
+        96,
+        6,
+        "D_08003610_71E9D0"
+      ],
+      [
+        104,
+        5,
+        "func_80034E84_35A84"
+      ],
+      [
+        108,
+        6,
+        "func_80034E84_35A84"
+      ],
+      [
+        112,
+        5,
+        "func_8021DFCC_5D955C"
+      ],
+      [
+        116,
+        6,
+        "func_8021DFCC_5D955C"
+      ],
+      [
+        140,
+        5,
+        "func_80034EB4_35AB4"
+      ],
+      [
+        144,
+        6,
+        "func_80034EB4_35AB4"
+      ],
+      [
+        148,
+        5,
+        "func_8021DCA0_5D9230"
+      ],
+      [
+        152,
+        6,
+        "func_8021DCA0_5D9230"
+      ],
+      [
+        164,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        168,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        176,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        180,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        192,
+        5,
+        "func_08002D18_71E0D8"
+      ],
+      [
+        196,
+        6,
+        "func_08002D18_71E0D8"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800067C_72230C",
+    "owner": "721C90.s",
+    "vma": 134219388,
+    "rom_offset": 7480076,
+    "original_bytes": 224,
+    "code_sha256": "a2d4a6028e562d1f5a1572c4b48952db90d3b11b63f737bf2b9714299c35c028",
+    "source": "sources/func_0800067C_72230C/candidate.c",
+    "negative_source": "sources/func_0800067C_72230C/negative.c",
+    "source_sha256": "e378ec53b344c868e5caba0cadfa560cd079e64782c35ba8577456ce78023f93",
+    "negative_sha256": "e9308071998a90abd444a6bb5cd29caf1e8cb83a6efc34745a4d56d5a23d2f93",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 15,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000690_71DE60",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "func_80034A78_35678"
+      ],
+      [
+        16,
+        6,
+        "func_80034A78_35678"
+      ],
+      [
+        20,
+        5,
+        "func_08000428_7220B8"
+      ],
+      [
+        28,
+        6,
+        "func_08000428_7220B8"
+      ],
+      [
+        60,
+        5,
+        "D_080028F8_724588"
+      ],
+      [
+        64,
+        5,
+        "func_800136A4_142A4"
+      ],
+      [
+        84,
+        6,
+        "func_800136A4_142A4"
+      ],
+      [
+        92,
+        6,
+        "D_080028F8_724588"
+      ],
+      [
+        100,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        104,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        112,
+        5,
+        "func_80014480_15080"
+      ],
+      [
+        116,
+        6,
+        "func_80014480_15080"
+      ],
+      [
+        152,
+        4,
+        "func_08000594_722224"
+      ],
+      [
+        172,
+        5,
+        "func_800115C4_121C4"
+      ],
+      [
+        176,
+        6,
+        "func_800115C4_121C4"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_080000E4_728A04",
+    "owner": "728920.s",
+    "vma": 134217956,
+    "rom_offset": 7506436,
+    "original_bytes": 152,
+    "code_sha256": "4d615702ccf082c0db9721c6ee607ce7016cbf501dddc8887dc846783210d8cd",
+    "source": "sources/func_080000E4_728A04/candidate.c",
+    "negative_source": "sources/func_080000E4_728A04/negative.c",
+    "source_sha256": "1d7e838f7152a620b22a4887fe3d9464703cb18416f68c8d1d951748906aa41e",
+    "negative_sha256": "9ac1b79a4e09ac4f2c2645f1142d673b598e8dc90537c57858231ba05b11ce59",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_080000E4_7245E4",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_80201538_5BD508"
+      ],
+      [
+        4,
+        6,
+        "D_80201538_5BD508"
+      ],
+      [
+        32,
+        5,
+        "func_800124D0_130D0"
+      ],
+      [
+        44,
+        6,
+        "func_800124D0_130D0"
+      ],
+      [
+        64,
+        5,
+        "func_80012408_13008"
+      ],
+      [
+        68,
+        6,
+        "func_80012408_13008"
+      ],
+      [
+        92,
+        5,
+        "D_80201538_5BD508"
+      ],
+      [
+        96,
+        6,
+        "D_80201538_5BD508"
+      ],
+      [
+        104,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        116,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        120,
+        5,
+        "func_0800017C_728A9C"
+      ],
+      [
+        124,
+        6,
+        "func_0800017C_728A9C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_0800037C_7293AC",
+    "owner": "729030.s",
+    "vma": 134218620,
+    "rom_offset": 7508908,
+    "original_bytes": 176,
+    "code_sha256": "d99240d8640591b810721a6d951af25c08a791bf537e26ee8aa672d5be7212b6",
+    "source": "sources/func_0800037C_7293AC/candidate.c",
+    "negative_source": "sources/func_0800037C_7293AC/negative.c",
+    "source_sha256": "b9b5efd738b7029507caba29c5fce9a475cc979d0171b9ea7ca82e675ad8604d",
+    "negative_sha256": "ce7e3927653423aa996913d8b39f056280e3e7ab03f76aed5fd902c2d562c083",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_0800037C_724F8C",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_80201538_5BD508"
+      ],
+      [
+        36,
+        6,
+        "D_80201538_5BD508"
+      ],
+      [
+        68,
+        5,
+        "func_800124D0_130D0"
+      ],
+      [
+        72,
+        6,
+        "func_800124D0_130D0"
+      ],
+      [
+        92,
+        5,
+        "func_80012408_13008"
+      ],
+      [
+        96,
+        6,
+        "func_80012408_13008"
+      ],
+      [
+        116,
+        5,
+        "D_80201538_5BD508"
+      ],
+      [
+        120,
+        6,
+        "D_80201538_5BD508"
+      ],
+      [
+        132,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        136,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        140,
+        5,
+        "func_0800042C_72945C"
+      ],
+      [
+        148,
+        6,
+        "func_0800042C_72945C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000B9C_729BCC",
+    "owner": "729030.s",
+    "vma": 134220700,
+    "rom_offset": 7510988,
+    "original_bytes": 112,
+    "code_sha256": "ad61b0a507b795feb01519561dcf9c22df42321465b9fb9cc02f60dd310650d7",
+    "source": "sources/func_08000B9C_729BCC/candidate.c",
+    "negative_source": "sources/func_08000B9C_729BCC/negative.c",
+    "source_sha256": "f8e717290c86a0d915d3b6b91408c40e73cf91f191fd580032b6faaa4b2de125",
+    "negative_sha256": "68a44ded2ff0dd16c51014d88c0133e325a7460ceddca52192bc6452d0efeec2",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 8,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000B9C_7257AC",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        36,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        52,
+        5,
+        "D_08001018_72A048"
+      ],
+      [
+        56,
+        6,
+        "D_08001018_72A048"
+      ],
+      [
+        64,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        68,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        72,
+        5,
+        "func_08000C0C_729C3C"
+      ],
+      [
+        76,
+        6,
+        "func_08000C0C_729C3C"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000220_72AAD0",
+    "owner": "72A8B0.s",
+    "vma": 134218272,
+    "rom_offset": 7514832,
+    "original_bytes": 168,
+    "code_sha256": "e183ed30cca207a5bfaf3bb0780bee1ae01f04109b3bf57297b66d76eb6ebef5",
+    "source": "sources/func_08000220_72AAD0/candidate.c",
+    "negative_source": "sources/func_08000220_72AAD0/negative.c",
+    "source_sha256": "dd419bdd3d67589583e631d978608138989a41a03edcfa7f6cded1a976ed98c4",
+    "negative_sha256": "fba3a8329bab8080f9192b6360bcc1e50678a0bac5be7d4d08529e0302e62427",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 6,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000220_7266B0",
+    "named_text_relocs": [
+      [
+        72,
+        5,
+        "func_80038838_39438"
+      ],
+      [
+        76,
+        6,
+        "func_80038838_39438"
+      ],
+      [
+        124,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        132,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        136,
+        5,
+        "func_080002C8_72AB78"
+      ],
+      [
+        148,
+        6,
+        "func_080002C8_72AB78"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08002428_72CCD8",
+    "owner": "72A8B0.s",
+    "vma": 134226984,
+    "rom_offset": 7523544,
+    "original_bytes": 212,
+    "code_sha256": "fbf60fee231bb5960154c48a6eec972060ec94e6d85a94833d5139ecf60044fc",
+    "source": "sources/func_08002428_72CCD8/candidate.c",
+    "negative_source": "sources/func_08002428_72CCD8/negative.c",
+    "source_sha256": "6aec6084c0b665e0d5229c3b0610234c782781053064102e3604c5a2605b2721",
+    "negative_sha256": "36fb78b3e5b8d62b0847a24b20ca4987de456bcbd3019c6fb675d357b09da281",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 18,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08002428_7288B8",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        36,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        64,
+        5,
+        "func_80034E84_35A84"
+      ],
+      [
+        68,
+        6,
+        "func_80034E84_35A84"
+      ],
+      [
+        72,
+        5,
+        "func_8021DFCC_5D955C"
+      ],
+      [
+        76,
+        6,
+        "func_8021DFCC_5D955C"
+      ],
+      [
+        88,
+        5,
+        "func_80034EB4_35AB4"
+      ],
+      [
+        92,
+        6,
+        "func_80034EB4_35AB4"
+      ],
+      [
+        96,
+        5,
+        "func_8021DCA0_5D9230"
+      ],
+      [
+        100,
+        6,
+        "func_8021DCA0_5D9230"
+      ],
+      [
+        112,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        116,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        124,
+        5,
+        "D_08003100_72D9B0"
+      ],
+      [
+        128,
+        6,
+        "D_08003100_72D9B0"
+      ],
+      [
+        144,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        160,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        164,
+        5,
+        "func_080024FC_72CDAC"
+      ],
+      [
+        168,
+        6,
+        "func_080024FC_72CDAC"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08002B30_72D3E0",
+    "owner": "72A8B0.s",
+    "vma": 134228784,
+    "rom_offset": 7525344,
+    "original_bytes": 140,
+    "code_sha256": "2c7f60f850d2460206ef8ec99ed6f956af37a4c24880099180fe8fdd6abc8201",
+    "source": "sources/func_08002B30_72D3E0/candidate.c",
+    "negative_source": "sources/func_08002B30_72D3E0/negative.c",
+    "source_sha256": "f27c4cbcc6f70435de06ef44c411a13569703b241ea57abac0f15e36d63eae16",
+    "negative_sha256": "4e9f6c0b463ff941b6aa9a51da398abb045ce45c1a7b38eaee630261bdcba3f2",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 6,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08002B30_728FC0",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_08002C70_72D520"
+      ],
+      [
+        4,
+        6,
+        "D_08002C70_72D520"
+      ],
+      [
+        40,
+        5,
+        "func_8021FB40_5DB0D0"
+      ],
+      [
+        52,
+        6,
+        "func_8021FB40_5DB0D0"
+      ],
+      [
+        72,
+        5,
+        "D_80201514_5BD4E4"
+      ],
+      [
+        76,
+        6,
+        "D_80201514_5BD4E4"
+      ]
+    ]
+  },
+  {
+    "region": "japan_0",
+    "name": "func_08000380_740C60",
+    "owner": "7408E0.s",
+    "vma": 134218624,
+    "rom_offset": 7605344,
+    "original_bytes": 224,
+    "code_sha256": "27fa5d9afb703fa98cdd08947123741b5c85f7815e541274a969f533fb4e0c74",
+    "source": "sources/func_08000380_740C60/candidate.c",
+    "negative_source": "sources/func_08000380_740C60/negative.c",
+    "source_sha256": "faf0a38814b84d995618d46e02a3b2c67ff07f9013ebcf99b75f6f6d786bdcce",
+    "negative_sha256": "c895199e0892958929683142efaaa2a4f036d140ddb43ae80f6a38f0309cba7a",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpactors35_20261209",
+    "headers_sha256": {},
+    "relocation_count": 4,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "usa_donor": "func_08000380_73C990",
+    "named_text_relocs": [
+      [
+        64,
+        5,
+        "func_802206F8_5DBC88"
+      ],
+      [
+        68,
+        6,
+        "func_802206F8_5DBC88"
+      ],
+      [
+        128,
+        5,
+        "D_08000D50_741630"
+      ],
+      [
+        144,
+        6,
+        "D_08000D50_741630"
+      ]
+    ]
+  }
+]

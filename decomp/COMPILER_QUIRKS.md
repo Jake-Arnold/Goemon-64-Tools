@@ -615,3 +615,14 @@ linked ABS/NOTYPE identity: IDO labels `D_3AFE0`, `D_800C7AFA_C86FA` and
 restoration touches only one symbol type byte per record and leaves
 code/relocations unchanged. No new generalized compiler rule. See the
 [USA donor proofs](research/usadonor4_20261208/README.md).
+
+### 9 December 2026: 35 Japan-0 scene/actor counterparts
+
+NO_NEW_COMPILER_FINDING for all 35 ordinary IDO 5.3 -O2 native functions.
+The canonical object gate accepted each exact candidate and rejected its
+changed-source control, including the 88-byte three-resource release
+helper, whose final call argument is shifted by one byte in the control.
+The published predecessor and candidate share all 80,686 named semantic
+relocations; no new metadata exception, guarded ABS change, or original
+symbol restoration was needed in this batch. See [the JP35 source and
+proof](research/jpactors35_20261209/README.md).
