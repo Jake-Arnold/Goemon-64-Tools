@@ -13,16 +13,6 @@ Before each native IDO matching C attempt, read the verified entries below; clas
 
 `NOT_RUN` applies only when no native compile occurred. Record ledger entries or none, original region/ROM offset/VMA, compiler version and exact flags, source SHA-256 for each variant, first original/generated instruction/relocation difference and mismatch class, commands, tested workarounds, and falsified hypotheses. Reproduce cross-function applicability independently. Add new reproducible positive/negative lessons to this central ledger and `PROGRESS.md` in the **same** research/implementation commit; a non-promotion is still useful evidence.
 
-### Japan-0 File 22 dispatcher: original ABS type — EXISTING_QUIRK_REPRODUCED (9 December 2026)
-
-For `func_801D0B90_6A2B70` (VMA `0x801D0B90`, ROM `0x6A2B70`, 92 B),
-stock IDO 5.3 reproduces the original code and six named text relocations
-with normal flags. A changed selector is rejected. The existing provenance
-guard restores the original NOTYPE for the zero-size `D_3ADD6` ABS symbol
-by changing one `st_info` byte. No instructions or relocation records change.
-No new compiler flag or comparator exception is introduced. See the
-[matching source and G2 receipt](research/file22dispatchjp_20261209/README.md).
-
 ### USA VM F37C/DF98 whole-unit independent original ASM reference — EXISTING_QUIRK_REPRODUCED (23 November 2026)
 
 - Reuse the authenticated 192-byte F37C and 528-byte DF98 native sources without source-shape changes. First mismatch class remains relocation provenance (compiler-local literal/jump table and resolved local branch), not native instruction or data bytes. The previously accepted E234 strict named gate is unchanged.
@@ -653,3 +643,14 @@ the ordinary provenance guard restores one ELF symbol type byte for
 undefined size-zero `D_3ADD6`. Instructions and relocations are unchanged.
 The six already-published inline annotations carry forward unchanged.
 See [scope and evidence](research/file22dispatch_20261209/README.md).
+
+### Japan-0 File 22 dispatcher: original ABS type — EXISTING_QUIRK_REPRODUCED (9 December 2026)
+
+For `func_801D0B90_6A2B70` (VMA `0x801D0B90`, ROM `0x6A2B70`, 92 B),
+stock IDO 5.3 reproduces the original code and six named text relocations
+with normal flags. A changed selector is rejected. The existing provenance
+guard restores the original NOTYPE for the zero-size `D_3ADD6` ABS symbol
+by changing one `st_info` byte. No instructions or relocation records change.
+No new compiler flag or comparator exception is introduced. See the
+[matching source and G2 receipt](research/file22dispatchjp_20261209/README.md).
+
