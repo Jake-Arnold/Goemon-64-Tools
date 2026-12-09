@@ -1,0 +1,76 @@
+[
+  {
+    "region": "japan_0",
+    "name": "func_801D0B90_6A2B70",
+    "owner": "6A2B70.s",
+    "vma": 2149387152,
+    "rom_offset": 6957936,
+    "original_bytes": 92,
+    "code_sha256": "da16e6a86b6245280c228cc69820d8a542c94e31765e1f4241953873592eae6f",
+    "source": "sources/func_801D0B90_6A2B70/candidate.c",
+    "negative_source": "sources/func_801D0B90_6A2B70/negative.c",
+    "source_sha256": "ad09d9c6c94fc0fa4a4ad5721ff24eb9925921c6c7b0f2d7b15fc359b1b2089b",
+    "negative_sha256": "67eaae8027f4e76564ce5bedc31d5d142903a181a5396e8a9384f496dff8ce47",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/file22dispatchjp_20261209",
+    "headers_sha256": {},
+    "relocation_count": 6,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_801DC360_6AE340"
+      ],
+      [
+        12,
+        6,
+        "D_801DC360_6AE340"
+      ],
+      [
+        24,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        36,
+        5,
+        "D_3ADD6"
+      ],
+      [
+        44,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        52,
+        6,
+        "D_3ADD6"
+      ]
+    ]
+  }
+]

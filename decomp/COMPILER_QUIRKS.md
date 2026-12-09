@@ -643,3 +643,14 @@ the ordinary provenance guard restores one ELF symbol type byte for
 undefined size-zero `D_3ADD6`. Instructions and relocations are unchanged.
 The six already-published inline annotations carry forward unchanged.
 See [scope and evidence](research/file22dispatch_20261209/README.md).
+
+### Japan-0 File 22 dispatcher: original ABS type — EXISTING_QUIRK_REPRODUCED (9 December 2026)
+
+For `func_801D0B90_6A2B70` (VMA `0x801D0B90`, ROM `0x6A2B70`, 92 B),
+stock IDO 5.3 reproduces the original code and six named text relocations
+with normal flags. A changed selector is rejected. The existing provenance
+guard restores the original NOTYPE for the zero-size `D_3ADD6` ABS symbol
+by changing one `st_info` byte. No instructions or relocation records change.
+No new compiler flag or comparator exception is introduced. See the
+[matching source and G2 receipt](research/file22dispatchjp_20261209/README.md).
+
