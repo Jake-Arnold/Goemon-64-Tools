@@ -1,5 +1,18 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 9 December 2026: one USA File 35 native actor counterpart
+
+The 128-byte USA function `func_080017EC_6D773C` now matches its
+original IDO object and linked retail instructions. A changed-source
+control is rejected. The full build against #362 retains both original
+ROM images, all 82,118 semantic relocations and all stable globals and
+function identities. Only the intended function changes ownership.
+
+USA: **4,887 C / 532,072 bytes / 2,476 ASM**.
+Japan-0 unchanged: **4,907 C / 536,920 bytes / 2,469 ASM**.
+
+[Native source and verification](decomp/research/usactor1_20261209/README.md).
+
 ## 9 December 2026: 35 Japan-0 scene and actor counterparts
 
 An outward pass from verified USA native-C scene and actor functions found
