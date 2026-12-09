@@ -1,5 +1,24 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 9 December 2026: four Pemo Pemo motion and fade callbacks
+
+The File 67 work from #354 now matches four original callbacks: motion
+and scale updates (196 bytes) and a fade/finish callback (276 bytes), in
+both USA and Japan-0. The rebuild uses the original named far call targets
+and rematches all 944 original bytes. The two camera routines and
+dispatchers remain separate research; game effects were not replayed.
+
+Each native IDO 5.3 object and its independent changed-source control was
+checked against the appropriate original. The builds against the latest
+predecessors preserve both expanded and retail ROM images per region,
+all 7,376 original function identities, named relocations and stable globals.
+Only the two intended functions per region change ownership.
+
+USA: **4,890 C / 532,636 bytes / 2,473 ASM**.
+Japan-0: **4,910 C / 537,484 bytes / 2,466 ASM**.
+
+[Sources, controls and proof](research/pemo_callbacks_20261209/README.md).
+
 ## 9 December 2026: Japan-0 File 22 scene dispatcher
 
 Native C for the 92-byte function `func_801D0B90_6A2B70` copies two

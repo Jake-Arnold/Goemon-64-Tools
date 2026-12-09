@@ -333,6 +333,10 @@ def run_single_region_trial(
         else:
             if donor4:
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "pemo_callbacks_20261209" and region == "usa":
+                from decomp.research.pemo_callbacks_20261209 import inherited_label as pemo
+                pemo.scope(resolved_rows, base_commit, expected_prior_elf)
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=pemo.restore)
             elif namespace == "file22dispatch_20261209" and region == "usa":
                 from decomp.research.file22dispatch_20261209 import inherited_label as file22
                 if base_commit != file22.BASE:

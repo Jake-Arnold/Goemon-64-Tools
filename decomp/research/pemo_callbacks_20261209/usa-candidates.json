@@ -1,0 +1,125 @@
+[
+  {
+    "region": "usa",
+    "name": "func_08000CE0_72A280",
+    "owner": "file_67.s",
+    "vma": 134221024,
+    "rom_offset": 7512704,
+    "original_bytes": 196,
+    "code_sha256": "6fb8f89579883a2613c1ea33815662f0d2654070cb95ac6a3efa894a73cb84fa",
+    "source": "sources/usa/func_08000CE0_72A280/candidate.c",
+    "negative_source": "sources/usa/func_08000CE0_72A280/negative.c",
+    "source_sha256": "e6b2c13410cf1f6c169e52131dd282d53cb751a15a22fc54bdb1bdfe47e5826a",
+    "negative_sha256": "dc5d3634368b5f542ba6b1085d0aa78fbc616fcc7e32ef444d87a83240473b29",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/pemo_callbacks_20261209",
+    "headers_sha256": {},
+    "relocation_count": 2,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_802268A8_5E1D78"
+      ],
+      [
+        20,
+        6,
+        "func_802268A8_5E1D78"
+      ]
+    ]
+  },
+  {
+    "region": "usa",
+    "name": "func_08000F7C_72A51C",
+    "owner": "file_67.s",
+    "vma": 134221692,
+    "rom_offset": 7513372,
+    "original_bytes": 276,
+    "code_sha256": "b6a932a9b325171d63739f4a4ff8c763b827fc6e285681c3150ade276e4e3546",
+    "source": "sources/usa/func_08000F7C_72A51C/candidate.c",
+    "negative_source": "sources/usa/func_08000F7C_72A51C/negative.c",
+    "source_sha256": "0e8adf13423e9ef35ad317b642d2a0fc06dd922110ae946796f9b49117878b83",
+    "negative_sha256": "981c1d4708c0c9468444ae1e04ce66153fb2e4ed2bcb42fad8d4121ad7cab0d7",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/pemo_callbacks_20261209",
+    "headers_sha256": {},
+    "relocation_count": 5,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        16,
+        4,
+        "func_08001310_72A8B0"
+      ],
+      [
+        32,
+        5,
+        "func_8021A26C_5D573C"
+      ],
+      [
+        52,
+        6,
+        "func_8021A26C_5D573C"
+      ],
+      [
+        84,
+        5,
+        "func_80034ED4_35AD4"
+      ],
+      [
+        88,
+        6,
+        "func_80034ED4_35AD4"
+      ]
+    ]
+  }
+]
