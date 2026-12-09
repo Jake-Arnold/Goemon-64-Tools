@@ -8962,6 +8962,29 @@
         "relocs_after": 82118,
         "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
       }
+    },
+    {
+      "id": "file22dispatch_20261209",
+      "namespace": "file22dispatch_20261209",
+      "base_commit": "ad2a025fb6d234bd156789912935d77663524c30",
+      "research_dir": "research/file22dispatch_20261209",
+      "usa": {
+        "added": 1,
+        "bytes": 92,
+        "manifest_sha256": "dcd0a21abacc53f92ea675fbbc67550fa0f2a2bbfa520329e1a38df75650bdf8",
+        "prior_elf_sha256": "c16d1330ab568efea40b5bcafc041086b50f13543d1210dbef0c990b77530e76",
+        "elf_sha256": "a1e127ca6ed01f090387312b60d544bf486e1404ad14a2e88c812a1d0d95328a",
+        "proof": "results/usa_file22dispatch_20261209_g2.json",
+        "guarded_abs": [
+          [
+            "build/usa/src/file22dispatch_20261209/func_801CB460_69E080.c.o",
+            "D_3ADD6"
+          ]
+        ],
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      }
     }
   ],
   "frozen_usa_before_registry": {

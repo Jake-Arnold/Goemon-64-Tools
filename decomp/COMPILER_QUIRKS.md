@@ -634,3 +634,12 @@ EXISTING_QUIRK_REPRODUCED for its stock zero-size absolute FUNC at +0x24.
 The ordinary split emits NOTYPE; the scoped repair restores one type
 byte and no instructions or relocations. See [the File 35 native
 source and verification](research/usactor1_20261209/README.md).
+
+### 9 December 2026: USA File 22 dispatcher
+
+Stock IDO 5.3 -O2 -mips2 matches all 92 code bytes; inverting the
+callback selector is a failing native control. EXISTING_QUIRK_REPRODUCED:
+the ordinary provenance guard restores one ELF symbol type byte for
+undefined size-zero `D_3ADD6`. Instructions and relocations are unchanged.
+The six already-published inline annotations carry forward unchanged.
+See [scope and evidence](research/file22dispatch_20261209/README.md).
