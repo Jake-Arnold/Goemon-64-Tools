@@ -1,5 +1,22 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 9 December 2026: 35 Japan-0 scene and actor counterparts
+
+An outward pass from verified USA native-C scene and actor functions found
+35 previously assembly-owned Japan-0 functions, totaling 6,824 bytes. Each
+was compiled under the original Japanese IDO 5.3 profile, linked at its
+original address, and compared with the corresponding stock ROM bytes.
+A separately compiled changed-source control failed for every function.
+The cumulative build against published #361 preserves the entire expanded
+and retail Japanese ROM, function identities, globals, all 80,686 semantic
+relocations, and exactly the 35 intended ownership changes. No relocation
+or symbol-type exceptions were needed. USA source and totals are unchanged.
+
+Japan-0: **4,907 C / 536,920 bytes / 2,469 ASM**.
+USA: **4,886 C / 531,944 bytes / 2,477 ASM**.
+
+[Sources and verified cross-region pairs](research/jpactors35_20261209/README.md).
+
 ## 8 December 2026: four USA mixed-owner donor functions
 
 The verified original compiler owners now include four additional native
