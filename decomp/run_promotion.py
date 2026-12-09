@@ -333,6 +333,10 @@ def run_single_region_trial(
         else:
             if donor4:
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "usactor1_20261209" and region == "usa":
+                from decomp.research.usactor1_20261209 import inline_label as us_actor
+                if base_commit != us_actor.BASE: raise ValueError("Wrong USA actor base")
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=us_actor.restore)
             elif namespace == "neighbor122" and region == "usa":
                 from decomp.research.neighbor6_20261205.inline_label import restore_usa_label
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_usa_label)

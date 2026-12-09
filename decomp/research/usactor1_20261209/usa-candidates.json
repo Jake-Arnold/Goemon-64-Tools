@@ -1,0 +1,77 @@
+[
+  {
+    "region": "usa",
+    "name": "func_080017EC_6D773C",
+    "owner": "file_35.s",
+    "vma": 134223852,
+    "rom_offset": 7173948,
+    "original_bytes": 128,
+    "code_sha256": "c4cf895f61bd3a9baf70728801645919bb4c4f5e3edc9f84e62da5af54dde386",
+    "source": "sources/func_080017EC_6D773C/candidate.c",
+    "negative_source": "sources/func_080017EC_6D773C/negative.c",
+    "source_sha256": "099980024156dc45d8322378121f7e28461edb16083b6a023aebda6b9ac4f830",
+    "negative_sha256": "b61b945ea7d0f8a046d6060a48881a47d69869a3e716593f263969258739d5e6",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/usactor1_20261209",
+    "headers_sha256": {},
+    "relocation_count": 6,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "japan_0_donor": "func_0800124C_6DBAEC",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "func_802192B4_5D4784"
+      ],
+      [
+        16,
+        6,
+        "func_802192B4_5D4784"
+      ],
+      [
+        88,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        92,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        96,
+        5,
+        "func_0800186C_6D77BC"
+      ],
+      [
+        100,
+        6,
+        "func_0800186C_6D77BC"
+      ]
+    ]
+  }
+]

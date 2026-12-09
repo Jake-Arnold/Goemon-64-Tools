@@ -626,3 +626,11 @@ The published predecessor and candidate share all 80,686 named semantic
 relocations; no new metadata exception, guarded ABS change, or original
 symbol restoration was needed in this batch. See [the JP35 source and
 proof](research/jpactors35_20261209/README.md).
+
+### 9 December 2026: USA File 35 embedded label
+
+NO_NEW_COMPILER_FINDING for the 128-byte native IDO function and
+EXISTING_QUIRK_REPRODUCED for its stock zero-size absolute FUNC at +0x24.
+The ordinary split emits NOTYPE; the scoped repair restores one type
+byte and no instructions or relocations. See [the File 35 native
+source and verification](research/usactor1_20261209/README.md).

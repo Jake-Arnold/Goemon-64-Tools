@@ -329,6 +329,10 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "warpdec8b" and region == "usa":
         from .research.warpdec8b_20261208.inherited_label import validate_next_label
         validate_next_label(root, byname.values(), proof)
+    if batch["id"] == batch["namespace"] == "usactor1_20261209":
+        from .research.usactor1_20261209.inline_label import validate_inventory
+        need(region == "usa", "File 35 actor counterpart is USA-only")
+        validate_inventory(root, fs, proof)
     if batch["id"] == batch["namespace"] == "usadonor4_20261208":
         from .research.usadonor4_20261208.adapter import validate_proof
         need(region == "usa", "four-donor mixed batch is USA-only")
