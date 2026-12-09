@@ -329,6 +329,9 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "warpdec8b" and region == "usa":
         from .research.warpdec8b_20261208.inherited_label import validate_next_label
         validate_next_label(root, byname.values(), proof)
+    if batch["id"] == batch["namespace"] == "pemo_callbacks_20261209" and region == "usa":
+        from .research.pemo_callbacks_20261209.inherited_label import validate
+        validate(root, fs, proof)
     if batch["id"] == batch["namespace"] == "file22dispatch_20261209":
         from .research.file22dispatch_20261209.inherited_label import validate
         need(region == "usa", "File 22 scope")
