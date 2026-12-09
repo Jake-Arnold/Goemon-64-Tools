@@ -333,6 +333,11 @@ def run_single_region_trial(
         else:
             if donor4:
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "file22dispatch_20261209" and region == "usa":
+                from decomp.research.file22dispatch_20261209 import inherited_label as file22
+                if base_commit != file22.BASE:
+                    raise ValueError("Wrong USA File 22 base")
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=file22.restore)
             elif namespace == "usactor1_20261209" and region == "usa":
                 from decomp.research.usactor1_20261209 import inline_label as us_actor
                 if base_commit != us_actor.BASE: raise ValueError("Wrong USA actor base")

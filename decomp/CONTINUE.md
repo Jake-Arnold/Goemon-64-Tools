@@ -1,5 +1,21 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 9 December 2026: USA File 22 scene dispatcher
+
+The 92-byte function `func_801CB460_69E080` copies two function pointers
+and selects which callback to invoke using a game-state byte. A specific
+in-game scene, warp or route effect has not been confirmed.
+
+Native IDO 5.3 code and six named relocations match; the changed-source
+control differs. Against #363, the linked build preserves both original
+USA ROM images, all 82,118 named semantic relocations, stable globals and
+function identities. Only this function changes ownership.
+
+USA: **4,888 C / 532,164 bytes / 2,475 ASM**.
+Japan-0 unchanged: **4,907 C / 536,920 bytes / 2,469 ASM**.
+
+[Matching source and proof](research/file22dispatch_20261209/README.md).
+
 ## 9 December 2026: one USA File 35 native actor counterpart
 
 The 128-byte USA function `func_080017EC_6D773C` now matches its
