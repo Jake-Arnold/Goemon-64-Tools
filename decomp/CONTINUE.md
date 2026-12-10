@@ -1,5 +1,19 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 9 December 2026: USA File 59 actor initialisers
+
+Two 136-byte functions initialise the same three resource handles, then
+choose different next callbacks. The second matched a frozen source
+template on its first attempt. IDO 5.3 matches all 272 original bytes
+and 32 named relocations; both changed-source controls fail at +0x60.
+Against #366, the complete expanded and retail USA ROMs are unchanged;
+exactly these two functions change from assembly to C.
+
+USA: **4,892 C / 532,908 bytes / 2,471 ASM**.
+Japan-0 unchanged: **4,910 C / 537,484 bytes / 2,466 ASM**.
+
+[Sources and full USA verification](research/file59pair_20261209/README.md).
+
 ## 9 December 2026: four Pemo Pemo motion and fade callbacks
 
 The File 67 work from #354 now matches four original callbacks: motion

@@ -9040,6 +9040,50 @@
         "relocs_after": 80686,
         "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
       }
+    },
+    {
+      "id": "file59pair_20261209",
+      "namespace": "file59pair_20261209",
+      "base_commit": "4c4aff1aa43b364caf6fd4fb7936fcd54ac0ca0b",
+      "research_dir": "research/file59pair_20261209",
+      "usa": {
+        "added": 2,
+        "bytes": 272,
+        "manifest_sha256": "f1d6f29b8ac696f9ff3a9e013ef594bf99e300d70ba0b56139c2ef6cfa417102",
+        "prior_elf_sha256": "f31de63a7b67553f4eec5ecccb09332cd9356c9a98c4b3f3e81072713578c0b1",
+        "elf_sha256": "6ef67514c85fec7dbf8a5935356f6dd6b6dbdccd1ab7e12e90c145f4d2ba9bc6",
+        "guarded_abs": [
+          [
+            "build/usa/src/file59pair_20261209/func_080019C4_71D444.c.o",
+            "D_9001000"
+          ],
+          [
+            "build/usa/src/file59pair_20261209/func_080019C4_71D444.c.o",
+            "D_9002000"
+          ],
+          [
+            "build/usa/src/file59pair_20261209/func_080019C4_71D444.c.o",
+            "D_9003000"
+          ],
+          [
+            "build/usa/src/file59pair_20261209/func_08001AA0_71D520.c.o",
+            "D_9001000"
+          ],
+          [
+            "build/usa/src/file59pair_20261209/func_08001AA0_71D520.c.o",
+            "D_9002000"
+          ],
+          [
+            "build/usa/src/file59pair_20261209/func_08001AA0_71D520.c.o",
+            "D_9003000"
+          ]
+        ],
+        "proof": "results/usa_file59pair_20261209_g2_20261209.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      }
     }
   ],
   "frozen_usa_before_registry": {
