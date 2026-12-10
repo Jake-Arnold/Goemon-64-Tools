@@ -1,0 +1,17 @@
+{
+  "status": "STAGED_ONLY_NO_WHOLE_BUILD",
+  "region": "usa",
+  "name": "func_08006490_6F9970",
+  "original_owner": "file_43.s",
+  "active_owner": "asm/usa/usaactors30_020_tail.s",
+  "active_owner_asm_sha256": "f789c80d8aa3de4c2009b5825ce04eca3f86d9d5d2682604a1ca57560f73de13",
+  "section": "file_43",
+  "removed_linker_input": "build/usa/asm/usa/usaactors30_020_tail.s.o(.text)",
+  "inserted_linker_input": "build/usa/src/ghostentrance2_20261210/func_08006490_6F9970.c.o(.text)",
+  "additional_asm_fragments": 0,
+  "source_sha256": "66058b1557b0a2e13208bf491f505de2bbd59ae0b76988e94605c31c05f0a398",
+  "predecessor_elf_sha256": "1d7bc834c56c76bc6f80b055388c35075a3fec8a70c2637322992e1dff6d27d1",
+  "linker_before_sha256": "bb62b74dadf98ca9dbcf38e556382403170fdf7e8755b8b1d7d240414ed09284",
+  "linker_after_sha256": "0414baf9d07c774722d66338d24bd1d25a603f39d8ae6a7067b4622949919661",
+  "canonical_input_unchanged": true
+}

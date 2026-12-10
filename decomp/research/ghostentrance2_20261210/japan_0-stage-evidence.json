@@ -1,0 +1,17 @@
+{
+  "status": "STAGED_ONLY_NO_WHOLE_BUILD",
+  "region": "japan_0",
+  "name": "func_080063B4_6FDF44",
+  "original_owner": "6F7B90.s",
+  "active_owner": "asm/japan_0/jpactors35_20261209_016_tail.s",
+  "active_owner_asm_sha256": "b72a524b518c298f8949dfd80ce61c8d926d13820033445b585ca35e6a86d63d",
+  "section": "file_43",
+  "removed_linker_input": "build/japan_0/asm/japan_0/jpactors35_20261209_016_tail.s.o(.text)",
+  "inserted_linker_input": "build/japan_0/src/ghostentrance2_20261210/func_080063B4_6FDF44.c.o(.text)",
+  "additional_asm_fragments": 0,
+  "source_sha256": "214637876a9d831b01f654326dac30754994d92059300d56067bbcbfacc9eb4b",
+  "predecessor_elf_sha256": "8a0a0e199a1c5874aa14b4a4709028ee25471206c26bafebfaac8872fd2b51f0",
+  "linker_before_sha256": "b25a9ca68f596a975837aea668a20e1d8800bad668d10f3aba2bcf55d1f44d29",
+  "linker_after_sha256": "d81f1943f7a3e70272d1f3f5a263475af4042cf75afc04f09a56dea507cc606b",
+  "canonical_input_unchanged": true
+}

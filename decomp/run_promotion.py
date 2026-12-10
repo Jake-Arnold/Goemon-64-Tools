@@ -336,6 +336,10 @@ def run_single_region_trial(
         else:
             if donor4:
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "ghostentrance2_20261210" and region == "usa":
+                from decomp.research.ghostentrance2_20261210 import inherited as ghost
+                ghost.check_inputs(manifest_path, base_commit, expected_prior_elf)
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=ghost.restore)
             elif namespace == "c11c_20261210" and region == "usa":
                 from decomp.research.c11c_20261210 import inherited_label as c11c
                 if base_commit != c11c.BASE or expected_prior_elf != c11c.ELF:
@@ -441,6 +445,13 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    if args.namespace == "ghostentrance2_20261210":
+        from decomp.research.ghostentrance2_20261210 import inherited as ghost
+        if not (args.batch_id == args.namespace and args.research_dir == "research/"+ghost.NAMESPACE
+                and args.base_commit == ghost.BASE and args.usa_snapshot and args.usa_pristine
+                and args.jp_snapshot and args.jp_pristine
+                and all((bdir / f"{r}-candidates.json").is_file() for r in ("usa","japan_0"))):
+            parser.error("The two Ghost Toys callbacks require both exact regional predecessors")
     warp276 = args.namespace == "warp276six_20261210"
     if warp276:
         from decomp.research.warp276six_20261210 import adapter as warp276_adapter

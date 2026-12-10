@@ -1,0 +1,119 @@
+{
+  "name": "func_08006490_6F9970",
+  "owner": "file_43.s",
+  "size": 140,
+  "compiled_size": 140,
+  "reloc_names_types_sites_exact": true,
+  "named_relocations": [
+    [
+      4,
+      "R_MIPS_HI16",
+      "func_800240DC_24CDC"
+    ],
+    [
+      16,
+      "R_MIPS_LO16",
+      "func_800240DC_24CDC"
+    ],
+    [
+      56,
+      "R_MIPS_HI16",
+      "func_80024038_24C38"
+    ],
+    [
+      60,
+      "R_MIPS_LO16",
+      "func_80024038_24C38"
+    ],
+    [
+      76,
+      "R_MIPS_HI16",
+      "func_80038B98_39798"
+    ],
+    [
+      80,
+      "R_MIPS_LO16",
+      "func_80038B98_39798"
+    ],
+    [
+      104,
+      "R_MIPS_HI16",
+      "func_8003521C_35E1C"
+    ],
+    [
+      108,
+      "R_MIPS_LO16",
+      "func_8003521C_35E1C"
+    ],
+    [
+      112,
+      "R_MIPS_HI16",
+      "func_0800651C_6F99FC"
+    ],
+    [
+      120,
+      "R_MIPS_LO16",
+      "func_0800651C_6F99FC"
+    ]
+  ],
+  "actual_relocations": [
+    [
+      4,
+      "R_MIPS_HI16",
+      "func_800240DC_24CDC"
+    ],
+    [
+      16,
+      "R_MIPS_LO16",
+      "func_800240DC_24CDC"
+    ],
+    [
+      56,
+      "R_MIPS_HI16",
+      "func_80024038_24C38"
+    ],
+    [
+      60,
+      "R_MIPS_LO16",
+      "func_80024038_24C38"
+    ],
+    [
+      76,
+      "R_MIPS_HI16",
+      "func_80038B98_39798"
+    ],
+    [
+      80,
+      "R_MIPS_LO16",
+      "func_80038B98_39798"
+    ],
+    [
+      104,
+      "R_MIPS_HI16",
+      "func_8003521C_35E1C"
+    ],
+    [
+      108,
+      "R_MIPS_LO16",
+      "func_8003521C_35E1C"
+    ],
+    [
+      112,
+      "R_MIPS_HI16",
+      "func_0800651C_6F99FC"
+    ],
+    [
+      120,
+      "R_MIPS_LO16",
+      "func_0800651C_6F99FC"
+    ]
+  ],
+  "orig_raw_sha256": "c3bf9d12a85cbda11b1347a179c93d4c3275f80ea7d4ed66246c0938b489e618",
+  "compiled_raw_sha256": "c3bf9d12a85cbda11b1347a179c93d4c3275f80ea7d4ed66246c0938b489e618",
+  "source_sha256": "66058b1557b0a2e13208bf491f505de2bbd59ae0b76988e94605c31c05f0a398",
+  "original_linked_sha256": "c96aa2507f3322508dafcfd47894d90cd26ec626b6ec4b304d0d2252a53d19e0",
+  "candidate_linked_sha256": "c96aa2507f3322508dafcfd47894d90cd26ec626b6ec4b304d0d2252a53d19e0",
+  "raw_diffs": [],
+  "linked_diffs": [],
+  "exact": true
+}
