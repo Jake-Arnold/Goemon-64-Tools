@@ -1,0 +1,1051 @@
+[
+  {
+    "name": "func_80037000_37C00",
+    "region": "usa",
+    "owner": "37C00.s",
+    "vma": 2147708928,
+    "rom_offset": 228352,
+    "original_bytes": 96,
+    "source": "sources/func_80037000_37C00/candidate.c",
+    "negative_source": "sources/func_80037000_37C00/negative.c",
+    "source_sha256": "b77ee42cc13ffcb1363095c48473614828611158ae297ee69131da9be2fc1a85",
+    "negative_sha256": "e73ec250f9896e3dde2dc4f176e74e279449ffdbf8f23ec1f4991213aa6b491f",
+    "source_git_blob": "aad90efbe5aa2a6dd1fe1632f6e7c22dac47b5af",
+    "code_sha256": "02b80a3706e8dd35fc4c8a2463c7a10cad263a5a26cdf6eec038d2004b9c5316",
+    "negative_word_offsets": [
+      28
+    ],
+    "abs_offsets": [
+      "D_3ADF2",
+      "D_3AFE0"
+    ],
+    "named_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        12,
+        "R_MIPS_HI16",
+        "D_3ADF2"
+      ],
+      [
+        24,
+        "R_MIPS_LO16",
+        "D_3ADF2"
+      ],
+      [
+        44,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        56,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ],
+      [
+        60,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        68,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ],
+      [
+        72,
+        "R_MIPS_26",
+        "func_80003728_4328"
+      ]
+    ],
+    "effective_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        72,
+        "R_MIPS_26",
+        "func_80003728_4328"
+      ]
+    ],
+    "drop_abs": [
+      [
+        12,
+        "R_MIPS_HI16",
+        "D_3ADF2"
+      ],
+      [
+        24,
+        "R_MIPS_LO16",
+        "D_3ADF2"
+      ],
+      [
+        44,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        56,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ],
+      [
+        60,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        68,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ]
+    ],
+    "relocation_count": 9,
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "include_dir": "decomp/research/warp276six_20261210/sources/func_80037000_37C00",
+    "headers_sha256": {}
+  },
+  {
+    "name": "func_800370E8_37CE8",
+    "region": "usa",
+    "owner": "37C00.s",
+    "vma": 2147709160,
+    "rom_offset": 228584,
+    "original_bytes": 204,
+    "source": "sources/func_800370E8_37CE8/candidate.c",
+    "negative_source": "sources/func_800370E8_37CE8/negative.c",
+    "source_sha256": "c7d65bc54f81689fbae7c0e498c4d90a59c1a937ba6e18999e35cee9a5e12ee6",
+    "negative_sha256": "8938eada1541432d70c7e88c205fb573dd5042a5d3f0477b972de3a60215dfb8",
+    "source_git_blob": "238bf7876dca51af135a574e40cf18e6100afa4f",
+    "code_sha256": "7cf8854e0d24c1e2b8946d874908e504ef2522e8e7f7e861600ae861590286aa",
+    "negative_word_offsets": [
+      56
+    ],
+    "abs_offsets": [
+      "D_3AFEE",
+      "D_3AFF0",
+      "D_3AFF2",
+      "D_3AFF4"
+    ],
+    "named_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        24,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        28,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        40,
+        "R_MIPS_HI16",
+        "D_3AFEE"
+      ],
+      [
+        60,
+        "R_MIPS_LO16",
+        "D_3AFEE"
+      ],
+      [
+        72,
+        "R_MIPS_HI16",
+        "D_3AFF0"
+      ],
+      [
+        84,
+        "R_MIPS_HI16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        112,
+        "R_MIPS_LO16",
+        "D_3AFF0"
+      ],
+      [
+        124,
+        "R_MIPS_HI16",
+        "D_3AFF2"
+      ],
+      [
+        148,
+        "R_MIPS_LO16",
+        "D_3AFF2"
+      ],
+      [
+        152,
+        "R_MIPS_LO16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        160,
+        "R_MIPS_HI16",
+        "D_3AFF4"
+      ],
+      [
+        172,
+        "R_MIPS_LO16",
+        "D_3AFF4"
+      ],
+      [
+        180,
+        "R_MIPS_26",
+        "func_801FA4FC_5B640C"
+      ]
+    ],
+    "effective_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        24,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        28,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        84,
+        "R_MIPS_HI16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        152,
+        "R_MIPS_LO16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        180,
+        "R_MIPS_26",
+        "func_801FA4FC_5B640C"
+      ]
+    ],
+    "drop_abs": [
+      [
+        40,
+        "R_MIPS_HI16",
+        "D_3AFEE"
+      ],
+      [
+        60,
+        "R_MIPS_LO16",
+        "D_3AFEE"
+      ],
+      [
+        72,
+        "R_MIPS_HI16",
+        "D_3AFF0"
+      ],
+      [
+        112,
+        "R_MIPS_LO16",
+        "D_3AFF0"
+      ],
+      [
+        124,
+        "R_MIPS_HI16",
+        "D_3AFF2"
+      ],
+      [
+        148,
+        "R_MIPS_LO16",
+        "D_3AFF2"
+      ],
+      [
+        160,
+        "R_MIPS_HI16",
+        "D_3AFF4"
+      ],
+      [
+        172,
+        "R_MIPS_LO16",
+        "D_3AFF4"
+      ]
+    ],
+    "relocation_count": 15,
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "include_dir": "decomp/research/warp276six_20261210/sources/func_800370E8_37CE8",
+    "headers_sha256": {}
+  },
+  {
+    "name": "func_800371B4_37DB4",
+    "region": "usa",
+    "owner": "37C00.s",
+    "vma": 2147709364,
+    "rom_offset": 228788,
+    "original_bytes": 208,
+    "source": "sources/func_800371B4_37DB4/candidate.c",
+    "negative_source": "sources/func_800371B4_37DB4/negative.c",
+    "source_sha256": "c777045ee1af608b9720decdc64d3a00380dd6cdeb1039b2198c6f999cffbe7d",
+    "negative_sha256": "3f658d7deed1977d7ab840b1bbc27e15e8804b0888d85559303932ee760bd5bb",
+    "source_git_blob": "502c52e7c34445f8f85a413b49e88c8dd7c94efa",
+    "code_sha256": "4edaacd378f1a772440c9fe9b83512dbe2790bd93d75b6d295e4b82bec55e042",
+    "negative_word_offsets": [
+      56
+    ],
+    "abs_offsets": [
+      "D_3AFEE",
+      "D_3AFF0",
+      "D_3AFF2",
+      "D_3AFF4"
+    ],
+    "named_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        24,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        28,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        40,
+        "R_MIPS_HI16",
+        "D_3AFEE"
+      ],
+      [
+        60,
+        "R_MIPS_LO16",
+        "D_3AFEE"
+      ],
+      [
+        72,
+        "R_MIPS_HI16",
+        "D_3AFF0"
+      ],
+      [
+        84,
+        "R_MIPS_HI16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        112,
+        "R_MIPS_LO16",
+        "D_3AFF0"
+      ],
+      [
+        124,
+        "R_MIPS_HI16",
+        "D_3AFF2"
+      ],
+      [
+        152,
+        "R_MIPS_LO16",
+        "D_3AFF2"
+      ],
+      [
+        156,
+        "R_MIPS_LO16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        164,
+        "R_MIPS_HI16",
+        "D_3AFF4"
+      ],
+      [
+        176,
+        "R_MIPS_LO16",
+        "D_3AFF4"
+      ],
+      [
+        184,
+        "R_MIPS_26",
+        "func_801FA4FC_5B640C"
+      ]
+    ],
+    "effective_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_801FC60C_5B851C"
+      ],
+      [
+        24,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        28,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        84,
+        "R_MIPS_HI16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        156,
+        "R_MIPS_LO16",
+        "D_801FC604_5B8514"
+      ],
+      [
+        184,
+        "R_MIPS_26",
+        "func_801FA4FC_5B640C"
+      ]
+    ],
+    "drop_abs": [
+      [
+        40,
+        "R_MIPS_HI16",
+        "D_3AFEE"
+      ],
+      [
+        60,
+        "R_MIPS_LO16",
+        "D_3AFEE"
+      ],
+      [
+        72,
+        "R_MIPS_HI16",
+        "D_3AFF0"
+      ],
+      [
+        112,
+        "R_MIPS_LO16",
+        "D_3AFF0"
+      ],
+      [
+        124,
+        "R_MIPS_HI16",
+        "D_3AFF2"
+      ],
+      [
+        152,
+        "R_MIPS_LO16",
+        "D_3AFF2"
+      ],
+      [
+        164,
+        "R_MIPS_HI16",
+        "D_3AFF4"
+      ],
+      [
+        176,
+        "R_MIPS_LO16",
+        "D_3AFF4"
+      ]
+    ],
+    "relocation_count": 15,
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "include_dir": "decomp/research/warp276six_20261210/sources/func_800371B4_37DB4",
+    "headers_sha256": {}
+  },
+  {
+    "name": "func_80037284_37E84",
+    "region": "usa",
+    "owner": "37C00.s",
+    "vma": 2147709572,
+    "rom_offset": 228996,
+    "original_bytes": 100,
+    "source": "sources/func_80037284_37E84/candidate.c",
+    "negative_source": "sources/func_80037284_37E84/negative.c",
+    "source_sha256": "d0e858c6d20a8bf6dbe86dfb1cc95c3bfba6fd48d4f38d9cfd229ec115e56cdc",
+    "negative_sha256": "7ab8be9a6df05883ce4f1967247c823c74f728ba2a92017c59346370085d5833",
+    "source_git_blob": "a6fca793fca3bc533a1ab2833315bea8992d1998",
+    "code_sha256": "0f0c723f749d0363ff25b7ed800c6b0cec28969c093fac2f2cf2949a71118147",
+    "negative_word_offsets": [
+      32
+    ],
+    "abs_offsets": [
+      "D_3ADE4",
+      "D_3AE29",
+      "D_3AFE0"
+    ],
+    "named_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        12,
+        "R_MIPS_HI16",
+        "D_3ADE4"
+      ],
+      [
+        24,
+        "R_MIPS_LO16",
+        "D_3ADE4"
+      ],
+      [
+        48,
+        "R_MIPS_HI16",
+        "D_3AE29"
+      ],
+      [
+        60,
+        "R_MIPS_HI16",
+        "D_3AE29"
+      ],
+      [
+        68,
+        "R_MIPS_LO16",
+        "D_3AE29"
+      ],
+      [
+        76,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        88,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ]
+    ],
+    "effective_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ]
+    ],
+    "drop_abs": [
+      [
+        12,
+        "R_MIPS_HI16",
+        "D_3ADE4"
+      ],
+      [
+        24,
+        "R_MIPS_LO16",
+        "D_3ADE4"
+      ],
+      [
+        48,
+        "R_MIPS_HI16",
+        "D_3AE29"
+      ],
+      [
+        60,
+        "R_MIPS_HI16",
+        "D_3AE29"
+      ],
+      [
+        68,
+        "R_MIPS_LO16",
+        "D_3AE29"
+      ],
+      [
+        76,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        88,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ]
+    ],
+    "relocation_count": 9,
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "include_dir": "decomp/research/warp276six_20261210/sources/func_80037284_37E84",
+    "headers_sha256": {}
+  },
+  {
+    "name": "func_8003731C_37F1C",
+    "region": "usa",
+    "owner": "37C00.s",
+    "vma": 2147709724,
+    "rom_offset": 229148,
+    "original_bytes": 192,
+    "source": "sources/func_8003731C_37F1C/candidate.c",
+    "negative_source": "sources/func_8003731C_37F1C/negative.c",
+    "source_sha256": "c6f09d842b15c36d2a1dee981fe9a9c3ffe9853b3161cb667a2a83ba9eff666d",
+    "negative_sha256": "cb34f3986dc4540d0fd911b366cb8b1337792cec511d492e041d0996ead4c6d7",
+    "source_git_blob": "d68f795bf2522cdc1da6bb3a9cc86319ec2a969f",
+    "code_sha256": "723a7aa688cd1e559bf8bff8a1502d3b8a6c955358a06b9649050c9ad566339e",
+    "negative_word_offsets": [
+      164
+    ],
+    "abs_offsets": [
+      "D_3AFE0",
+      "D_3AFE2",
+      "D_3AFE4",
+      "D_3AFE6",
+      "D_3AFE8",
+      "D_3AFEA"
+    ],
+    "named_relocations": [
+      [
+        8,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        16,
+        "R_MIPS_HI16",
+        "D_8006D410_6E010"
+      ],
+      [
+        20,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        24,
+        "R_MIPS_LO16",
+        "D_8006D410_6E010"
+      ],
+      [
+        48,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        64,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ],
+      [
+        76,
+        "R_MIPS_HI16",
+        "D_3AFE4"
+      ],
+      [
+        84,
+        "R_MIPS_LO16",
+        "D_3AFE4"
+      ],
+      [
+        96,
+        "R_MIPS_HI16",
+        "D_3AFE6"
+      ],
+      [
+        104,
+        "R_MIPS_LO16",
+        "D_3AFE6"
+      ],
+      [
+        116,
+        "R_MIPS_HI16",
+        "D_3AFE8"
+      ],
+      [
+        124,
+        "R_MIPS_LO16",
+        "D_3AFE8"
+      ],
+      [
+        136,
+        "R_MIPS_HI16",
+        "D_3AFEA"
+      ],
+      [
+        144,
+        "R_MIPS_LO16",
+        "D_3AFEA"
+      ],
+      [
+        156,
+        "R_MIPS_HI16",
+        "D_3AFE2"
+      ],
+      [
+        168,
+        "R_MIPS_26",
+        "func_80003728_4328"
+      ],
+      [
+        172,
+        "R_MIPS_LO16",
+        "D_3AFE2"
+      ]
+    ],
+    "effective_relocations": [
+      [
+        8,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        16,
+        "R_MIPS_HI16",
+        "D_8006D410_6E010"
+      ],
+      [
+        20,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        24,
+        "R_MIPS_LO16",
+        "D_8006D410_6E010"
+      ],
+      [
+        168,
+        "R_MIPS_26",
+        "func_80003728_4328"
+      ]
+    ],
+    "drop_abs": [
+      [
+        48,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        64,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ],
+      [
+        76,
+        "R_MIPS_HI16",
+        "D_3AFE4"
+      ],
+      [
+        84,
+        "R_MIPS_LO16",
+        "D_3AFE4"
+      ],
+      [
+        96,
+        "R_MIPS_HI16",
+        "D_3AFE6"
+      ],
+      [
+        104,
+        "R_MIPS_LO16",
+        "D_3AFE6"
+      ],
+      [
+        116,
+        "R_MIPS_HI16",
+        "D_3AFE8"
+      ],
+      [
+        124,
+        "R_MIPS_LO16",
+        "D_3AFE8"
+      ],
+      [
+        136,
+        "R_MIPS_HI16",
+        "D_3AFEA"
+      ],
+      [
+        144,
+        "R_MIPS_LO16",
+        "D_3AFEA"
+      ],
+      [
+        156,
+        "R_MIPS_HI16",
+        "D_3AFE2"
+      ],
+      [
+        172,
+        "R_MIPS_LO16",
+        "D_3AFE2"
+      ]
+    ],
+    "relocation_count": 17,
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "include_dir": "decomp/research/warp276six_20261210/sources/func_8003731C_37F1C",
+    "headers_sha256": {}
+  },
+  {
+    "name": "func_80037470_38070",
+    "region": "usa",
+    "owner": "37C00.s",
+    "vma": 2147710064,
+    "rom_offset": 229488,
+    "original_bytes": 60,
+    "source": "sources/func_80037470_38070/candidate.c",
+    "negative_source": "sources/func_80037470_38070/negative.c",
+    "source_sha256": "0ab50d544120606c6864a07a8a473bf5b7e80aa3a50e3c84d29193a6c217fee5",
+    "negative_sha256": "4ebfe7e8e13d64567029bc6c3bb00a4fe02f227ee09980c5b8ae176602b822d7",
+    "source_git_blob": "f4db6bea771dcdefd9e29879238f8f0d14c26711",
+    "code_sha256": "8146bf54fcb2a778451ae4a71348b588e15dac9cd72ac49293de5c261edf1ad5",
+    "negative_word_offsets": [
+      44
+    ],
+    "abs_offsets": [
+      "D_3AE29",
+      "D_3AFE0"
+    ],
+    "named_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        12,
+        "R_MIPS_HI16",
+        "D_3AE29"
+      ],
+      [
+        28,
+        "R_MIPS_LO16",
+        "D_3AE29"
+      ],
+      [
+        40,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        56,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ]
+    ],
+    "effective_relocations": [
+      [
+        0,
+        "R_MIPS_HI16",
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        "R_MIPS_LO16",
+        "D_8015C5C8_15D1C8"
+      ]
+    ],
+    "drop_abs": [
+      [
+        12,
+        "R_MIPS_HI16",
+        "D_3AE29"
+      ],
+      [
+        28,
+        "R_MIPS_LO16",
+        "D_3AE29"
+      ],
+      [
+        40,
+        "R_MIPS_HI16",
+        "D_3AFE0"
+      ],
+      [
+        56,
+        "R_MIPS_LO16",
+        "D_3AFE0"
+      ]
+    ],
+    "relocation_count": 6,
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "include_dir": "decomp/research/warp276six_20261210/sources/func_80037470_38070",
+    "headers_sha256": {}
+  }
+]

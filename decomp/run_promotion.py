@@ -80,6 +80,9 @@ def run_single_region_trial(
     uv: str,
     jobs: int,
 ) -> dict:
+    if namespace == "warp276six_20261210":
+        from decomp.research.warp276six_20261210 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "warp_literal_pools_20261205":
         from decomp.research.warp_literal_pools_20261205 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -438,6 +441,13 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    warp276 = args.namespace == "warp276six_20261210"
+    if warp276:
+        from decomp.research.warp276six_20261210 import adapter as warp276_adapter
+        if not (args.batch_id == args.namespace and args.research_dir == warp276_adapter.RESEARCH_DIR
+                and args.base_commit == warp276_adapter.rv.BASE and args.usa_snapshot and args.usa_pristine
+                and not args.jp_snapshot and not args.jp_pristine):
+            parser.error("six warp rows require the fixed published USA predecessor only")
     warp_dual_reference = args.namespace == "warp_literal_pools_20261205"
     if warp_dual_reference:
         from decomp.research.warp_literal_pools_20261205 import adapter
@@ -535,7 +545,7 @@ def main() -> None:
             "proof": proof_rel,
             "sdk_flags": sdk_flags,
         }
-        if cutscene_dual_reference or warp_dual_reference or (args.namespace == "neighbor200" and region == "japan_0"):
+        if cutscene_dual_reference or warp_dual_reference or warp276 or (args.namespace == "neighbor200" and region == "japan_0"):
             entry[region].update(relocs_before=proof["semantic_relocations_before"],
                                  relocs_after=proof["semantic_relocations_after"],
                                  relocation_sha=proof["semantic_relocation_sha256"])

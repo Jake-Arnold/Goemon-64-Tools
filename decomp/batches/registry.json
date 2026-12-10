@@ -9199,6 +9199,25 @@
         "relocs_after": 82118,
         "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
       }
+    },
+    {
+      "id": "warp276six_20261210",
+      "namespace": "warp276six_20261210",
+      "research_dir": "research/warp276six_20261210",
+      "base_commit": "087292eabca4bc74ab3e8f3f44346dd17378b561",
+      "usa": {
+        "added": 6,
+        "bytes": 860,
+        "manifest_sha256": "f33aa5d6ed9037acaad43aabedea45158f15791381faf34184d24992d21d136e",
+        "prior_elf_sha256": "8f6ac860ea5f4fc963ceb6b8060a9a4a2c0fc5e25c62cdfa161ed02162be166c",
+        "elf_sha256": "1d7bc834c56c76bc6f80b055388c35075a3fec8a70c2637322992e1dff6d27d1",
+        "guarded_abs": [],
+        "proof": "results/usa_warp276six_20261210_g2_20261210.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82073,
+        "relocation_sha": "8f0ffcca06ae1cd1a49dff4545fe0d318ae14e5a153b041a257bd42c4d43a572"
+      }
     }
   ],
   "frozen_usa_before_registry": {
