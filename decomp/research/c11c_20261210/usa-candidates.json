@@ -1,0 +1,80 @@
+[
+  {
+    "name": "func_8000B51C_C11C",
+    "region": "usa",
+    "owner": "BEA0.s",
+    "vma": 2147530012,
+    "rom_offset": 49436,
+    "original_bytes": 92,
+    "code_sha256": "d9200caeb40dac1604900bfaaf9df0bf5ec57f1dc5e2ea8a8a17e4975d56fd72",
+    "source": "source/candidate.c",
+    "negative_source": "source/negative.c",
+    "source_sha256": "15a216d9ecfcd902a852ff55fdbc5fda150655d67385de58a50be9a9c1faef18",
+    "negative_sha256": "4de17bb149de49838439504436a65fe8b0ab162c13d6d944dde8791dac5c43bb",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/c11c_20261210/source",
+    "headers_sha256": {
+      "m2c_types.h": "8782495fc80d57ceb8e6de8a9839c238b9f4bdf887c052b9ced5cb4665a3071b"
+    },
+    "relocation_count": 6,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8015C5D8_15D1D8"
+      ],
+      [
+        4,
+        6,
+        "D_8015C5D8_15D1D8"
+      ],
+      [
+        36,
+        5,
+        "D_801FC604_5B8514"
+      ],
+      [
+        40,
+        4,
+        "func_801E5274"
+      ],
+      [
+        44,
+        6,
+        "D_801FC604_5B8514"
+      ],
+      [
+        56,
+        4,
+        "func_8000B578_C178"
+      ]
+    ],
+    "negative_first_difference": 28,
+    "raw_text_sha256": "faf87d64b986d554f390307dbc53b67c3a7440616441d553d8b3d8f244791f05"
+  }
+]

@@ -333,6 +333,11 @@ def run_single_region_trial(
         else:
             if donor4:
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "c11c_20261210" and region == "usa":
+                from decomp.research.c11c_20261210 import inherited_label as c11c
+                if base_commit != c11c.BASE or expected_prior_elf != c11c.ELF:
+                    raise ValueError("Wrong C11C base")
+                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=c11c.restore)
             elif namespace == "gfxcallback2_20261210" and region == "usa":
                 from decomp.research.gfxcallback2_20261210 import inherited_label as callers
                 callers.scope(region,resolved_rows,base_commit,expected_prior_elf)

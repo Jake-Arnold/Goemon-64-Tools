@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 10 December 2026: USA countdown dispatcher
+
+The 92-byte C11C routine counts down a timer, then advances only when its readiness check returns zero. The native source from #299 preserves all six named relocations; its changed-source control fails. The exact #370 predecessor and both USA ROM forms were verified. The original absolute call alias type is preserved without changing code or relocations. [Evidence and replay](research/c11c_20261210/README.md).
+
+USA: **4,899 C / 534,308 bytes / 2,464 ASM**. Japan-0 unchanged: **4,916 C / 538,792 bytes / 2,460 ASM**. Investigate the next routine it calls, without assuming a Japanese counterpart.
+
 ## 10 December 2026: fade, scale and movement callback
 
 The initializer from #369 registers this 440-byte per-frame callback. It updates opacity, steps the scale toward its target and moves the render object. The frozen USA implementation also matched Japan-0 on its first comparison after swapping the original regional symbol names. Each callback retains all five named relocations. Its wrong-opacity control fails in both regions. The expanded and recompressed retail images are byte-exact; no unrelated functions changed ownership. See the [sources and private replay procedure](research/gfxcallback2_20261210/README.md).
