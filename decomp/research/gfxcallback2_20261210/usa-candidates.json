@@ -1,0 +1,73 @@
+[
+  {
+    "name": "func_80210CA0_6986A0",
+    "region": "usa",
+    "owner": "694CA0.s",
+    "vma": 2149649568,
+    "rom_offset": 6915744,
+    "original_bytes": 440,
+    "code_sha256": "2b937b99d036905472c8d36f7bf3083f56cff32766359edb2f4738f58ea7fcac",
+    "source": "sources/usa/func_80210CA0_6986A0/candidate.c",
+    "negative_source": "sources/usa/func_80210CA0_6986A0/negative.c",
+    "source_sha256": "52d80424559672e3e4e5f51e30a61b437bd6e19be998964519e6cef49e64c2a9",
+    "negative_sha256": "747dd17a68b4b311297b871e8212dd723e05d459cfbaee54a4c743895afd20ab",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/gfxcallback2_20261210",
+    "headers_sha256": {},
+    "relocation_count": 5,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        132,
+        4,
+        "func_80211224_698C24"
+      ],
+      [
+        140,
+        4,
+        "func_802110E8_698AE8"
+      ],
+      [
+        180,
+        4,
+        "func_802110FC_698AFC"
+      ],
+      [
+        192,
+        5,
+        "D_80215120_69CB20"
+      ],
+      [
+        196,
+        6,
+        "D_80215120_69CB20"
+      ]
+    ],
+    "negative_first_difference": 120,
+    "raw_text_sha256": "9610cb820054de7cc2d1f67e666307c30aa77349fb7d1de8bed9a463fd4c7b81"
+  }
+]

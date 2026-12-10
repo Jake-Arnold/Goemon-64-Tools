@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 10 December 2026: fade, scale and movement callback
+
+The initializer from #369 registers this 440-byte per-frame callback. It updates opacity, steps the scale toward its target and moves the render object. The frozen USA implementation also matched Japan-0 on its first comparison after swapping the original regional symbol names. Each callback retains all five named relocations. Its wrong-opacity control fails in both regions. The expanded and recompressed retail images are byte-exact; no unrelated functions changed ownership. See the [sources and private replay procedure](research/gfxcallback2_20261210/README.md).
+
+USA: **4,898 C / 534,216 bytes / 2,465 ASM**. Japan-0: **4,916 C / 538,792 bytes / 2,460 ASM**.
+
 ## 10 December 2026: display-setup callers in both regions
 
 Two original routines in each region now compile natively: the 260-byte graphics initializer and 144-byte opacity setter that call the display-list builders from #368. Both USA and Japan-0 expanded and recompressed retail ROMs remain byte-for-byte identical. Each regional initializer retains its own original asset reference and addend; the four ownership changes are the only new matches. See the [source, controls and replay instructions](research/gfxcall4_20261210/README.md).

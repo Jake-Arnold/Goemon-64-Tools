@@ -9148,6 +9148,38 @@
         "relocs_after": 80686,
         "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
       }
+    },
+    {
+      "id": "gfxcallback2_20261210",
+      "namespace": "gfxcallback2_20261210",
+      "base_commit": "8c6c69c1fc422cd116a3e73e20bf84a680b9a1c2",
+      "research_dir": "research/gfxcallback2_20261210",
+      "usa": {
+        "added": 1,
+        "bytes": 440,
+        "manifest_sha256": "fabe66081bedec0477f8858b1216a8fb0548365cf1068c9b24b83cccac21cd2d",
+        "prior_elf_sha256": "a9a71931495b9a1cabe181815a1464ce6c0a4d7512762a7cdf906f87d5ac5856",
+        "elf_sha256": "85c03874e132c3c08f60c45619bcd60a1ac27e690e793d96d7696e861375595c",
+        "guarded_abs": [],
+        "proof": "results/usa_gfxcallback2_20261210_g2_20261210.json",
+        "sdk_flags": {},
+        "relocs_before": 82118,
+        "relocs_after": 82118,
+        "relocation_sha": "39ae32e5adb67e56d7c70f36527c112c2313500e89f0bae4e5eefff003438e75"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 440,
+        "manifest_sha256": "0b071c1248a6655b26b4abfd6f21bfb76f5d2b16a72fdcc2c7af47dcf85b87c5",
+        "prior_elf_sha256": "433a55f8a8370fa82ac1e30fc65fccc4bfe9d68575a8adc81342090eb01d97e3",
+        "elf_sha256": "8a0a0e199a1c5874aa14b4a4709028ee25471206c26bafebfaac8872fd2b51f0",
+        "guarded_abs": [],
+        "proof": "results/japan_0_gfxcallback2_20261210_g2_20261210.json",
+        "sdk_flags": {},
+        "relocs_before": 80686,
+        "relocs_after": 80686,
+        "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
+      }
     }
   ],
   "frozen_usa_before_registry": {
