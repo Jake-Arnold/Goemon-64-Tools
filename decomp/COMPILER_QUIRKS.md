@@ -665,3 +665,16 @@ Fresh exact-IDO replay reproduces the existing numeric small-offset quirk. Six n
 ### 10 December 2026: Ghost Toys regional event-flag callback - NO_NEW_COMPILER_FINDING
 
 A mismatched register after the second flag query traced to the setter's return declaration. Using the already documented signed query / void setter semantics restored the original reload register in the USA; Japan independently reproduced all 140 bytes after regional symbol renaming. Both original owners retained all ten named relocations under stock IDO 5.3 -O2 -mips2. Changing only the second tested flag from 0x19B to 0x19D differs at +0x30 for both. No new metadata or relocation adjustment. See [sources, originals' identities and replay](research/ghostentrance2_20261210/README.md).
+
+### 10 December 2026: File 13 switch-family provenance and alignment - EXISTING_QUIRK_REPRODUCED
+
+Three USA originals 6273B4, 6274D0 and 6275EC matched 852 original text
+bytes with 39 relocations and independently proved 132 pool bytes with
+33 local pointers. The raw IDO object first shifts the next code and table
+12 bytes; the strict scoped link rejects it. Guarded ELF section size
+and original splice input alignment restore the authenticated owner layout
+without changing payload or relocation bytes. The entire 82,106-record
+native link matches the independently assembled original local reference,
+with exactly six named records removed and 39 scoped records added vs
+the ordinary named predecessor. Each changed duration fails at +0x34.
+[Source and proof](research/usa_file13_switch3_20261210/README.md).

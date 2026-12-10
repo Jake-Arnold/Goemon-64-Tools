@@ -1,5 +1,23 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 10 December 2026: three USA File 13 switch callbacks
+
+Three original callbacks now match native IDO: 284 bytes each, 852 in total.
+Each selects a command and duration from the actor's state word and hands
+them to the same next routine, resetting only on state 10. In-game identity
+is not established. Three compiled changed-duration controls and the wrong
+table target were rejected.
+
+The exact #373 predecessor and independently assembled original reference
+preserve both USA ROMs, all original function/global identities and loaded
+section layout. Exactly three ownership changes. The named predecessor
+and the independent native/local reference differ only by six named HI/LO
+records replaced with section references and 33 local table destinations.
+[Source and proof](decomp/research/usa_file13_switch3_20261210/README.md).
+
+USA: **4,909 C / 536,160 bytes / 2,454 ASM**. Japan-0 unchanged:
+**4,917 C / 538,932 bytes / 2,459 ASM**.
+
 ## 10 December 2026: regional Ghost Toys entrance flag callback
 
 File 43 now has native C for the USA and Japan-0 versions of the 140-byte entrance callback. It checks flags 0x19A and 0x19B before setting 0x19C and handing control to the next callback. Both pass whole-ROM G2 on the #372 base, with the same ten original named relocations per function and no new metadata repairs. The frozen US source matched Japan after six regional symbol renames; changing a tested flag breaks both. Physical in-game triggers remain unverified. [Evidence and replay](decomp/research/ghostentrance2_20261210/README.md).

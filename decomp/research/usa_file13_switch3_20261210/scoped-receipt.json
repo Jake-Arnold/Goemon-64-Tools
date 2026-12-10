@@ -1,0 +1,379 @@
+{
+  "status": "PASS_SCOPED_DUAL_REFERENCE_NOT_G2",
+  "compiler_outcome": "EXISTING_QUIRK_REPRODUCED",
+  "mismatch_classes": [
+    "section-local table provenance",
+    "trailing section padding"
+  ],
+  "source_sha256": "90974897d7efdf44692348689994391486eaa6c9bf8b788c5ae593ab27854b7c",
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+  "rom_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+  "upstream_commit": "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee",
+  "compiler_flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "ledger_sha256": "778500c5c369b99507860b7ff7505316b8f2c0821d06031916b74f7566d6e420",
+  "assembler_version": "GNU assembler (GNU Binutils for Ubuntu) 2.45.90.20260125",
+  "linker_version": "GNU ld (GNU Binutils for Ubuntu) 2.45.90.20260125",
+  "native_object_sha256": "ffcece59facc9060892f2caeac576acf00ca6fc4b409f66a89d16c7186e3fd1a",
+  "padding_metadata_bytes_changed": [
+    3127,
+    3167
+  ],
+  "native_code_pool_relocation_bytes_changed": false,
+  "raw_strict_link_rejected_overlap": true,
+  "strict_owner_sizes": {
+    ".text": 255472,
+    ".data": 21632
+  },
+  "strict_owner_payload_sha256": {
+    ".text": "1d4463ddfa36511e85d0f26a6cf4ba614bed884daa3820eb413c2b9a1e4e2f3b",
+    ".data": "4c6999139e37ce05a334ee8304d92105987f5a758039deaef53207849e3a262d"
+  },
+  "exact_object_payload_bytes": {
+    ".text": 852,
+    ".rodata": 132
+  },
+  "exact_object_relocations": {
+    ".text": 39,
+    ".rodata": 33
+  },
+  "strict_owner_relocations": {
+    "local_reference": {
+      ".text": 9554,
+      ".data": 68
+    },
+    "named_reference": {
+      ".text": 9554,
+      ".data": 35
+    }
+  },
+  "relocation_delta": {
+    "removed": [
+      [
+        2149564396,
+        5,
+        "jtbl_8020E9E0_639DC0",
+        2149640672
+      ],
+      [
+        2149564404,
+        6,
+        "jtbl_8020E9E0_639DC0",
+        2149640672
+      ],
+      [
+        2149564680,
+        5,
+        "jtbl_8020EA0C_639DEC",
+        2149640716
+      ],
+      [
+        2149564688,
+        6,
+        "jtbl_8020EA0C_639DEC",
+        2149640716
+      ],
+      [
+        2149564964,
+        5,
+        "jtbl_8020EA38_639E18",
+        2149640760
+      ],
+      [
+        2149564972,
+        6,
+        "jtbl_8020EA38_639E18",
+        2149640760
+      ]
+    ],
+    "added": [
+      [
+        2149564396,
+        5,
+        ".data",
+        2149620304
+      ],
+      [
+        2149564404,
+        6,
+        ".data",
+        2149620304
+      ],
+      [
+        2149564680,
+        5,
+        ".data",
+        2149620304
+      ],
+      [
+        2149564688,
+        6,
+        ".data",
+        2149620304
+      ],
+      [
+        2149564964,
+        5,
+        ".data",
+        2149620304
+      ],
+      [
+        2149564972,
+        6,
+        ".data",
+        2149620304
+      ],
+      [
+        2149640672,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640676,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640680,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640684,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640688,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640692,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640696,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640700,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640704,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640708,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640712,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640716,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640720,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640724,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640728,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640732,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640736,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640740,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640744,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640748,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640752,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640756,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640760,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640764,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640768,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640772,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640776,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640780,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640784,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640788,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640792,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640796,
+        2,
+        ".text",
+        2149364832
+      ],
+      [
+        2149640800,
+        2,
+        ".text",
+        2149364832
+      ]
+    ]
+  },
+  "dropped_function_assembly_markers": [
+    "func_801FBFD4_6273B4.NON_MATCHING",
+    "func_801FC0F0_6274D0.NON_MATCHING",
+    "func_801FC20C_6275EC.NON_MATCHING"
+  ],
+  "table_markers_preserved": true,
+  "negative_controls": {
+    "nonzero_alignment_bytes": [
+      ".text",
+      ".rodata"
+    ],
+    "changed_C_command_durations": {
+      "func_801FBFD4_6273B4": {
+        "status": "rejected",
+        "source_sha256": "c21651eb1fd2ab9b8d89029bca16cd7661e76d645ec71a8ea93288aed8e69834",
+        "first_changed_offset_in_function": 52
+      },
+      "func_801FC0F0_6274D0": {
+        "status": "rejected",
+        "source_sha256": "ec09ae8146ea4136d7bd062b44d010c7b86deac79a3cf9620b07748974311ba0",
+        "first_changed_offset_in_function": 52
+      },
+      "func_801FC20C_6275EC": {
+        "status": "rejected",
+        "source_sha256": "ef193a11e558a17844b16cae62eb1f61400fb7e04d4a64f91a33ca3611b34b94",
+        "first_changed_offset_in_function": 52
+      }
+    },
+    "changed_original_shadow_table_destination": "rejected"
+  },
+  "g2_integration": "NOT_RUN"
+}
