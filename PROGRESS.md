@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 10 December 2026: three display-list builders in both regions
+
+Three sibling routines build an N64 display list with a chosen sub-list and RGBA environment colour; one also disables colour dithering. A frozen template predicted the second USA routine on its first attempt. All six original regional bodies, their named relocations and wrong-source controls passed. The full USA and Japan-0 expanded and recompressed retail ROMs remain byte-exact against #367. No gameplay or visual attribution is claimed.
+
+USA: **4,895 C / 533,372 bytes / 2,468 ASM**. Japan-0: **4,913 C / 537,948 bytes / 2,463 ASM**. Next: apply the held-out method to neighboring original owners; do not count a partial match.
+
+[Source, verification and replay instructions](decomp/research/gfx6_20261210/README.md).
+
 ## 9 December 2026: USA File 59 actor initialisers
 
 Two 136-byte functions initialise the same three resource handles, then
