@@ -1,9 +1,5 @@
 # IDO 5.3 / MIPS matching-C compiler quirks
 
-### C11C function-shaped absolute alias, USA — EXISTING_QUIRK_REPRODUCED (10 December 2026)
-
-The native #299 C11C function retains its six named references and 92 original bytes with stock IDO 5.3 `-O2 -mips2`; the changed source first differs at +0x1C. The whole link first fails on ELF symbol metadata: the directly called original absolute address `func_801E5274` changes from NOTYPE to FUNC. The array declaration variant generates an indirect call and fails (100 B, first code difference +0x1C). The guarded single-byte linked symbol restoration requires the original JAL, linker declaration and authenticated original and predecessor ELF provenance. Code, named relocations, global inventory and both USA ROMs match; no scope is inferred beyond this alias. See [sources and proof](research/c11c_20261210/README.md).
-
 This is a cumulative evidence-led knowledge base for reusable compiler behavior found while matching original Goemon 64 functions. Consult it before variant searches. Record new findings in the same commit as the associated decomp research or promotion, even when a function remains assembly-owned.
 
 ## Per-native-attempt outcome — mandatory (23 November 2026)
@@ -658,3 +654,6 @@ by changing one `st_info` byte. No instructions or relocation records change.
 No new compiler flag or comparator exception is introduced. See the
 [matching source and G2 receipt](research/file22dispatchjp_20261209/README.md).
 
+### C11C function-shaped absolute alias, USA — EXISTING_QUIRK_REPRODUCED (10 December 2026)
+
+The native #299 C11C function retains its six named references and 92 original bytes with stock IDO 5.3 `-O2 -mips2`; the changed source first differs at +0x1C. The whole link first fails on ELF symbol metadata: the directly called original absolute address `func_801E5274` changes from NOTYPE to FUNC. The array declaration variant generates an indirect call and fails (100 B, first code difference +0x1C). The guarded single-byte linked symbol restoration requires the original JAL, linker declaration and authenticated original and predecessor ELF provenance. Code, named relocations, global inventory and both USA ROMs match; no scope is inferred beyond this alias. See [sources and proof](research/c11c_20261210/README.md).

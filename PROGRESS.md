@@ -4,7 +4,7 @@
 
 The 92-byte C11C routine counts down a timer, then advances only when its readiness check returns zero. The native source from #299 preserves all six named relocations; its changed-source control fails. The exact #370 predecessor and both USA ROM forms were verified. The original absolute call alias type is preserved without changing code or relocations. [Evidence and replay](decomp/research/c11c_20261210/README.md).
 
-USA: **4,899 C / 534,308 bytes / 2,464 ASM**. Japan-0 unchanged: **4,916 C / 538,792 bytes / 2,460 ASM**. Investigate the next routine it calls, without assuming a Japanese counterpart.
+USA: **4,899 C / 534,308 bytes / 2,464 ASM**. Japan-0 unchanged: **4,916 C / 538,792 bytes / 2,460 ASM**. Investigate the next routine it calls, without assuming a Japanese counterpart. The compiler note is appended so historical ledger bytes remain unchanged.
 
 ## 10 December 2026: fade, scale and movement callback
 
