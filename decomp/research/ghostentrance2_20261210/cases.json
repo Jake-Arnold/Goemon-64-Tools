@@ -1,0 +1,18 @@
+{
+  "sources/usa/func_08006490_6F9970/candidate": {
+    "name": "func_08006490_6F9970",
+    "owner": "file_43.s"
+  },
+  "sources/usa/func_08006490_6F9970/negative": {
+    "name": "func_08006490_6F9970",
+    "owner": "file_43.s"
+  },
+  "sources/japan_0/func_080063B4_6FDF44/candidate": {
+    "name": "func_080063B4_6FDF44",
+    "owner": "6F7B90.s"
+  },
+  "sources/japan_0/func_080063B4_6FDF44/negative": {
+    "name": "func_080063B4_6FDF44",
+    "owner": "6F7B90.s"
+  }
+}

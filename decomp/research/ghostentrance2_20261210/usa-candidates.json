@@ -1,0 +1,98 @@
+[
+  {
+    "name": "func_08006490_6F9970",
+    "region": "usa",
+    "owner": "file_43.s",
+    "vma": 134243472,
+    "rom_offset": 7313776,
+    "original_bytes": 140,
+    "code_sha256": "c96aa2507f3322508dafcfd47894d90cd26ec626b6ec4b304d0d2252a53d19e0",
+    "source": "sources/usa/func_08006490_6F9970/candidate.c",
+    "negative_source": "sources/usa/func_08006490_6F9970/negative.c",
+    "source_sha256": "66058b1557b0a2e13208bf491f505de2bbd59ae0b76988e94605c31c05f0a398",
+    "negative_sha256": "c7b6f2c18945b322b8f88ba8dbc3c599430008e5badfe3bffa167ac506866397",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/ghostentrance2_20261210",
+    "headers_sha256": {},
+    "relocation_count": 10,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "func_800240DC_24CDC"
+      ],
+      [
+        16,
+        6,
+        "func_800240DC_24CDC"
+      ],
+      [
+        56,
+        5,
+        "func_80024038_24C38"
+      ],
+      [
+        60,
+        6,
+        "func_80024038_24C38"
+      ],
+      [
+        76,
+        5,
+        "func_80038B98_39798"
+      ],
+      [
+        80,
+        6,
+        "func_80038B98_39798"
+      ],
+      [
+        104,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        108,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        112,
+        5,
+        "func_0800651C_6F99FC"
+      ],
+      [
+        120,
+        6,
+        "func_0800651C_6F99FC"
+      ]
+    ],
+    "negative_first_difference": 48,
+    "raw_text_sha256": "c3bf9d12a85cbda11b1347a179c93d4c3275f80ea7d4ed66246c0938b489e618"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "func_080063B4_6FDF44",
+    "region": "japan_0",
+    "owner": "6F7B90.s",
+    "vma": 134243252,
+    "rom_offset": 7331652,
+    "original_bytes": 140,
+    "code_sha256": "6cee7e0c70ed3fbaedc735c6ee8aaa0783b8053d86fb731e1fe2db17e04253ab",
+    "source": "sources/japan_0/func_080063B4_6FDF44/candidate.c",
+    "negative_source": "sources/japan_0/func_080063B4_6FDF44/negative.c",
+    "source_sha256": "214637876a9d831b01f654326dac30754994d92059300d56067bbcbfacc9eb4b",
+    "negative_sha256": "39d41caccb160a55ed1636d5cdbe016ec0d1889fb0d403ab003304757255d64b",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/ghostentrance2_20261210",
+    "headers_sha256": {},
+    "relocation_count": 10,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "func_80023D9C_2499C"
+      ],
+      [
+        16,
+        6,
+        "func_80023D9C_2499C"
+      ],
+      [
+        56,
+        5,
+        "func_80023CF8_248F8"
+      ],
+      [
+        60,
+        6,
+        "func_80023CF8_248F8"
+      ],
+      [
+        76,
+        5,
+        "func_80038808_39408"
+      ],
+      [
+        80,
+        6,
+        "func_80038808_39408"
+      ],
+      [
+        104,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        108,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        112,
+        5,
+        "func_08006440_6FDFD0"
+      ],
+      [
+        120,
+        6,
+        "func_08006440_6FDFD0"
+      ]
+    ],
+    "negative_first_difference": 48,
+    "raw_text_sha256": "c3bf9d12a85cbda11b1347a179c93d4c3275f80ea7d4ed66246c0938b489e618"
+  }
+]

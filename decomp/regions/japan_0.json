@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 1897,
-    "accepted_original_C": 4916,
-    "accepted_original_bytes": 538792,
-    "asm_remaining": 2460,
+    "new_original_C": 1898,
+    "accepted_original_C": 4917,
+    "accepted_original_bytes": 538932,
+    "asm_remaining": 2459,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1409,7 +1409,8 @@
       "pemo_callbacks_20261209",
       "gfx6_20261210",
       "gfxcall4_20261210",
-      "gfxcallback2_20261210"
+      "gfxcallback2_20261210",
+      "ghostentrance2_20261210"
     ]
   }
 }

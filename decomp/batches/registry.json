@@ -9218,6 +9218,38 @@
         "relocs_after": 82073,
         "relocation_sha": "8f0ffcca06ae1cd1a49dff4545fe0d318ae14e5a153b041a257bd42c4d43a572"
       }
+    },
+    {
+      "id": "ghostentrance2_20261210",
+      "namespace": "ghostentrance2_20261210",
+      "base_commit": "718345b03e31e11f1d8a8becf9d4d2545db6a9db",
+      "research_dir": "research/ghostentrance2_20261210",
+      "usa": {
+        "added": 1,
+        "bytes": 140,
+        "manifest_sha256": "ce7564146280ea74c9534d9350480a241290efa609e63383ca1412499a7ed7fe",
+        "prior_elf_sha256": "1d7bc834c56c76bc6f80b055388c35075a3fec8a70c2637322992e1dff6d27d1",
+        "elf_sha256": "f7c482f4cf5b61c27edfdb470539daf82ae4395a49d99cac080be35a22bd0fc4",
+        "guarded_abs": [],
+        "proof": "results/usa_ghostentrance2_20261210_g2_20261210.json",
+        "sdk_flags": {},
+        "relocs_before": 82073,
+        "relocs_after": 82073,
+        "relocation_sha": "8f0ffcca06ae1cd1a49dff4545fe0d318ae14e5a153b041a257bd42c4d43a572"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 140,
+        "manifest_sha256": "384dc8179afc2e8e50e9d7d771eb055c692c300e312555c8386a3d7b125d55db",
+        "prior_elf_sha256": "8a0a0e199a1c5874aa14b4a4709028ee25471206c26bafebfaac8872fd2b51f0",
+        "elf_sha256": "1412ac9551e2912d663a076a31166a4749df23280e55cccd73888f3c563ef51a",
+        "guarded_abs": [],
+        "proof": "results/japan_0_ghostentrance2_20261210_g2_20261210.json",
+        "sdk_flags": {},
+        "relocs_before": 80686,
+        "relocs_after": 80686,
+        "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
+      }
     }
   ],
   "frozen_usa_before_registry": {

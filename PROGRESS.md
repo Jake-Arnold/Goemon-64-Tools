@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 10 December 2026: regional Ghost Toys entrance flag callback
+
+File 43 now has native C for the USA and Japan-0 versions of the 140-byte entrance callback. It checks flags 0x19A and 0x19B before setting 0x19C and handing control to the next callback. Both pass whole-ROM G2 on the #372 base, with the same ten original named relocations per function and no new metadata repairs. The frozen US source matched Japan after six regional symbol renames; changing a tested flag breaks both. Physical in-game triggers remain unverified. [Evidence and replay](decomp/research/ghostentrance2_20261210/README.md).
+
+USA: **4,906 C / 535,308 bytes / 2,457 ASM**. Japan-0: **4,917 C / 538,932 bytes / 2,459 ASM**. Next: use these canonical predecessors for the next original-owner family; preserve the five absolute-offset research candidates separately.
+
 ## 10 December 2026: reuse six USA warp/transition sources from #276
 
 All six old research sources (860 original bytes) compile byte-exact under original IDO. The three full USA links on published #371 preserve 32 MiB expanded and 16 MiB retail, all 7,376 functions and 26,714 globals. Only six assembly markers disappear. The original named link contains 82,118 relocations; both independently numeric assembly and compiled C contain the same 82,073, differing only in the 45 authenticated generated field-offset operands from #276. All six native negatives and six host behavior negatives fail as intended. Not new discoveries, no game test and no Japan ownership changes. Next: ordinary validated CI/publication; consider another USA family only against its verified predecessor.
