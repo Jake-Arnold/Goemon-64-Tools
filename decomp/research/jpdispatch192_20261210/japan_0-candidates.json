@@ -1,0 +1,98 @@
+[
+  {
+    "name": "func_080012AC_6B51AC",
+    "region": "japan_0",
+    "owner": "6B3F00.s",
+    "vma": 134222508,
+    "rom_offset": 7033260,
+    "original_bytes": 192,
+    "code_sha256": "6b4ade8f95aa6eba178ddca360e25d4ce327281e9b699e68cccbd5e59eee9ed4",
+    "source": "sources/japan_0/func_080012AC_6B51AC/candidate.c",
+    "negative_source": "sources/japan_0/func_080012AC_6B51AC/negative.c",
+    "source_sha256": "466760dc9171ee9a2d2a18c4a5e22c977abbbf7c87561131db83c645ef4c62a9",
+    "negative_sha256": "d778f06475a5e0d17c644f520a55f747adba66095821481febf2c4d9ea900e67",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpdispatch192_20261210",
+    "headers_sha256": {},
+    "relocation_count": 10,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8005B424"
+      ],
+      [
+        4,
+        6,
+        "D_8005B424"
+      ],
+      [
+        32,
+        5,
+        "func_801FF4E4_5BB4B4"
+      ],
+      [
+        44,
+        5,
+        "func_801FF4E4_5BB4B4"
+      ],
+      [
+        52,
+        5,
+        "func_80226A3C_5E1FCC"
+      ],
+      [
+        56,
+        5,
+        "func_801FF4E4_5BB4B4"
+      ],
+      [
+        60,
+        6,
+        "func_801FF4E4_5BB4B4"
+      ],
+      [
+        84,
+        6,
+        "func_801FF4E4_5BB4B4"
+      ],
+      [
+        108,
+        6,
+        "func_801FF4E4_5BB4B4"
+      ],
+      [
+        136,
+        6,
+        "func_80226A3C_5E1FCC"
+      ]
+    ],
+    "negative_first_difference": 64,
+    "raw_text_sha256": "33f13c287b0bd143c32ede08e2a261885ff2fac8e5322e3cb82a30f41203f90b"
+  }
+]

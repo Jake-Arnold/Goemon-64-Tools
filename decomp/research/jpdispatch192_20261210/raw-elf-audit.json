@@ -1,0 +1,12 @@
+{
+  "all_retained_linked_words_equal": true,
+  "allocated_sections": 1125,
+  "global_weak_after": 38877,
+  "global_weak_before": 38878,
+  "normalized_raw_graph_with_words_sha256": "53dbc8503d306ad546dd13d7343446f97f7bf5fa711e336015c7f121f58557fc",
+  "preserved_original_incoming_hilo": 2,
+  "program_headers": 1118,
+  "relocations_after": 80682,
+  "relocations_before": 80686,
+  "removed_internal_pc16": 4
+}

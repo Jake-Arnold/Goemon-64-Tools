@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 10 December 2026: Japan-0 File 27 dispatcher (192 B)
+
+`func_080012AC_6B51AC` now reproduces both original Japanese images (expanded and retail). The US counterpart was already native. Four internal PC16 records resolve in C; the return label and both incoming File 14 references stay intact. Independently assembled local and global originals, changed-command, wrong-label and missing-label tests distinguish the valid link. [Source, limitations and replay](decomp/research/jpdispatch192_20261210/README.md).
+
+USA unchanged: **4,909 C / 536,160 B / 2,454 ASM**. Japan-0: **4,918 C / 539,124 B / 2,458 ASM**. Use the resulting JP ELF as the predecessor for the next JP batch; only a verified merge and post-merge artifact count as publication.
+
 ## 10 December 2026: three USA File 13 switch callbacks
 
 Three original callbacks now match native IDO: 284 bytes each, 852 in total.
