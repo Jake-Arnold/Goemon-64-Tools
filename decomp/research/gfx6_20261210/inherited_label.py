@@ -28,6 +28,10 @@ def restore(elf,pristine,prior,doc):
     scope("usa",doc["functions"],BASE,previous.actor.sha(prior))
     root=Path(__file__).resolve().parents[2]
     published(root)
+    return restore_proven_labels(elf,pristine,prior,root)
+
+def restore_proven_labels(elf,pristine,prior,root):
+    """Restore only the already proven original labels in the File 32/35/59 chain."""
     actor = previous.actor
     rows, _ = previous._published(root)
     owners = actor.checked(root, rows)

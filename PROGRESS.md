@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 10 December 2026: display-setup callers in both regions
+
+Two original routines in each region now compile natively: the 260-byte graphics initializer and 144-byte opacity setter that call the display-list builders from #368. Both USA and Japan-0 expanded and recompressed retail ROMs remain byte-for-byte identical. Each regional initializer retains its own original asset reference and addend; the four ownership changes are the only new matches. See the [source, controls and replay instructions](decomp/research/gfxcall4_20261210/README.md).
+
+USA: **4,897 C / 533,776 bytes / 2,466 ASM**. Japan-0: **4,915 C / 538,352 bytes / 2,461 ASM**. The related 440-byte update callback is not included.
+
 ## 10 December 2026: three display-list builders in both regions
 
 Three sibling routines build an N64 display list with a chosen sub-list and RGBA environment colour; one also disables colour dithering. A frozen template predicted the second USA routine on its first attempt. All six original regional bodies, their named relocations and wrong-source controls passed. The full USA and Japan-0 expanded and recompressed retail ROMs remain byte-exact against #367. No gameplay or visual attribution is claimed.
