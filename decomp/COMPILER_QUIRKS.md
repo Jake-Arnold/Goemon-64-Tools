@@ -678,3 +678,7 @@ native link matches the independently assembled original local reference,
 with exactly six named records removed and 39 scoped records added vs
 the ordinary named predecessor. Each changed duration fails at +0x34.
 [Source and proof](research/usa_file13_switch3_20261210/README.md).
+
+### 10 December 2026: JP File 27 exported dispatcher return - EXISTING_QUIRK_REPRODUCED
+
+Stock IDO resolves four internal branches to the return instruction in `func_080012AC_6B51AC`, while original File 14 still takes that instruction's address. The original complete named graph and the independent local-branch assembly establish the exact four PC16 differences. A section-relative global at +0xB4 preserves both incoming references without changing instructions, adding bytes, or rewriting a relocation. An omitted or moved label and a changed command are rejected. [Original and native proof](research/jpdispatch192_20261210/README.md).
