@@ -9250,6 +9250,25 @@
         "relocs_after": 80686,
         "relocation_sha": "283a9d05400c7c6ea75a8ca95d473ad10835a291d66a72247674ed44edec69d0"
       }
+    },
+    {
+      "id": "usa_file13_switch3_20261210",
+      "namespace": "usa_file13_switch3_20261210",
+      "research_dir": "research/usa_file13_switch3_20261210",
+      "base_commit": "3bb89e8a08e5fdf4b1013fddc7ccb64cdc4f9013",
+      "usa": {
+        "added": 3,
+        "bytes": 852,
+        "manifest_sha256": "ecf62dbf812e1ae618e97992cfb4f78b63cfe20436546b1ca9c150f9cfa26f9e",
+        "prior_elf_sha256": "f7c482f4cf5b61c27edfdb470539daf82ae4395a49d99cac080be35a22bd0fc4",
+        "elf_sha256": "3a1668685ea626d20a1e46a53103fcbbb8514a0257749364354e09a5119b0214",
+        "guarded_abs": [],
+        "proof": "results/usa_usa_file13_switch3_20261210_g2_20261210.json",
+        "sdk_flags": {},
+        "relocs_before": 82073,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {

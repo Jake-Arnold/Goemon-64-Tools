@@ -86,6 +86,9 @@ def run_single_region_trial(
     if namespace == "warp_literal_pools_20261205":
         from decomp.research.warp_literal_pools_20261205 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "usa_file13_switch3_20261210":
+        from decomp.research.usa_file13_switch3_20261210 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "cutscene17k_dual_ref":
         from decomp.research.cutscene17k_20261204 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf)
@@ -499,6 +502,14 @@ def main() -> None:
                 args.usa_snapshot and args.usa_pristine and args.jp_snapshot and args.jp_pristine and
                 all((bdir / f"{r}-candidates.json").is_file() for r in gfx.SCOPE)):
             parser.error("The six split-region graphics sources require both exact region inputs")
+    file13_dual = args.namespace == "usa_file13_switch3_20261210"
+    if file13_dual:
+        from decomp.research.usa_file13_switch3_20261210 import scope as file13
+        if not (args.batch_id == file13.NAMESPACE and args.research_dir == file13.RESEARCH_DIR
+                and args.base_commit == file13.PUBLISHED_BASE and file13.PUBLISHED_BASE
+                and args.usa_snapshot and args.usa_pristine and not args.jp_snapshot
+                and (bdir / "usa-candidates.json").is_file() and not (bdir / "japan_0-candidates.json").exists()):
+            parser.error("The fixed File 13 adapter requires the verified published USA predecessor and no JP branch")
     cutscene_dual_reference = args.namespace == "cutscene17k_dual_ref"
     if cutscene_dual_reference:
         from decomp.research.cutscene17k_20261204 import adapter
@@ -556,7 +567,7 @@ def main() -> None:
             "proof": proof_rel,
             "sdk_flags": sdk_flags,
         }
-        if cutscene_dual_reference or warp_dual_reference or warp276 or (args.namespace == "neighbor200" and region == "japan_0"):
+        if cutscene_dual_reference or warp_dual_reference or file13_dual or warp276 or (args.namespace == "neighbor200" and region == "japan_0"):
             entry[region].update(relocs_before=proof["semantic_relocations_before"],
                                  relocs_after=proof["semantic_relocations_after"],
                                  relocation_sha=proof["semantic_relocation_sha256"])
