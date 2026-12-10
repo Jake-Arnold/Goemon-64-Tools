@@ -1,0 +1,179 @@
+[
+  {
+    "name": "func_80215EF4_69D5F4",
+    "region": "japan_0",
+    "owner": "699790.s",
+    "vma": 2149670644,
+    "rom_offset": 6936052,
+    "original_bytes": 148,
+    "code_sha256": "484c00cd461a66c3d0a17f1d8d037bf06887dcffc4a5947cc65158824695558c",
+    "source": "sources/japan_0/func_80215EF4_69D5F4/candidate.c",
+    "negative_source": "sources/japan_0/func_80215EF4_69D5F4/negative.c",
+    "source_sha256": "671f391169206ba09d5109c7fcf6598c509d9274b26e01828af355f6be803fdd",
+    "negative_sha256": "76ed6c27ed0eb0ded30a7bd8c7a1bf315dacabfb46a4acfbeddedf81aba06b81",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/gfx6_20261210",
+    "headers_sha256": {},
+    "relocation_count": 3,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_80219630_6A0D30"
+      ],
+      [
+        20,
+        6,
+        "D_80219630_6A0D30"
+      ],
+      [
+        120,
+        4,
+        "osWritebackDCache"
+      ]
+    ]
+  },
+  {
+    "name": "func_80215F88_69D688",
+    "region": "japan_0",
+    "owner": "699790.s",
+    "vma": 2149670792,
+    "rom_offset": 6936200,
+    "original_bytes": 148,
+    "code_sha256": "361c43d1c471bfbd3aa0178b9b0764136287daf27f0420a3570dced5cf43ff44",
+    "source": "sources/japan_0/func_80215F88_69D688/candidate.c",
+    "negative_source": "sources/japan_0/func_80215F88_69D688/negative.c",
+    "source_sha256": "eb06d242ed7faee670ff9e958304734a227e4e7f59d4ab772197dea53f65fdca",
+    "negative_sha256": "7d983c2f72e25f6cf260de61b461010dad6a736d218f79646c3a4649af1b8e0f",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/gfx6_20261210",
+    "headers_sha256": {},
+    "relocation_count": 3,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_802196B8_6A0DB8"
+      ],
+      [
+        20,
+        6,
+        "D_802196B8_6A0DB8"
+      ],
+      [
+        120,
+        4,
+        "osWritebackDCache"
+      ]
+    ]
+  },
+  {
+    "name": "func_8021601C_69D71C",
+    "region": "japan_0",
+    "owner": "699790.s",
+    "vma": 2149670940,
+    "rom_offset": 6936348,
+    "original_bytes": 168,
+    "code_sha256": "ee350187b29e1ade2eedcd675f67732ba8eddccdae83217a6bf944dc192cf369",
+    "source": "sources/japan_0/func_8021601C_69D71C/candidate.c",
+    "negative_source": "sources/japan_0/func_8021601C_69D71C/negative.c",
+    "source_sha256": "edb6b513015f51b6e198d754ecab4cf83fffce50e6068ec28e46f7a500659321",
+    "negative_sha256": "d18d7931ee2fd7b2d1b61377b969ce7c14011f7004b5566824fe1d25651eb730",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/gfx6_20261210",
+    "headers_sha256": {},
+    "relocation_count": 3,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_802194C8_6A0BC8"
+      ],
+      [
+        20,
+        6,
+        "D_802194C8_6A0BC8"
+      ],
+      [
+        140,
+        4,
+        "osWritebackDCache"
+      ]
+    ]
+  }
+]
