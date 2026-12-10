@@ -333,6 +333,10 @@ def run_single_region_trial(
         else:
             if donor4:
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "gfxcallback2_20261210" and region == "usa":
+                from decomp.research.gfxcallback2_20261210 import inherited_label as callers
+                callers.scope(region,resolved_rows,base_commit,expected_prior_elf)
+                finish(region,co,base,w,uv,jobs,d,doc,inline_extra=callers.restore)
             elif namespace == "gfxcall4_20261210" and region == "usa":
                 from decomp.research.gfxcall4_20261210 import inherited_label as callers
                 callers.scope(region,resolved_rows,base_commit,expected_prior_elf)
@@ -451,6 +455,12 @@ def main() -> None:
                 and args.jp_snapshot and args.jp_pristine
                 and all((bdir / f"{r}-candidates.json").is_file() for r in adapter.SCOPE)):
             parser.error("neighbor350 requires both exact original-region inputs")
+    if args.namespace == "gfxcallback2_20261210":
+        from decomp.research.gfxcallback2_20261210 import inherited_label as gfx
+        if not (args.batch_id == args.namespace and args.research_dir == "research/gfxcallback2_20261210" and args.base_commit == gfx.BASE and
+                args.usa_snapshot and args.usa_pristine and args.jp_snapshot and args.jp_pristine and
+                all((bdir / f"{r}-candidates.json").is_file() for r in gfx.SCOPE)):
+            parser.error("The two original regional graphics update-callback sources require both exact region inputs")
     if args.namespace == "gfxcall4_20261210":
         from decomp.research.gfxcall4_20261210 import inherited_label as gfx
         if not (args.batch_id == args.namespace and args.research_dir == "research/gfxcall4_20261210" and args.base_commit == gfx.BASE and

@@ -329,6 +329,10 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "warpdec8b" and region == "usa":
         from .research.warpdec8b_20261208.inherited_label import validate_next_label
         validate_next_label(root, byname.values(), proof)
+    if batch["id"] == batch["namespace"] == "gfxcallback2_20261210":
+        from .research.gfxcallback2_20261210.inherited_label import validate
+        need(all(r in batch for r in ("usa", "japan_0")), "Graphics batch requires both regions")
+        validate(root, fs, proof)
     if batch["id"] == batch["namespace"] == "gfxcall4_20261210":
         from .research.gfxcall4_20261210.inherited_label import validate
         need(all(r in batch for r in ("usa", "japan_0")), "Graphics batch requires both regions")
