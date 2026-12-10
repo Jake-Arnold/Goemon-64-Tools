@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 10 December 2026: reuse six USA warp/transition sources from #276
+
+All six old research sources (860 original bytes) compile byte-exact under original IDO. The three full USA links on published #371 preserve 32 MiB expanded and 16 MiB retail, all 7,376 functions and 26,714 globals. Only six assembly markers disappear. The original named link contains 82,118 relocations; both independently numeric assembly and compiled C contain the same 82,073, differing only in the 45 authenticated generated field-offset operands from #276. All six native negatives and six host behavior negatives fail as intended. Not new discoveries, no game test and no Japan ownership changes. Next: ordinary validated CI/publication; consider another USA family only against its verified predecessor.
+
 ## 10 December 2026: USA countdown dispatcher
 
 The 92-byte C11C routine counts down a timer, then advances only when its readiness check returns zero. The native source from #299 preserves all six named relocations; its changed-source control fails. The exact #370 predecessor and both USA ROM forms were verified. The original absolute call alias type is preserved without changing code or relocations. [Evidence and replay](decomp/research/c11c_20261210/README.md).

@@ -1,0 +1,67 @@
+{
+  "stage": "NATIVE_RESEARCH_REPLAY_ONLY",
+  "source_276": "5f1bbfa0e2a037ccbf6f746725ed408f436274b8",
+  "functions": [
+    {
+      "name": "func_80037000_37C00",
+      "text_bytes": 96,
+      "effective_relocations": 3,
+      "original_named_relocations": 9,
+      "verified_abs_operands": 6,
+      "negative_word_offsets": [
+        28
+      ]
+    },
+    {
+      "name": "func_800370E8_37CE8",
+      "text_bytes": 204,
+      "effective_relocations": 7,
+      "original_named_relocations": 15,
+      "verified_abs_operands": 8,
+      "negative_word_offsets": [
+        56
+      ]
+    },
+    {
+      "name": "func_800371B4_37DB4",
+      "text_bytes": 208,
+      "effective_relocations": 7,
+      "original_named_relocations": 15,
+      "verified_abs_operands": 8,
+      "negative_word_offsets": [
+        56
+      ]
+    },
+    {
+      "name": "func_80037284_37E84",
+      "text_bytes": 100,
+      "effective_relocations": 2,
+      "original_named_relocations": 9,
+      "verified_abs_operands": 7,
+      "negative_word_offsets": [
+        32
+      ]
+    },
+    {
+      "name": "func_8003731C_37F1C",
+      "text_bytes": 192,
+      "effective_relocations": 5,
+      "original_named_relocations": 17,
+      "verified_abs_operands": 12,
+      "negative_word_offsets": [
+        164
+      ]
+    },
+    {
+      "name": "func_80037470_38070",
+      "text_bytes": 60,
+      "effective_relocations": 2,
+      "original_named_relocations": 6,
+      "verified_abs_operands": 4,
+      "negative_word_offsets": [
+        44
+      ]
+    }
+  ],
+  "whole_game_g2": false
+}
