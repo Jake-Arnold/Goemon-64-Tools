@@ -6,7 +6,6 @@ individually; verify the relinked ELF/ROM and the per-source negative separately
 from pathlib import Path
 from hashlib import sha256
 from collections import Counter
-from elftools.elf.elffile import ELFFile
 from decomp import native251_promotion
 # owner, symbol, native extern size, original extent, n raw relocs, active ABS sites, raw text SHA-256, C SHA-256
 C={
@@ -18,6 +17,8 @@ C={
 def req(x,msg):
     if not x:raise ValueError(msg)
 def info(p,name,sym):
+    # Only native ELF replay needs pyelftools; ROM-free receipt checks do not.
+    from elftools.elf.elffile import ELFFile
     with p.open('rb') as f:
         e=ELFFile(f)
         req(e['e_machine']=='EM_MIPS' and e['e_type']=='ET_REL' and e.elfclass==32 and not e.little_endian,'not original MIPS ELF32 BE relocatable')
