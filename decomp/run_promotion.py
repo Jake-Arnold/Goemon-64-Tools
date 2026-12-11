@@ -86,6 +86,9 @@ def run_single_region_trial(
     if namespace == "warp_literal_pools_20261205":
         from decomp.research.warp_literal_pools_20261205 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "jptile332_20261211":
+        from decomp.research.jptile332_20261211 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "jpvm224_20261211":
         from decomp.research.jpvm224_20261211 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -461,6 +464,13 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    tile = "jptile332_20261211"
+    if tile in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / tile:
+        from decomp.research.jptile332_20261211 import adapter as tilemap
+        try:
+            tilemap.cli(args, reg)
+        except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+            parser.error(str(exc))
     if args.namespace == "ghostentrance2_20261210":
         from decomp.research.ghostentrance2_20261210 import inherited as ghost
         if not (args.batch_id == args.namespace and args.research_dir == "research/"+ghost.NAMESPACE

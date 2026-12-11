@@ -1,0 +1,59 @@
+[
+  {
+    "region": "japan_0",
+    "name": "func_801D17F4_6A37D4",
+    "owner": "promo367_006_tail.s",
+    "vma": 2149390324,
+    "rom_offset": 6961108,
+    "original_bytes": 1808,
+    "code_sha256": "51a7ff3b9863ee6bcdae6ca0796934ecf91218ace5d39e48b8b1c892cf1084ae",
+    "source": "sources/japan_0/func_801D17F4_6A37D4/candidate.c",
+    "negative_source": "sources/japan_0/func_801D17F4_6A37D4/negative.c",
+    "source_sha256": "29873e6a83af7aa215c6aa8653ad0c9b90d363c2074a953fcea0c6aa0ec72987",
+    "negative_sha256": "c5b7b721215699e113a8b1d1364e54437a0447ae5e850866f4ca039cba5ab4e5",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jptile332_20261211/sources/japan_0/func_801D17F4_6A37D4",
+    "headers_sha256": {},
+    "relocation_count": 2,
+    "compiler_quirk_outcome": "NEW_REPRODUCIBLE_QUIRK",
+    "ledger_sha256": "f827cdfc3b6f63d504e27f455500030e3766006e9e39c50600243d2e6012980a",
+    "named_text_relocs": [
+      [
+        64,
+        5,
+        "D_801DC74C_6AE72C"
+      ],
+      [
+        76,
+        6,
+        "D_801DC74C_6AE72C"
+      ]
+    ],
+    "origin": "PR #332 (56c6b054bb7303e583b9af2ee4f45d3c1da25fe4); 9 December 442/452 checkpoint and 11 December origin-availability/paired-coordinate reconstruction.",
+    "negative_rejected": true,
+    "pristine_owner": "6A2B70.s"
+  }
+]

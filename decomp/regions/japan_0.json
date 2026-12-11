@@ -1351,10 +1351,10 @@
     "format": "goemon-batch-registry-v1",
     "status": "PASSED_G2_LOCAL",
     "base_original_C": 3019,
-    "new_original_C": 1901,
-    "accepted_original_C": 4920,
-    "accepted_original_bytes": 539420,
-    "asm_remaining": 2456,
+    "new_original_C": 1902,
+    "accepted_original_C": 4921,
+    "accepted_original_bytes": 541228,
+    "asm_remaining": 2455,
     "full_original_elf_identities": 7376,
     "registry": "decomp/batches/registry.json",
     "batches": [
@@ -1413,7 +1413,8 @@
       "ghostentrance2_20261210",
       "jpdispatch192_20261210",
       "jpvm224_20261211",
-      "jpfile25_72_20261211"
+      "jpfile25_72_20261211",
+      "jptile332_20261211"
     ]
   }
 }
