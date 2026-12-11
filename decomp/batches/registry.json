@@ -9324,6 +9324,25 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "jpvm224_20261211",
+      "namespace": "jpvm224_20261211",
+      "base_commit": "9661c5c6f8fa8c1e6350792b2af6b42d22445f18",
+      "research_dir": "research/jpvm224_20261211",
+      "japan_0": {
+        "added": 1,
+        "bytes": 224,
+        "manifest_sha256": "5f30fdb7021ede439de98dfe60e2d6846ec897422ccf1bbe78092e14d55d0914",
+        "prior_elf_sha256": "a9f9838b4e2c21b2e2be5e9aef2aeca6ad70f0e0c4a581cd4ee350c369e13142",
+        "elf_sha256": "19e626bb6b25b9cd029b4d3737fcc4e8ee1e135db9bef0724a78aacc045dd7ce",
+        "guarded_abs": [],
+        "proof": "results/japan_0_jpvm224_20261211_g2_20261211.json",
+        "sdk_flags": {},
+        "relocs_before": 80682,
+        "relocs_after": 80677,
+        "relocation_sha": "801e80c4c011b25433aa23618c2b8ec0aaaccde0ce216c8ed64c1602f5b97889"
+      }
     }
   ],
   "frozen_usa_before_registry": {
