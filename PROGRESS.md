@@ -1,5 +1,10 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 11 December 2026: Japan-0 File 25 lookup wrapper (72 B)
+
+`func_08001228_6B3168` queries the existing routine with the fixed data symbol and selector `0x152`. It normalizes a return of -1 to 0; other results are returned unchanged. Exact expanded and retail ROMs; native and independent local-branch reference agree, all incoming alias references preserved, changed selector rejected. Only one original internal PC16 becomes local; one checked C input symbol restores original ABS NOTYPE without changing code or relocations. Japan-0: **4,920 C / 539,420 B / 2,456 ASM**; USA remains 4,919. [Proof and replay](decomp/research/jpfile25_72_20261211/README.md).
+
+
 ## 11 December 2026: Japan-0 script assignment handler (224 B)
 
 `func_8003D77C_3E37C` now has native matching C. It resolves a script destination, performs arithmetic or assignment, and returns the next script position. The #376-based local promotion runner matched both ROM images, preserved function/global identities, and checked the scoped relocation change against independently assembled original owners. Changed-source and wrong-target controls reject. Japan-0 source projection: **4,919 C / 539,348 B / 2,457 ASM**. USA unchanged: **4,919 C / 539,200 B / 2,444 ASM**. [Evidence and replay](decomp/research/jpvm224_20261211/README.md). Require exact-head CI and verify the merged source archive before calling it published.

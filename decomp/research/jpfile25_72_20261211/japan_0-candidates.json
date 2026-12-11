@@ -1,0 +1,45 @@
+[
+  {
+    "name": "func_08001228_6B3168",
+    "vma": 134222376,
+    "rom_offset": 7025000,
+    "original_bytes": 72,
+    "owner": "asw1kc_052_tail.s",
+    "source": "sources/japan_0/func_08001228_6B3168/candidate.c",
+    "negative_source": "sources/japan_0/func_08001228_6B3168/negative.c",
+    "source_sha256": "1c36b8d6fa12adb6ddb11baaf782b1155bf517d2d8bee49b7a9e89c825eba431",
+    "negative_sha256": "17bab716c458646d9af3ba5291e8862be829303a59bf68f636f47949c62513f1",
+    "region": "japan_0",
+    "code_sha256": "821aafb32f801a5ee2e385184a203da686f38d068aa4b351e4b7ce5e6fa246c6",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpfile25_72_20261211/sources/japan_0/func_08001228_6B3168",
+    "headers_sha256": {
+      "m2c_types.h": "8782495fc80d57ceb8e6de8a9839c238b9f4bdf887c052b9ced5cb4665a3071b"
+    },
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "negative_rejected": true
+  }
+]
