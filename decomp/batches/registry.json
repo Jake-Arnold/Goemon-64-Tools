@@ -9343,6 +9343,30 @@
         "relocs_after": 80677,
         "relocation_sha": "801e80c4c011b25433aa23618c2b8ec0aaaccde0ce216c8ed64c1602f5b97889"
       }
+    },
+    {
+      "id": "jpfile25_72_20261211",
+      "namespace": "jpfile25_72_20261211",
+      "base_commit": "2b513edcd7c64ad839a42e0dc2354edf46836f04",
+      "research_dir": "research/jpfile25_72_20261211",
+      "japan_0": {
+        "added": 1,
+        "bytes": 72,
+        "manifest_sha256": "7c683640c00b4d7c720150bf729a937d29fe9afee08fcc18efea6b6d71127717",
+        "prior_elf_sha256": "19e626bb6b25b9cd029b4d3737fcc4e8ee1e135db9bef0724a78aacc045dd7ce",
+        "elf_sha256": "1b6ccaa1be7aa52f27c08821190601f01e33fed8fa0af8bd11ab277917424008",
+        "guarded_abs": [
+          [
+            "src/jpfile25_72_20261211/func_08001228_6B3168.c.o",
+            "D_A00C980"
+          ]
+        ],
+        "proof": "results/japan_0_jpfile25_72_20261211_g2_20261211.json",
+        "sdk_flags": {},
+        "relocs_before": 80677,
+        "relocs_after": 80676,
+        "relocation_sha": "a91628d7f7f11fa50512a33b2ad6c3c55e618e15431476b8b7392fef07e59d2a"
+      }
     }
   ],
   "frozen_usa_before_registry": {

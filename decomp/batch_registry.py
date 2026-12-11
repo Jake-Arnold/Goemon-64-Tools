@@ -271,6 +271,10 @@ def validate_native_proof(
     if batch["namespace"] == "texload2" and region == "usa":
         from . import texture_loader_mixed1
         texture_loader_mixed1.validate_evidence(fs, proof.get("mixed_texture_loader"))
+    jp_file25_72 = batch["namespace"] == "jpfile25_72_20261211"
+    if jp_file25_72:
+        from .research.jpfile25_72_20261211 import scope as file25
+        file25.check(region, fs, batch, proof, named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     jp_vm224 = batch["namespace"] == "jpvm224_20261211"
     if jp_vm224:
         from .research.jpvm224_20261211 import scope as vm
@@ -424,7 +428,7 @@ def validate_native_proof(
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
     for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
-    if not (cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or warp276):
+    if not (cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276):
         need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
         for k in ("relocations_added", "relocations_removed"):
             need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
