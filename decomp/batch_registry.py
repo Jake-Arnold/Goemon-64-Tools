@@ -343,6 +343,9 @@ def validate_native_proof(
     if batch["id"] == batch["namespace"] == "warpdec8b" and region == "usa":
         from .research.warpdec8b_20261208.inherited_label import validate_next_label
         validate_next_label(root, byname.values(), proof)
+    if batch["namespace"] == "wave1_files11_12_20261211":
+        from .research.wave1_files11_12_20261211 import scope as wave1
+        wave1.validate(root, region, fs, batch, proof)
     if batch["namespace"] == "ghostentrance2_20261210":
         from .research.ghostentrance2_20261210 import inherited as ghost
         ghost.validate(root, region, fs, batch, proof)

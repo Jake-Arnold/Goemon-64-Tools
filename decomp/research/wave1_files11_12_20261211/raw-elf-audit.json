@@ -1,0 +1,20 @@
+{
+  "prior": "3a1668685ea626d20a1e46a53103fcbbb8514a0257749364354e09a5119b0214",
+  "candidate": "182f73ec63f41d1bdb9bd091f742ee645a98595c28bc0c057807c3b97f3ea828",
+  "program_headers": 1097,
+  "allocated_sections": 1105,
+  "raw_relocations": 82106,
+  "raw_relocation_digest": "ac7dcf4c0489bcbe3ff089e54a4878fa18c26e2e5dcc2c3779ec5a00e109feee",
+  "expected_markers_removed": [
+    "func_801CC30C_58821C.NON_MATCHING",
+    "func_801DDC38_599B48.NON_MATCHING",
+    "func_801DE104_59A014.NON_MATCHING",
+    "func_801DEE08_59AD18.NON_MATCHING",
+    "func_801F6424_5B2334.NON_MATCHING",
+    "func_802154FC_5D09CC.NON_MATCHING",
+    "func_802159A4_5D0E74.NON_MATCHING",
+    "func_80215A74_5D0F44.NON_MATCHING",
+    "func_80215B8C_5D105C.NON_MATCHING",
+    "func_80216CE0_5D21B0.NON_MATCHING"
+  ]
+}

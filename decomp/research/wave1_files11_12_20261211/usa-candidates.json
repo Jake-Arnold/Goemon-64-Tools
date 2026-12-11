@@ -1,0 +1,891 @@
+[
+  {
+    "name": "func_801CC30C_58821C",
+    "region": "usa",
+    "owner": "587370.s",
+    "vma": 2149368588,
+    "rom_offset": 5800476,
+    "original_bytes": 280,
+    "code_sha256": "0318111a87db7a309aaee92e49f5f3f6c33306a212c0bafb1a02a541f458274f",
+    "source": "sources/usa/func_801CC30C_58821C/candidate.c",
+    "negative_source": "sources/usa/func_801CC30C_58821C/negative.c",
+    "source_sha256": "33936f7b78b9d7d64059442bafb7c2a5b73ba3afb8b9b1ea95e7b715be218a9a",
+    "negative_sha256": "18b9da69b894a5867e7d1ddf000c8ab6dd71d61f395eefd2703ddc402c68c425",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 16,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        20,
+        4,
+        "func_801CC454_588364"
+      ],
+      [
+        40,
+        5,
+        "D_801FC680_5B8590"
+      ],
+      [
+        44,
+        6,
+        "D_801FC680_5B8590"
+      ],
+      [
+        96,
+        5,
+        "D_8020A7E8_5C66F8"
+      ],
+      [
+        156,
+        6,
+        "D_8020A7E8_5C66F8"
+      ],
+      [
+        164,
+        4,
+        "func_8001D394_1DF94"
+      ],
+      [
+        172,
+        5,
+        "func_801CB824_587734"
+      ],
+      [
+        176,
+        6,
+        "func_801CB824_587734"
+      ],
+      [
+        180,
+        4,
+        "func_80035214_35E14"
+      ],
+      [
+        188,
+        5,
+        "func_801CBACC_5879DC"
+      ],
+      [
+        192,
+        6,
+        "func_801CBACC_5879DC"
+      ],
+      [
+        196,
+        4,
+        "func_80035244_35E44"
+      ],
+      [
+        212,
+        5,
+        "D_800C7AE0"
+      ],
+      [
+        216,
+        6,
+        "D_800C7AE0"
+      ],
+      [
+        236,
+        4,
+        "func_801DACDC_596BEC"
+      ],
+      [
+        252,
+        4,
+        "func_801DACDC_596BEC"
+      ]
+    ],
+    "negative_first_difference": 68,
+    "raw_text_sha256": "984a6c9d81c84227c9352c4213cc0f5fc46fd74b13a1078d1c6bc1a3ff386bf9"
+  },
+  {
+    "name": "func_801DDC38_599B48",
+    "region": "usa",
+    "owner": "587370.s",
+    "vma": 2149440568,
+    "rom_offset": 5872456,
+    "original_bytes": 292,
+    "code_sha256": "e9e834705b7271d36d14c1ca13f8fb8368ce390685037cfdc963c125c1b4a202",
+    "source": "sources/usa/func_801DDC38_599B48/candidate.c",
+    "negative_source": "sources/usa/func_801DDC38_599B48/negative.c",
+    "source_sha256": "695557122a16c45d22d3b9df0a49b36c9d3e7e68c460359742e296bc9fbd414c",
+    "negative_sha256": "afa9007c1d15c57f54a2b9a664e9244e776bd4257952b0bef1133be69aa8d419",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 15,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_801FC61C_5B852C"
+      ],
+      [
+        8,
+        6,
+        "D_801FC61C_5B852C"
+      ],
+      [
+        36,
+        5,
+        "D_800C7DB4"
+      ],
+      [
+        60,
+        6,
+        "D_800C7DB4"
+      ],
+      [
+        64,
+        5,
+        "D_801FC7C4_5B86D4"
+      ],
+      [
+        96,
+        6,
+        "D_801FC7C4_5B86D4"
+      ],
+      [
+        100,
+        4,
+        "func_801E8724_5A4634"
+      ],
+      [
+        108,
+        4,
+        "func_801E3324_59F234"
+      ],
+      [
+        132,
+        4,
+        "func_801DAC7C_596B8C"
+      ],
+      [
+        140,
+        4,
+        "func_801CC454_588364"
+      ],
+      [
+        164,
+        4,
+        "func_801E3C34_59FB44"
+      ],
+      [
+        184,
+        5,
+        "D_800C7DB4"
+      ],
+      [
+        204,
+        6,
+        "D_800C7DB4"
+      ],
+      [
+        240,
+        4,
+        "func_801DACDC_596BEC"
+      ],
+      [
+        252,
+        4,
+        "func_801DD6E0_5995F0"
+      ]
+    ],
+    "negative_first_difference": 124,
+    "raw_text_sha256": "ff90c16a3528f0006c699c71b3526c76c1ebefc7a2203b3f5d718531b8263e56"
+  },
+  {
+    "name": "func_801DE104_59A014",
+    "region": "usa",
+    "owner": "587370.s",
+    "vma": 2149441796,
+    "rom_offset": 5873684,
+    "original_bytes": 240,
+    "code_sha256": "57d3e4312bdb428b41da11884ebb0107cadb91611b13f43cd7f7b4212ca2dea4",
+    "source": "sources/usa/func_801DE104_59A014/candidate.c",
+    "negative_source": "sources/usa/func_801DE104_59A014/negative.c",
+    "source_sha256": "7db1d019230e43a86d7fea844680710ecccff79102af21a2432df4bb60a8b38e",
+    "negative_sha256": "6cbbb608188b288a5e4c3ade4026404d8242b0802c9df6e4a8ef3902bff8c742",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 9,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        16,
+        4,
+        "func_801E5328_5A1238"
+      ],
+      [
+        40,
+        4,
+        "func_801E20A0_59DFB0"
+      ],
+      [
+        52,
+        4,
+        "func_801DACDC_596BEC"
+      ],
+      [
+        72,
+        5,
+        "func_8001B5AC_1C1AC"
+      ],
+      [
+        76,
+        6,
+        "func_8001B5AC_1C1AC"
+      ],
+      [
+        88,
+        4,
+        "func_801E3324_59F234"
+      ],
+      [
+        108,
+        4,
+        "func_801DAC7C_596B8C"
+      ],
+      [
+        196,
+        4,
+        "func_801DACDC_596BEC"
+      ],
+      [
+        212,
+        4,
+        "func_801E3B9C_59FAAC"
+      ]
+    ],
+    "negative_first_difference": 56,
+    "raw_text_sha256": "806fc479ebb70bafc1745847183516dccfbd366bd0a201b5eba843ffb30bcb7c"
+  },
+  {
+    "name": "func_801DEE08_59AD18",
+    "region": "usa",
+    "owner": "587370.s",
+    "vma": 2149445128,
+    "rom_offset": 5877016,
+    "original_bytes": 272,
+    "code_sha256": "5cf54e629f4a90e057e55e8f5dffefc7ee9c5615daa0ecf180c7d54ee8817b0a",
+    "source": "sources/usa/func_801DEE08_59AD18/candidate.c",
+    "negative_source": "sources/usa/func_801DEE08_59AD18/negative.c",
+    "source_sha256": "4131774b04cb34c035f42bf19b12b469b46db42058bd669908c1c5fa03184154",
+    "negative_sha256": "7c70140c15e554c49c83dee91936daef4b8ce4c7a7f65854d0d1ef14f69794d7",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 12,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8020CA6C_5C897C"
+      ],
+      [
+        4,
+        6,
+        "D_8020CA6C_5C897C"
+      ],
+      [
+        32,
+        4,
+        "func_801DD720_599630"
+      ],
+      [
+        60,
+        4,
+        "func_801E3324_59F234"
+      ],
+      [
+        80,
+        4,
+        "func_801DAC7C_596B8C"
+      ],
+      [
+        100,
+        5,
+        "D_8008CCC0_8D8C0"
+      ],
+      [
+        104,
+        6,
+        "D_8008CCC0_8D8C0"
+      ],
+      [
+        144,
+        4,
+        "func_801E3178_59F088"
+      ],
+      [
+        156,
+        4,
+        "func_801DACDC_596BEC"
+      ],
+      [
+        212,
+        4,
+        "func_801E4624_5A0534"
+      ],
+      [
+        228,
+        4,
+        "func_801E1E10_59DD20"
+      ],
+      [
+        244,
+        4,
+        "func_801DACDC_596BEC"
+      ]
+    ],
+    "negative_first_difference": 72,
+    "raw_text_sha256": "8b627a565b760135cab0e961d9b0a5b9b7d6c2edba49e2706250d232e3236332"
+  },
+  {
+    "name": "func_801F6424_5B2334",
+    "region": "usa",
+    "owner": "587370.s",
+    "vma": 2149540900,
+    "rom_offset": 5972788,
+    "original_bytes": 196,
+    "code_sha256": "48d2912fcbdb1247e5fac2ca5c207bb7709d13843b628190ff57c2ff64d2d265",
+    "source": "sources/usa/func_801F6424_5B2334/candidate.c",
+    "negative_source": "sources/usa/func_801F6424_5B2334/negative.c",
+    "source_sha256": "37306dc7e2d0fd7b8454cca7cdf8b6c87951e2daca663fc062f3f1b7efc40c40",
+    "negative_sha256": "f046690c7446487b06a6e2ada2b90a2423adc09301177970fdd44a9c38d7007e",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 9,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        36,
+        5,
+        "func_8001B5AC_1C1AC"
+      ],
+      [
+        40,
+        6,
+        "func_8001B5AC_1C1AC"
+      ],
+      [
+        96,
+        4,
+        "func_801DACDC_596BEC"
+      ],
+      [
+        108,
+        4,
+        "func_801E8964_5A4874"
+      ],
+      [
+        120,
+        5,
+        "D_8015C6AC"
+      ],
+      [
+        124,
+        5,
+        "D_8020448C_5C039C"
+      ],
+      [
+        136,
+        6,
+        "D_8015C6AC"
+      ],
+      [
+        164,
+        6,
+        "D_8020448C_5C039C"
+      ],
+      [
+        168,
+        4,
+        "func_801E8078_5A3F88"
+      ]
+    ],
+    "negative_first_difference": 32,
+    "raw_text_sha256": "2d1fcb1daa2d1fe3c7d09fe805dba4254100724c21d058037ab69719f232a44d"
+  },
+  {
+    "name": "func_802154FC_5D09CC",
+    "region": "usa",
+    "owner": "5C8770.s",
+    "vma": 2149668092,
+    "rom_offset": 6097356,
+    "original_bytes": 712,
+    "code_sha256": "6990c0a0919002652bf9f5a3b76b7759ed204e428121e9de7390da157793eb9c",
+    "source": "sources/usa/func_802154FC_5D09CC/candidate.c",
+    "negative_source": "sources/usa/func_802154FC_5D09CC/negative.c",
+    "source_sha256": "1c01622d80a33ece660a8c8b549527cf8afa7b35509d227634f7383124095223",
+    "negative_sha256": "a1f83edb45f8a89395fa32660de097a2b18f359c29a888adb75d9988a9629ede",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 1,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        576,
+        4,
+        "func_80033A3C_3463C"
+      ]
+    ],
+    "negative_first_difference": 108,
+    "raw_text_sha256": "1e258304bf7585141542cc84d8a87f1d27b11a1d11f5e16f494b6816adaec13b"
+  },
+  {
+    "name": "func_802159A4_5D0E74",
+    "region": "usa",
+    "owner": "5C8770.s",
+    "vma": 2149669284,
+    "rom_offset": 6098548,
+    "original_bytes": 208,
+    "code_sha256": "70bd33207da9e5bff20d51a2ed12a9ffecf56bc008adea15ce38070fc3a56fef",
+    "source": "sources/usa/func_802159A4_5D0E74/candidate.c",
+    "negative_source": "sources/usa/func_802159A4_5D0E74/negative.c",
+    "source_sha256": "bc0651b0647b4d9dc0f5c9f5d27096ec8cd73c9a204f89d57814ac3fb0ef352a",
+    "negative_sha256": "1b6cf7bfb0067568dbb657538ef780a3648316e02aa80c3ca338e129115331c2",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 0,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [],
+    "negative_first_difference": 80,
+    "raw_text_sha256": "70bd33207da9e5bff20d51a2ed12a9ffecf56bc008adea15ce38070fc3a56fef"
+  },
+  {
+    "name": "func_80215A74_5D0F44",
+    "region": "usa",
+    "owner": "5C8770.s",
+    "vma": 2149669492,
+    "rom_offset": 6098756,
+    "original_bytes": 280,
+    "code_sha256": "4ff7ebe9e5d095e3814707d37a8436456feddbb9932efb54c1a5c7df36c35115",
+    "source": "sources/usa/func_80215A74_5D0F44/candidate.c",
+    "negative_source": "sources/usa/func_80215A74_5D0F44/negative.c",
+    "source_sha256": "941b90c711b7316938fcc43209b4b2e5ce9b3a11f3283dee823ef724161412d0",
+    "negative_sha256": "eaf4fc2e60cf02942887ce351a829e32266dcc3f994683a01359b393c13e7811",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 6,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        36,
+        5,
+        "D_8014CCC0_14D8C0"
+      ],
+      [
+        48,
+        6,
+        "D_8014CCC0_14D8C0"
+      ],
+      [
+        208,
+        4,
+        "func_801FA3FC_5B630C"
+      ],
+      [
+        220,
+        5,
+        "D_800BCCC0_BD8C0"
+      ],
+      [
+        224,
+        6,
+        "D_800BCCC0_BD8C0"
+      ],
+      [
+        256,
+        4,
+        "func_80034ED4_35AD4"
+      ]
+    ],
+    "negative_first_difference": 252,
+    "raw_text_sha256": "277dcef85fb0db6d2d9983b8bc8fb48a4e09c6dd19734be9c64400793a8cea81"
+  },
+  {
+    "name": "func_80215B8C_5D105C",
+    "region": "usa",
+    "owner": "5C8770.s",
+    "vma": 2149669772,
+    "rom_offset": 6099036,
+    "original_bytes": 280,
+    "code_sha256": "9fb4be29681983a9bda615743dc852ffa029feb53448d9fa24ee2130a4fe52b5",
+    "source": "sources/usa/func_80215B8C_5D105C/candidate.c",
+    "negative_source": "sources/usa/func_80215B8C_5D105C/negative.c",
+    "source_sha256": "e7415862d7425cdb896c4932487e60522a53ab5dae56297360153a859c25c994",
+    "negative_sha256": "8ca957f1aa4315ba404c2a706be8eec5738a66ae27d41191fa964a3f72a12f56",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 7,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        12,
+        5,
+        "D_800C7B10"
+      ],
+      [
+        16,
+        6,
+        "D_800C7B10"
+      ],
+      [
+        56,
+        5,
+        "D_8008CCC0_8D8C0"
+      ],
+      [
+        60,
+        6,
+        "D_8008CCC0_8D8C0"
+      ],
+      [
+        120,
+        5,
+        "D_8008CCC0_8D8C0"
+      ],
+      [
+        128,
+        6,
+        "D_8008CCC0_8D8C0"
+      ],
+      [
+        256,
+        4,
+        "func_80034ED4_35AD4"
+      ]
+    ],
+    "negative_first_difference": 168,
+    "raw_text_sha256": "e24a52157ac142dfa80e9ca67acb178eeeea34db924749a033ca0e8a66266476"
+  },
+  {
+    "name": "func_80216CE0_5D21B0",
+    "region": "usa",
+    "owner": "5C8770.s",
+    "vma": 2149674208,
+    "rom_offset": 6103472,
+    "original_bytes": 280,
+    "code_sha256": "f375990ad0d118689a77590cf678a6a1408e7674c12f295cd187178d66dd79a6",
+    "source": "sources/usa/func_80216CE0_5D21B0/candidate.c",
+    "negative_source": "sources/usa/func_80216CE0_5D21B0/negative.c",
+    "source_sha256": "c31c50dad0a277399fc23334fdb886438887a7e3082047035b161998af74df4a",
+    "negative_sha256": "e8a1d44be02e001a75df12e06d09e70c5a789789a13cc11d8ef8c64b44f161e9",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/wave1_files11_12_20261211",
+    "headers_sha256": {},
+    "relocation_count": 11,
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "negative_rejected": true,
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_80236988_5F1E58"
+      ],
+      [
+        24,
+        6,
+        "D_80236988_5F1E58"
+      ],
+      [
+        104,
+        4,
+        "func_800141C4_14DC4"
+      ],
+      [
+        128,
+        4,
+        "func_80216640_5D1B10"
+      ],
+      [
+        136,
+        4,
+        "func_80013B14_14714"
+      ],
+      [
+        148,
+        5,
+        "D_80236984_5F1E54"
+      ],
+      [
+        160,
+        6,
+        "D_80236984_5F1E54"
+      ],
+      [
+        176,
+        4,
+        "func_800141C4_14DC4"
+      ],
+      [
+        200,
+        4,
+        "func_80216640_5D1B10"
+      ],
+      [
+        208,
+        4,
+        "func_80013B14_14714"
+      ],
+      [
+        252,
+        4,
+        "func_80014218_14E18"
+      ]
+    ],
+    "negative_first_difference": 224,
+    "raw_text_sha256": "b756913071f089a3c94574f1fa3f78e74dcc348a24433c0a97db37ff3860f4dc"
+  }
+]
