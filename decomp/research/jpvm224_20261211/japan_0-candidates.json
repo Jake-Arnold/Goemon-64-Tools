@@ -1,0 +1,43 @@
+[
+  {
+    "name": "func_8003D77C_3E37C",
+    "vma": 2147735420,
+    "rom_offset": 254844,
+    "original_bytes": 224,
+    "owner": "colabwave125_029_000.s",
+    "source": "sources/japan_0/func_8003D77C_3E37C/candidate.c",
+    "negative_source": "sources/japan_0/func_8003D77C_3E37C/negative.c",
+    "source_sha256": "aac7067af2ecae14c2c7d0fffa3a12e9fa56389a885298e2b0893f0d1f632950",
+    "negative_sha256": "98a86b53fa7c9585fe48d4c875e37639b7b34c69156de389aa82dc9e38f51b72",
+    "region": "japan_0",
+    "code_sha256": "8481a9c83113264350ed3027719710f105f273f3a42652382137d263415ccf0b",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/jpvm224_20261211",
+    "headers_sha256": {},
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "negative_rejected": true
+  }
+]

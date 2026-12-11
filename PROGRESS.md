@@ -1,5 +1,10 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 11 December 2026: Japan-0 script assignment handler (224 B)
+
+`func_8003D77C_3E37C` now has native matching C. It resolves a script destination, performs arithmetic or assignment, and returns the next script position. The #376-based local promotion runner matched both ROM images, preserved function/global identities, and checked the scoped relocation change against independently assembled original owners. Changed-source and wrong-target controls reject. Japan-0 source projection: **4,919 C / 539,348 B / 2,457 ASM**. USA unchanged: **4,919 C / 539,200 B / 2,444 ASM**. [Evidence and replay](decomp/research/jpvm224_20261211/README.md). Require exact-head CI and verify the merged source archive before calling it published.
+
+
 ## 11 December 2026: ten USA Wave 1 File 11/12 native functions
 
 Ten USA functions (3,040 B) pass both original ROM images and all ten changed-source controls on the #375 base. A separate relink reproduced the candidate ELF and preserved all 82,106 original raw relocations. Only the selected ownership markers changed; four original ABS declaration types are scoped to the exact checked objects. No gameplay inference. USA source projection: **4,919 C / 539,200 B / 2,444 ASM**; Japan-0 stays **4,918 C / 539,124 B / 2,458 ASM**. [Proof and replay](decomp/research/wave1_files11_12_20261211/README.md). Next: require full ROM-free CI and verify the merged archive before reporting publication.
