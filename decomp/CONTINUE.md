@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 11 December 2026: Japan-0 File 22, #332
+
+One 1,808-byte renderer follows #378. [Proof, layout and private replay](research/jptile332_20261211/README.md).
+Japan-0: **4,921 C / 541,228 B / 2,455 ASM**, USA unchanged at 4,919.
+Use the verified installed successor ELF `f2bde957eb47b136be2b7ec5dda594d51406cee45b8398d81e607c5c81f0578b`
+and linker `15cb9796dff6762312f733937102155f878ff84a5b047b81af1b4b332d59a9b3`
+for the next Japanese batch. Do not reuse #378 as the next tip or substitute
+the old trial-only paths. Confirm full CI, merge and the new source archive
+before reporting publication. US trial evidence is separate.
+
 ## 11 December 2026: ten USA Wave 1 File 11/12 native functions
 
 Ten USA functions (3,040 B) pass both original ROM images and all ten changed-source controls on the #375 base. A separate relink reproduced the candidate ELF and preserved all 82,106 original raw relocations. Only the selected ownership markers changed; four original ABS declaration types are scoped to the exact checked objects. No gameplay inference. USA source projection: **4,919 C / 539,200 B / 2,444 ASM**; Japan-0 stays **4,918 C / 539,124 B / 2,458 ASM**. [Proof and replay](research/wave1_files11_12_20261211/README.md). Next: require full ROM-free CI and verify the merged archive before reporting publication.

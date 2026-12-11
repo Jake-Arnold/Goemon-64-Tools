@@ -1,5 +1,18 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 11 December 2026: Japan-0 File 22 tile renderer (1,808 B)
+
+The [#332 renderer](decomp/research/jptile332_20261211/README.md) now matches
+452/452 words. Paired origins and a next-coordinate refresh fixed register
+scheduling (NEW_REPRODUCIBLE_QUIRK, JP-TILE332). Two independent #378 trials
+and the durable installed relink reproduced both original Japanese images.
+Both 80,676-record graphs are unchanged. Changing right clipping alters one
+expanded byte at 0x6A38D7. No ABS repairs, new alias rule or zero-tail credit.
+
+Japan-0: **4,921 C / 541,228 B / 2,455 ASM**. USA remains 4,919 C / 539,200 B.
+No gameplay or US promotion claim. The repository's full CI and archive gates
+remain mandatory.
+
 ## 11 December 2026: Japan-0 File 25 lookup wrapper (72 B)
 
 `func_08001228_6B3168` queries the existing routine with the fixed data symbol and selector `0x152`. It normalizes a return of -1 to 0; other results are returned unchanged. Exact expanded and retail ROMs; native and independent local-branch reference agree, all incoming alias references preserved, changed selector rejected. Only one original internal PC16 becomes local; one checked C input symbol restores original ABS NOTYPE without changing code or relocations. Japan-0: **4,920 C / 539,420 B / 2,456 ASM**; USA remains 4,919. [Proof and replay](decomp/research/jpfile25_72_20261211/README.md).

@@ -682,3 +682,17 @@ the ordinary named predecessor. Each changed duration fails at +0x34.
 ### 10 December 2026: JP File 27 exported dispatcher return - EXISTING_QUIRK_REPRODUCED
 
 Stock IDO resolves four internal branches to the return instruction in `func_080012AC_6B51AC`, while original File 14 still takes that instruction's address. The original complete named graph and the independent local-branch assembly establish the exact four PC16 differences. A section-relative global at +0xB4 preserves both incoming references without changing instructions, adding bytes, or rewriting a relocation. An omitted or moved label and a changed command are rejected. [Original and native proof](research/jpdispatch192_20261210/README.md).
+
+### JP-TILE332: File 22 paired row origins — NEW_REPRODUCIBLE_QUIRK (11 December 2026)
+
+At 0x801D17F4 / 0x6A37D4 in Japan-0, 1,808 B, the earlier witness scheduled
+a coordinate copy too early in the masked-row sequence (USA 442/452, first
+difference at word 72). Keeping a redundant next-horizontal-origin refresh
+on the back edge and recomputing the paired origins after the left clip but
+before the right clamp reproduces all 452 words with stock IDO 5.3 -O2 -mips2.
+Grouping the packet writes matters. The 320-to-288 right-edge control instead
+changes one byte at +259 (word 64); HI16/LO16 are unchanged. This is evidence
+for this renderer only, not original source spelling or a general optimisation rule.
+The prior US diagnostic grid exceeded the normal variant limit; no search or
+credit from that grid is part of this bounded Japan-only test. For complete
+flags, source hashes and replay see [the one positive and one negative](research/jptile332_20261211/README.md).

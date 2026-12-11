@@ -271,6 +271,11 @@ def validate_native_proof(
     if batch["namespace"] == "texload2" and region == "usa":
         from . import texture_loader_mixed1
         texture_loader_mixed1.validate_evidence(fs, proof.get("mixed_texture_loader"))
+    if ("jptile332_20261211" in (batch["id"], batch["namespace"])
+            or any(row["name"] == "func_801D17F4_6A37D4" for row in fs)):
+        from .research.jptile332_20261211 import scope as tilemap
+        tilemap.check(root, region, fs, batch, proof,
+                      named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     jp_file25_72 = batch["namespace"] == "jpfile25_72_20261211"
     if jp_file25_72:
         from .research.jpfile25_72_20261211 import scope as file25
