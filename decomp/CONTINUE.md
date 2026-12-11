@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 11 December 2026: ten USA Wave 1 File 11/12 native functions
+
+Ten USA functions (3,040 B) pass both original ROM images and all ten changed-source controls on the #375 base. A separate relink reproduced the candidate ELF and preserved all 82,106 original raw relocations. Only the selected ownership markers changed; four original ABS declaration types are scoped to the exact checked objects. No gameplay inference. USA source projection: **4,919 C / 539,200 B / 2,444 ASM**; Japan-0 stays **4,918 C / 539,124 B / 2,458 ASM**. [Proof and replay](research/wave1_files11_12_20261211/README.md). Next: require full ROM-free CI and verify the merged archive before reporting publication.
+
 ## 10 December 2026: Japan-0 File 27 dispatcher (192 B)
 
 `func_080012AC_6B51AC` now reproduces both original Japanese images (expanded and retail). The US counterpart was already native. Four internal PC16 records resolve in C; the return label and both incoming File 14 references stay intact. Independently assembled local and global originals, changed-command, wrong-label and missing-label tests distinguish the valid link. [Source, limitations and replay](research/jpdispatch192_20261210/README.md).

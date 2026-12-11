@@ -96,6 +96,10 @@ def run_single_region_trial(
         from decomp.research.cutscene17k_20261204 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf)
 
+    if namespace == "wave1_files11_12_20261211":
+        from decomp.research.wave1_files11_12_20261211 import scope as wave1
+        wave1.check_inputs(region, base_commit, expected_prior_elf, manifest_path)
+
     neighbor233 = namespace == "neighbor200"
     neighbor233_mixed = neighbor233 and region == "usa"
     neighbor233_dual = neighbor233 and region == "japan_0"
@@ -342,6 +346,9 @@ def run_single_region_trial(
         else:
             if donor4:
                 finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+            elif namespace == "wave1_files11_12_20261211" and region == "usa":
+                finish(region, co, base, w, uv, jobs, d, doc,
+                       inline_extra=wave1.inherit, guarded_before_link=wave1.before_link)
             elif namespace == "ghostentrance2_20261210" and region == "usa":
                 from decomp.research.ghostentrance2_20261210 import inherited as ghost
                 ghost.check_inputs(manifest_path, base_commit, expected_prior_elf)

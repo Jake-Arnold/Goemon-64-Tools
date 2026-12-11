@@ -9288,6 +9288,42 @@
         "relocs_after": 80682,
         "relocation_sha": "2e882227fd7d86d6b6dfc2afae838071f4c4c0bae8fde4035ff7be3cd7202b39"
       }
+    },
+    {
+      "id": "wave1_files11_12_20261211",
+      "namespace": "wave1_files11_12_20261211",
+      "base_commit": "0587f6f97ee2e2f94331d044daf7c6e1c72a5dab",
+      "research_dir": "research/wave1_files11_12_20261211",
+      "usa": {
+        "added": 10,
+        "bytes": 3040,
+        "manifest_sha256": "368f1a74d4287eed5b1d84c9cfe81fd00e5ad48d295db4f1bf32013e377d2402",
+        "prior_elf_sha256": "3a1668685ea626d20a1e46a53103fcbbb8514a0257749364354e09a5119b0214",
+        "elf_sha256": "182f73ec63f41d1bdb9bd091f742ee645a98595c28bc0c057807c3b97f3ea828",
+        "guarded_abs": [
+          [
+            "build/usa/src/wave1_files11_12_20261211/func_801CC30C_58821C.c.o",
+            "D_800C7AE0"
+          ],
+          [
+            "build/usa/src/wave1_files11_12_20261211/func_801DDC38_599B48.c.o",
+            "D_800C7DB4"
+          ],
+          [
+            "build/usa/src/wave1_files11_12_20261211/func_801F6424_5B2334.c.o",
+            "D_8015C6AC"
+          ],
+          [
+            "build/usa/src/wave1_files11_12_20261211/func_80215B8C_5D105C.c.o",
+            "D_800C7B10"
+          ]
+        ],
+        "proof": "results/usa_wave1_files11_12_20261211_g2_20261211.json",
+        "sdk_flags": {},
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {
