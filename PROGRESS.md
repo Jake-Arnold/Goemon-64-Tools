@@ -1,5 +1,17 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 12 December 2026: Japan-0 transition controllers (1,176 B)
+
+[Three native functions](decomp/research/jp_transition_20261211/README.md)
+cover all 294 words at 3658, 381C and 3C90. Two independent #379 checkouts
+reproduced the same installed link and both original Japanese images.
+Three changed literals failed at their own expected byte. The original
+named graph has 80,676 entries; independently assembled numeric fields and
+native C agree on 80,636. Only 40 individually verified structure-offset
+fixups disappear. The adjacent 412-byte 3AF4 remains assembly.
+
+Japan-0: **4,924 C / 542,404 B / 2,452 ASM**. USA remains 4,919 C / 539,200 B.
+
 ## 11 December 2026: Japan-0 File 22 tile renderer (1,808 B)
 
 The [#332 renderer](decomp/research/jptile332_20261211/README.md) now matches
