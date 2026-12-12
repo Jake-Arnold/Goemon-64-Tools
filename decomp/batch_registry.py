@@ -271,6 +271,14 @@ def validate_native_proof(
     if batch["namespace"] == "texload2" and region == "usa":
         from . import texture_loader_mixed1
         texture_loader_mixed1.validate_evidence(fs, proof.get("mixed_texture_loader"))
+    if ("jpfile23_pak_20261212" in (batch["id"], batch["namespace"])
+            or batch["research_dir"] == "research/jpfile23_pak_20261212"
+            or region == "japan_0" and any(row["name"] in {
+                "func_801D0E4C_6AE6CC", "func_801D0EB0_6AE730", "func_801D0F14_6AE794",
+                "func_801D0FA0_6AE820", "func_801D1024_6AE8A4"} for row in fs)):
+        from .research.jpfile23_pak_20261212 import scope as pak
+        pak.check(root, region, fs, batch, proof,
+                   named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     if ("jpfile12_three_20261212" in (batch["id"], batch["namespace"])
             or batch["research_dir"] == "research/jpfile12_three_20261212"
             or region == "japan_0" and any(row["name"] in {

@@ -1,5 +1,26 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 12 December 2026: five Japan-0 File 23 Pak wrappers (564 B)
+
+[6AE6CC / 6AE730 / 6AE794 / 6AE820 / 6AE8A4](decomp/research/jpfile23_pak_20261212/README.md)
+reuse US operation leads with Japanese slot and byte-gate bindings.
+**JP23-PAK-ADDR: NEW_REPRODUCIBLE_QUIRK**. Stock IDO merged address
+computations when indexing the aggregate directly. Forming the status
+address in a pointer-width unsigned integer recovered the second HI/LO
+pair on the original symbol. Byte offsets, scope and volatile did not;
+a second symbol gave the wrong binding. Native replays reproduced the
+finding without a fixup or metadata exception.
+
+Two independent #382 installations passed ten links each. Both original
+images matched on all positive links, with 80,636 exact raw and named
+records and only five intended marker removals. Each inverted gate failed
+both image comparisons at the expected scope. 29 focused tests and 10,240
+synthetic calls under ASan/UBSan passed. Separately traced both original
+regions' port gates as read-only research; no live test or toolkit change.
+Japan-0 projection: **4,934 C / 544,728 B / 2,442 ASM**. USA unchanged:
+4,919 C / 539,200 B. Require full CI and verified publication before
+counting or using this installed link as the next predecessor.
+
 ## 12 December 2026: three Japan-0 File 12 held-outs (840 B)
 
 [5D6FE0, 5D5D94 and 5D5EAC](decomp/research/jpfile12_three_20261212/README.md)
