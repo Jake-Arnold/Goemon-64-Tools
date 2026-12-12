@@ -709,3 +709,23 @@ compiler witnesses, not evidence the original author wrote empty tests.
 Only the two exact objects using the two untyped absolute labels need the
 existing guarded undefined-symbol restoration. [Controls, object and ROM
 checks](research/jp_transition_20261211/README.md).
+
+### Japan-0 File 23: two address pairs for one Pak block, 12 December 2026
+
+**JP23-PAK-ADDR, NEW_REPRODUCIBLE_QUIRK.** With stock IDO 5.3 and the ordinary
+`-O2 -mips2` flags, directly indexing the status byte and passing the file
+slot from the same aggregate shares the base computation. The result loses
+one HI16/LO16 pair and four code bytes in each of five functions. In the
+original Japan objects, *both* pairs name `D_8016C9E0_16D5E0`: the first
+has addend `0x1A0`, the second zero. The USA donors instead use two labels.
+
+Keep the SDK slot typed. For this ABI only, converting the status-array
+address to a pointer-width unsigned integer *before* adding the port, then
+reading through a byte pointer, preserves the two symbolic address pairs.
+It does not bake in a guest address or alter the relocation table afterwards.
+The cast uses the target's flat address representation; it is not a portable C
+idiom or evidence for the original spelling. Byte offsets, volatile access
+and block scope alone did not solve the observed case; a second status symbol
+produced the wrong relocation binding. Inverted predicates leave the six
+fixups per function intact but differ in one branch byte. [Exact attempts,
+controls and boundaries](research/jpfile23_pak_20261212/README.md).

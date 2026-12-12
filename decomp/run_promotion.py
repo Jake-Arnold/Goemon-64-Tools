@@ -86,6 +86,9 @@ def run_single_region_trial(
     if namespace == "warp_literal_pools_20261205":
         from decomp.research.warp_literal_pools_20261205 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "jpfile23_pak_20261212":
+        from decomp.research.jpfile23_pak_20261212 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "jpfile12_three_20261212":
         from decomp.research.jpfile12_three_20261212 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -473,6 +476,13 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    pak = "jpfile23_pak_20261212"
+    if pak in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / pak:
+        from decomp.research.jpfile23_pak_20261212 import adapter as pak_adapter
+        try:
+            pak_adapter.cli(args, reg)
+        except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+            parser.error(str(exc))
     held = "jpfile12_three_20261212"
     if held in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / held:
         from decomp.research.jpfile12_three_20261212 import adapter as held_three

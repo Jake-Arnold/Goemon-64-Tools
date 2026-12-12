@@ -1,5 +1,22 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 12 December 2026: Japan-0 File 23 Pak wrappers
+
+[Five per-port dispatchers](research/jpfile23_pak_20261212/README.md)
+follow #382 as one two-owner transaction. Japan-0 projection:
+**4,934 C / 544,728 B / 2,442 ASM**, USA unchanged at 4,919 C.
+After CI, merge and source-archive verification, use the installed link:
+
+- ELF: `476e6dba02ec326374c08114385a206ba4eccaf876e6ec41183a0593de257c69`
+- Linker script: `e516dd3a9fc4bbf55705b26351d42ff8f89eb6646de686b54ba4c43c02ab3e78`
+- 7,552 unique active objects: `d4bb01023a1042450d6a26cc9a7af2bc82af4fc51152d732ce75e08a4d3dca14`
+
+Re-resolve 6AE454, 6AE528, 6AE5C0 and 6AE640 in the new prefix, and
+6AE928 in the tail. Keep the 6AE7F8 bridge and 6AE9B4 fallback intact.
+Use JP23-PAK-ADDR only where stock evidence requires both symbolic pairs.
+The two recorded gate bases are research metadata, not a readiness flag
+or permission to access a save. No change to the toolkit.
+
 ## 12 December 2026: Japan-0 File 12 held-outs
 
 [5D6FE0 / 5D5D94 / 5D5EAC](research/jpfile12_three_20261212/README.md)

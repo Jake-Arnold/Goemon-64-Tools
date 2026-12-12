@@ -1,0 +1,798 @@
+{
+  "region": "japan_0",
+  "flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "compiler": "stock IDO 5.3",
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "previous_ledger": "c2328ee4ff0e16d90064f2363307205fb2c53a970e22b2aaaa34a7357a60c969",
+  "ledger_entry": "JP23-PAK-ADDR",
+  "previous_rule": "2026-12-04 regional root symbol plus real field offsets",
+  "targets": [
+    [
+      "func_801D0E4C_6AE6CC",
+      2149387852,
+      7005900
+    ],
+    [
+      "func_801D0EB0_6AE730",
+      2149387952,
+      7006000
+    ],
+    [
+      "func_801D0F14_6AE794",
+      2149388052,
+      7006100
+    ],
+    [
+      "func_801D0FA0_6AE820",
+      2149388192,
+      7006240
+    ],
+    [
+      "func_801D1024_6AE8A4",
+      2149388324,
+      7006372
+    ]
+  ],
+  "cases": [
+    {
+      "variant": "block_scope",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "0780c0f562a1c1e7a01b640a721d8267b60a86a8dd486898a72ba90f3ce2fcc9",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aaaddcf8fdf18ef197fc81c2a67910aaafe74dd678017e15de453998e696f022",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff",
+      "changes": {
+        "source": {
+          "start_line_zero": 4,
+          "remove": 0,
+          "insert": [
+            "        extern File23PakState D_8016C9E0_16D5E0;\n"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "const_status",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "72cda71de95ae6ceb3d52f65216827eec14829e58b2f6735f6283ff6ae759007",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "reject_extra_allocated_section",
+      "extra": [
+        [
+          ".data",
+          16
+        ]
+      ],
+      "changes": {
+        "source": {
+          "start_line_zero": 3,
+          "remove": 1,
+          "insert": [
+            "    static const u8 *const states = D_8016C9E0_16D5E0.status;\n",
+            "\n",
+            "    if (states[port] == 0) {\n"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "diagnostic_status_0",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "0253bf9c87c93c0c5690c9dc2e426e2ac8f4f731d31872570420539ee88aa08b",
+      "header_sha256": "5233b827c45d2f03d14bb515f84f92f7109bc686dfb4cb5c40a0dc4dab9648ed",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 100,
+      "raw_text": "4c2d2d7c2665f746dd3f9d6882d9f1b5d2ea43a73fc8a4987cfa6dc3be329501",
+      "relocations": 6,
+      "first_difference": 12,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        4,
+        5,
+        "file23_status"
+      ],
+      "first_instruction_xor": "0x1a0",
+      "changes": {
+        "source": {
+          "start_line_zero": 3,
+          "remove": 1,
+          "insert": [
+            "    if (file23_status[port] == 0) {\n"
+          ]
+        },
+        "header": {
+          "start_line_zero": 18,
+          "remove": 0,
+          "insert": [
+            "extern u8 file23_status[4];\n"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "diagnostic_status_3",
+      "kind": "candidate",
+      "name": "func_801D0FA0_6AE820",
+      "source_sha256": "1b17840e49386075195d553bdfb326375f00906b3c61af4e03a11b8f65588b05",
+      "header_sha256": "5233b827c45d2f03d14bb515f84f92f7109bc686dfb4cb5c40a0dc4dab9648ed",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 132,
+      "raw_text": "90bbb9924d7d54e7befc1ec35f87be5229d0096445314362d5104a14573e7592",
+      "relocations": 6,
+      "first_difference": 24,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        12,
+        5,
+        "file23_status"
+      ],
+      "first_instruction_xor": "0x1a0",
+      "changes": {
+        "source": {
+          "start_line_zero": 3,
+          "remove": 1,
+          "insert": [
+            "    if (file23_status[port] == 0) {\n"
+          ]
+        },
+        "header": {
+          "start_line_zero": 18,
+          "remove": 0,
+          "insert": [
+            "extern u8 file23_status[4];\n"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "port_address",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "4cf771c20388b9434e6b66dc87389237bf8cf5bc1d49c2ebcfebae69e048cc4e",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NEW_REPRODUCIBLE_QUIRK",
+      "status": "exact_unlinked",
+      "extent": 100,
+      "raw_text": "f8c322e0c8b81c5eee9df70689179d0f783349b3668b2fa42de466f58f0cf335",
+      "relocations": 6,
+      "first_difference": null,
+      "first_relocation_index": null,
+      "changes": {
+        "source": {
+          "start_line_zero": 3,
+          "remove": 1,
+          "insert": [
+            "    if (*(u8 *)((unsigned long)D_8016C9E0_16D5E0.status + port) == 0) {\n"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "scope_disjoint",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "a9f34d8eef8429953e695b8b8ff897b4bb3389f6185c760bbf38881abfe3b0c8",
+      "header_sha256": "6c11cce70b99e71c589edba52a664321de6598308adbc649be616628aed70349",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "compile_error_name_collision",
+      "changes": {
+        "source": {
+          "start_line_zero": 3,
+          "remove": 1,
+          "insert": [
+            "    u8 state;\n",
+            "\n",
+            "    {\n",
+            "        extern File23PakState D_8016C9E0_16D5E0;\n",
+            "        state = D_8016C9E0_16D5E0.status[port];\n",
+            "    }\n",
+            "    if (state == 0) {\n",
+            "        extern File23PakState D_8016C9E0_16D5E0;\n"
+          ]
+        },
+        "header": {
+          "start_line_zero": 17,
+          "remove": 1,
+          "insert": []
+        }
+      }
+    },
+    {
+      "variant": "scope_fixed",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "f54f72b0a3757ec6e8eec774a51fc5d6016bea432d6e26c0229626a432e19216",
+      "header_sha256": "6c11cce70b99e71c589edba52a664321de6598308adbc649be616628aed70349",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "44f7ec4ebe3ce100225f7752e98817fd6d8a6dcc5afd218786120b747a497219",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8400ff",
+      "changes": {
+        "source": {
+          "start_line_zero": 3,
+          "remove": 1,
+          "insert": [
+            "    u8 flag;\n",
+            "\n",
+            "    {\n",
+            "        extern File23PakState D_8016C9E0_16D5E0;\n",
+            "        flag = D_8016C9E0_16D5E0.status[port];\n",
+            "    }\n",
+            "    if (flag == 0) {\n",
+            "        extern File23PakState D_8016C9E0_16D5E0;\n"
+          ]
+        },
+        "header": {
+          "start_line_zero": 17,
+          "remove": 1,
+          "insert": []
+        }
+      }
+    },
+    {
+      "variant": "seed",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "fd489fc3be419e82730a0ef24b2a50a0c86508bf7314e7c7ac91d5d74112d6d4",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aaaddcf8fdf18ef197fc81c2a67910aaafe74dd678017e15de453998e696f022",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff"
+    },
+    {
+      "variant": "seed",
+      "kind": "negative",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "282cf6736bb1da4eee7225f8c62a12f621d1ebb98b8a6976f68eb161cc5a079f",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aef53ec60836d18315aba1a240cf531fa398fc9537f119b8cb19abdf293b5a68",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff"
+    },
+    {
+      "variant": "seed",
+      "kind": "candidate",
+      "name": "func_801D0EB0_6AE730",
+      "source_sha256": "abca36ff817568dda658a0f3ee68d59dd1e0cbbd7d2b068a8c18be36150dc49d",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aaaddcf8fdf18ef197fc81c2a67910aaafe74dd678017e15de453998e696f022",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff"
+    },
+    {
+      "variant": "seed",
+      "kind": "negative",
+      "name": "func_801D0EB0_6AE730",
+      "source_sha256": "eade3492ed116bea8ec0e77e60601df842ebdb8a04386507b44dcf7ce98a07e4",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aef53ec60836d18315aba1a240cf531fa398fc9537f119b8cb19abdf293b5a68",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff"
+    },
+    {
+      "variant": "seed",
+      "kind": "candidate",
+      "name": "func_801D0F14_6AE794",
+      "source_sha256": "92069f2230eb1815dc85a500b1cc07c8fa8f60ca3dafac7b71e2a0d6b0c1df6c",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "47471c45c90c23c29bf92ebdce4425880b0d96a2472d52f3fffb636cafece0a5",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8400ff"
+    },
+    {
+      "variant": "seed",
+      "kind": "negative",
+      "name": "func_801D0F14_6AE794",
+      "source_sha256": "decdfc205b7351770d06756fee01f07f745cffeeaff9b0cefbffcc494d13aa3f",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "93135b27affd14318fb3badbe2b41491f1d06b96c8351286eba065bfb9986438",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8400ff"
+    },
+    {
+      "variant": "seed",
+      "kind": "candidate",
+      "name": "func_801D0FA0_6AE820",
+      "source_sha256": "dd3115b823b50d1ee8bee87f9c20d51ad953f280e5a2026dc52b2a7e681de7c8",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 128,
+      "raw_text": "85d0829057b330e9a5eb1340340bca4ddb1fe9a44328a9e1380cb38cae1a6059",
+      "relocations": 4,
+      "first_difference": 12,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xd0000"
+    },
+    {
+      "variant": "seed",
+      "kind": "negative",
+      "name": "func_801D0FA0_6AE820",
+      "source_sha256": "8fff82e21da9e36291d01a4d4e09a342f58486d0c43fd85291501c9a56f6e23c",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 128,
+      "raw_text": "e32ce14faae1c20f28d0b4b039eb56f66690f7c646a10ef070750c17b46a1fc9",
+      "relocations": 4,
+      "first_difference": 12,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xd0000"
+    },
+    {
+      "variant": "seed",
+      "kind": "candidate",
+      "name": "func_801D1024_6AE8A4",
+      "source_sha256": "a6624c1b28a7bd70ffa6a7c26b9c622524d832f2d3f851158677beb21c093ed2",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 128,
+      "raw_text": "52fb7dc2b44e125f3b4e8a8b383ecdb31dad0f0339a0a41e44b1f0ff1dd6f711",
+      "relocations": 4,
+      "first_difference": 12,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xd0000"
+    },
+    {
+      "variant": "seed",
+      "kind": "negative",
+      "name": "func_801D1024_6AE8A4",
+      "source_sha256": "19827d41cdebba5771f1a7b14b6e8e87a0023dc11a27f3acee04e4dc3c100f58",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 128,
+      "raw_text": "967f607a0a301baca42a549543dd92841399b0cfebdea76b181296efe1eef69b",
+      "relocations": 4,
+      "first_difference": 12,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        12,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xd0000"
+    },
+    {
+      "variant": "slot_pointer",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "84bd527c40fb06551a485a293bbc02ff293a2adb0d873dc2471e6621c8e97159",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aaaddcf8fdf18ef197fc81c2a67910aaafe74dd678017e15de453998e696f022",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff",
+      "changes": {
+        "source": {
+          "start_line_zero": 4,
+          "remove": 1,
+          "insert": [
+            "        return osPfsFileState((OSPfs *)&D_8016C9E0_16D5E0 + port, file, state);\n"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "status",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "4cf771c20388b9434e6b66dc87389237bf8cf5bc1d49c2ebcfebae69e048cc4e",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NEW_REPRODUCIBLE_QUIRK",
+      "status": "exact_unlinked",
+      "extent": 100,
+      "raw_text": "f8c322e0c8b81c5eee9df70689179d0f783349b3668b2fa42de466f58f0cf335",
+      "relocations": 6,
+      "first_difference": null,
+      "first_relocation_index": null
+    },
+    {
+      "variant": "status",
+      "kind": "negative",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "7c01a84f952fade02718e708ac71b37931a8563ef58b82d45889cd620043e5f5",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 100,
+      "raw_text": "1e9aa0a023e32da40ebe5b7c6131442667c0c91ddc944f4662b4bbc4c16dd86b",
+      "relocations": 6,
+      "first_difference": 24,
+      "first_relocation_index": null,
+      "first_instruction_xor": "0x4000000"
+    },
+    {
+      "variant": "status",
+      "kind": "candidate",
+      "name": "func_801D0EB0_6AE730",
+      "source_sha256": "1df5c19392c323c083778749b7fa34bdc2ddae3840e6f412f35dabd37ece72e7",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NEW_REPRODUCIBLE_QUIRK",
+      "status": "exact_unlinked",
+      "extent": 100,
+      "raw_text": "f8c322e0c8b81c5eee9df70689179d0f783349b3668b2fa42de466f58f0cf335",
+      "relocations": 6,
+      "first_difference": null,
+      "first_relocation_index": null
+    },
+    {
+      "variant": "status",
+      "kind": "negative",
+      "name": "func_801D0EB0_6AE730",
+      "source_sha256": "19e3872ddb3ab8e67cdf6f9d1e8f28aedeb56f34e6b9eec6c88fc8c9c763d5da",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 100,
+      "raw_text": "1e9aa0a023e32da40ebe5b7c6131442667c0c91ddc944f4662b4bbc4c16dd86b",
+      "relocations": 6,
+      "first_difference": 24,
+      "first_relocation_index": null,
+      "first_instruction_xor": "0x4000000"
+    },
+    {
+      "variant": "status",
+      "kind": "candidate",
+      "name": "func_801D0F14_6AE794",
+      "source_sha256": "f2bdee7704dc027f039463f7c41c101d50672adc0dd01a7b785955b01cbdd63a",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NEW_REPRODUCIBLE_QUIRK",
+      "status": "exact_unlinked",
+      "extent": 100,
+      "raw_text": "669f917ab79aee76d81ddaaf7753a586f2189e2d407713cdd03f9c17691963c9",
+      "relocations": 6,
+      "first_difference": null,
+      "first_relocation_index": null
+    },
+    {
+      "variant": "status",
+      "kind": "negative",
+      "name": "func_801D0F14_6AE794",
+      "source_sha256": "16cebb3498a7bcf9aeb29c892d52722eef0efa91a43e68e9ffbd8c6ecfd484d2",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 100,
+      "raw_text": "2f1a6a231b0c4d9ef478a2cd7cbd2c01a188557cffedd97c7b371b91d4eba699",
+      "relocations": 6,
+      "first_difference": 24,
+      "first_relocation_index": null,
+      "first_instruction_xor": "0x4000000"
+    },
+    {
+      "variant": "status",
+      "kind": "candidate",
+      "name": "func_801D0FA0_6AE820",
+      "source_sha256": "29df1651a1e6fbacb050f989b97a51727397610fba40a91cab9926bd815fe986",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NEW_REPRODUCIBLE_QUIRK",
+      "status": "exact_unlinked",
+      "extent": 132,
+      "raw_text": "a264f41eaf21703a3e190fe295ee15a5204de8576df077b6009d1f06eb444d9f",
+      "relocations": 6,
+      "first_difference": null,
+      "first_relocation_index": null
+    },
+    {
+      "variant": "status",
+      "kind": "negative",
+      "name": "func_801D0FA0_6AE820",
+      "source_sha256": "26c98cd237326006cb63f4eefa9d6587a3eba6bbe7cae46af4e697c3b9cc5907",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 132,
+      "raw_text": "2498d8c9c272e1db26dc49415dcc14939c07b205f18a07edf82ccb0a3d51bcfd",
+      "relocations": 6,
+      "first_difference": 36,
+      "first_relocation_index": null,
+      "first_instruction_xor": "0x4000000"
+    },
+    {
+      "variant": "status",
+      "kind": "candidate",
+      "name": "func_801D1024_6AE8A4",
+      "source_sha256": "bb8e0f05a2ebf2fd16b3edded1a7f850f2e669cf1a2c6983a49932689bf7c03f",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NEW_REPRODUCIBLE_QUIRK",
+      "status": "exact_unlinked",
+      "extent": 132,
+      "raw_text": "fd135286bada5799da4b5524af873dae37c4894fe6296a88d6d6e61af11a9c16",
+      "relocations": 6,
+      "first_difference": null,
+      "first_relocation_index": null
+    },
+    {
+      "variant": "status",
+      "kind": "negative",
+      "name": "func_801D1024_6AE8A4",
+      "source_sha256": "ce02108d85695de5f06368cf1afe3d91f48dd76d13a95e8004feada5b942f6a7",
+      "header_sha256": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 132,
+      "raw_text": "cb47a85442d7a637e8caa456ba79af7d057e6259c43e4adbe65d7f8339cbc130",
+      "relocations": 6,
+      "first_difference": 36,
+      "first_relocation_index": null,
+      "first_instruction_xor": "0x4000000"
+    },
+    {
+      "variant": "status_byte_offset",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "77e21d1c1910467329d4daeb9cd8057b1c48524047dff551eb623fd466bd71f0",
+      "header_sha256": "b364c565087c1f0997df79d42cdfb0bc6b2e4ea8cce7aff386e274e040629ecc",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aaaddcf8fdf18ef197fc81c2a67910aaafe74dd678017e15de453998e696f022",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff",
+      "changes": {
+        "source": {
+          "start_line_zero": 3,
+          "remove": 1,
+          "insert": [
+            "    if (((u8 *)&D_8016C9E0_16D5E0 + 0x1A0)[port] == 0) {\n"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "status_volatile",
+      "kind": "candidate",
+      "name": "func_801D0E4C_6AE6CC",
+      "source_sha256": "fd489fc3be419e82730a0ef24b2a50a0c86508bf7314e7c7ac91d5d74112d6d4",
+      "header_sha256": "d499a85cfb3c861725ba56d4013658e53910181ab45ca60a47cccbcc65451239",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "status": "rejected",
+      "extent": 96,
+      "raw_text": "aaaddcf8fdf18ef197fc81c2a67910aaafe74dd678017e15de453998e696f022",
+      "relocations": 4,
+      "first_difference": 0,
+      "first_relocation_index": 0,
+      "expected_fixup": [
+        4,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "observed_fixup": [
+        0,
+        5,
+        "D_8016C9E0_16D5E0"
+      ],
+      "first_instruction_xor": "0xc8500ff",
+      "changes": {
+        "header": {
+          "start_line_zero": 10,
+          "remove": 1,
+          "insert": [
+            "    volatile u8 status[4];\n"
+          ]
+        }
+      }
+    }
+  ]
+}

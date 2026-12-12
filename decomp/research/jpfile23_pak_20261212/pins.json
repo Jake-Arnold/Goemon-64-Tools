@@ -1,0 +1,162 @@
+{
+  "MANIFEST": "4670016261c7b240e6cc75beb24c7de41bcf43721afdb0dbe8449f2a777da112",
+  "HEADER": "65e855a5e6bf6a5bb1e209aa60c6afc130ed7b388c7cee56eaa4b77cfe2fdc1a",
+  "ATTEMPTS": "c0f066c339aa6802cd353f55bdc6f97397d9d8cb8942647d2ab3c9b85cad2214",
+  "PINS": [
+    [
+      "4cf771c20388b9434e6b66dc87389237bf8cf5bc1d49c2ebcfebae69e048cc4e",
+      "7c01a84f952fade02718e708ac71b37931a8563ef58b82d45889cd620043e5f5"
+    ],
+    [
+      "1df5c19392c323c083778749b7fa34bdc2ddae3840e6f412f35dabd37ece72e7",
+      "19e3872ddb3ab8e67cdf6f9d1e8f28aedeb56f34e6b9eec6c88fc8c9c763d5da"
+    ],
+    [
+      "f2bdee7704dc027f039463f7c41c101d50672adc0dd01a7b785955b01cbdd63a",
+      "16cebb3498a7bcf9aeb29c892d52722eef0efa91a43e68e9ffbd8c6ecfd484d2"
+    ],
+    [
+      "29df1651a1e6fbacb050f989b97a51727397610fba40a91cab9926bd815fe986",
+      "26c98cd237326006cb63f4eefa9d6587a3eba6bbe7cae46af4e697c3b9cc5907"
+    ],
+    [
+      "bb8e0f05a2ebf2fd16b3edded1a7f850f2e669cf1a2c6983a49932689bf7c03f",
+      "ce02108d85695de5f06368cf1afe3d91f48dd76d13a95e8004feada5b942f6a7"
+    ]
+  ],
+  "REJECTED": [
+    "1e9aa0a023e32da40ebe5b7c6131442667c0c91ddc944f4662b4bbc4c16dd86b",
+    "1e9aa0a023e32da40ebe5b7c6131442667c0c91ddc944f4662b4bbc4c16dd86b",
+    "2f1a6a231b0c4d9ef478a2cd7cbd2c01a188557cffedd97c7b371b91d4eba699",
+    "2498d8c9c272e1db26dc49415dcc14939c07b205f18a07edf82ccb0a3d51bcfd",
+    "cb47a85442d7a637e8caa456ba79af7d057e6259c43e4adbe65d7f8339cbc130"
+  ],
+  "ROWS": [
+    [
+      "jp1686_029_001.s",
+      632,
+      "f8c322e0c8b81c5eee9df70689179d0f783349b3668b2fa42de466f58f0cf335",
+      "521f2f2aa7dafbf7c084911d05021f0a10a88704ddaa06cdf6d13d74f77d0ae2",
+      "1e24b23e885bbbc1c21dbab40b5fe28abe9df5d015b242be5405287380c9ce21",
+      6
+    ],
+    [
+      "jp1686_029_001.s",
+      732,
+      "f8c322e0c8b81c5eee9df70689179d0f783349b3668b2fa42de466f58f0cf335",
+      "ee8713770c6aab0d6438b6db3f43e984c7d66c25043fbfe62f6696b9f33d124a",
+      "6137446eef1263b5b68448595c491fe5b909bf0d3c3ee00007dbbf1c97b56b9a",
+      6
+    ],
+    [
+      "jp1686_029_001.s",
+      832,
+      "669f917ab79aee76d81ddaaf7753a586f2189e2d407713cdd03f9c17691963c9",
+      "e8e704f737bdd61ea582daf50f0f7d2a77e2ba2ad7ffb88999b8b1591cc6b8b7",
+      "6374ce05ed4fab56daa204261e4c1ddc6fced2b08802afd2ecab334b4fe57735",
+      6
+    ],
+    [
+      "exb007_007_000.s",
+      0,
+      "a264f41eaf21703a3e190fe295ee15a5204de8576df077b6009d1f06eb444d9f",
+      "a46c9b92faa28a79316c069c7ccad70b0a2dfcc6ee9310a61e734ee05ae023ea",
+      "8ddf8c9ecdc0b33fea00d05013f17bf3bd2db4f06f7ebc21ba4482cc82eefb35",
+      6
+    ],
+    [
+      "exb007_007_000.s",
+      132,
+      "fd135286bada5799da4b5524af873dae37c4894fe6296a88d6d6e61af11a9c16",
+      "6526881489d1feca4aafc126f2351205fe23d07e9644a49072bf163290987943",
+      "8ddf8c9ecdc0b33fea00d05013f17bf3bd2db4f06f7ebc21ba4482cc82eefb35",
+      6
+    ]
+  ],
+  "ORIGINS": {
+    "jp1686_029_001.s": [
+      "6AE410.s",
+      "8b6601f7f45ad9359f16c877ad93a63ba84e94be28fc280443ab9e992e6b7214",
+      "36444aeaf3754fb10bb6e9a3688eb3613fbb65dd5f970055997a799759c435f8",
+      "31f57172096d07473b375cb1668b92fd654b4266976d599ccd64abc950e82bb0",
+      "c1cd5ba3b2076760715a28fdbf7bc3d37f279f9d125f95852a0ecab68b7d5858",
+      932,
+      45
+    ],
+    "exb007_007_000.s": [
+      "6AE410.s",
+      "8b6601f7f45ad9359f16c877ad93a63ba84e94be28fc280443ab9e992e6b7214",
+      "0edae8b825ef15d8d56367fa45f22a17a30879078d29741a53cf7bcea73e4c2f",
+      "ea238e7300d90541e92af7af699d0fa8fb40699a6c31705d2418a9ef7b40c6f0",
+      "b574062278ad68cb5da926d9bd5aa45684f9fb70a35adc3d50b27c0e6ef5ae55",
+      404,
+      18
+    ]
+  },
+  "LEDGER": "eabfc00f8f90ab7e4fde5f1ab8e5f897d68fb784bdc0acc8e90dd60d25c84a2d",
+  "LEDGER_BYTES": 126006,
+  "DONORS": [
+    [
+      "exec_batch11_20261127",
+      "3cf4017aa2ed1b854b2afe19e5b4fbf14c934edf5b1c710684b06c2d23d956a7",
+      "func_801CB71C_6A9BDC",
+      "d07fe27796bcf0f829baaed1cfa83088340c5c115c6501d9bdd740528bd91dcd"
+    ],
+    [
+      "exec_batch11_20261127",
+      "3cf4017aa2ed1b854b2afe19e5b4fbf14c934edf5b1c710684b06c2d23d956a7",
+      "func_801CB780_6A9C40",
+      "89ace47ccec4507530fb9ef1c80a57d75bfd3cf84f2da34694c556c61367b4a3"
+    ],
+    [
+      "exec_batch11_20261127",
+      "3cf4017aa2ed1b854b2afe19e5b4fbf14c934edf5b1c710684b06c2d23d956a7",
+      "func_801CB7E4_6A9CA4",
+      "a7f74d4b06d029f567467410c14e1502c03628fcd1135739de118c9c41b7ec23"
+    ],
+    [
+      "exec_batch18_20261201",
+      "91676fe8370c3300e71789b13c741b68a28a3d498d245a1b7d806e1b2ddacef1",
+      "func_801CB870_6A9D30",
+      "57455ba77bffbeb07ba0d1ccea5f94727e1ae4174c31541e86937815681eb52a"
+    ],
+    [
+      "exec_batch18_20261201",
+      "91676fe8370c3300e71789b13c741b68a28a3d498d245a1b7d806e1b2ddacef1",
+      "func_801CB8F4_6A9DB4",
+      "ae719c3f0a275503434ff7c90defe6d8f52faac01fec105e0cbab02aafad7a76"
+    ]
+  ],
+  "PARENTS": [
+    [
+      "116680bd8c7fe8e1979b6b5579414b3b2df0d091178aff987920bf7c352c1695",
+      "01ca9497725b2cd51e8c9b8ebf322e74d338127dca3e136eaef4db8e6e269d2a"
+    ],
+    [
+      "cc913e1599e7ed9e6166bc7ceebd83c06b505237dd352f264d5954320f08bf6a",
+      "6c2d0c42112a9632afc6693295a707d3c4527d6eb0c88df69e74704eebb24740"
+    ]
+  ],
+  "OUTGOING": [
+    [
+      "fdd8a2dbf86c0f46943222112cb526d36723cd0de0383a1ae58d032b2b50c63c",
+      "e48965c3be90d9b09e46bfcd6d0d27d46b4e403be3830a2c1d869e0fdf6adc53"
+    ],
+    [
+      "36fc31763335a38de0358c7aa850b20af6070139d8e2d28b54a03c71ea2470a1",
+      "d78ff550b58726ad40f503290e76c61dd162055cfbf7794a796d29f377b2ba61"
+    ],
+    [
+      "4128d6bb46b907755e55b5c61ba5003feee2ba464ae9c8cbe0e33dd6ae1233fc",
+      "4ccb83272c0be53bd6417baa9c5a4d4e5e1d1c452603d211460d1108e42b7d0c"
+    ],
+    [
+      "3a337ccf1044a5f3360cdeb481c181cb921101c0fd9f775cc82d22d69ca1df1b",
+      "d3cc68c915753dcf5bc388bd6b71c7a261d345b725d3b4672192ed7bdc7e6871"
+    ],
+    [
+      "61437387975a4416cf527ea8efd12be6b907707b828d226a7b408eb606bc73b3",
+      "a602143ff30f66d1983f2cefdf46d2bfab4860b3af2cdce947ab10984e95480d"
+    ]
+  ]
+}
