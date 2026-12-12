@@ -1,5 +1,20 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 12 December 2026: Japan-0 File 12 pair
+
+[5D581C / 5D5CC4](research/jpfile12_pair_20261212/PROMOTION.md) follow #380.
+Japan-0: **4,926 C / 543,324 B / 2,450 ASM**. USA unchanged at 4,919.
+After CI, merge and source archive verification, start the next Japanese
+batch from the **installed** successor, not #380 or either assembly control:
+
+- ELF: `990280d0da20c875798095ee9c1116b002ebf495008a23bbb99d26ca2056a4b4`
+- Linker script: `824d24e18c8dddfe10860f6669c00a69a236f24f6aa003980b09415a3747360b`
+- 7,544 unique active objects: `5d16cf51c858a532449dfc8a6b9c0ad3c6bae9695e88a65ef5bfbcfcf0aae6fa`
+
+Recheck all 80,636 records and preserve the 5D5AE4 bridge. Resolve 5D5D94
+and 5D5EAC together in the new ASM suffix and 5D6FE0 in its separate owner.
+None of those three is claimed here. No relocation or metadata exceptions.
+
 ## 12 December 2026: Japan-0 transition trio
 
 [JP 3658 / 381C / 3C90](research/jp_transition_20261211/README.md) follow #379.
