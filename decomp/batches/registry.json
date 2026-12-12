@@ -9479,6 +9479,30 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "usatile332_20261212",
+      "namespace": "usatile332_20261212",
+      "base_commit": "533ddd76a6579f3ec27e91ed216c61ce66ec7881",
+      "research_dir": "research/usatile332_20261212",
+      "usa": {
+        "added": 1,
+        "bytes": 1808,
+        "manifest_sha256": "50aef539107a09e895ba7679c6332505e1c6fc1268bdc5f684da53660781e7c5",
+        "prior_elf_sha256": "182f73ec63f41d1bdb9bd091f742ee645a98595c28bc0c057807c3b97f3ea828",
+        "elf_sha256": "9c21bd03ad82737066aea3e7563d08b27786622b2e5460364a2dcafe5931ad8c",
+        "guarded_abs": [
+          [
+            "build/usa/usatile332_20261212/candidate.o",
+            "D_801D701C_6A9C3C"
+          ]
+        ],
+        "proof": "results/usa_usatile332_20261212_g2_20261212.json",
+        "sdk_flags": {},
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {

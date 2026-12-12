@@ -1,0 +1,44 @@
+{
+  "compiler": "15.2.0",
+  "flags": [
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wno-pointer-to-int-cast",
+    "-O1",
+    "-D_LANGUAGE_C",
+    "-DF3DEX_GBI",
+    "-D_FINALROM",
+    "-fno-pie",
+    "-no-pie",
+    "-fno-omit-frame-pointer",
+    "-fsanitize=address,undefined",
+    "-fno-sanitize-recover=all"
+  ],
+  "test_sha256": "05db5a579ed764a1113d8a1e10152a479c8859006f3dca81270180c7a59c9aa5",
+  "observed": [
+    {
+      "region": "usa",
+      "fixture": "source",
+      "sha256": "66a5b176b553bb5c12e5fd0d27bc4c7bed6ea491df5ee1acbbf5fc00362c46ae",
+      "cases": 48,
+      "rectangles": 3840,
+      "uploads": 780,
+      "packets": 16980,
+      "columns": 10
+    },
+    {
+      "region": "usa",
+      "fixture": "negative_source",
+      "sha256": "655006d326a6ee745c900b673fb2ae8de59297ab3a1ddbb1ab560aa5dba41958",
+      "cases": 48,
+      "rectangles": 3456,
+      "uploads": 708,
+      "packets": 15324,
+      "columns": 9
+    }
+  ],
+  "status": "HOST_TESTED",
+  "negative_distinguished": true
+}

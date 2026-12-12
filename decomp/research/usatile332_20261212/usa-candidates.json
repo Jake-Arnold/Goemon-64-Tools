@@ -1,0 +1,59 @@
+[
+  {
+    "region": "usa",
+    "name": "func_801CC0C4_69ECE4",
+    "owner": "69E080.s",
+    "vma": 2149368004,
+    "rom_offset": 6941924,
+    "original_bytes": 1808,
+    "code_sha256": "eaccca6679247d56785806a92a2efe4c1adb73368f723b76d4b6aab5040ef3a9",
+    "source": "sources/usa/func_801CC0C4_69ECE4/candidate.c",
+    "negative_source": "sources/usa/func_801CC0C4_69ECE4/negative.c",
+    "source_sha256": "66a5b176b553bb5c12e5fd0d27bc4c7bed6ea491df5ee1acbbf5fc00362c46ae",
+    "negative_sha256": "655006d326a6ee745c900b673fb2ae8de59297ab3a1ddbb1ab560aa5dba41958",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "nonstandard_sdk_flags": false,
+    "include_dir": "decomp/research/usatile332_20261212/sources/usa/func_801CC0C4_69ECE4",
+    "headers_sha256": {},
+    "relocation_count": 2,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "ledger_sha256": "eabfc00f8f90ab7e4fde5f1ab8e5f897d68fb784bdc0acc8e90dd60d25c84a2d",
+    "named_text_relocs": [
+      [
+        64,
+        5,
+        "D_801D701C_6A9C3C"
+      ],
+      [
+        76,
+        6,
+        "D_801D701C_6A9C3C"
+      ]
+    ],
+    "origin": "USA re-instantiation of #379 Japan-0 schedule from PR #332 (56c6b054bb7303e583b9af2ee4f45d3c1da25fe4), replacing only address labels and comments.",
+    "negative_rejected": true,
+    "pristine_owner": "69E080.s"
+  }
+]

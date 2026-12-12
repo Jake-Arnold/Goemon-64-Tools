@@ -1,5 +1,17 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 12 December 2026 — USA File 22 tilemap from #332
+
+[USA 0x69ECE4](decomp/research/usatile332_20261212/README.md) adds 1,808
+bytes and one C entry after #383. Paired row origins reproduced JP-TILE332
+with all 452 words exact. The changed clip failed at byte +259. Two current
+trials and the installed native link reproduced both USA images. All 82,106
+relocations and 7,376 function identities survived. Host sanitizers passed
+48 cases per source. USA reaches 4,920 C / 541,008 B / 2,443 ASM. Japan is
+unchanged. The earlier File 13 script fingerprint issue remains documented
+separately from this prepared-snapshot proof. Require hosted regression and
+a verified archive before using the new stable revision.
+
 ## 12 December 2026: five Japan-0 File 23 Pak wrappers (564 B)
 
 [6AE6CC / 6AE730 / 6AE794 / 6AE820 / 6AE8A4](decomp/research/jpfile23_pak_20261212/README.md)
