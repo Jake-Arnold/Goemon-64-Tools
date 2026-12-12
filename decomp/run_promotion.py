@@ -86,6 +86,9 @@ def run_single_region_trial(
     if namespace == "warp_literal_pools_20261205":
         from decomp.research.warp_literal_pools_20261205 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "jpfile12_pair_20261212":
+        from decomp.research.jpfile12_pair_20261212 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "jp_transition_20261211":
         from decomp.research.jp_transition_20261211 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -467,6 +470,13 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    pair = "jpfile12_pair_20261212"
+    if pair in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / pair:
+        from decomp.research.jpfile12_pair_20261212 import adapter as file12
+        try:
+            file12.cli(args, reg)
+        except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+            parser.error(str(exc))
     trio = "jp_transition_20261211"
     jp_transition = trio in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / trio
     if jp_transition:

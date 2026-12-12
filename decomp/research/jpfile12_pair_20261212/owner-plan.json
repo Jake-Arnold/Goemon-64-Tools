@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "policy": "Prospective only. Immutable original coordinates; re-resolve active owners and all evidence on any new base. No file in this packet is a G2 receipt.",
+  "namespace": "jpfile12_pair_20261212",
+  "section": ".file_12",
+  "relocation_section": ".rel.file_12",
+  "base_commit": "1a3d62b0657c1cf0f72b208108d6470908f22138",
+  "reference_owner": "5D5500.s",
+  "ranges": "expanded ROM byte offsets; half-open",
+  "owners": [
+    {
+      "owner": "warpphase2_001_000.s",
+      "slot_379": 3344,
+      "section": ".text",
+      "fragments": [
+        [
+          "c",
+          "0x5D581C",
+          "0x5D5AE4",
+          712,
+          "func_8021A28C_5D581C"
+        ]
+      ],
+      "outgoing_named_relocations": 1
+    },
+    {
+      "owner": "warpphase2_001_tail.s",
+      "slot_379": 3346,
+      "section": ".text",
+      "fragments": [
+        [
+          "asm",
+          "0x5D5B50",
+          "0x5D5CC4",
+          372,
+          "jpfile12_pair_20261212_001_000.s"
+        ],
+        [
+          "c",
+          "0x5D5CC4",
+          "0x5D5D94",
+          208,
+          "func_8021A734_5D5CC4"
+        ],
+        [
+          "asm",
+          "0x5D5D94",
+          "0x5D6484",
+          1776,
+          "jpfile12_pair_20261212_001_tail.s"
+        ]
+      ],
+      "outgoing_named_relocations": 112
+    }
+  ],
+  "incoming": [
+    [
+      "R_MIPS_26",
+      "0x8021A02C",
+      "0x5D55BC",
+      "func_80219FC0_5D5550",
+      "+0x6C",
+      "func_8021A28C_5D581C"
+    ],
+    [
+      "R_MIPS_26",
+      "0x8021A5F0",
+      "0x5D5B80",
+      "func_8021A5C0_5D5B50",
+      "+0x30",
+      "func_8021A734_5D5CC4"
+    ]
+  ],
+  "candidate_outgoing": [
+    [
+      "R_MIPS_26",
+      "0x8021A4CC",
+      "0x5D5A5C",
+      "func_8021A28C_5D581C",
+      "+0x240",
+      "func_800336B4_342B4",
+      0
+    ]
+  ],
+  "preserve_bridge": [
+    "0x5D5AE4",
+    "0x5D5B50",
+    "func_8021A554_5D5AE4"
+  ],
+  "future_holdouts_not_admitted": [
+    [
+      "0x5D5D94",
+      "0x5D5EAC",
+      280,
+      "warpphase2_001_tail.s",
+      "jpfile12_pair_20261212_001_tail.s"
+    ],
+    [
+      "0x5D5EAC",
+      "0x5D5FC4",
+      280,
+      "warpphase2_001_tail.s",
+      "jpfile12_pair_20261212_001_tail.s"
+    ],
+    [
+      "0x5D6FE0",
+      "0x5D70F8",
+      280,
+      "jp55_jpeq36_006_000_00.s",
+      "independent, re-resolve on actual base"
+    ]
+  ],
+  "unchanged_siblings": [
+    "5D5B50",
+    "5D5D94",
+    "5D5EAC",
+    "5D5FC4"
+  ],
+  "removed_markers": [
+    "func_8021A28C_5D581C.NON_MATCHING",
+    "func_8021A734_5D5CC4.NON_MATCHING"
+  ],
+  "required_changes_if_both_accepted": {
+    "regional_native_identities": 2,
+    "regional_native_bytes": 920,
+    "regional_asm_identities": -2,
+    "positive_sized_functions": 0,
+    "remaining_relocation_delta": 0,
+    "remaining_stable_global_delta": 0,
+    "other_regions": 0
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "stage": "ISOLATED_ONLY",
+  "date_utc": "2026-12-12",
+  "scope": "One isolated stock IDO 5.3 compile per positive and negative; comparisons to the verified original expanded slices, Splat records and prepared ASM-owner object slices. No fresh assembly, link, or G2 run.",
+  "comparison_policy": "raw_sha256 covers original function length only; word_delta_offsets are function-relative byte offsets of 4-byte instructions, not first differing bytes.",
+  "preflight_seconds": 0.305,
+  "preflight_passed": true,
+  "actual_user_quota_checked": true,
+  "disposable_scratch_removed": true,
+  "results": [
+    {
+      "name": "func_8021A28C_5D581C",
+      "kind": "source",
+      "seconds": 0.00809,
+      "text_bytes": 720,
+      "extent_ok": true,
+      "alignment": 16,
+      "zero_padding": true,
+      "raw_sha256": "1e258304bf7585141542cc84d8a87f1d27b11a1d11f5e16f494b6816adaec13b",
+      "named_text_relocs": [
+        [
+          576,
+          4,
+          "func_800336B4_342B4"
+        ]
+      ],
+      "word_delta_offsets": [],
+      "changed_word_count": 0,
+      "warnings": 0
+    },
+    {
+      "name": "func_8021A28C_5D581C",
+      "kind": "negative_source",
+      "seconds": 0.00773,
+      "text_bytes": 720,
+      "extent_ok": true,
+      "alignment": 16,
+      "zero_padding": true,
+      "raw_sha256": "34f3d6614a662bb69bcc44fcd7bc851417ea938561401b366d1bcde1089cfce9",
+      "named_text_relocs": [
+        [
+          576,
+          4,
+          "func_800336B4_342B4"
+        ]
+      ],
+      "word_delta_offsets": [
+        108
+      ],
+      "changed_word_count": 1,
+      "warnings": 0
+    },
+    {
+      "name": "func_8021A734_5D5CC4",
+      "kind": "source",
+      "seconds": 0.00652,
+      "text_bytes": 208,
+      "extent_ok": true,
+      "alignment": 16,
+      "zero_padding": true,
+      "raw_sha256": "70bd33207da9e5bff20d51a2ed12a9ffecf56bc008adea15ce38070fc3a56fef",
+      "named_text_relocs": [],
+      "word_delta_offsets": [],
+      "changed_word_count": 0,
+      "warnings": 0
+    },
+    {
+      "name": "func_8021A734_5D5CC4",
+      "kind": "negative_source",
+      "seconds": 0.00654,
+      "text_bytes": 208,
+      "extent_ok": true,
+      "alignment": 16,
+      "zero_padding": true,
+      "raw_sha256": "bd9bd4a5254c3d3ad9f8e2678711265da477b507dd3b7e571ac508404c2f9fc3",
+      "named_text_relocs": [],
+      "word_delta_offsets": [
+        196
+      ],
+      "changed_word_count": 1,
+      "warnings": 0
+    }
+  ],
+  "full_owner_test": false,
+  "whole_rom_test": false,
+  "admitted": false,
+  "published": false
+}

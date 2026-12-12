@@ -1,5 +1,23 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 12 December 2026: Japan-0 File 12 pair (920 B)
+
+[5D581C and 5D5CC4](decomp/research/jpfile12_pair_20261212/PROMOTION.md)
+reuse the #376 USA sources. The apparent one-word mismatch in 5D581C was a
+regional call target, not a compiler difference. Using the Japanese helper
+symbol preserved the named call without patching code. Both functions:
+`NO_NEW_COMPILER_FINDING`.
+
+Two independent #380 installations reproduced both original Japanese images
+with whole and split assembly references, native C and the installed relink.
+All 80,636 relocation records and 7,376 function identities stayed intact.
+The two changed literals each failed at the predicted byte. Focused tests
+and the full Ubuntu ROM-free suite passed. No in-game behaviour claim.
+
+Japan-0: **4,926 C / 543,324 B / 2,450 ASM**. USA unchanged: 4,919 C / 539,200 B.
+Keep the 5D5AE4 bridge and three ASM hold-outs intact. Verify exact-head CI,
+merge and the source archive before starting the next Japanese promotion.
+
 ## 12 December 2026: Japan-0 transition controllers (1,176 B)
 
 [Three native functions](decomp/research/jp_transition_20261211/README.md)
