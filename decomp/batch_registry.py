@@ -301,6 +301,12 @@ def validate_native_proof(
         from .research.jp_transition_20261211 import scope as transitions
         transitions.check(root, region, fs, batch, proof,
                           named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
+    if ("usatile332_20261212" in (batch["id"], batch["namespace"])
+            or batch["research_dir"] == "research/usatile332_20261212"
+            or region == "usa" and any(row["name"] == "func_801CC0C4_69ECE4" for row in fs)):
+        from .research.usatile332_20261212 import scope as usa_tilemap
+        usa_tilemap.check(root, region, fs, batch, proof,
+                          named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     if ("jptile332_20261211" in (batch["id"], batch["namespace"])
             or any(row["name"] == "func_801D17F4_6A37D4" for row in fs)):
         from .research.jptile332_20261211 import scope as tilemap

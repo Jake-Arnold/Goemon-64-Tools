@@ -729,3 +729,11 @@ and block scope alone did not solve the observed case; a second status symbol
 produced the wrong relocation binding. Inverted predicates leave the six
 fixups per function intact but differ in one branch byte. [Exact attempts,
 controls and boundaries](research/jpfile23_pak_20261212/README.md).
+
+### JP-TILE332 USA replay — EXISTING_QUIRK_REPRODUCED (12 December 2026)
+
+The USA File 22 renderer at 0x801CC0C4 / 0x69ECE4 reproduces the paired row
+origins schedule under stock IDO 5.3 -O2 -mips2. The earlier witness first
+diverged at word 72. All 452 words now match. The 320 → 288 clip control
+changes only byte +259. Both named fixups still refer to D_801D701C_6A9C3C.
+This observation applies to [the USA witness](research/usatile332_20261212/README.md).

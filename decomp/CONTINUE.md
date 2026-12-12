@@ -1,5 +1,17 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 12 December 2026 — USA File 22 renderer
+
+[USA tilemap #332](research/usatile332_20261212/README.md) follows #383.
+USA now has 4,920 C / 541,008 B / 2,443 ASM. Japan remains at 4,934 C.
+After CI, merge and archive verification, start the next USA trial from
+the installed successor ELF
+`9c21bd03ad82737066aea3e7563d08b27786622b2e5460364a2dcafe5931ad8c`.
+Keep the prefix, candidate and 12-byte tail from the relative linker plan.
+The sibling at 0x69EBB8 remains ASM. The prior File 13 replay required
+a separately verified private linker profile. Preserve the prepared
+snapshot and verify the published registry head before continuing.
+
 ## 12 December 2026: Japan-0 File 23 Pak wrappers
 
 [Five per-port dispatchers](research/jpfile23_pak_20261212/README.md)

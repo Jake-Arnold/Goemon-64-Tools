@@ -98,6 +98,9 @@ def run_single_region_trial(
     if namespace == "jp_transition_20261211":
         from decomp.research.jp_transition_20261211 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "usatile332_20261212":
+        from decomp.research.usatile332_20261212 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "jptile332_20261211":
         from decomp.research.jptile332_20261211 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -503,6 +506,13 @@ def main() -> None:
         from decomp.research.jp_transition_20261211 import adapter as transitions
         try:
             transitions.cli(args, reg)
+        except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+            parser.error(str(exc))
+    usa_tile = "usatile332_20261212"
+    if usa_tile in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / usa_tile:
+        from decomp.research.usatile332_20261212 import adapter as usa_tilemap
+        try:
+            usa_tilemap.cli(args, reg)
         except (ValueError, OSError, subprocess.CalledProcessError) as exc:
             parser.error(str(exc))
     tile = "jptile332_20261211"
