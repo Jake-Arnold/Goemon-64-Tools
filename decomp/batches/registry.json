@@ -9441,6 +9441,25 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "jpfile12_three_20261212",
+      "namespace": "jpfile12_three_20261212",
+      "base_commit": "cf37588d932b98856fae53f4b56eba583d507c50",
+      "research_dir": "research/jpfile12_three_20261212",
+      "japan_0": {
+        "added": 3,
+        "bytes": 840,
+        "manifest_sha256": "5ab4920c6969a9eca60cf619c942baa077e3c6e2d35982a0a0a3aad0aef7f09e",
+        "prior_elf_sha256": "990280d0da20c875798095ee9c1116b002ebf495008a23bbb99d26ca2056a4b4",
+        "elf_sha256": "b78fed50bd0bea088809e78592ea02d0ebaba33064bb6dd1b9e0cdad6a55d598",
+        "guarded_abs": [],
+        "proof": "results/japan_0_jpfile12_three_20261212_g2_20261212.json",
+        "sdk_flags": {},
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
     }
   ],
   "frozen_usa_before_registry": {

@@ -1,5 +1,22 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 12 December 2026: three Japan-0 File 12 held-outs (840 B)
+
+[5D6FE0, 5D5D94 and 5D5EAC](decomp/research/jpfile12_three_20261212/README.md)
+reuse the #376 US donors with the actual Japanese table names, helper
+targets and existing system views. The ten-entry reset explains the table
+declaration, not a new runtime bound. All attempts: `NO_NEW_COMPILER_FINDING`.
+
+Two independent #381 installations passed all eight links each. Both
+original images matched with whole and split references, native C and
+installed paths. All 80,636 raw and named records remained unchanged.
+Each changed source failed both original-image comparisons as expected.
+All 21 focused tests and six synthetic ASan/UBSan checks passed.
+These are not in-game findings. USA unchanged: 4,919 C / 539,200 B.
+Japan-0 projection: **4,929 C / 544,164 B / 2,447 ASM**.
+Require full ROM-free CI and exact post-merge archive verification.
+Use the installed link for the next Japanese batch.
+
 ## 12 December 2026: Japan-0 File 12 pair (920 B)
 
 [5D581C and 5D5CC4](decomp/research/jpfile12_pair_20261212/PROMOTION.md)
