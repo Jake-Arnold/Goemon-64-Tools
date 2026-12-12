@@ -9386,6 +9386,42 @@
         "relocs_after": 80676,
         "relocation_sha": "a91628d7f7f11fa50512a33b2ad6c3c55e618e15431476b8b7392fef07e59d2a"
       }
+    },
+    {
+      "id": "jp_transition_20261211",
+      "namespace": "jp_transition_20261211",
+      "base_commit": "1a3d62b0657c1cf0f72b208108d6470908f22138",
+      "research_dir": "research/jp_transition_20261211",
+      "japan_0": {
+        "added": 3,
+        "bytes": 1176,
+        "manifest_sha256": "6fff6606a22786b015880a58e563f10d095681c08a2f18138526db897f0b4a7c",
+        "prior_elf_sha256": "f2bde957eb47b136be2b7ec5dda594d51406cee45b8398d81e607c5c81f0578b",
+        "elf_sha256": "659a3ded335defb8fa50081d4d74b3d65ac6a6381839dd530f1c098df14dae2e",
+        "guarded_abs": [
+          [
+            "3658.candidate.o",
+            "D_801D228C"
+          ],
+          [
+            "3658.candidate.o",
+            "func_801D0B90"
+          ],
+          [
+            "3C90.candidate.o",
+            "D_801D228C"
+          ],
+          [
+            "3C90.candidate.o",
+            "func_801D0B90"
+          ]
+        ],
+        "proof": "results/japan_0_jp_transition_20261211_g2_20261211.json",
+        "sdk_flags": {},
+        "relocs_before": 80676,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
     }
   ],
   "frozen_usa_before_registry": {

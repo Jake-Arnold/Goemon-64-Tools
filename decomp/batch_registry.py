@@ -271,6 +271,14 @@ def validate_native_proof(
     if batch["namespace"] == "texload2" and region == "usa":
         from . import texture_loader_mixed1
         texture_loader_mixed1.validate_evidence(fs, proof.get("mixed_texture_loader"))
+    jp_transition = ("jp_transition_20261211" in (batch["id"], batch["namespace"])
+                     or batch["research_dir"] == "research/jp_transition_20261211"
+                     or region == "japan_0" and any(r["name"] in {
+                         "func_80002A58_3658", "func_80002C1C_381C", "func_80003090_3C90"} for r in fs))
+    if jp_transition:
+        from .research.jp_transition_20261211 import scope as transitions
+        transitions.check(root, region, fs, batch, proof,
+                          named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     if ("jptile332_20261211" in (batch["id"], batch["namespace"])
             or any(row["name"] == "func_801D17F4_6A37D4" for row in fs)):
         from .research.jptile332_20261211 import scope as tilemap
@@ -433,7 +441,7 @@ def validate_native_proof(
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
     for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
-    if not (cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276):
+    if not (cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276 or jp_transition):
         need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
         for k in ("relocations_added", "relocations_removed"):
             need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")

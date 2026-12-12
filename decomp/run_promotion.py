@@ -86,6 +86,9 @@ def run_single_region_trial(
     if namespace == "warp_literal_pools_20261205":
         from decomp.research.warp_literal_pools_20261205 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "jp_transition_20261211":
+        from decomp.research.jp_transition_20261211 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
     if namespace == "jptile332_20261211":
         from decomp.research.jptile332_20261211 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -464,6 +467,14 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    trio = "jp_transition_20261211"
+    jp_transition = trio in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / trio
+    if jp_transition:
+        from decomp.research.jp_transition_20261211 import adapter as transitions
+        try:
+            transitions.cli(args, reg)
+        except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+            parser.error(str(exc))
     tile = "jptile332_20261211"
     if tile in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / tile:
         from decomp.research.jptile332_20261211 import adapter as tilemap
@@ -606,7 +617,7 @@ def main() -> None:
             "proof": proof_rel,
             "sdk_flags": sdk_flags,
         }
-        if cutscene_dual_reference or warp_dual_reference or file13_dual or jp_dispatcher or jp_vm224 or warp276 or (args.namespace == "neighbor200" and region == "japan_0"):
+        if cutscene_dual_reference or warp_dual_reference or file13_dual or jp_dispatcher or jp_vm224 or warp276 or jp_transition or (args.namespace == "neighbor200" and region == "japan_0"):
             entry[region].update(relocs_before=proof["semantic_relocations_before"],
                                  relocs_after=proof["semantic_relocations_after"],
                                  relocation_sha=proof["semantic_relocation_sha256"])

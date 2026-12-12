@@ -1,5 +1,16 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 12 December 2026: Japan-0 transition trio
+
+[JP 3658 / 381C / 3C90](research/jp_transition_20261211/README.md) follow #379.
+Japan-0: **4,924 C / 542,404 B / 2,452 ASM**. USA unchanged at 4,919.
+The successor ELF is `659a3ded335defb8fa50081d4d74b3d65ac6a6381839dd530f1c098df14dae2e`,
+linker `8b1e41eba81341cdb4b1b6cbf767f55a3ad44ed93800f4ad360c2f69185ac6ca`.
+Start the next Japanese edge at the verified **installed** link (80,636
+records), not the original ASM control, numeric reference or #379 tip.
+Do not carry over any field or symbol exceptions. Verify CI, the merge
+tree and the post-merge archive before treating this edge as published.
+
 ## 11 December 2026: Japan-0 File 22, #332
 
 One 1,808-byte renderer follows #378. [Proof, layout and private replay](research/jptile332_20261211/README.md).

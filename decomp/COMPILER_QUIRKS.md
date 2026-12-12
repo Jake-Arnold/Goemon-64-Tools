@@ -696,3 +696,16 @@ for this renderer only, not original source spelling or a general optimisation r
 The prior US diagnostic grid exceeded the normal variant limit; no search or
 credit from that grid is part of this bounded Japan-only test. For complete
 flags, source hashes and replay see [the one positive and one negative](research/jptile332_20261211/README.md).
+
+### 12 December 2026: JP transition byte lifetimes — EXISTING_QUIRK_REPRODUCED
+
+For 3658 and 3C90, keeping the already exhausted u8 countdown live until
+*after* the system-owner reload gives stock IDO 5.3 the intended address
+temporary without forcing a register. Omitting only that empty test yields
+92/113 and 90/111 matching words. 3C90 also needs the selector live in case
+one: removing that empty use yields 45/111 at 448 rather than 444 bytes.
+381C uses ordinary C. All three use the stock -O2 -mips2 profile. These are
+compiler witnesses, not evidence the original author wrote empty tests.
+Only the two exact objects using the two untyped absolute labels need the
+existing guarded undefined-symbol restoration. [Controls, object and ROM
+checks](research/jp_transition_20261211/README.md).
