@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 12 December 2026: five isolated matching-C sweeps (research only)
+
+[Wave inventory](decomp/research/agent_sweeps_20261212/README.md): 101 isolated candidates (61 Japan-0, 40 USA; 19,092 original code bytes) and 24 further USA research leads. No changes to canonical ownership, promotion totals or proof records. Whole-ROM verification, owner integration and counterparts remain separate.
+
 ## 12 December 2026: five Japan-0 File 23 Pak wrappers (564 B)
 
 [6AE6CC / 6AE730 / 6AE794 / 6AE820 / 6AE8A4](decomp/research/jpfile23_pak_20261212/README.md)
