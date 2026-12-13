@@ -1,0 +1,15 @@
+# Complete sweep511 contextual coverage — 13 December 2026
+
+Published base `af11516a27b18a093342268b81c5442750adb3e6` (#388). Every one of the 511 G2-published regional function bodies is now source-reviewed (254 USA, 257 Japan-0; 136,152 original bytes). This is documentation/semantic metadata only. The existing 47 individual annotations and reviewed reciprocal links remain authoritative; this extends the remaining cohort, not the native claims.
+
+## Method and confidence
+
+`semantic_sweep511.py` validates each canonical identity, original extent and code digest, the registered manifest digest, and the accepted source digest. It extracts every exact named function definition. It joins 227 curated game-code shape families (381 regional functions) and 67 named SDK identities (130 regional functions); 311 distinct normalized body shapes in total. Family normalization abstracts literal values and symbol spelling only for sharing operation descriptions. It is not a proof of equivalence or a counterpart mapping. Per-body numeric literals, statement anchors, conditional/loop/return counts, typed field expressions and named text relocation targets are retained. The source pin is independent of the family description. The 15 bodies missed by the older lexical source lookup are explicitly bound to their published sources. The review does not modify the existing call graph or infer new fixed RAM addresses.
+
+Three confidence axes remain separate: implementation behavior (`Confirmed`, `High`, `Medium`, `Unknown`); role and scope (same labels); exact gameplay identity (same labels). Library identity can be confirmed from named SDK owners without console testing. Complex actor/callback bodies receive medium confidence where their concrete operations are clearer than their purpose. Specific gameplay identities remain unknown absent independent evidence; a family or G2 proof does not identify a named actor, exact scene or live trigger. No new counterpart edges are inferred from normalized shapes. Earlier reviewed aliases and links are retained.
+
+Standalone review of the published base before applying the pending PR's previous annotations: behavior High 299 / Medium 212; role Confirmed 130 / High 169 / Medium 212; exact gameplay identity Unknown 511. These are cohort counts, not whole-project confidence totals. Prior individual annotations are preserved when the combined index is built.
+
+## Validation
+
+All 511 manifest and source hashes validated against the checksum-verified stable source archive (Actions run 49106419452, artifact 16672554593). Local `python -m unittest decomp.test_semantic_sweep511 decomp.test_semantic_inventory` passed 12 tests against the published base with the new review files and integration. This is not a native rebuild, live gameplay replay or combined PR regression. The refreshed PR must pass the full hosted regression and routing checks before merge. Shell Git remote access was unavailable; connector publication is used. No new function ownership, original-code bytes, proof or runtime permission changes.

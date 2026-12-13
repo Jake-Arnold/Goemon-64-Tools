@@ -1,0 +1,228 @@
+# Fixed shape-group ordinal from pinned sweep511 USA then Japan manifests. H/M/U = High/Medium/Unknown role. Behavior confidence High for H, Medium otherwise. No counterpart or gameplay identity inferred from shape.
+0	dialogue_window	H	Clears indexed window cell parameters, flags, endpoints and three coordinates if the window pointer exists.
+1	random_generator	H	Advances a modular multiply-add state and converts a scaled state/range product to an integer; deterministic pseudorandom arithmetic.
+2	packed_grid	H	Advances a sparse linear grid index from minus one, converts it to coordinates and dispatches a bitstream value to a walk helper.
+3	packed_grid	H	Rounds row stride even, bounds coordinates, ORs a value into the selected nibble and notifies a helper.
+4	packed_grid	H	Decodes four symbols from a sixteen-entry alphabet into four nibbles; unknown symbol yields an error sentinel.
+5	scene_transition	H	Copies a dispatch table and invokes the entry selected by the system transition state byte.
+6	controller_pak	H	Reads a fixed-size Pak block, validates the record checksum, copies the record only on success and publishes the error status.
+7	task_scheduler	H	Removes a free task, inserts it after a parent, updates links, depth, entry and identifiers; returns null if the free list is empty.
+8	audio	H	Receives scheduler messages, processes the audio buffer event path, exits on the termination event and closes audio.
+9	audio	H	Drains queued messages and moves aged busy buffers to a free list; resets the per-cycle count and increments age.
+10	audio	H	Scans sixteen tagged records for the selected slot tag, calls a helper for matching records and clears two slot fields.
+11	audio	H	Selects centered or extracted seven-bit pan and applies it to the indexed synthesizer voice.
+75	coordinate_movement	H	Obtains a target angle, clamps signed angular delta in both directions and adds the delta to the current angle.
+76	coordinate_movement	H	Adjusts signed speed toward the requested direction, resetting on reversal and clamping against positive or negative limits.
+77	spatial_predicate	M	Computes three coordinate differences from an indexed reference and returns a nonzero code only when mode and threshold tests permit.
+78	model_setup	M	Queries model height and passes a negative height-normalized table-derived value and another indexed parameter to a helper.
+79	model_setup	M	Queries model height and passes a positive height-normalized table-derived value and another indexed parameter to a helper.
+80	task_scheduler	H	Traverses descendants until the depth boundary, activating nonexcluded task kinds, assigning mode and calling their update helper.
+81	model_setup	H	Initializes a model using a resource, uniform scale and parent angles; selects owner-indexed resource and layer.
+82	model_setup	H	Dispatches a mode: lazily creates and attaches a model in one branch, marks existing model active in another.
+83	model_setup	H	Initializes a model with resource and owner-indexed material fields, layer and equal scale components.
+84	model_setup	H	Initializes model resource with uniform scale and parent position and orientation, then assigns indexed resource and layer.
+85	model_setup	H	Initializes model using parent position and angles, invokes extra model configuration, then sets identifier, indexed resource and layer.
+86	coordinate_movement	H	Computes absolute angular difference and folds the larger half-circle difference to the shorter arc.
+87	spatial_predicate	H	Rotates a local offset, translates by model position and tests the resulting world point with a sentinel comparison.
+88	actor_state	M	Clears a group of shared state fields, invokes setup helpers, sets state bytes and stores a newly created task reference.
+89	table_lookup	H	Clears result and searches sentinel-terminated ID/value records, returning after a matching ID.
+90	task_scheduler	H	Steps a byte-sized selection ID, searches two task subtrees for matching callback and ID, and stops if the ID cycles to its initial value.
+91	actor_effect	M	Decrements timer and, at expiry, selects an identifier call based on flags, sets actor state fields and installs next callback.
+92	actor_effect	M	Increments model angle, decreases a byte parameter, changes a floating parameter below a threshold and invokes finalizer at byte zero.
+93	actor_effect	M	On timer expiry sets material/state fields and uses scaled helper results for three model scale components before subsequent updates.
+94	actor_effect	M	On timer expiry sets material/state fields, selects an alternate helper mode and derives model scale components from helper results and actor byte.
+95	actor_effect	M	Conditionally emits an identifier call, initializes state, uniform model scale and timer, then registers a callback.
+96	actor_effect	M	Checks timer expiry, spatial predicate or flags; requests child, configures it if created and finalizes current state.
+97	model_setup	H	Sets equal scale components, table-indexed model resource and IDs, chooses material by actor state and registers a callback.
+98	actor_effect	M	Handles flag-triggered callback, negates two velocity-like fields, conditionally changes vertical component, decrements timer and toggles a flag by parity.
+99	resource_setup	H	Sets uniform model scale, selects resource list and IDs from indexed tables, registers missing IDs, suppresses duplicate key and finalizes model.
+100	actor_state	M	Dispatches prioritized flag and other-object predicates to selector values, returning a sentinel if no branch matches.
+101	actor_effect	M	Creates child, stores parent pointer, derives equal scale values and height adjustment from parent model field.
+102	task_scheduler	H	Creates child, masks inherited flags, assigns and increments ordering counter and copies parent model state through helper.
+103	actor_effect	M	Decrements active byte timer, conditionally derives model scale components from angle helpers and clears a flag on expiry.
+104	coordinate_movement	M	Under an actor flag, compares squared horizontal separation against squared radius, then restores position and movement fields from shared data.
+105	actor_effect	M	Creates child and configures it, then derives a normalized-like displacement toward a shared point and offsets child coordinates.
+106	rendering	H	Builds a display list containing a sublist, environment color and end command; updates material mode and calls cache writeback.
+107	actor_effect	M	Conditionally creates a child on a flag and vertical threshold, marks state, then returns a result based on another flag and position threshold.
+108	coordinate_movement	H	Computes horizontal separation, returns when close, otherwise computes two movement components with sine/cosine and adjusts phase by requested direction.
+109	rendering	H	Chooses opaque/translucent material mode from alpha, emits display list and environment/primitive color, ends list and calls cache writeback.
+110	geometry_math	H	Checks point radius using squared components, constructs a third component with square root and passes the resulting axis to rotation helpers.
+111	model_setup	M	Selects one of two multipliers using an ID predicate and writes a scaled actor halfword into a model halfword.
+112	actor_state	M	When referenced object state is selected, advances it, applies an indexed helper, selects an identifier argument by object identity and registers callback.
+113	rendering	H	Reserves command storage, returns on failure, writes an end-display-list command, flushes storage and returns pointer.
+114	rendering	H	Emits sublist, environment color and end command, invokes cache writeback and returns base pointer.
+115	actor_state	M	On predicate success clears flags, restores shared fields into actor/model, clears a shared field, sets callback reference and registers next callback; otherwise invokes fallback.
+116	actor_state	M	Same state restoration pattern, with a different callback reference and ordering of shared field reset.
+117	model_setup	H	Sets fixed-point model rate, applies flags, indexed resource and IDs, resets frame field, suppresses duplicate key and finalizes.
+118	actor_effect	M	Sets initial coordinates and model selector, scales a linked sequence of models and stops appending on helper failure; sets flags and next callback.
+119	input_recording	H	Increments duration, detects a button-mask combination, records previous input and elapsed duration when input changes, and advances record cursor.
+120	input_recording	H	Dispatches between two input-recording helpers by shared mode, formats and displays a diagnostic string, then passes message and input to processing helper.
+121	input_recording	M	Requires a record pointer, initializes actor flags and resources, loads coordinates and other values from sequential halfwords and sets record cursor.
+122	player_movement	M	Maps input and pressed bit masks to actor flags, action helpers, movement and angle changes; returns combined result bits.
+123	model_setup	M	Initializes model from resource-buffer expression, invokes helper, clears a model byte and installs callback.
+124	model_setup	H	Initializes model using a static resource expression, actor-derived coordinate and uniform scale, then registers callback.
+125	model_setup	H	Initializes model using a resource expression, static coordinates and scale, clears a model byte and registers callback.
+126	model_setup	H	Initializes model using an alternate resource expression and equal literal scale, clears model byte and registers callback.
+127	resource_setup	H	Clears selected slot flag, records index and derives slot address from base and offset table if actor exists.
+128	spatial_predicate	H	Requires two readiness values and actor pointer, ORs results of three indexed scene queries, returns boolean.
+129	coordinate_movement	H	Computes magnitudes of two horizontal vectors and scales requested amount by their ratio, converting result to unsigned halfword.
+130	actor_effect	M	Creates model-bearing child using source position and angles, then sets child fields and material handle on success.
+131	actor_effect	M	Chooses a byte parameter from input, creates a resource-backed model, initializes fields and layer if successful and returns child or null.
+132	rendering	H	Converts relative model scale to color/opacity-like magnitude, applies asymmetric limits, constructs material handle and returns integer value.
+133	actor_effect	M	Creates child relative to parent position, configures secondary model resource, destroys child on secondary setup failure.
+134	actor_effect	M	Creates child at supplied coordinates using shared parent, sets layer and work fields, performs secondary setup with failure cleanup.
+135	actor_effect	M	Resets actor, attempts model setup at supplied transform, stores work values and zero defaults, registers update; destroys actor on failure.
+136	actor_effect	M	Alternate model setup with supplied work values instead of zero defaults; registers same-shaped callback or destroys actor on failure.
+137	actor_state	M	Creates and stores shared model, initializes actor and shared state fields, invokes configuration and installs callback.
+138	actor_state	M	Creates shared model and initializes state fields and configuration, invokes additional registration helper and installs callback.
+139	actor_state	M	Selects state by shared counter thresholds, resets per-state fields on changes and dispatches current state to one of three handlers.
+140	actor_state	M	Combines two helper predicates with shared selector conditions, changes flags/counters and callback, and updates a byte after a model threshold.
+141	actor_state	M	Initializes model, shared reference and actor state fields, invokes configuration helpers and installs callback.
+142	coordinate_movement	M	Decrements counter, advances angle-like index, computes two components through helper and updates shared position; installs callback at index threshold.
+143	actor_effect	M	Creates resource-backed actor at fixed transform, configures model and floating work field on success.
+144	actor_state	M	Updates shared position using angle/index helper and counter; threshold transition also branches on system state to event call or delay.
+145	actor_effect	M	Initializes model and on success sets layer, callback and two floating work fields, then configures model.
+146	actor_state	M	Calls update helper, accumulates numeric field and on threshold changes actor state, flags and another counter.
+147	player_movement	M	Tests input flags and indexed controller mask; clears actor state and returns zero on match, otherwise returns alternate code.
+148	task_scheduler	H	Lazily creates child with parent/context references if absent, sets status and parameter fields and returns child pointer.
+149	task_scheduler	H	Lazily creates child and stores parent/context references, several byte and floating parameters, then returns child pointer.
+150	actor_presentation	H	Allocates child element, attaches parent and coordinates, assigns supplied value and default dimensions/spacing, sets timer and resource.
+151	actor_presentation	H	Creates child model at default transform, stores layer and parent-work reference, sets position and returns child.
+152	actor_presentation	H	Creates child with fixed model resource, links parent work and layer, creates nested widget, measures and centers it, stores dimensions.
+153	actor_presentation	H	Initializes two presentation resource pointers, selects by system state and dispatches callback by room-group selector.
+154	actor_presentation	H	Implements input repeat, skips excluded selection and clamps selection range while respecting exclusion at endpoints.
+155	actor_presentation	H	Creates presentation handle and child element with fixed position, style and geometry; resets timer and stores handle.
+156	actor_presentation	H	Updates previous/current selected item presentation parameters and offsets, retargets focus, records selection and invokes identifier call.
+157	actor_presentation	H	Creates style-specific panel and child element with common configuration, stores duration and installs callback.
+158	actor_presentation	H	Creates panel and configures nested element geometry, stores duration and installs callback; resource and callback vary.
+159	actor_presentation	H	Runs two setup helpers, creates panel and configures element, uses actor-specific callback setter without local duration assignment.
+160	actor_presentation	H	Initializes panel and child geometry, stores duration, updates focus and installs callback.
+161	actor_presentation	H	Resets panel state and four counters, creates supporting panel, chooses next callback by helper result.
+162	actor_presentation	H	Creates child, links parent and position, resolves resource ID with failure check, initializes element geometry and timer.
+163	actor_effect	M	Creates child and secondary entry, initializes resource address and layer plus active/count/coordinate work fields.
+164	spatial_predicate	H	Checks indexed record range and enable flag, then returns coordinates of associated point through output parameters.
+165	actor_effect	M	Allocates actor, sets transform/work fields, initializes resources and equal model scales, invokes two identifier calls and returns actor.
+166	actor_presentation	H	Creates child, sets layer, allocates a work buffer, invokes cleanup on allocation failure, stores coordinates on success.
+167	actor_presentation	H	If actor exists, advances system state, releases handle and optional buffer, invokes actor finalizer.
+168	model_setup	H	Selects resource address by ID and initializes model with fixed transform and layer.
+169	coordinate_movement	H	Stores X/Z goals, derives absolute axis step magnitudes divided by duration and writes masked direction from angle helper.
+170	actor_effect	M	Creates child, selects resource by input case, initializes work/model parameters and conditionally sets angle fields.
+171	actor_effect	M	Creates child and model resource, initializes work and stores supplied coordinates before returning child.
+172	actor_effect	M	Creates child, writes coordinate work fields and initializes model with supplied transform and uniform scale.
+173	actor_effect	M	Creates child, applies setup and position helpers, initializes work and model resource using stored transform.
+174	actor_effect	M	Creates child, resolves resource range, initializes model at supplied position and sets model layer.
+175	actor_effect	M	Creates child, sets parent and transform, initializes work/model data and derives variable fields using the modular generator.
+176	actor_effect	M	Creates child with resource-backed model, initializes work, sets a floating field and model parameter, returns child.
+177	model_setup	M	Resolves resource handle and stores two supplied values both as halfwords and floats in referenced work structure.
+178	controller_pak	H	Iterates four ports, attempts initialization if status bit set and writes gate zero without checking return; otherwise writes one.
+179	controller_pak	H	Dispatches file allocation on zero per-port gate, otherwise returns shared fallback result.
+180	controller_pak	H	Dispatches file deletion on zero per-port gate, otherwise returns shared fallback result.
+181	controller_pak	H	Dispatches file lookup on zero per-port gate, otherwise returns shared fallback result.
+182	spatial_predicate	H	Queries contact at offset position and adjusts model vertical coordinate by returned contact offset when hit is nonzero.
+183	actor_state	M	Initializes state and model helper parameters, performs contact query and conditionally corrects vertical position, then installs callback.
+184	actor_effect	M	Assigns equal scale components and actor flags, calls movement/setup helpers using model angle and registers callback.
+185	actor_state	M	Chooses between two model setup paths by actor flag, initializes state/work fields, optionally calls scale helper and registers callback.
+186	actor_effect	M	Waits for timer expiry, initializes actor state fields and helper parameters and registers next callback.
+187	actor_effect	M	Initializes actor flags and indexed model resource, sets uniform scale and registers callback.
+188	actor_effect	M	Follows linked actor/model, increments scale-like component, checks threshold and creates/configures related child references on branches.
+189	actor_effect	M	Initializes state identifier and flags, zeros three motion fields, configures model and registers callback.
+190	actor_effect	M	Sets actor byte and material resource, state and model scale, invokes setup helper and installs callback.
+191	actor_state	M	Conditionally queries contact and adjusts vertical position, dispatches helper by actor byte and calls scale/update helper.
+192	event_gate	M	When vertical coordinate reaches threshold, issues identifier and flag operations, clamps coordinate, clears vertical movement and installs callback.
+193	actor_effect	M	Sets material handle and actor state, calls setup helper, writes equal scale components and registers callback.
+194	actor_state	M	Sets actor state/flags, invokes mode helper, clears work byte, sets uniform scale and installs callback.
+195	actor_state	M	Sets actor state/flags, invokes alternate mode helper, sets work byte, uniform scale and callback.
+196	event_gate	M	Checks a flag and object identity before identifier calls, writes shared flag and actor timer, and installs callback.
+197	event_gate	M	Tests flag predicate, clears actor byte, obtains and configures handle using masked resource, then installs callback.
+198	event_gate	M	Tests flag indexed by actor field, emits identifier and chooses coordinate triple by actor byte before callback registration.
+199	rendering	H	Increments a wrapping actor byte and invokes common rendering helper with model-relative resource expression and two byte parameters.
+200	event_gate	M	Checks event predicate, then sets flags, helper parameters, equal scale, actor byte/timer and callback.
+201	actor_state	M	Calls rendering-like helper; under matching object identity uses selector byte to update different shared float fields.
+202	event_gate	M	Combines flag, model byte, helper and timer predicates; conditionally creates child and changes callback/state on result.
+203	actor_effect	M	Sets actor flags and state, registers helper callback, constructs material, configures model and installs next callback.
+204	coordinate_movement	M	Sets up actor state, derives vertical component from byte, computes directional values from shared coordinates and adjusts angle before callback.
+205	spatial_predicate	H	Tests vertical separation against threshold, invokes helper and sets state bit on success, returns boolean.
+206	coordinate_movement	M	Converts vertical movement-like field to masked model angle, invokes motion helper, and on predicate success resets timer and installs callback.
+207	coordinate_movement	M	Converts movement field to masked model angle, calls setup helpers and registers next callback.
+208	actor_state	M	Initializes actor flags, state and multiple byte/halfword fields, stores callback reference and invokes parameter/table helpers.
+209	actor_effect	M	Decrements timer, on expiry requests child, transfers model angle on success and reloads timer.
+210	actor_effect	M	Configures actor via resource table, creates related child objects through factory, sets work fields and registers callback.
+211	actor_state	M	Sets actor mode, invokes helper, and on predicate success resets state/timer, transfers angle and installs callback.
+212	coordinate_movement	M	Zeros horizontal movement, adjusts model angle in selected direction, decrements timer and conditionally resets state and callback.
+213	actor_state	M	Uses model numeric phase thresholds to issue identifier calls and helper operations, computes coordinate-related fields and registers callback.
+214	actor_state	M	Initializes actor flags, callback reference, resource/material and scale fields, then invokes table/setup helpers.
+215	actor_state	M	Uses model phase equality tests for identifier calls and timer changes, creates child conditionally and changes callback after angular predicate.
+216	actor_effect	M	Checks postdecrement against threshold, creates child with coordinate offset, conditionally invokes identifier and assigns child fields, then advances callback.
+217	actor_effect	M	Checks postdecrement against threshold, creates child at negative horizontal offset, conditionally sets child fields and registers next callback.
+218	actor_effect	M	Checks timer expiry, coordinate predicate or state flag, requests child, configures child parameter from helper and literal, invokes finalizer.
+219	actor_effect	M	Decrements timer, creates child at expiry with fixed offset, initializes child fields on success and advances callback.
+220	actor_state	M	Updates shared float gate based on actor/helper predicates, then on active gate and expired timer changes state fields and installs callback.
+221	actor_effect	M	Calls update helper, waits on timer, reloads it and alternates identifier calls by counter parity before next callback.
+222	actor_effect	M	Increments model scale, decreases a level parameter, updates helper and finalizes on timer, coordinate, flag or level condition.
+223	actor_state	M	Initializes actor flags/state fields and invokes indexed resource/helper operations before registering callback.
+224	actor_state	M	Initializes actor identifiers, flags and work fields, invokes setup and table helpers; specific actor identity unestablished.
+225	coordinate_movement	M	Waits for timer, clears state bit, sets new timer, invokes motion helper, derives model angle from two movement components and installs callback.
+226	actor_effect	M	Zeros movement fields, initializes actor/helper parameters, changes flags and invokes identifier before installing callback.
+227	actor_effect	M	Waits on timer then creates child at offset, conditionally assigns child resource fields and invokes identifier, advances callback.
+228	actor_effect	M	Checks timer, coordinate predicate or flag, creates child and sets computed parameter and child flags on success, invokes finalizer.
+229	actor_state	M	Sets actor flag, branches on work byte and helper readiness, conditionally issues identifier and registers next callback.
+230	event_gate	M	Calls common presentation helper, checks flag predicate, updates flag and two work halfwords before registering callback.
+231	coordinate_movement	M	On predicate success invokes motion helper, computes angle from movement and reloads timer/installs callback at expiry.
+232	system_memory	H	Calls initialization over system storage, sets system pointer, clears global and sets two system halfwords.
+233	rendering	H	Stores target RGB-like components and derives absolute per-component step from current values and common duration for first palette group.
+234	rendering	H	Stores target RGB-like components and derives absolute per-component step from current values and common duration for second palette group.
+235	rendering	M	Creates actor, initializes multiple palette values, allocates entry and stores palette-related address and layer.
+236	task_scheduler	H	Searches buffer queue, unlinks matching entry, zeroes its stored buffer bytes and returns buffer or null.
+237	packed_grid	H	Consumes one bit from current byte, refilling from sequential byte pointer when count is exhausted.
+238	packed_grid	H	Consumes requested MSB-first bit count across byte boundaries, accumulating bits and maintaining remaining count.
+239	packed_grid	H	Consumes encoded branch bits for downward walk, stops on encoded termination or width limit, suppresses writes after height limit.
+240	scene_transition	H	Copies dispatch table and invokes entry selected by system transition state byte.
+241	controller_pak	H	Reads a fixed-size Pak block, validates checksum, copies record on success and publishes error status.
+242	audio	H	Receives scheduler messages, processes audio buffer event path, exits on termination event and closes audio.
+264	player_movement	M	Invokes speed selector then branches on actor halfwords, input/state and movement threshold to action/helper calls.
+265	player_movement	H	Gates on speed magnitude, chooses interpolation target, maps returned bucket to action codes and returns zero below threshold.
+266	spatial_predicate	M	Computes coordinate differences from indexed reference and returns nonzero code when mode and threshold tests permit.
+267	table_lookup	H	Clears result and searches sentinel-terminated ID/value records, writes value and returns on match.
+268	actor_state	M	Advances referenced object state when equal to selected value, calls helper and identifier with object-dependent argument, installs callback.
+269	rendering	H	Reserves command storage, returns on failure, writes end-display-list command, flushes storage and returns pointer.
+270	actor_state	M	On predicate success clears actor flags, restores shared fields to actor/model, clears shared field, sets callback reference and installs next callback.
+271	actor_state	M	Alternate callback restoration path with same flag/field restoration and different callback reference.
+272	input_recording	H	Accumulates input duration, detects button combination and writes previous input/duration into advancing record on change.
+273	input_recording	M	Requires record pointer, initializes actor flags and resource IDs, reads coordinate values from halfwords and sets record cursor.
+274	resource_setup	H	Resolves resource base, derives two addresses from segmented offsets, clears other entries and copies addresses to shared slots.
+275	actor_state	H	Dispatches phase through literal command/duration sequence and resets phase at terminal case.
+276	actor_state	H	Stores duration, increments phase, stores command and selects callback by command, with default reset command and timer.
+277	coordinate_movement	M	While counter active, decrements it and accumulates two shared position-like components, triggers event at threshold; otherwise waits and reloads movement/counters and callback.
+278	actor_state	M	Creates model, stores shared reference and initializes actor state, including conditional field selection from system selector.
+279	actor_state	M	Computes height-related target and calls interpolation-like helper; on shared state match changes model byte, configures and installs callback.
+280	actor_state	H	Dispatches a thirteen-phase literal command/duration sequence and resets phase at terminal case.
+281	actor_state	H	Dispatches an eleven-phase literal command/duration sequence and resets phase at terminal case.
+282	actor_state	H	Dispatches phase-dependent command/duration sequence including alternate command in one case; terminal path does not locally reset phase.
+283	actor_state	H	Stores timer, increments phase, stores command, selects callback for command cases and uses default reset.
+284	actor_state	M	Updates shared coordinates from angle/index helper after timer expiry; threshold installs callback and selects event or delay by system state.
+285	player_movement	M	Tests input flags and indexed controller mask; clears actor state and returns zero on match, otherwise alternate code.
+286	model_setup	H	Assigns resource and material references, selects yaw and helper dimensions based on actor byte, installs callback.
+287	model_setup	H	Assigns alternate resource and material, selects yaw and dimension ordering from actor byte, installs callback.
+288	model_setup	H	Assigns model resource/material, clears model byte, selects yaw and dimensions, derives actor float from context and installs callback.
+289	actor_presentation	H	Initializes two presentation resource pointers, selects by system state and dispatches callback based on room-group selector.
+290	actor_presentation	H	Creates panel and element with common configuration, sets duration and installs callback; resource and element placement vary.
+291	actor_presentation	H	Creates child, sets layer, allocates work buffer with failure cleanup and stores coordinates on success.
+292	actor_presentation	H	If actor exists, advances system state, releases handle and optional buffer, invokes actor finalizer.
+293	actor_effect	M	Creates child, selects resource by input case, sets model/work parameters and conditionally initializes angle fields.
+294	actor_effect	M	Creates child and resource-backed model, initializes work and floating model parameters, returns child.
+295	controller_pak	H	Iterates four ports and writes gate zero after initialization attempt without checking result, otherwise writes gate one.
+296	controller_pak	H	Dispatches allocation on zero per-port gate, otherwise returns shared fallback result.
+297	controller_pak	H	Dispatches deletion on zero per-port gate, otherwise returns shared fallback result.
+298	controller_pak	H	Dispatches lookup on zero per-port gate, otherwise returns shared fallback result.
+299	controller_pak	H	Dispatches resize on zero per-port gate, otherwise returns shared fallback result.
+300	actor_state	M	Selects model setup by actor byte, initializes state/work fields, optionally calls scale helper and installs callback.
+301	actor_effect	M	Sets actor and model parameters and coordinates, creates child, handles failure and installs callback on successful path.
+302	event_gate	M	Checks flag and object identity, issues identifier calls, sets shared flag and timer and installs callback.
+303	rendering	H	Increments wrapping actor byte, uses label-derived resource expression, swaps two byte arguments relative to sibling and sets a literal flag.
+304	actor_state	M	Initializes state flags and fields, copies actor parameter, invokes setup/table helpers and stores model height-related halfword.
+305	actor_state	M	Selects flag setup based on actor field, initializes state and resource/helper parameters, registers callback.
+306	actor_state	M	Initializes flags, fields and copied actor parameter, invokes motion/setup and table helpers.
+307	actor_state	M	Initializes identifiers, flags and byte fields, calls setup/resource helpers and installs callback.
+308	actor_state	M	Initializes alternate actor flags/fields and copied parameter, invokes setup and resource-table helpers.
+309	actor_state	M	Initializes actor state, subtracts from actor halfword, sets flags/byte fields and invokes helpers before registering callback.
+310	actor_state	M	Updates shared float gate from actor/helper predicate, then changes actor fields and installs callback after timer expiry.

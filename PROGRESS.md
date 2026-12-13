@@ -1,5 +1,18 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: complete sweep511 contextual coverage (DOC_ONLY)
+
+[Full review](decomp/semantics/SWEEP511_FULL_REVIEW_20261213.md): all 511 G2-published regional bodies (136,152 original bytes), including the preceding 464 manifest-only entries, now have source-verified semantic evidence and confidence on independent behavior, subsystem and gameplay axes. Curated 227 game-code families and 67 named SDK identities; retained actual per-body evidence and earlier detailed annotations/reciprocal links. On the standalone stable-base review, behavior High 299 / Medium 212; role Confirmed 130 / High 169 / Medium 212; exact gameplay identity Unknown 511. Verified stable archive, manifests and all body hashes. Targeted semantic tests passed 12/12 locally; combined PR hosted regression pending. Shell Git remote access unavailable, connector publication used. Native and live validation NOT_RUN; accepted C, proofs and counts unchanged.
+
+## 13 December 2026: sweep511 canonical contextual review (DOC_ONLY)
+
+Reviewed 47 new regional bodies (9,532 original bytes), added 19 reciprocal links, corrected packed-grid selector to deterministic bitstream consumption and recorded [511-entry manifest census and contextual findings](decomp/semantics/SWEEP511_REVIEW_20261213.md). 464 manifest-only entries remain unreviewed. Preserves prior 33-function contextual PR; no unpublished functions, accepted C, native proofs, inventory or counts changed. JSON serialization and duplicate checks passed; local Git DNS unavailable; native/live/local regression NOT_RUN. Require refreshed full hosted regression and routing before merge.
+
+## 13 December 2026: canonical-only semantic context (DOC_ONLY)
+
+Appended 33 regional annotations (10,756 original bytes) to the existing semantic inventory and added a [source-pinned review](decomp/semantics/CANONICAL_REVIEW_20261213.md). Reviewed published JP18, both tile renderers, transition trio, Pak wrappers and File 12 helpers. The two renderer bodies support one reviewed reciprocal pair; all other annotations retain unresolved role/counterpart limits. No pending isolated sweep functions included. Parsed JSON and checked unique keys against existing groups and published manifests; shell Git DNS unavailable, connector tree used. Native IDO, live gameplay and local regression NOT_RUN. Require hosted regression and routing before merge. Canonical matching counts, source hashes and proof records unchanged.
+
+
 ## 13 December 2026 — PR 384 sweep, 511 native C matches
 
 One [paired promotion](decomp/research/sweep511_20261213/README.md) on

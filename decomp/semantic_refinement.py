@@ -151,6 +151,8 @@ def refine(index, root):
     refine_deep_review(index, root)
     from .semantic_individual_review import refine_individual
     refine_individual(index, root)
+    from .semantic_sweep511 import refine_sweep511
+    refine_sweep511(index, root)
     # Dependency leads are not classifications of their callers. No propagation of gameplay aliases.
     for row in index.values():
         row['behavior_confidence'] = row['confidence']
