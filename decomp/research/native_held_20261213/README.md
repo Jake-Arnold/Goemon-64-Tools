@@ -1,5 +1,7 @@
 # Held native-matched C candidate intake — 13 December 2026
 
+> The stage below is the original intake. See the [subsequent paired proof](../combined_dec13_20261213/README.md) for accepted functions and remaining holds.
+
 Base: `623c94b4682e86d528a63e58749d993a586ea94f` (#391). **Research-only staging, not a promotion.** No ownership, manifests in the canonical registry, counts, or production build files are changed.
 
 | Region | Uncredited candidate functions | Original code bytes |

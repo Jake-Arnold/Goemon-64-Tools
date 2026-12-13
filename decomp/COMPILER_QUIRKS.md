@@ -758,3 +758,8 @@ the complete object sets from independent trials. The 18 audio -O3 cases
 remain bound to their region, source and manifest. Each requires a separate
 default-flags rejection. Per-source outcomes and the unsuccessful variants
 are recorded alongside the sweep.
+
+
+## 13 December 2026 — Japan-0 71C318 signed remainder
+
+NEW_REPRODUCIBLE_QUIRK: Under the pinned IDO 5.3 profile, the incremented unsigned 16-bit value in Japan-0 71C318 (VMA 0x08000F58) is tested for zero remainder. The negative-four divisor matches 372 bytes and 22 named references. Changing only the divisor to positive four gives a 348-byte mask path, with the first different word at +0xA0. This comparison is distinct from the compiled behaviour-changing control. The sign did not change code for the different 6F5950 remainder test; do not treat it as a general equivalent-source rule.

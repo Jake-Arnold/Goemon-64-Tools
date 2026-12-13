@@ -1,8 +1,16 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
-## 13 December 2026: uncredited native-match intake (research-only)
+## 13 December 2026: combined sweep promotion
 
-[Source/control intake and stock-link evidence](decomp/research/native_held_20261213/README.md) stages 77 USA candidates (19,260 B) and 81 Japan-0 candidates (21,356 B), all uncredited at #391. Stock-address candidate links matched and changed-source controls rejected. Current-base canonical native G2 has not run. No ownership, production code, canonical manifests or counts change; mixed owner, ABI, flags, and relocation reviews remain mandatory.
+[Paired proof and handoff](decomp/research/combined_dec13_20261213/README.md):
+175 USA (61,504 B) and 167 Japan-0 (56,504 B) added after two independent
+whole-ROM builds per region. USA: **5,573 C / 733,716 B / 1,790 ASM**.
+Japan-0: **5,604 C / 736,868 B / 1,772 ASM**. This reconciles the 332
+sweep candidates with the 158 in the original #392 intake: 116 shared
+identities appeared in both, so the combined queue held 374 unique
+functions. The remaining 32 are not promoted. Japan-0 71C318 documents
+a reproducible signed-divisor code generation difference; no gameplay
+fidelity claim is inferred from that experimental comparison.
 
 ## 13 December 2026: sweep four paired native proof
 

@@ -1,0 +1,18 @@
+{
+  "base": "623c94b4682e86d528a63e58749d993a586ea94f",
+  "namespace": "combined_dec13_20261213",
+  "regions": {
+    "japan_0": {
+      "count": 167,
+      "elf": "5c1e39bfae641a4bd89c3cae33fc72f498cfa9269bd17f845c893c63d4dc5974",
+      "objects": "28f148ab1de01448ed1a44cf223072104b913bc6d303ff3f2f6b3de5551d1a46",
+      "report": "5f7c5041d48daf456b0698ee191f55f6600a4a1bc92c33235e85862435130342"
+    },
+    "usa": {
+      "count": 175,
+      "elf": "aed6e29cf12f52110d77f4cbc6793e786d647f576b495a4c06f45cfec9e7e6a9",
+      "objects": "083c457ff3473cfa5dbe6140ffbf48fe975ba1bd2f3c3250df9e0555edcbe1d5",
+      "report": "28662c3b4dd314493cc2f6f4af0176707f62252968a93461b2f77a41f21e2ba5"
+    }
+  }
+}

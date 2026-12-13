@@ -1,0 +1,130 @@
+{
+  "func_080002D8_70DA18": {
+    "reason": "USA D_9001000 now appears as an extra ABS FUNC identity",
+    "region": "usa"
+  },
+  "func_08000338_721958": {
+    "reason": "USA original interior zero-size ABS FUNC at 721B34 needs separate metadata proof",
+    "region": "usa"
+  },
+  "func_0800038C_6B22CC": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "japan_0"
+  },
+  "func_08000E2C_6F103C": {
+    "reason": "USA original interior zero-size ABS FUNC at 6F1210 needs separate metadata proof",
+    "region": "usa"
+  },
+  "func_08000E2C_6F574C": {
+    "reason": "Japan original interior zero-size ABS FUNC at 6F5920 becomes OBJECT",
+    "region": "japan_0"
+  },
+  "func_080017D8_6DC078": {
+    "reason": "Japan original interior zero-size ABS FUNC at 6DC0B0 becomes OBJECT",
+    "region": "japan_0"
+  },
+  "func_08001E54_723474": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "usa"
+  },
+  "func_08002330_723950": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "usa"
+  },
+  "func_08003818_6EC968": {
+    "reason": "Pristine standalone reference assembly needs retained table label definitions",
+    "region": "usa"
+  },
+  "func_80006B44_7744": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_80007160_7D60": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_8000C260_CE60": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_8000C878_D478": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_800139A4_145A4": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_80014B74_15774": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_80014C54_15854": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_80023698_24298": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_800238D0_244D0": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_80039F84_3AB84": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_8003A060_3AC60": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_8003A1E8_3ADE8": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_8003F038_3FC38": {
+    "reason": "mixed C owner",
+    "region": "usa"
+  },
+  "func_801E5B5C_5A1B2C": {
+    "reason": "original pool owner extent",
+    "region": "japan_0"
+  },
+  "func_801E8964_5A4874": {
+    "reason": "table case count",
+    "region": "usa"
+  },
+  "func_801EDA24_5A99F4": {
+    "reason": "table case count",
+    "region": "japan_0"
+  },
+  "func_8020FCA0_66EC50": {
+    "reason": "Missing/ambiguous function: func_8020FCA0_66EC50",
+    "region": "usa"
+  },
+  "func_802139C4_67D3A4": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "usa"
+  },
+  "func_802187A4_681E94": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "japan_0"
+  },
+  "func_80228454_691E34": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "usa"
+  },
+  "func_80228A74_692454": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "usa"
+  },
+  "func_8022D234_696924": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "japan_0"
+  },
+  "func_8022D854_696F44": {
+    "reason": "8-byte literal pool requires a separate bounded binding proof",
+    "region": "japan_0"
+  }
+}
