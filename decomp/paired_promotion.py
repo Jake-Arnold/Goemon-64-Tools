@@ -14,7 +14,9 @@ from decomp import batch_registry as reg
 from decomp.paired_replay import digest, file_pin, inputs, require, save, verify_inputs
 from decomp.research.sweep511_20261213 import scope as sweep511
 
-PROFILES = {sweep511.NS: sweep511}
+from decomp.research.cloud_sweep_20261213 import scope as cloud_sweep
+
+PROFILES = {sweep511.NS: sweep511, cloud_sweep.NS: cloud_sweep}
 PARENTS = (
     "manifest.json",
     "regions/japan_0.json",
