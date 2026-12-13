@@ -230,3 +230,26 @@ class KitTests(unittest.TestCase):
         for path in ("/absolute", "nested/../other", "directory//file", "A:\\file", "./file"):
             with self.assertRaises(ValueError):
                 packet.safe(path)
+
+
+class CombinedDec13AdmissionTests(unittest.TestCase):
+    def test_exact_paired_receipt_and_holds(self):
+        from decomp.research.combined_dec13_20261213 import scope as combined
+
+        batch = next(b for b in reg.load_registry()["batches"] if b["id"] == combined.NS)
+        held = reg.read(combined.HERE / "holds.json")
+        self.assertEqual(len(held), 32)
+        for region, expected in {"usa": (175, 61504), "japan_0": (167, 56504)}.items():
+            rows = combined.rows(region)
+            self.assertEqual((len(rows), sum(x["original_bytes"] for x in rows)), expected)
+            self.assertTrue(set(held).isdisjoint(x["name"] for x in rows))
+            proof = reg.read(reg.ROOT / batch[region]["proof"])
+            combined.validate(reg.ROOT, batch, region, rows, proof)
+            corrupt = copy.deepcopy(proof)
+            corrupt["native"][0]["negative_rejected"] = False
+            with self.assertRaises(ValueError):
+                combined.validate(reg.ROOT, batch, region, rows, corrupt)
+            corrupt = copy.deepcopy(proof)
+            corrupt["guarded_abs_restorations"].pop()
+            with self.assertRaises(ValueError):
+                combined.validate(reg.ROOT, batch, region, rows, corrupt)

@@ -1,0 +1,22 @@
+{
+  "base": "623c94b4682e86d528a63e58749d993a586ea94f",
+  "counts": {
+    "usa": {
+      "functions": 77,
+      "bytes": 19260
+    },
+    "japan_0": {
+      "functions": 81,
+      "bytes": 21356
+    }
+  },
+  "cohorts": {
+    "older_cloud": 27,
+    "wave4": 14,
+    "wave5": 116,
+    "wave5_scoped_hold": 4
+  },
+  "excluded_promoted": 95,
+  "errors": [],
+  "scope": "source/ROM extent intake only; not G2"
+}

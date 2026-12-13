@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 13 December 2026: combined sweep promotion
+
+[Combined proof](research/combined_dec13_20261213/README.md) admits 342
+unique matches from #391 and leaves 32 outside the canonical transaction.
+Use only the authenticated installed successors pinned in the new
+paired receipt once hosted regression and the merged source archive
+are verified. Preserve the pending owners and data/table and absolute
+symbol metadata holds. Re-check actual linked ownership against the
+successor before scheduling any of the remaining candidates.
+
 ## 13 December 2026: sweep four paired native proof
 
 [The first sweep-four transaction](research/cloud_wave4_20261213/README.md) adds 42 USA functions (10,856 B)
