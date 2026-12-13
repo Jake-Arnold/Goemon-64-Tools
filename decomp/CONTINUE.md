@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 13 December 2026: retained-owner standalone follow-up
+
+[Standalone proof](research/combined_held_diag_20261213/README.md) adds
+19 functions that were held out of #392. It uses a distinct paired replay
+and keeps the original data owners, named relocations and positive-size
+symbol inventory. The 13 mixed C-owner candidates remain outside this
+transaction. Only use this successor as a promotion base after verifying
+the actual merged commit, hosted regression and source archive.
+
 ## 13 December 2026: combined sweep promotion
 
 [Combined proof](research/combined_dec13_20261213/README.md) admits 342

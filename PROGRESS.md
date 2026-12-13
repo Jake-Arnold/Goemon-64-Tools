@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: standalone held matches after #392
+The [paired whole-ROM replay](decomp/research/combined_held_diag_20261213/README.md)
+adds 11 USA (5,260 original bytes) and eight Japan-0 (5,240 bytes) after
+#392. USA: **5,584 C / 738,976 B / 1,779 ASM**; Japan-0:
+**5,612 C / 742,108 B / 1,764 ASM**. Source and changed-source controls
+are separate from the 13 whole-owner mixed candidates, which this batch
+does not claim. Original constant/table ownership and all linked function
+identities remain intact.
+
 ## 13 December 2026: combined sweep promotion
 
 [Paired proof and handoff](decomp/research/combined_dec13_20261213/README.md):

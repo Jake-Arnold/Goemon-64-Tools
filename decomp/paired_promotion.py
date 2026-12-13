@@ -19,9 +19,10 @@ from decomp.research.cloud_sweep_20261213 import scope as cloud_sweep
 from decomp.research.cloud_wave4_20261213 import scope as wave4
 
 from decomp.research.combined_dec13_20261213 import scope as combined_dec13
+from decomp.research.combined_held_diag_20261213 import scope as held_diag
 
 PROFILES = {sweep511.NS: sweep511, cloud_sweep.NS: cloud_sweep, wave4.NS: wave4,
-            combined_dec13.NS: combined_dec13}
+            combined_dec13.NS: combined_dec13, held_diag.NS: held_diag}
 PARENTS = (
     "manifest.json",
     "regions/japan_0.json",

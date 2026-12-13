@@ -1,0 +1,2059 @@
+[
+  {
+    "active_owner": "asm/japan_0/exb011_040_000.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_80210070_5CC040"
+    },
+    "binding_proof": {
+      "cases_individually_mutated": 6,
+      "checked_data_bytes": 24,
+      "data_mutation_rejected": true,
+      "data_sha256": "9cc55ef307558807c53f97a1ac65f3393b9f53780e6d7ad2b17e88166f956e5b",
+      "owner_sha256": "5f984ab9535b6328f52feacea58d743ef903bf63dd7e311870156339c0129116",
+      "owner_size": 204,
+      "raw_text_relocations_sha256": "1656da7abd4f6785c296c0f9b3ac39cfe0e414409f1c96f7630486e95337247d",
+      "untouched_suffix_bytes": 180
+    },
+    "boundaries": {
+      "count": 2,
+      "next": "func_801E5E10_5A1DE0",
+      "ordinal": 0,
+      "other_blocks_sha256": "9b953030d387cdc928894061eda28d74cb4c7b4902a79f96a51ddb06e860e015",
+      "owner_sha256": "617ce493b4c749defa7867c9018033f76ad27ecdf3da1f47fffaea40bf2bc5c7",
+      "previous": null
+    },
+    "code_sha256": "193c3f4fb9dbb93966138d0ad993bc3d9dcdb1ee8c8996c4349d0043287d861a",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": {
+      "interval_lead": {
+        "anchors": [
+          [
+            "func_801E5AD4_5A1AA4",
+            "func_801E08BC_59C7CC"
+          ],
+          [
+            "func_801E5E10_5A1DE0",
+            "func_801E0BF8_59CB08"
+          ]
+        ],
+        "assembly": true,
+        "basis": "Only positional: same ordinal in equal-count interval bounded by reciprocal matches. Not an exact counterpart or a primary claim.",
+        "code_sha256": "112626486f5064a8e2465e413fe6b78a3dd660f45a01fa6ae8c8f48023f57ad5",
+        "linked_section": ".file_11",
+        "name": "func_801E0944_59C854",
+        "named_text_relocs": [
+          [
+            48,
+            5,
+            "jtbl_8020B1D8_5C70E8"
+          ],
+          [
+            56,
+            6,
+            "jtbl_8020B1D8_5C70E8"
+          ],
+          [
+            72,
+            5,
+            "D_801FC61C_5B852C"
+          ],
+          [
+            100,
+            6,
+            "D_801FC61C_5B852C"
+          ],
+          [
+            104,
+            5,
+            "D_800C7A72_C8672"
+          ],
+          [
+            108,
+            5,
+            "D_8020D262_5C9172"
+          ],
+          [
+            120,
+            6,
+            "D_800C7A72_C8672"
+          ],
+          [
+            132,
+            6,
+            "D_8020D262_5C9172"
+          ],
+          [
+            164,
+            5,
+            "D_8020D262_5C9172"
+          ],
+          [
+            168,
+            5,
+            "D_800C7A72_C8672"
+          ],
+          [
+            180,
+            6,
+            "D_8020D262_5C9172"
+          ],
+          [
+            184,
+            6,
+            "D_800C7A72_C8672"
+          ],
+          [
+            228,
+            4,
+            "func_801DC9C8_5988D8"
+          ],
+          [
+            240,
+            5,
+            "D_8020D260_5C9170"
+          ],
+          [
+            248,
+            6,
+            "D_8020D260_5C9170"
+          ],
+          [
+            292,
+            5,
+            "D_8020D260_5C9170"
+          ],
+          [
+            296,
+            6,
+            "D_8020D260_5C9170"
+          ],
+          [
+            316,
+            4,
+            "func_801DCA64_598974"
+          ],
+          [
+            392,
+            4,
+            "func_801DACDC_596BEC"
+          ],
+          [
+            408,
+            4,
+            "func_801DACDC_596BEC"
+          ],
+          [
+            420,
+            5,
+            "func_801E0944_59C854"
+          ],
+          [
+            428,
+            4,
+            "func_8003521C_35E1C"
+          ],
+          [
+            432,
+            6,
+            "func_801E0944_59C854"
+          ],
+          [
+            440,
+            5,
+            "D_800C7AE2"
+          ],
+          [
+            480,
+            6,
+            "D_800C7AE2"
+          ],
+          [
+            492,
+            4,
+            "func_801DD830_599740"
+          ],
+          [
+            500,
+            4,
+            "func_801CBFCC_587EDC"
+          ],
+          [
+            540,
+            4,
+            "func_801CC454_588364"
+          ],
+          [
+            552,
+            5,
+            "D_8015C5D8_15D1D8"
+          ],
+          [
+            556,
+            5,
+            "func_801DF610_59B520"
+          ],
+          [
+            568,
+            6,
+            "func_801DF610_59B520"
+          ],
+          [
+            572,
+            6,
+            "D_8015C5D8_15D1D8"
+          ],
+          [
+            592,
+            4,
+            "func_8003521C_35E1C"
+          ],
+          [
+            616,
+            5,
+            "func_801DDA68_599978"
+          ],
+          [
+            632,
+            6,
+            "func_801DDA68_599978"
+          ],
+          [
+            640,
+            5,
+            "func_801DDA88_599998"
+          ],
+          [
+            644,
+            6,
+            "func_801DDA88_599998"
+          ],
+          [
+            648,
+            4,
+            "func_8003521C_35E1C"
+          ],
+          [
+            664,
+            4,
+            "func_8003521C_35E1C"
+          ]
+        ],
+        "original_bytes": 692,
+        "rom_offset": 5883988,
+        "slot": 1,
+        "vma": 2149452100
+      },
+      "possible_peers": [],
+      "region": "usa",
+      "status": "no unique exact reciprocal match"
+    },
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "hypothesis": "File 11 atypical jump table",
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_801E5B5C_5A1B2C",
+    "intake_origin": "Goemon-wave-6-source-handoff.zip!w6-japan_0-2/w6-japan_0-2-source.zip!",
+    "key": "japan_0:5A1B2C",
+    "linked_section": ".file_11",
+    "name": "func_801E5B5C_5A1B2C",
+    "named_text_relocs": [
+      [
+        48,
+        5,
+        "jtbl_80210070_5CC040"
+      ],
+      [
+        56,
+        6,
+        "jtbl_80210070_5CC040"
+      ],
+      [
+        72,
+        5,
+        "D_8020152C_5BD4FC"
+      ],
+      [
+        100,
+        6,
+        "D_8020152C_5BD4FC"
+      ],
+      [
+        104,
+        5,
+        "g_system"
+      ],
+      [
+        108,
+        5,
+        "D_80212052_5CE022"
+      ],
+      [
+        120,
+        6,
+        "g_system"
+      ],
+      [
+        132,
+        6,
+        "D_80212052_5CE022"
+      ],
+      [
+        164,
+        5,
+        "D_80212052_5CE022"
+      ],
+      [
+        168,
+        5,
+        "g_system"
+      ],
+      [
+        180,
+        6,
+        "D_80212052_5CE022"
+      ],
+      [
+        184,
+        6,
+        "g_system"
+      ],
+      [
+        228,
+        4,
+        "func_801E1E08_59DDD8"
+      ],
+      [
+        240,
+        5,
+        "D_80212050_5CE020"
+      ],
+      [
+        248,
+        6,
+        "D_80212050_5CE020"
+      ],
+      [
+        292,
+        5,
+        "D_80212050_5CE020"
+      ],
+      [
+        296,
+        6,
+        "D_80212050_5CE020"
+      ],
+      [
+        316,
+        4,
+        "func_801E1EA4_59DE74"
+      ],
+      [
+        392,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        408,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        420,
+        5,
+        "func_801E5B5C_5A1B2C"
+      ],
+      [
+        428,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        432,
+        6,
+        "func_801E5B5C_5A1B2C"
+      ],
+      [
+        440,
+        5,
+        "g_system"
+      ],
+      [
+        480,
+        6,
+        "g_system"
+      ],
+      [
+        492,
+        4,
+        "func_801E2BE0_59EBB0"
+      ],
+      [
+        500,
+        4,
+        "func_801D16CC_58D69C"
+      ],
+      [
+        540,
+        4,
+        "func_801D1B4C_58DB1C"
+      ],
+      [
+        552,
+        5,
+        "D_80161DC8_1629C8"
+      ],
+      [
+        556,
+        5,
+        "func_801E48E0_5A08B0"
+      ],
+      [
+        568,
+        6,
+        "func_801E48E0_5A08B0"
+      ],
+      [
+        572,
+        6,
+        "D_80161DC8_1629C8"
+      ],
+      [
+        592,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        616,
+        5,
+        "func_801E2E18_59EDE8"
+      ],
+      [
+        632,
+        6,
+        "func_801E2E18_59EDE8"
+      ],
+      [
+        640,
+        5,
+        "func_801E2E38_59EE08"
+      ],
+      [
+        644,
+        6,
+        "func_801E2E38_59EE08"
+      ],
+      [
+        648,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        664,
+        4,
+        "func_80034E8C_35A8C"
+      ]
+    ],
+    "negative_first_byte": 87,
+    "negative_linked_sha256": "a0c8176a20ce1c8d9be7ee1481659641d8ebe6f5ca0174bd23da996755dc5b35",
+    "negative_linked_word_offset": 84,
+    "negative_raw_sha256": "41c8ebfdf211cb6fee8b16ea340cf642330a04551a7be48304361f6ea5535837",
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "cec3c009a3b77f2c0a49102617c7570c25d87792c46bbece46452daeb9fa77ab",
+    "negative_source": "sources/japan_0/func_801E5B5C_5A1B2C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 692,
+    "owner": "59EC10.s",
+    "ownership_check": "No additional named non-local symbols at or inside function, no new allocated data; preserve original owner, data and neighbours. Duplicate compiler pool verified and bound to unchanged original owner via isolated extended-pool proof (not covered by sweep511).",
+    "primary": true,
+    "pristine_boundaries": {
+      "count": 161,
+      "next": "func_801E5E10_5A1DE0",
+      "ordinal": 100,
+      "other_blocks_sha256": "5ca4e30b55742afbeff14ee5bff304e32d27d0e96a2c5257793a3979f1f440be",
+      "owner_sha256": "6713776f91caa7af263bbf5c657234d539217db275a6ae0dd2f7fa90c28fbda0",
+      "previous": "func_801E5AD4_5A1AA4"
+    },
+    "raw_sha256": "efa0cb7b34347ad054e312263c279ab6ec34e8266e111b7be8299447763f4ae1",
+    "region": "japan_0",
+    "relocation_count": 39,
+    "rom_offset": 5905196,
+    "section": ".text",
+    "source": "sources/japan_0/func_801E5B5C_5A1B2C/candidate.c",
+    "source_sha256": "a0c9b6ebd7cb7c2818fe057e13cb5dc3b44d414b4388fba957c8407ba4038a4c",
+    "stage": "ISOLATED_EXACT",
+    "table_count": 6,
+    "vma": 2149473116
+  },
+  {
+    "active_owner": "asm/japan_0/neighbor91_020_000.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_80210568_5CC538"
+    },
+    "binding_proof": {
+      "cases_individually_mutated": 43,
+      "checked_data_bytes": 172,
+      "data_mutation_rejected": true,
+      "data_sha256": "ff4664460d7c4d35fa649afd1fa2b5a642da4d1403d8879ca780b6aadc06798e",
+      "owner_sha256": "ff4664460d7c4d35fa649afd1fa2b5a642da4d1403d8879ca780b6aadc06798e",
+      "owner_size": 172,
+      "raw_text_relocations_sha256": "192922efcbff5607cffd5f8c904c305747272c31e8c620dcd7d380b4aabe59a4",
+      "untouched_suffix_bytes": 0
+    },
+    "boundaries": {
+      "count": 2,
+      "next": null,
+      "ordinal": 1,
+      "other_blocks_sha256": "c907c8fe52412736ad56e4fff1c9abc18b1c2155f7c54de78ba0be6e074a0f9c",
+      "owner_sha256": "69de7457cf470fd95173f20616f3237545e06e5a6466e05138c719d078114d93",
+      "previous": "func_801ED950_5A9920"
+    },
+    "code_sha256": "a2c3bf73de424a28145df8d011863a752b94187c45f53e241f6e54b6b6514426",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": {
+      "assembly": true,
+      "basis": "Unique reciprocal section, size, bytes outside relocation immediates, relocation offsets, kinds and repeated-label pattern (local PC16 destinations unchanged); stock also verified.",
+      "code_sha256": "18cfa36f5853db7c09cca2e6b594b2a5a986f3115411714e7633b537ce732da9",
+      "linked_section": ".file_11",
+      "masked_sha256": "437714c6cc328fc8e6570e8faa349427da39de8e21b585fd4684eae9f0ae499a",
+      "name": "func_801E8964_5A4874",
+      "named_text_relocs": [
+        [
+          36,
+          5,
+          "jtbl_8020B748_5C7658"
+        ],
+        [
+          44,
+          6,
+          "jtbl_8020B748_5C7658"
+        ],
+        [
+          56,
+          4,
+          "func_801E8F50_5A4E60"
+        ],
+        [
+          72,
+          4,
+          "func_801E9AE0_5A59F0"
+        ],
+        [
+          88,
+          4,
+          "func_801EA860_5A6770"
+        ],
+        [
+          104,
+          4,
+          "func_801EB020_5A6F30"
+        ],
+        [
+          120,
+          4,
+          "func_801EB04C_5A6F5C"
+        ],
+        [
+          136,
+          4,
+          "func_801EB078_5A6F88"
+        ],
+        [
+          152,
+          4,
+          "func_801EB0A4_5A6FB4"
+        ],
+        [
+          168,
+          4,
+          "func_801EB0D0_5A6FE0"
+        ],
+        [
+          184,
+          4,
+          "func_801EB0FC_5A700C"
+        ],
+        [
+          200,
+          4,
+          "func_801EB128_5A7038"
+        ],
+        [
+          216,
+          4,
+          "func_801EB154_5A7064"
+        ],
+        [
+          232,
+          4,
+          "func_801EB840_5A7750"
+        ],
+        [
+          248,
+          4,
+          "func_801EB86C_5A777C"
+        ],
+        [
+          264,
+          4,
+          "func_801EBC64_5A7B74"
+        ],
+        [
+          280,
+          4,
+          "func_801EBC90_5A7BA0"
+        ],
+        [
+          296,
+          4,
+          "func_801EBCBC_5A7BCC"
+        ],
+        [
+          312,
+          4,
+          "func_801EC5B4_5A84C4"
+        ],
+        [
+          328,
+          4,
+          "func_801ECCB8_5A8BC8"
+        ],
+        [
+          344,
+          4,
+          "func_801ED500_5A9410"
+        ],
+        [
+          360,
+          4,
+          "func_801ED528_5A9438"
+        ],
+        [
+          376,
+          4,
+          "func_801ED554_5A9464"
+        ],
+        [
+          392,
+          4,
+          "func_801EDC08_5A9B18"
+        ],
+        [
+          408,
+          4,
+          "func_801EE7A0_5AA6B0"
+        ],
+        [
+          424,
+          4,
+          "func_801EE7CC_5AA6DC"
+        ],
+        [
+          440,
+          4,
+          "func_801EE7F8_5AA708"
+        ],
+        [
+          456,
+          4,
+          "func_801EF87C_5AB78C"
+        ],
+        [
+          472,
+          4,
+          "func_801F0408_5AC318"
+        ],
+        [
+          488,
+          4,
+          "func_801F093C_5AC84C"
+        ],
+        [
+          504,
+          4,
+          "func_801F0F00_5ACE10"
+        ],
+        [
+          520,
+          4,
+          "func_801F0F2C_5ACE3C"
+        ],
+        [
+          536,
+          4,
+          "func_801F0F58_5ACE68"
+        ],
+        [
+          552,
+          4,
+          "func_801F23F0_5AE300"
+        ],
+        [
+          568,
+          4,
+          "func_801F3B30_5AFA40"
+        ],
+        [
+          584,
+          4,
+          "func_801F11F0_5AD100"
+        ],
+        [
+          600,
+          4,
+          "func_801F15E0_5AD4F0"
+        ],
+        [
+          616,
+          4,
+          "func_801F309C_5AEFAC"
+        ],
+        [
+          632,
+          4,
+          "func_801F3298_5AF1A8"
+        ],
+        [
+          648,
+          4,
+          "func_801F3494_5AF3A4"
+        ],
+        [
+          664,
+          4,
+          "func_801F365C_5AF56C"
+        ],
+        [
+          680,
+          4,
+          "func_801F387C_5AF78C"
+        ],
+        [
+          696,
+          4,
+          "func_801F27AC_5AE6BC"
+        ],
+        [
+          712,
+          4,
+          "func_801F2CB4_5AEBC4"
+        ]
+      ],
+      "original_bytes": 736,
+      "region": "usa",
+      "rom_offset": 5916788,
+      "status": "assembly on #391",
+      "vma": 2149484900
+    },
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "hypothesis": "File 11 atypical jump table",
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_801EDA24_5A99F4",
+    "intake_origin": "Goemon-wave-6-source-handoff.zip!w6-japan_0-2/w6-japan_0-2-source.zip!",
+    "key": "japan_0:5A99F4",
+    "linked_section": ".file_11",
+    "name": "func_801EDA24_5A99F4",
+    "named_text_relocs": [
+      [
+        36,
+        5,
+        "jtbl_80210568_5CC538"
+      ],
+      [
+        44,
+        6,
+        "jtbl_80210568_5CC538"
+      ],
+      [
+        56,
+        4,
+        "func_801EE010_5A9FE0"
+      ],
+      [
+        72,
+        4,
+        "func_801EEBA0_5AAB70"
+      ],
+      [
+        88,
+        4,
+        "func_801EF914_5AB8E4"
+      ],
+      [
+        104,
+        4,
+        "func_801F00D0_5AC0A0"
+      ],
+      [
+        120,
+        4,
+        "func_801F00FC_5AC0CC"
+      ],
+      [
+        136,
+        4,
+        "func_801F0128_5AC0F8"
+      ],
+      [
+        152,
+        4,
+        "func_801F0154_5AC124"
+      ],
+      [
+        168,
+        4,
+        "func_801F0180_5AC150"
+      ],
+      [
+        184,
+        4,
+        "func_801F01AC_5AC17C"
+      ],
+      [
+        200,
+        4,
+        "func_801F01D8_5AC1A8"
+      ],
+      [
+        216,
+        4,
+        "func_801F0204_5AC1D4"
+      ],
+      [
+        232,
+        4,
+        "func_801F08D0_5AC8A0"
+      ],
+      [
+        248,
+        4,
+        "func_801F08FC_5AC8CC"
+      ],
+      [
+        264,
+        4,
+        "func_801F0CCC_5ACC9C"
+      ],
+      [
+        280,
+        4,
+        "func_801F0CF8_5ACCC8"
+      ],
+      [
+        296,
+        4,
+        "func_801F0D24_5ACCF4"
+      ],
+      [
+        312,
+        4,
+        "func_801F161C_5AD5EC"
+      ],
+      [
+        328,
+        4,
+        "func_801F1D20_5ADCF0"
+      ],
+      [
+        344,
+        4,
+        "func_801F2558_5AE528"
+      ],
+      [
+        360,
+        4,
+        "func_801F2580_5AE550"
+      ],
+      [
+        376,
+        4,
+        "func_801F25AC_5AE57C"
+      ],
+      [
+        392,
+        4,
+        "func_801F2C24_5AEBF4"
+      ],
+      [
+        408,
+        4,
+        "func_801F37C0_5AF790"
+      ],
+      [
+        424,
+        4,
+        "func_801F37EC_5AF7BC"
+      ],
+      [
+        440,
+        4,
+        "func_801F3818_5AF7E8"
+      ],
+      [
+        456,
+        4,
+        "func_801F489C_5B086C"
+      ],
+      [
+        472,
+        4,
+        "func_801F5414_5B13E4"
+      ],
+      [
+        488,
+        4,
+        "func_801F5948_5B1918"
+      ],
+      [
+        504,
+        4,
+        "func_801F5F0C_5B1EDC"
+      ],
+      [
+        520,
+        4,
+        "func_801F5F38_5B1F08"
+      ],
+      [
+        536,
+        4,
+        "func_801F5F64_5B1F34"
+      ],
+      [
+        552,
+        4,
+        "func_801F7400_5B33D0"
+      ],
+      [
+        568,
+        4,
+        "func_801F8B40_5B4B10"
+      ],
+      [
+        584,
+        4,
+        "func_801F61FC_5B21CC"
+      ],
+      [
+        600,
+        4,
+        "func_801F65EC_5B25BC"
+      ],
+      [
+        616,
+        4,
+        "func_801F80AC_5B407C"
+      ],
+      [
+        632,
+        4,
+        "func_801F82A8_5B4278"
+      ],
+      [
+        648,
+        4,
+        "func_801F84A4_5B4474"
+      ],
+      [
+        664,
+        4,
+        "func_801F866C_5B463C"
+      ],
+      [
+        680,
+        4,
+        "func_801F888C_5B485C"
+      ],
+      [
+        696,
+        4,
+        "func_801F77BC_5B378C"
+      ],
+      [
+        712,
+        4,
+        "func_801F7CC4_5B3C94"
+      ]
+    ],
+    "negative_first_byte": 719,
+    "negative_linked_sha256": "72c59732b58813eb203bc45edb8d3430eaeeecb229d9af125b2ea4748973a1f2",
+    "negative_linked_word_offset": 716,
+    "negative_raw_sha256": "bc8fe947cef5828c7b2675797279bc95bc990b494dfaa02ed7b81aa78101222b",
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "a31aee534c8c32dfd727bd6b45cfffe021216bb23fb7ccfad6029fdf0a1880e2",
+    "negative_source": "sources/japan_0/func_801EDA24_5A99F4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 736,
+    "owner": "5A98B0.s",
+    "ownership_check": "No additional named non-local symbols at or inside function, no new allocated data; preserve original owner, data and neighbours. Duplicate compiler pool verified and bound to unchanged original owner via isolated extended-pool proof (not covered by sweep511).",
+    "primary": true,
+    "pristine_boundaries": {
+      "count": 118,
+      "next": "func_801EDD04_5A9CD4",
+      "ordinal": 3,
+      "other_blocks_sha256": "e54096e9b434b12d804dcf478c240e1b82cd25c79e2bbaa9e0afa07b8833a347",
+      "owner_sha256": "51a9559066854268ba1d7e9b8c193bfb42c4bf183c9a2bc6110e765a6c818462",
+      "previous": "func_801ED950_5A9920"
+    },
+    "raw_sha256": "437714c6cc328fc8e6570e8faa349427da39de8e21b585fd4684eae9f0ae499a",
+    "region": "japan_0",
+    "relocation_count": 44,
+    "rom_offset": 5937652,
+    "section": ".text",
+    "source": "sources/japan_0/func_801EDA24_5A99F4/candidate.c",
+    "source_sha256": "0079136e47af6e72d39cd2718c0cb3a38f0af57603010414933eccff08cf3446",
+    "stage": "ISOLATED_EXACT",
+    "table_count": 43,
+    "vma": 2149505572
+  },
+  {
+    "active_owner": "asm/japan_0/combined_dec13_20261213_115_tail.s",
+    "binding": {
+      "purpose": "double",
+      "symbol": "D_8022F6B0_698DA0"
+    },
+    "code_sha256": "765a1a4baf32663c453f5147bf83c4f84931289b23dbfc28210268363d4ee30f",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_802187A4_681E94",
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-japan_0-3/wave5-japan_0-3.zip!",
+    "key": "japan_0:681E94",
+    "name": "func_802187A4_681E94",
+    "named_text_relocs": [
+      [
+        32,
+        5,
+        "D_8022F6B0_698DA0"
+      ],
+      [
+        36,
+        6,
+        "D_8022F6B0_698DA0"
+      ],
+      [
+        328,
+        4,
+        "func_8001B13C_1BD3C"
+      ]
+    ],
+    "negative_first_byte": 11,
+    "negative_reason": "Changed expression literal 0x5C to 0x58 at C line 28.",
+    "negative_sha256": "81e4cc4982ac8a1e48c0cacd9eed403a4b00b6378f27ded22f6ea3efe4879b2f",
+    "negative_source": "sources/japan_0/func_802187A4_681E94/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 456,
+    "owner": "680430.s",
+    "primary": true,
+    "raw_sha256": "0cbcf1fd739a3fd41bfcad630d3a007c34e766b7e97dde761e5ba9ad75b60962",
+    "region": "japan_0",
+    "relocation_count": 3,
+    "rom_offset": 6823572,
+    "section": ".text",
+    "source": "sources/japan_0/func_802187A4_681E94/candidate.c",
+    "source_sha256": "d9654657d85f1e9a1d6357c23b88f4522206cb691daab072277280cf2b615961",
+    "vma": 2149681060
+  },
+  {
+    "active_owner": "asm/japan_0/astra_sweep2k_142_tail.s",
+    "binding": {
+      "purpose": "double",
+      "symbol": "D_80230030_699720"
+    },
+    "code_sha256": "36aa1312e27b547f7b53fd7d1e12812e870ac7b040730f480ebda1aa8ef42e8b",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_8022D234_696924",
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-japan_0-3/wave5-japan_0-3.zip!",
+    "key": "japan_0:696924",
+    "name": "func_8022D234_696924",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_80230030_699720"
+      ],
+      [
+        20,
+        6,
+        "D_80230030_699720"
+      ],
+      [
+        432,
+        5,
+        "D_80230038_699728"
+      ],
+      [
+        480,
+        6,
+        "D_80230038_699728"
+      ],
+      [
+        508,
+        4,
+        "func_8001B13C_1BD3C"
+      ]
+    ],
+    "negative_first_byte": 15,
+    "negative_reason": "Changed expression literal 0x6c to 0x68 at C line 28.",
+    "negative_sha256": "9bbad225fd58f805b566ae47e71004fc5788889afea42daf5c83ce63de356c7e",
+    "negative_source": "sources/japan_0/func_8022D234_696924/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 580,
+    "owner": "695310.s",
+    "primary": true,
+    "raw_sha256": "03488456497f5a6b89e6f06fe7df5ea16e7b3742931fcaa0fec6739b7e1fd9fb",
+    "region": "japan_0",
+    "relocation_count": 5,
+    "rom_offset": 6908196,
+    "section": ".text",
+    "source": "sources/japan_0/func_8022D234_696924/candidate.c",
+    "source_sha256": "a8893236d093e131c4216f5566d12ea8ef13c0240c0bd865fd5f31da8aba5bdd",
+    "vma": 2149765684
+  },
+  {
+    "active_owner": "asm/japan_0/astra_sweep2k_126_tail.s",
+    "binding": {
+      "purpose": "double",
+      "symbol": "D_80230048_699738"
+    },
+    "code_sha256": "19c4d0134a8e57ed68d15409548e1b2cf1d0fc1e335f6975d38fafac70578646",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_8022D854_696F44",
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-japan_0-3/wave5-japan_0-3.zip!",
+    "key": "japan_0:696F44",
+    "name": "func_8022D854_696F44",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "D_80230048_699738"
+      ],
+      [
+        12,
+        6,
+        "D_80230048_699738"
+      ]
+    ],
+    "negative_first_byte": 7,
+    "negative_reason": "Changed expression literal 0x6c to 0x68 at C line 26.",
+    "negative_sha256": "2cb8222b753f1e951e2c46d791be2776d034cd6fd64445610e17868446453501",
+    "negative_source": "sources/japan_0/func_8022D854_696F44/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 468,
+    "owner": "695310.s",
+    "primary": true,
+    "raw_sha256": "d168849b72f41ea62e3fa5e8e08e604d8f576919f6db3c103c4d8f8e0012c07a",
+    "region": "japan_0",
+    "relocation_count": 2,
+    "rom_offset": 6909764,
+    "section": ".text",
+    "source": "sources/japan_0/func_8022D854_696F44/candidate.c",
+    "source_sha256": "e0eb0446a7563e5eb0598072c76ed4e32faa792853f8bcb08d8562c6a5e88629",
+    "vma": 2149767252
+  },
+  {
+    "active_owner": "asm/japan_0/combined_dec13_20261213_001_001.s",
+    "binding": {
+      "purpose": "double",
+      "symbol": "D_080013E8_6B3328"
+    },
+    "binding_proof": {
+      "cases_individually_mutated": 0,
+      "checked_data_bytes": 8,
+      "data_mutation_rejected": true,
+      "data_sha256": "afe7a8eb93c8f790ff49d5eff7128bbbc6999d3f048c55d9cb53f9c2e61f0097",
+      "owner_sha256": "afe7a8eb93c8f790ff49d5eff7128bbbc6999d3f048c55d9cb53f9c2e61f0097",
+      "owner_size": 8,
+      "raw_text_relocations_sha256": "0b93e8c83eb311244410781b77d73b0923978ee7c46020d51a429f544d7fc7d4",
+      "untouched_suffix_bytes": 0
+    },
+    "boundaries": {
+      "count": 4,
+      "next": "func_08000668_6B25A8",
+      "ordinal": 1,
+      "other_blocks_sha256": "6f96952780f9cd06cf55f518d6e3e62d679b4215c72a53134415fea5b8161612",
+      "owner_sha256": "0f8d07a7075dc8ddb511828d21588aec4031248771f78571aabfd45cc6228f33",
+      "previous": "func_080002A0_6B21E0"
+    },
+    "code_sha256": "747a0ccd0bddd37a9eb18c9b1e1c46480aa518c774b518385e4bee30561ae8eb",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": {
+      "assembly": true,
+      "basis": "Unique reciprocal section, size, bytes outside relocation immediates, relocation offsets, kinds and repeated-label pattern (local PC16 destinations unchanged); stock also verified.",
+      "code_sha256": "77a3c88e53260394f7ab7d6149c64d12e891509e1f5ecd73143c4c419fc1b626",
+      "linked_section": ".file_25",
+      "masked_sha256": "d9bc03d23a755bd62e41941ca9a3b33af59ea8308fd8f95d68f3eb09e1477ad2",
+      "name": "func_0800038C_6AD74C",
+      "named_text_relocs": [
+        [
+          80,
+          5,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          232,
+          5,
+          "D_080013E8_6AE7A8"
+        ],
+        [
+          236,
+          6,
+          "D_080013E8_6AE7A8"
+        ],
+        [
+          264,
+          6,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          280,
+          5,
+          "func_80003E10_4A10"
+        ],
+        [
+          284,
+          6,
+          "func_80003E10_4A10"
+        ]
+      ],
+      "original_bytes": 732,
+      "region": "usa",
+      "rom_offset": 7001932,
+      "status": "assembly on #391",
+      "vma": 134218636
+    },
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "hypothesis": "Verified File 25 double",
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_0800038C_6B22CC",
+    "intake_origin": "Goemon-wave-6-source-handoff.zip!w6-japan_0-2/w6-japan_0-2-source.zip!",
+    "key": "japan_0:6B22CC",
+    "linked_section": ".file_25",
+    "name": "func_0800038C_6B22CC",
+    "named_text_relocs": [
+      [
+        80,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        232,
+        5,
+        "D_080013E8_6B3328"
+      ],
+      [
+        236,
+        6,
+        "D_080013E8_6B3328"
+      ],
+      [
+        264,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        280,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        284,
+        6,
+        "func_80003D40_4940"
+      ]
+    ],
+    "negative_first_byte": 211,
+    "negative_linked_sha256": "e95961db4bd87e23ecbcebf68188e12b61c5a255957fd181f61bc41bf7315bac",
+    "negative_linked_word_offset": 208,
+    "negative_raw_sha256": "98503ae5e757aad5dedbd0c803a400d4c6caa0d37da7686cda8a542f049a63a3",
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "03b5af128b23e75d1b9457b0c5d30861058f205a4e3db548fc76f2486997bc70",
+    "negative_source": "sources/japan_0/func_0800038C_6B22CC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 732,
+    "owner": "6B1F40.s",
+    "ownership_check": "No additional named non-local symbols at or inside function, no new allocated data; preserve original owner, data and neighbours. Duplicate compiler pool verified and bound to unchanged original owner via isolated extended-pool proof (not covered by sweep511).",
+    "primary": true,
+    "pristine_boundaries": {
+      "count": 16,
+      "next": "func_08000668_6B25A8",
+      "ordinal": 4,
+      "other_blocks_sha256": "61f7535f6d1530b64beadda302cadbf8572bd1ee07171229c8b446b71bf4699c",
+      "owner_sha256": "b3822f966137c432dbdbeef9eba558a90a770c6e802ce3d1d23fd282d11caf8a",
+      "previous": "func_080002A0_6B21E0"
+    },
+    "raw_sha256": "d9bc03d23a755bd62e41941ca9a3b33af59ea8308fd8f95d68f3eb09e1477ad2",
+    "region": "japan_0",
+    "relocation_count": 6,
+    "rom_offset": 7021260,
+    "section": ".text",
+    "source": "sources/japan_0/func_0800038C_6B22CC/candidate.c",
+    "source_sha256": "5cfcae8c28a7972a10133f92cd49ad4879736292ee56d91e473f03115c2007b6",
+    "stage": "ISOLATED_EXACT",
+    "table_count": 0,
+    "vma": 134218636
+  },
+  {
+    "active_owner": "asm/japan_0/stock146_069_002.s",
+    "code_sha256": "8a8589c3a33748e9799935ebd96d0c19ca226daaea0beeea68703965693287f8",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_080017D8_6DC078",
+    "intake_origin": "w7-japan_0-3/wave7-japan_0-3.zip!",
+    "key": "japan_0:6DC078",
+    "name": "func_080017D8_6DC078",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        4,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        20,
+        5,
+        "func_80003DD0_49D0"
+      ],
+      [
+        40,
+        6,
+        "func_80003DD0_49D0"
+      ],
+      [
+        60,
+        5,
+        "D_08003E88_6DE728"
+      ],
+      [
+        64,
+        6,
+        "D_08003E88_6DE728"
+      ],
+      [
+        72,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        84,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        88,
+        6,
+        "func_80003D40_4940"
+      ],
+      [
+        100,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        160,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        324,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        980,
+        5,
+        "func_80223FDC_5DF56C"
+      ],
+      [
+        988,
+        6,
+        "func_80223FDC_5DF56C"
+      ],
+      [
+        1016,
+        5,
+        "func_8021FE0C_5DB39C"
+      ],
+      [
+        1020,
+        6,
+        "func_8021FE0C_5DB39C"
+      ]
+    ],
+    "negative_first_byte": 83,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "8a7986f50d57f7014bf155871d303e96818a04526ae441c279eee1be7e3fd271",
+    "negative_source": "sources/japan_0/func_080017D8_6DC078/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 1060,
+    "owner": "6DA8A0.s",
+    "primary": true,
+    "raw_sha256": "bb3d9e6bc20a78af2f477ef471e9ac5d87a8705a3c7d12cfbc22705a5efdce6a",
+    "region": "japan_0",
+    "relocation_count": 16,
+    "rom_offset": 7192696,
+    "section": ".text",
+    "source": "sources/japan_0/func_080017D8_6DC078/candidate.c",
+    "source_sha256": "40bd840170d951469b089b8a5f104b6a17fbdb9c08f3af446b299a252f411592",
+    "vma": 134223832
+  },
+  {
+    "active_owner": "asm/japan_0/combined_dec13_20261213_090_000.s",
+    "boundaries": {
+      "count": 4,
+      "next": "func_08001030_6F5950",
+      "ordinal": 2,
+      "other_blocks_sha256": "ebc26770b81ef6b5504209636d7c790468e7f17a2a2e1f6a2911a043ebcb0837",
+      "owner_sha256": "a14d72444b6b840ac386eabf73c01ce197230c31ab01416b721578b2b707ae2d",
+      "previous": "func_08000B58_6F5478"
+    },
+    "code_sha256": "eb70425ca55276b0145c02e5df234a7436dd960832efa6bcc3dc744306a79c12",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "assembly": true,
+      "basis": "Unique reciprocal section, size, bytes outside relocation immediates, relocation offsets, kinds and repeated-label pattern; stock also verified.",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "ef570243c92970261e85d1695beefd186709655233896867ab6ab1903721f919",
+      "linked_section": ".file_42",
+      "masked_sha256": "c7b89b34f1b460fc948328d8f8fe5f8398b7e6f160308864528947f5e6198eac",
+      "name": "func_08000E2C_6F103C",
+      "named_text_relocs": [
+        [
+          32,
+          5,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          72,
+          5,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          76,
+          6,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          88,
+          6,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          112,
+          5,
+          "func_80216E1C_5D22EC"
+        ],
+        [
+          120,
+          6,
+          "func_80216E1C_5D22EC"
+        ],
+        [
+          148,
+          5,
+          "func_80219E70_5D5340"
+        ],
+        [
+          152,
+          6,
+          "func_80219E70_5D5340"
+        ],
+        [
+          172,
+          5,
+          "func_8021A310_5D57E0"
+        ],
+        [
+          176,
+          6,
+          "func_8021A310_5D57E0"
+        ],
+        [
+          204,
+          5,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          220,
+          6,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          248,
+          5,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          252,
+          6,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          280,
+          5,
+          "func_08000B58_6F0D68"
+        ],
+        [
+          284,
+          5,
+          "func_8021DDE8_5D92B8"
+        ],
+        [
+          288,
+          6,
+          "func_8021DDE8_5D92B8"
+        ],
+        [
+          292,
+          6,
+          "func_08000B58_6F0D68"
+        ],
+        [
+          348,
+          5,
+          "func_800141C4_14DC4"
+        ],
+        [
+          364,
+          6,
+          "func_800141C4_14DC4"
+        ],
+        [
+          440,
+          5,
+          "func_800141C4_14DC4"
+        ],
+        [
+          456,
+          6,
+          "func_800141C4_14DC4"
+        ],
+        [
+          480,
+          5,
+          "func_80034ED4_35AD4"
+        ],
+        [
+          484,
+          6,
+          "func_80034ED4_35AD4"
+        ]
+      ],
+      "original_bytes": 516,
+      "region": "usa",
+      "rom_offset": 7278652,
+      "status": "assembly on #391",
+      "vma": 134221356
+    },
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": "func_08001030_6F5950",
+    "headers_sha256": {},
+    "hypothesis": "File42 dispatch: adapted USA-3 actor callback source, remapped all JP symbols",
+    "include_dir": "decomp/research/combined_held_diag_20261213/sources/japan_0/func_08000E2C_6F574C",
+    "intake_origin": "w7-japan_0-1/w7-japan_0-1-source.zip!",
+    "key": "japan_0:6F574C",
+    "linked_section": ".file_42",
+    "name": "func_08000E2C_6F574C",
+    "named_text_relocs": [
+      [
+        32,
+        5,
+        "D_08003270_6F7B90"
+      ],
+      [
+        72,
+        5,
+        "func_8000F3B8_FFB8"
+      ],
+      [
+        76,
+        6,
+        "func_8000F3B8_FFB8"
+      ],
+      [
+        88,
+        6,
+        "D_08003270_6F7B90"
+      ],
+      [
+        112,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        120,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        148,
+        5,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        152,
+        6,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        172,
+        5,
+        "func_8021F080_5DA610"
+      ],
+      [
+        176,
+        6,
+        "func_8021F080_5DA610"
+      ],
+      [
+        204,
+        5,
+        "D_08003270_6F7B90"
+      ],
+      [
+        220,
+        6,
+        "D_08003270_6F7B90"
+      ],
+      [
+        248,
+        5,
+        "func_8000F3B8_FFB8"
+      ],
+      [
+        252,
+        6,
+        "func_8000F3B8_FFB8"
+      ],
+      [
+        280,
+        5,
+        "func_08000B58_6F5478"
+      ],
+      [
+        284,
+        5,
+        "func_80222B58_5DE0E8"
+      ],
+      [
+        288,
+        6,
+        "func_80222B58_5DE0E8"
+      ],
+      [
+        292,
+        6,
+        "func_08000B58_6F5478"
+      ],
+      [
+        348,
+        5,
+        "func_80013D54_14954"
+      ],
+      [
+        364,
+        6,
+        "func_80013D54_14954"
+      ],
+      [
+        440,
+        5,
+        "func_80013D54_14954"
+      ],
+      [
+        456,
+        6,
+        "func_80013D54_14954"
+      ],
+      [
+        480,
+        5,
+        "func_80034B44_35744"
+      ],
+      [
+        484,
+        6,
+        "func_80034B44_35744"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 27,
+    "negative_linked_sha256": "61ca652248e3aedcbef74e020579d7a67129b0eff609058109aafb9b552cbde4",
+    "negative_linked_word_offset": 24,
+    "negative_raw_sha256": "415541fa5e78fd3008ca61f23c80a750b607e46608ddc4a0d1d497bc6f4a1307",
+    "negative_reason": "Single C operation changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "06f15f196f58bbfc0380362fda2cc607437f75592c20dff4d7e7156092f2a4e9",
+    "negative_source": "sources/japan_0/func_08000E2C_6F574C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_boundaries": {
+      "following": [
+        1852,
+        "func_08001030_6F5950",
+        544
+      ],
+      "funcs": 4,
+      "offset": 1336,
+      "previous": [
+        612,
+        "func_08000B58_6F5478",
+        724
+      ]
+    },
+    "original_bytes": 516,
+    "owner": "6F4920.s",
+    "owner_count": 4,
+    "owner_index": 2,
+    "owner_review": "Preserve all untouched neighbours and integrate same-owner candidates together.",
+    "ownership_check": "No additional named non-local symbols at or inside function except explicitly validated zero-size linker boundary labels, no named jump table and no new allocated data; preserve original owner, data and neighbours. Preserve existing zero-size ABS FUNC D_08001000_6F5920 at promotion.",
+    "preceding": "func_08000B58_6F5478",
+    "preserve_abs_alias": {
+      "name": "D_08001000_6F5920",
+      "section": "ABS",
+      "size": 0,
+      "type": "FUNC",
+      "vma": 134221824
+    },
+    "primary": true,
+    "pristine_boundaries": {
+      "count": 29,
+      "next": "func_08001030_6F5950",
+      "ordinal": 16,
+      "other_blocks_sha256": "afaa90882078339a7f09592550add8fdc442f691fe6fcbb86943debcdb0c13c3",
+      "owner_sha256": "04ac5fc78f8ad7feacd293a3b399f06fcf178579c06a144f7c58ef4dc4820ddd",
+      "previous": "func_08000B58_6F5478"
+    },
+    "raw_sha256": "c7b89b34f1b460fc948328d8f8fe5f8398b7e6f160308864528947f5e6198eac",
+    "region": "japan_0",
+    "relocation_count": 24,
+    "rom_offset": 7296844,
+    "section": ".text",
+    "source": "sources/japan_0/func_08000E2C_6F574C/candidate.c",
+    "source_sha256": "9bcecc285acd80d73d4272673d08227252e9d8490d719a7ed06f985e50ccd102",
+    "stage": "ISOLATED_EXACT",
+    "status": "ISOLATED_EXACT",
+    "usa": {
+      "assembly": true,
+      "basis": "Unique reciprocal section, size, bytes outside relocation immediates, relocation offsets, kinds and repeated-label pattern; stock also verified.",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "ef570243c92970261e85d1695beefd186709655233896867ab6ab1903721f919",
+      "linked_section": ".file_42",
+      "masked_sha256": "c7b89b34f1b460fc948328d8f8fe5f8398b7e6f160308864528947f5e6198eac",
+      "name": "func_08000E2C_6F103C",
+      "named_text_relocs": [
+        [
+          32,
+          5,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          72,
+          5,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          76,
+          6,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          88,
+          6,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          112,
+          5,
+          "func_80216E1C_5D22EC"
+        ],
+        [
+          120,
+          6,
+          "func_80216E1C_5D22EC"
+        ],
+        [
+          148,
+          5,
+          "func_80219E70_5D5340"
+        ],
+        [
+          152,
+          6,
+          "func_80219E70_5D5340"
+        ],
+        [
+          172,
+          5,
+          "func_8021A310_5D57E0"
+        ],
+        [
+          176,
+          6,
+          "func_8021A310_5D57E0"
+        ],
+        [
+          204,
+          5,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          220,
+          6,
+          "D_080032D0_6F34E0"
+        ],
+        [
+          248,
+          5,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          252,
+          6,
+          "func_8000F5F8_101F8"
+        ],
+        [
+          280,
+          5,
+          "func_08000B58_6F0D68"
+        ],
+        [
+          284,
+          5,
+          "func_8021DDE8_5D92B8"
+        ],
+        [
+          288,
+          6,
+          "func_8021DDE8_5D92B8"
+        ],
+        [
+          292,
+          6,
+          "func_08000B58_6F0D68"
+        ],
+        [
+          348,
+          5,
+          "func_800141C4_14DC4"
+        ],
+        [
+          364,
+          6,
+          "func_800141C4_14DC4"
+        ],
+        [
+          440,
+          5,
+          "func_800141C4_14DC4"
+        ],
+        [
+          456,
+          6,
+          "func_800141C4_14DC4"
+        ],
+        [
+          480,
+          5,
+          "func_80034ED4_35AD4"
+        ],
+        [
+          484,
+          6,
+          "func_80034ED4_35AD4"
+        ]
+      ],
+      "original_bytes": 516,
+      "region": "usa",
+      "rom_offset": 7278652,
+      "status": "assembly on #391",
+      "vma": 134221356
+    },
+    "vma": 134221356
+  }
+]

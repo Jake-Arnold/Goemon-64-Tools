@@ -267,6 +267,12 @@ class Trial:
         else:
             rp.cross._trim_object(obj, b - a, self.rom[a:b])
 
+    def references(self):
+        stage_references(self.base, self.r, self.rows, self.w, self.rom)
+
+    def bind_source(self, row, obj, folder):
+        return bindings.bind(row, obj, folder, self.stock_globals, self.old_globals, self.rom)
+
     def build_unit(self, x):
         co = self.co
         n, z, a = x["name"], x["original_bytes"], x["rom_offset"]
@@ -320,9 +326,7 @@ class Trial:
         rec["raw_object_sha256"] = compile_one("positive", src, obj, x["flags"])
         if "binding" in x:
             rec["binding"] = x["binding"]
-            rec["owner_proof"] = bindings.bind(
-                x, obj, folder, self.stock_globals, self.old_globals, self.rom
-            )
+            rec["owner_proof"] = self.bind_source(x, obj, folder)
         require(
             rp.exact(obj, ref, x) and not Elf32(obj.read_bytes()).layout_reason(n),
             "native comparison " + n,
@@ -352,7 +356,7 @@ class Trial:
         from importlib import import_module
 
         self.owners = import_module(self.scope.__package__ + ".owners")
-        stage_references(self.base, self.r, self.rows, self.w, self.rom)
+        self.references()
         resolved = [
             dict(
                 x,
