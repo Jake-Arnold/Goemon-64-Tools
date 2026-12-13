@@ -1,0 +1,50 @@
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef unsigned short u16;
+typedef signed int s32;
+typedef unsigned int u32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+typedef float f32;
+typedef double f64;
+typedef int M2C_UNK;
+typedef int M2C_UNK32;
+#define M2C_FIELD(base, type, offset) (*(type)((s8 *)(base) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define NULL ((void *)0)
+
+M2C_UNK func_80034E8C_35A8C(void (*)(void));
+M2C_UNK func_8021B3BC_5D694C(void *, M2C_UNK, M2C_UNK, M2C_UNK);
+M2C_UNK func_8021E548_5D9AD8(void *, M2C_UNK);
+M2C_UNK func_80220194_5DB724(void *, u16, M2C_UNK);
+extern void func_080046C0_6E2E50(void);
+
+void func_08004568_6E2CF8(void *arg0, void *arg1) {
+    s32 var_v0;
+
+    ((M2C_UNK (*)(void *, u16, M2C_UNK))func_80220194_5DB724)(arg0, M2C_FIELD(arg1, u16 *, 0x16), 0x3F4CCCCD);
+    ((M2C_UNK (*)(void *, M2C_UNK))func_8021E548_5D9AD8)(arg0, 0x10);
+    var_v0 = (s32) M2C_FIELD(arg1, f32 *, 0x28);
+    if (var_v0 == 9) {
+        if (M2C_FIELD(arg0, u8 *, 0xEC) == 1) {
+            M2C_FIELD(arg0, f32 *, 0x80) = 0.0f;
+            M2C_FIELD(arg0, f32 *, 0x7C) = 0.0f;
+            M2C_FIELD(arg0, f32 *, 0x78) = 0.0f;
+            ((M2C_UNK (*)(void *, M2C_UNK, M2C_UNK, M2C_UNK))func_8021B3BC_5D694C)(arg0, 1, 0x3E800000, 4);
+            ((M2C_UNK (*)(void (*)(void)))func_80034E8C_35A8C)(func_080046C0_6E2E50);
+        }
+        M2C_FIELD(arg0, u8 *, 0xEC) = 1U;
+        var_v0 = (s32) M2C_FIELD(arg1, f32 *, 0x28);
+    }
+    if (var_v0 == 0x13) {
+        if (M2C_FIELD(arg0, u8 *, 0xEC) == 1) {
+            M2C_FIELD(arg0, f32 *, 0x80) = 0.0f;
+            M2C_FIELD(arg0, f32 *, 0x7C) = 0.0f;
+            M2C_FIELD(arg0, f32 *, 0x78) = 0.0f;
+            ((M2C_UNK (*)(void *, M2C_UNK, M2C_UNK, M2C_UNK))func_8021B3BC_5D694C)(arg0, 1, 0x3E800000, 4);
+            ((M2C_UNK (*)(void (*)(void)))func_80034E8C_35A8C)(func_080046C0_6E2E50);
+        }
+        M2C_FIELD(arg0, u8 *, 0xEC) = 1U;
+    }
+}

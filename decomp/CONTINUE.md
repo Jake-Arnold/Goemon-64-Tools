@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 13 December 2026: cloud sweep paired native proof
+
+The [cloud sweep transaction](research/cloud_sweep_20261213/README.md) adds 182 USA matches (53,468 B)
+and 175 Japan-0 matches (47,692 B) after two independent whole-ROM runs
+per region. Projected totals at this transaction: USA **5,356 C / 661,356 B /
+2,007 ASM** (13 upstream unmarked entries); Japan-0 **5,384 C / 665,332 B /
+1,992 ASM**. No tooling or gameplay runtime changes. Published ownership
+changes only after required hosted checks and merge. Twenty-four standalone
+debug-profile candidates and three mixed owners remain a separate follow-up.
+
 ## 13 December 2026 — paired promotion of 511 native functions
 
 Read the [operator guide](PAIRED_PROMOTION.md) before generating any new

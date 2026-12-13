@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: cloud sweep paired native proof
+
+The [cloud sweep transaction](decomp/research/cloud_sweep_20261213/README.md) adds 182 USA matches (53,468 B)
+and 175 Japan-0 matches (47,692 B) after two independent whole-ROM runs
+per region. Projected totals at this transaction: USA **5,356 C / 661,356 B /
+2,007 ASM** (13 upstream unmarked entries); Japan-0 **5,384 C / 665,332 B /
+1,992 ASM**. No tooling or gameplay runtime changes. Published ownership
+changes only after required hosted checks and merge. Twenty-four standalone
+debug-profile candidates and three mixed owners remain a separate follow-up.
+
 ## 13 December 2026: complete sweep511 contextual coverage (DOC_ONLY)
 
 [Full review](decomp/semantics/SWEEP511_FULL_REVIEW_20261213.md): all 511 G2-published regional bodies (136,152 original bytes), including the preceding 464 manifest-only entries, now have source-verified semantic evidence and confidence on independent behavior, subsystem and gameplay axes. Curated 227 game-code families and 67 named SDK identities; retained actual per-body evidence and earlier detailed annotations/reciprocal links. On the standalone stable-base review, behavior High 299 / Medium 212; role Confirmed 130 / High 169 / Medium 212; exact gameplay identity Unknown 511. Verified stable archive, manifests and all body hashes. Targeted semantic tests passed 12/12 locally; combined PR hosted regression pending. Shell Git remote access unavailable, connector publication used. Native and live validation NOT_RUN; accepted C, proofs and counts unchanged.
