@@ -45,3 +45,7 @@ Refreshed base `0b17b96fc3cdb8f4385565e232cb918ba5c71477` (Batch #20): USA 3,766
 ## Individual coverage of the remainder
 
 [Continuation report and per-function evidence](individual/README.md) records individual review of the remaining 798 source entries. The index retains known subsystem operations without assigning gameplay identities where evidence is insufficient. This finishes the original selected 943-function cohort, not the whole game's inventory.
+
+## Follow-up: 13 December 2026
+
+[Canonical semantic review](CANONICAL_REVIEW_20261213.md) appends 33 regional function annotations from seven published promotion batches, including all 18 JP18 functions and one reciprocal File 22 renderer pair. It documents packed-grid operations, actor setup and callback sequences, audio pan, movement, Controller Pak gates, transition state selectors and spatial/record helpers. Static operations and exact gameplay identities remain distinct. All existing source/proof/ownership is unchanged; pending isolated sweep functions are excluded. Native and live tests NOT_RUN; hosted regression required.

@@ -136,6 +136,378 @@
         {"usa":"func_801D3A44_5FEE24","confidence":"Confirmed","alias":"impact_enemy_hp_floor_read","behavior":"Reads enemy HP and writes zero if nonpositive; returns nonnegative value.","fields":["ImpactController.+0x60"]},
         {"usa":"func_801D3A68_5FEE48","japan_0":"func_801D9188_603C08","confidence":"High","alias":"impact_counter_64_adjust","behavior":"Adds signed delta to controller +0x64, clamps result to 0-999 and returns it.","fields":["ImpactController.+0x64"],"unresolved":"PR #255 identifies this counter as Impact Ryo; exact gameplay meaning remains provisional until reviewed against that evidence."}
       ]
+    },
+    {
+      "subsystem": "pane_layout",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_8000D150_DD50/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_8000D150_DD50",
+          "confidence": "High",
+          "alias": "pane_initialize_layout_by_kind",
+          "behavior": "Dispatches on kind; kinds 1–3 set state 2. Kind 1 writes equal horizontal endpoints from half width and equal vertical endpoints from half height times count; kinds 2/3 assign equal X/Y scale from separate constants and invoke a common helper; default invokes a different helper.",
+          "unresolved": "Pane identity, coordinate convention and scale constants not established."
+        }
+      ]
+    },
+    {
+      "subsystem": "packed_grid",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_800157B4_163B4/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_80015920_16520/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_80015F88_16B88/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_80016010_16C10/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_800160DC_16CDC/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_800157B4_163B4",
+          "confidence": "Medium",
+          "alias": "grid_draw_downward_walk_a",
+          "behavior": "Plots the starting cell through 16AE8; conditional loop advances y by one and x by 0, ±1 or ±2; case 0 can terminate. Branch values come from selector 15454.",
+          "unresolved": "Selector distribution and drawing purpose not yet established."
+        },
+        {
+          "japan_0": "func_80015920_16520",
+          "confidence": "Medium",
+          "alias": "grid_draw_downward_walk_or",
+          "behavior": "Same downward walk branch structure as 163B4, but uses the OR-based writer 16C10 for every cell.",
+          "unresolved": "No probability or visual identity inferred."
+        },
+        {
+          "japan_0": "func_80015F88_16B88",
+          "confidence": "High",
+          "alias": "grid_read_nibble",
+          "behavior": "Rounds width up to an even value; computes y*stride+x; returns high nibble for even index and low nibble for odd index.",
+          "unresolved": "No bounds check in this body; valid dimensions and allocation are caller obligations."
+        },
+        {
+          "japan_0": "func_80016010_16C10",
+          "confidence": "High",
+          "alias": "grid_or_nibble_and_notify",
+          "behavior": "Accepts 0 <= x < width and 0 <= y <= stored Y limit; ORs the value into the selected packed byte and calls 16DF0 with the linear index.",
+          "unresolved": "Value is not masked to four bits before OR; odd index can affect high nibble if value exceeds 15. Y limit may be last row rather than height; consumer and allocation unverified."
+        },
+        {
+          "japan_0": "func_800160DC_16CDC",
+          "confidence": "High",
+          "alias": "decode_four_alphabet_symbols",
+          "behavior": "Looks up each of four input bytes in a 16-entry alphabet, assembling four nibbles most-significant first; returns 0x80000000 on an unrecognised symbol.",
+          "unresolved": "Alphabet meaning, input length and caller use unresolved."
+        }
+      ]
+    },
+    {
+      "subsystem": "audio",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_8003B96C_3C56C/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_8003B96C_3C56C",
+          "confidence": "High",
+          "alias": "audio_voice_pan_update",
+          "behavior": "Calls alSynSetPan for a selected 28-byte-stride voice. Override selects pan 64; otherwise takes bits 8–14 of a halfword at voice-relative +0x58.",
+          "unresolved": "Override producer, voice lifetime and USA counterpart not annotated here."
+        }
+      ]
+    },
+    {
+      "subsystem": "actor_presentation",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_801D3020_665570/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_801D313C_66568C/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_801D323C_66578C/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_801D32F8_665848/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_801D3020_665570",
+          "confidence": "Medium",
+          "alias": "actor_setup_48_100_9_5",
+          "behavior": "Calls common actor setup, stores handle at +0x78 from arguments (48,100,9,5), configures it with (0,0,255,128,1), creates child with (4,4,10) and static resource, configures child (10,12,2,4), stores 90 at +0xAC and installs callback 665520.",
+          "unresolved": "Actor, argument meanings and duration units unknown."
+        },
+        {
+          "japan_0": "func_801D313C_66568C",
+          "confidence": "Medium",
+          "alias": "actor_setup_48_90_9_6_a",
+          "behavior": "Common setup with (48,90,9,6), shared handle configuration, child (20,6,10) using resource 66B1D0, duration 90 at +0xAC and callback 66563C.",
+          "unresolved": "Specific actor and resource identity unknown."
+        },
+        {
+          "japan_0": "func_801D323C_66578C",
+          "confidence": "Medium",
+          "alias": "actor_setup_48_90_9_6_b",
+          "behavior": "Same common setup and child parameters as 66568C, but resource 66B208 and callback 66573C.",
+          "unresolved": "Specific actor and resource identity unknown."
+        },
+        {
+          "japan_0": "func_801D32F8_665848",
+          "confidence": "Medium",
+          "alias": "actor_setup_48_90_9_7",
+          "behavior": "Common setup with (48,90,9,7), child (4,4,10) and (10,12,2,4) configuration, duration 90 and callback 66583C.",
+          "unresolved": "Specific actor and resource identity unknown."
+        }
+      ]
+    },
+    {
+      "subsystem": "coordinate_movement",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_80217220_680910/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_80217220_680910",
+          "confidence": "High",
+          "alias": "actor_prepare_xz_goal_steps",
+          "behavior": "Stores target X/Z at actor +0x6C/+0x84; computes absolute axis differences divided by shared float at +0x64 into +0x70/+0x88; stores angle-helper result masked to 0x3FF at +0x5E.",
+          "unresolved": "No local zero-duration guard; time units, angle orientation, movement consumer and actor identity unverified."
+        }
+      ]
+    },
+    {
+      "subsystem": "rendering",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_08006048_6CA208/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_08006048_6CA208",
+          "confidence": "Medium",
+          "alias": "render_with_wrapping_byte_parameter",
+          "behavior": "Adds supplied delta to actor byte +0xE1 modulo 256; invokes a common drawing-like helper with bytes +0xE0/+0xE1, parameter +0xE4, and resource expression based on object +0x40.",
+          "unresolved": "Scrolling interpretation, exact drawing API, resource and actor identity unresolved."
+        }
+      ]
+    },
+    {
+      "subsystem": "actor_effect_sequence",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_080001CC_6E3B3C/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_080002AC_6E3C1C/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_0800038C_6E3CFC/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_080001CC_6E3B3C",
+          "confidence": "Medium",
+          "alias": "effect_sequence_threshold25",
+          "behavior": "Calls common helper with 2; on reconstructed postdecrement condition below 25, requests child using callback 6E4050 and (10,3,10,8,0), conditionally invokes identifier 0x259 and initializes child fields; installs callback 6E3C1C even if child creation fails.",
+          "unresolved": "The +0x8A expression is pointer-typed in the matching witness; logical countdown width and ABI require original load/store review. Identifier and actor not identified."
+        },
+        {
+          "japan_0": "func_080002AC_6E3C1C",
+          "confidence": "Medium",
+          "alias": "effect_sequence_threshold19",
+          "behavior": "Common helper with 2; threshold 19 requests child at (-3,10,8), same conditional identifier/field writes, then installs 6E3CFC regardless of allocation success.",
+          "unresolved": "As in 6E3B3C, do not infer a valid portable pointer or exact timing from witness type."
+        },
+        {
+          "japan_0": "func_0800038C_6E3CFC",
+          "confidence": "Medium",
+          "alias": "effect_sequence_threshold11",
+          "behavior": "Common helper with 4; threshold 11 requests child at (0,14,8), same conditional identifier/field writes, then installs 6E3DDC regardless of allocation success.",
+          "unresolved": "Fourth callback, timer units, child type and identifier meaning unresolved."
+        }
+      ]
+    },
+    {
+      "subsystem": "resource_actor_initialization",
+      "evidence": [
+        "research/jpwhole18_20261212/japan_0-candidates.json",
+        "research/jpwhole18_20261212/sources/japan_0/func_080019BC_72190C/candidate.c",
+        "research/jpwhole18_20261212/sources/japan_0/func_08001A98_7219E8/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_080019BC_72190C",
+          "confidence": "Medium",
+          "alias": "resource_actor_init_callback_a",
+          "behavior": "Calls common initialization; passes actor and segmented symbols 09001000/09002000/09003000 to resource helper; calls second helper with first symbol and (3,1), then installs callback 721994.",
+          "unresolved": "Resource contents and actor identity unconfirmed."
+        },
+        {
+          "japan_0": "func_08001A98_7219E8",
+          "confidence": "Medium",
+          "alias": "resource_actor_init_callback_b",
+          "behavior": "Same resource and helper arguments as 72190C, installs callback 721A70 instead.",
+          "unresolved": "Specific distinction depends on callbacks."
+        }
+      ]
+    },
+    {
+      "subsystem": "scene_transition",
+      "evidence": [
+        "research/jp_transition_20261211/japan_0-candidates.json",
+        "research/jp_transition_20261211/sources/japan_0/func_80002A58_3658/candidate.c",
+        "research/jp_transition_20261211/sources/japan_0/func_80002C1C_381C/candidate.c",
+        "research/jp_transition_20261211/sources/japan_0/func_80003090_3C90/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_80002A58_3658",
+          "confidence": "High",
+          "alias": "transition_dispatch_room_group_zero",
+          "behavior": "Dispatches state +0x3ADD6: resets/setup and callback argument 15, advances; sets group 0 and advances; waits for stepw_end then helper 7 and advances; final step selects state 5, 9 or 11 depending on completion and selector 0x1D1.",
+          "unresolved": "State numbers are literal anchors, not identified scenes; countdown loop is not a frame timer."
+        },
+        {
+          "japan_0": "func_80002C1C_381C",
+          "confidence": "High",
+          "alias": "transition_room_0231_input_gate",
+          "behavior": "Sets intended room 0x231 and runs setup on state 0; state 1 ORs two controller pressed masks and increments stepw_end if bit 0x1000 is set; state 2 calls a helper; state 3 selects transition 11 when a global is zero.",
+          "unresolved": "Room identity, controller context and actual execution sequence not live-confirmed."
+        },
+        {
+          "japan_0": "func_80003090_3C90",
+          "confidence": "High",
+          "alias": "transition_dispatch_room_group_three",
+          "behavior": "Sets up callback argument 15 and advances; sets group 3 and advances; then on stepw_end 1/2 selects group 3/1 and clears completion before helper, on 3 sets +0x3AE18 to 0x8000 and selects state 5, on 0 calls update helper.",
+          "unresolved": "No runtime timing, room name or gameplay trigger asserted."
+        }
+      ]
+    },
+    {
+      "subsystem": "controller_pak",
+      "evidence": [
+        "research/jpfile23_pak_20261212/japan_0-candidates.json",
+        "research/jpfile23_pak_20261212/sources/japan_0/func_801D0E4C_6AE6CC/candidate.c",
+        "research/jpfile23_pak_20261212/sources/japan_0/func_801D0EB0_6AE730/candidate.c",
+        "research/jpfile23_pak_20261212/sources/japan_0/func_801D0F14_6AE794/candidate.c",
+        "research/jpfile23_pak_20261212/sources/japan_0/func_801D0FA0_6AE820/candidate.c",
+        "research/jpfile23_pak_20261212/sources/japan_0/func_801D1024_6AE8A4/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_801D0E4C_6AE6CC",
+          "confidence": "High",
+          "alias": "pak_port_file_state",
+          "behavior": "When selected port gate is zero, returns osPfsFileState on that port's OSPfs slot; otherwise returns shared fallback.",
+          "unresolved": "Port must be 0..3; zero gate does not establish successful initialization."
+        },
+        {
+          "japan_0": "func_801D0EB0_6AE730",
+          "confidence": "High",
+          "alias": "pak_port_num_files",
+          "behavior": "Zero port gate selects osPfsNumFiles; nonzero selects shared port fallback.",
+          "unresolved": "Return register modeled; no live storage validation."
+        },
+        {
+          "japan_0": "func_801D0F14_6AE794",
+          "confidence": "High",
+          "alias": "pak_port_free_blocks",
+          "behavior": "Zero port gate selects osPfsFreeBlocks with output pointer; otherwise calls fallback.",
+          "unresolved": "Port bounds and init success not locally checked."
+        },
+        {
+          "japan_0": "func_801D0FA0_6AE820",
+          "confidence": "High",
+          "alias": "pak_port_read_file",
+          "behavior": "Zero port gate dispatches osPfsReadWriteFile with OS_READ and file, offset, size, buffer; otherwise fallback.",
+          "unresolved": "Not a claim about save format or successful device operation."
+        },
+        {
+          "japan_0": "func_801D1024_6AE8A4",
+          "confidence": "High",
+          "alias": "pak_port_write_file",
+          "behavior": "Zero port gate dispatches osPfsReadWriteFile with OS_WRITE and file, offset, size, buffer; otherwise fallback.",
+          "unresolved": "Not a claim about save format or successful device operation."
+        }
+      ]
+    },
+    {
+      "subsystem": "spatial_predicates",
+      "evidence": [
+        "research/jpfile12_pair_20261212/japan_0-candidates.json",
+        "research/jpfile12_pair_20261212/sources/japan_0/func_8021A28C_5D581C/candidate.c",
+        "research/jpfile12_pair_20261212/sources/japan_0/func_8021A734_5D5CC4/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_8021A28C_5D581C",
+          "confidence": "High",
+          "alias": "position_oriented_strict_overlap",
+          "behavior": "Strict broad X/Z bounds ±w and asymmetric Y (-5,+w); cardinal yaw branches add strict ±25 on one horizontal axis, other yaws rotate relative position and test strict local X ±25 and Z ±w; returns 0x7FFF or 0.",
+          "unresolved": "Specific object interaction and orientation convention unresolved; not a general collision detector."
+        },
+        {
+          "japan_0": "func_8021A734_5D5CC4",
+          "confidence": "High",
+          "alias": "position_strict_box_overlap",
+          "behavior": "Tests strict X/Z ±w and Y ±10 around second position, returning 0x7FFF on containment, otherwise 0.",
+          "unresolved": "Boundary equality is excluded; particular caller/gameplay role unknown."
+        }
+      ]
+    },
+    {
+      "subsystem": "resource_setup",
+      "evidence": [
+        "research/jpfile12_three_20261212/japan_0-candidates.json",
+        "research/jpfile12_three_20261212/sources/japan_0/func_8021BA50_5D6FE0/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_8021BA50_5D6FE0",
+          "confidence": "Medium",
+          "alias": "object_bind_indexed_resource_pair",
+          "behavior": "Uses kind-minus-one indexed first table and direct-kind second table, sets object address with 0x40000000 addend, obtains two resource IDs, invokes helpers when each lookup returns -1, sets third ID 0x152, clears first if duplicated and calls final object helper.",
+          "unresolved": "Resource meanings, valid kind/index range and actual owner unresolved."
+        }
+      ]
+    },
+    {
+      "subsystem": "camera_record_support",
+      "evidence": [
+        "research/jpfile12_three_20261212/japan_0-candidates.json",
+        "research/jpfile12_three_20261212/sources/japan_0/func_8021A804_5D5D94/candidate.c",
+        "research/jpfile12_three_20261212/sources/japan_0/func_8021A91C_5D5EAC/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_8021A804_5D5D94",
+          "confidence": "Medium",
+          "alias": "copy_actor_coordinates_and_task_halves",
+          "behavior": "Copies X/Y to system coordinate view, calls angle helper with three actor halfwords, copies four signed halves from task words +0xD0/+0xD4 into system parameter view, then common finalizer.",
+          "unresolved": "Exact consumer and runtime coordinate conversion semantics unresolved."
+        },
+        {
+          "japan_0": "func_8021A91C_5D5EAC",
+          "confidence": "High",
+          "alias": "append_first_empty_spatial_record",
+          "behavior": "Scans first zero-key entry in existing 10-record system array at +0x3AE50, stores actor yaw as key, X/Y/Z and six signed halves from task words +0xD0/+0xD4/+0xD8, then common finalizer.",
+          "unresolved": "Stride 0x28; no local bound check when all keys nonzero. Exact gameplay role unresolved."
+        }
+      ]
+    },
+    {
+      "subsystem": "rendering",
+      "evidence": [
+        "research/usatile332_20261212/sources/usa/func_801CC0C4_69ECE4/candidate.c",
+        "research/jptile332_20261211/sources/japan_0/func_801D17F4_6A37D4/candidate.c",
+        "research/usatile332_20261212/usa-candidates.json",
+        "research/jptile332_20261211/japan_0-candidates.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_801CC0C4_69ECE4",
+          "japan_0": "func_801D17F4_6A37D4",
+          "alias": "background_tile_render_zero_scroll",
+          "confidence": "High",
+          "behavior": "Traverses 32x32 tiles with zero scroll, clipping to 320x240. Resolves block byte then tile halfword using block dimensions and local tile coordinates; reloads texture only on tile change. Selects RGBA16, CI8 or CI4 by format byte +0x1A and emits texture rectangles through regional display-list cursor.",
+          "regional_difference": "Identical reconstructed control flow and data layout in both published bodies; regional display-list cursor symbol differs.",
+          "unresolved": "Exact image/scene identity, valid format and dimension preconditions, and scrolling sibling behavior not established."
+        }
+      ]
     }
   ],
   "structures": [

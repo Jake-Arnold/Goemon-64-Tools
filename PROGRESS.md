@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: canonical-only semantic context (DOC_ONLY)
+
+Appended 33 regional annotations (10,756 original bytes) to the existing semantic inventory and added a [source-pinned review](decomp/semantics/CANONICAL_REVIEW_20261213.md). Reviewed published JP18, both tile renderers, transition trio, Pak wrappers and File 12 helpers. The two renderer bodies support one reviewed reciprocal pair; all other annotations retain unresolved role/counterpart limits. No pending isolated sweep functions included. Parsed JSON and checked unique keys against existing groups and published manifests; shell Git DNS unavailable, connector tree used. Native IDO, live gameplay and local regression NOT_RUN. Require hosted regression and routing before merge. Canonical matching counts, source hashes and proof records unchanged.
+
 ## 13 December 2026: 18 Japan-0 matching C functions
 
 [JP18](decomp/research/jpwhole18_20261212/README.md) adds 18 functions
