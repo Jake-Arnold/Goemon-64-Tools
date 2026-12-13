@@ -1,0 +1,27 @@
+{
+  "base_commit": "e3d6d10c60bde4aa264f71c410b81279bae8aef0",
+  "candidate_elf_sha256": "8ccba9662af6a8f6f1bfa534ba2a887ed89e0c30e0716d2dc3f496191410de5b",
+  "changed_c_rejected": 18,
+  "count": 18,
+  "expanded_rom_byte_exact": true,
+  "file23_probe_controls_per_root": 5,
+  "file23_probe_positives_per_root": 5,
+  "format": "jp18-successor-provenance-review-v1",
+  "historical_active_digest": "d4bb01023a1042450d6a26cc9a7af2bc82af4fc51152d732ce75e08a4d3dca14",
+  "historical_v1_bytes_observed": false,
+  "independent_installed_predecessors": 2,
+  "independent_stock_bootstraps": false,
+  "observed_relative_digest": "0e73290b64f24304246deaf6d7360a91203b7372736c4d5efd43bdfc2f08e6d2",
+  "original_bytes": 3640,
+  "pinned_evidence": {
+    "bound": "960375540731fd7050fe282b17b07b79f3cda0483897ebc7607765cac74820c1",
+    "historical": "4e8fa614b5b403797a46faded13f3cba0cbf9ec82092b72cf8cff338977a8e3e",
+    "objects": "d8e0b0fe75b317dd27bb70607e784c662df64c217f345a4a88cf72d0f79a0d4d",
+    "postcheck": "2d274cecfdda46ad4600d38dbc9a54df6b075812e6a00f8b1463447920457d21"
+  },
+  "predecessor_elf_sha256": "476e6dba02ec326374c08114385a206ba4eccaf876e6ec41183a0593de257c69",
+  "publishable": false,
+  "registration": false,
+  "retail_rom_byte_exact": true,
+  "shared_earlier_checkpoint": true
+}

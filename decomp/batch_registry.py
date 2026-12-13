@@ -260,6 +260,8 @@ def validate_native_proof(
 ) -> dict:
     cfg = batch[region]
     fs = batch_rows(batch, region, root)
+    from .research.jpwhole18_20261212 import adapter as jp18
+    jp18.registration(batch, region, fs, proof, root)
     if batch["namespace"] == "aswfile3":
         from . import file_table_mixed3
         need(region == "usa", "mixed file table is USA-only")
@@ -627,6 +629,11 @@ def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: P
 
     bdir = ROOT / batch["research_dir"]
     manifest = bdir / f"{region}-candidates.json"
+    from .research.jpwhole18_20261212 import adapter as jp18
+    if jp18.reserve(batch["id"], batch["namespace"], manifest, region):
+        need(batch["id"] == batch["namespace"] == jp18.s.NS
+             and batch["research_dir"] == jp18.s.DIRECTORY and "usa" not in batch,
+             "JP18: wrong registry dispatch")
     proof = run_single_region_trial(
         region=region,
         checkout=co,

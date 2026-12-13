@@ -1,5 +1,17 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: 18 Japan-0 matching C functions
+
+[JP18](decomp/research/jpwhole18_20261212/README.md) adds 18 functions
+(3,640 original bytes) across 13 complete active owners. Two separately
+installed #383 Japan predecessors (common verified #378 ancestor) each
+produced the exact expanded and retail ROM and rejected all 18 changed-C
+controls. All 7,376 function identities, 80,636 named relocations and
+stable globals were preserved. The earlier File 23 proof remains
+unchanged. Japan-0 reaches 4,952 C / 548,368 B / 2,424 ASM; USA remains
+4,920 C / 541,008 B / 2,443 ASM. One USA counterpart was checked but
+remains outside this promotion; 17 are unresolved.
+
 ## 12 December 2026 — USA File 22 tilemap from #332
 
 [USA 0x69ECE4](decomp/research/usatile332_20261212/README.md) adds 1,808

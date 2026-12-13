@@ -1,0 +1,38 @@
+{
+  "base_commit": "e3d6d10c60bde4aa264f71c410b81279bae8aef0",
+  "id": "jpwhole18_20261212",
+  "japan_0": {
+    "added": 18,
+    "bytes": 3640,
+    "manifest_sha256": "8aa7d635e3fbf8c6c243b55eb807347e946f2b17c7e932361ef818479ce72d16",
+    "prior_elf_sha256": "476e6dba02ec326374c08114385a206ba4eccaf876e6ec41183a0593de257c69",
+    "sdk_flags": {
+      "func_8003B96C_3C56C": [
+        "-c",
+        "-G",
+        "0",
+        "-non_shared",
+        "-Xfullwarn",
+        "-Xcpluscomm",
+        "-Iinclude",
+        "-Ilibultra/include",
+        "-Ilibultra/include/PR",
+        "-Isrc",
+        "-I.",
+        "-Wab,-r4300_mul",
+        "-woff",
+        "649,838,712",
+        "-D_LANGUAGE_C",
+        "-D_FINALROM",
+        "-DF3DEX_GBI",
+        "-D__sgi",
+        "-DNDEBUG",
+        "-O2",
+        "-mips2",
+        "-g3"
+      ]
+    }
+  },
+  "namespace": "jpwhole18_20261212",
+  "research_dir": "research/jpwhole18_20261212"
+}

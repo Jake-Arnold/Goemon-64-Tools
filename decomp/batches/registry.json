@@ -9503,6 +9503,79 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "base_commit": "e3d6d10c60bde4aa264f71c410b81279bae8aef0",
+      "id": "jpwhole18_20261212",
+      "japan_0": {
+        "added": 18,
+        "bytes": 3640,
+        "manifest_sha256": "8aa7d635e3fbf8c6c243b55eb807347e946f2b17c7e932361ef818479ce72d16",
+        "prior_elf_sha256": "476e6dba02ec326374c08114385a206ba4eccaf876e6ec41183a0593de257c69",
+        "sdk_flags": {
+          "func_8003B96C_3C56C": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        },
+        "proof": "results/japan_0_jpwhole18_20261212_g2_20261213.json",
+        "elf_sha256": "8ccba9662af6a8f6f1bfa534ba2a887ed89e0c30e0716d2dc3f496191410de5b",
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/jpwhole18_20261212/func_080019BC_72190C.c.o",
+            "D_9001000"
+          ],
+          [
+            "build/japan_0/src/jpwhole18_20261212/func_080019BC_72190C.c.o",
+            "D_9002000"
+          ],
+          [
+            "build/japan_0/src/jpwhole18_20261212/func_080019BC_72190C.c.o",
+            "D_9003000"
+          ],
+          [
+            "build/japan_0/src/jpwhole18_20261212/func_08001A98_7219E8.c.o",
+            "D_9001000"
+          ],
+          [
+            "build/japan_0/src/jpwhole18_20261212/func_08001A98_7219E8.c.o",
+            "D_9002000"
+          ],
+          [
+            "build/japan_0/src/jpwhole18_20261212/func_08001A98_7219E8.c.o",
+            "D_9003000"
+          ],
+          [
+            "build/japan_0/src/jpwhole18_20261212/func_08006048_6CA208.c.o",
+            "D_9004000"
+          ]
+        ]
+      },
+      "namespace": "jpwhole18_20261212",
+      "research_dir": "research/jpwhole18_20261212"
     }
   ],
   "frozen_usa_before_registry": {
