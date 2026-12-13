@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: held-batch contextual review
+
+[Context report](decomp/semantics/HELD_393_CONTEXT.md) and
+[per-function confidence table](decomp/semantics/held_393_confidence.tsv) document the
+19 published matches from PR #393. Confidence applies to the
+evidence level of each statement, not to the established native build.
+Only semantic documentation and annotations change.
+
 ## 13 December 2026: standalone held matches after #392
 The [paired whole-ROM replay](decomp/research/combined_held_diag_20261213/README.md)
 adds 11 USA (5,260 original bytes) and eight Japan-0 (5,240 bytes) after
