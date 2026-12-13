@@ -1,0 +1,102 @@
+region,rom_offset,vma,name,bytes,wave,source_list,owner,original_code_sha256,key,tag,first_mismatch,different_words,changed_relocation_records
+japan_0,0x4940,0x80003D40,func_80003D40_4940,144,2,primary,asm/japan_0/asw1kc_082_001.s,344a82c442bd03df67de9c1a54120693cc8f4dcde9fe3911e4412154993de0e7,J4940,reverse,register,35,12
+japan_0,0x49D0,0x80003DD0,func_80003DD0_49D0,144,2,primary,asm/japan_0/asw1kc_082_001.s,284f3bdd2b5334e114a4510d86db336613fb44e8318bc2720c814a782291dc48,J49D0,tIndex,register,36,12
+japan_0,0x47C80,0x80047080,osPfsReSizeFile,2584,3,primary,asm/japan_0/libultra/io/pfsinit.s,c4ba92350d44fc20f49e88a5427c57756093646e5731859e2521e432b845cc03,J47C80,comparisons,stack or spill,110,0
+japan_0,0x5DC954,0x802213C4,func_802213C4_5DC954,240,5,primary,asm/japan_0/exb006_025_000.s,b5940db07a841b6222dce60d992261f1422827e57aba31a3b3cde1557825be86,J5DC954,base,scheduling,8,4
+japan_0,0x5E433C,0x80228DAC,func_80228DAC_5E433C,368,5,primary,asm/japan_0/stock146_037_000.s,881c707b71d976e6e5d97645b5b2c256eae60abfddbbda2079753a9c9b687cbf,J5E433C,base,compile,,
+japan_0,0x603578,0x801D8AF8,func_801D8AF8_603578,248,5,primary,asm/japan_0/astra_sweep2k_195_tail.s,cde69015ee011be82ec1df58acc8ac162fc13732a8940aeb9cdcd2dea488bdc6,J603578,base,compile,,
+japan_0,0x60E510,0x801E3A90,func_801E3A90_60E510,568,5,primary,asm/japan_0/neighbor350_026_000.s,30ba9cf9e168db9540139411e6e3e658ffd74f8cb2d5d62d60251415c2c68db7,J60E510,base,stack frame,40,0
+japan_0,0x6148E0,0x801E9E60,func_801E9E60_6148E0,140,2,primary,asm/japan_0/promo195_030_000.s,9cea877d5fa31f2c06f30f46b9b6fea4d4632a84e4df059bf6b16faa242bfb19,J6148E0,base,register,33,12
+japan_0,0x63422C,0x802097AC,func_802097AC_63422C,872,7,primary,asm/japan_0/neighbor200_003_000.s,252a84362db0b2f29f69f33e4434e70fa1dee71651568c7582b3f9d4a9e49f87,J63422C,view,stack frame,216,86
+japan_0,0x6489F0,0x801DA500,func_801DA500_6489F0,232,7,primary,asm/japan_0/exb008_028_tail.s,77b4c744de8e7527ce355a555239b4606ccae78067487afe53eec816d46fcbb1,J6489F0,cursor,scheduling,8,2
+japan_0,0x64AA10,0x801DC520,func_801DC520_64AA10,184,7,primary,asm/japan_0/astra_sweep2k_189_000.s,ad5af784c981831b07b9927525aa0dcfcbfe857dde64685067aa2fcc72d4ff91,J64AA10,octantHalf,register,2,0
+japan_0,0x676CBC,0x80217E4C,func_80217E4C_676CBC,372,7,primary,asm/japan_0/jpdonors10_20261208_002_000.s,f9658c7f84f800917cb05e006517060ad9ca85987b597573c7c854f686db2a9c,J676CBC,base,compile,,
+japan_0,0x676E30,0x80217FC0,func_80217FC0_676E30,296,7,primary,asm/japan_0/jpdonors10_20261208_002_000.s,0a4c1ca71623ef466c06ac57a977fb94c487ee1f50032c31f597e71e0b5a759e,J676E30,base,compile,,
+japan_0,0x69C148,0x80214A48,func_80214A48_69C148,316,3,primary,asm/japan_0/neighbor26_004_tail.s,ccaab497937a098896f6b933943b7f2c3143911f1da5c417c638ffa07a5fe724,J69C148,advance,scheduling,4,0
+japan_0,0x6A30DC,0x801D10FC,func_801D10FC_6A30DC,300,5,primary,asm/japan_0/neighbor350_067_tail.s,59e079a46ddcd76880f53385513428083e1f931fbc4aeefbdf959c36889bbe06,J6A30DC,base,compile,,
+japan_0,0x6B16C0,0x080005F0,func_080005F0_6B16C0,204,7,primary,asm/japan_0/jpeq4_000_001.s,85c8534b59fe6aa63ef023c71b66739abf75f47ed53ee3ae192e71c42e03a3cd,J6B16C0,ptr,stack frame,43,18
+japan_0,0x6B550C,0x0800160C,func_0800160C_6B550C,268,5,primary,asm/japan_0/jp1686_201_002.s,cb4cee60acf3a108fe8e7887cbca2805839911e4fae67d1ed2bb571ae9c75c41,J6B550C,offsets,stack frame,61,24
+japan_0,0x6B8108,0x08000388,func_08000388_6B8108,384,7,primary,asm/japan_0/jpeq4_002_000.s,ac585ca2a8b2bf18cfb3eb6e8c44251fcc72de548746d6d8d6ecadef9b5295b8,J6B8108,ptr,compile,,
+japan_0,0x6C1068,0x080092E8,func_080092E8_6C1068,176,2,primary,asm/japan_0/stock146_100_000.s,601b940eaa4ae04c40a570643642fa945fa18ae257e1ea97c3f778929dcbaf04,J6C1068,crop,stack or spill,10,4
+japan_0,0x6C2FB8,0x0800B238,func_0800B238_6C2FB8,208,7,primary,asm/japan_0/stock146_101_tail.s,b785b4071ba820da2f8598c64898158fbd85b1885f2f441d816047a5f7ee3324,J6C2FB8,base,stack frame,48,11
+japan_0,0x6C46B8,0x080004F8,func_080004F8_6C46B8,352,3,primary,asm/japan_0/neighbor200_042_000.s,e88ede41e6428861a7365564a75ed6d9ed007846274d3cbeeb4e220e98b7c387,J6C46B8,ptr,register,60,10
+japan_0,0x6C4DA8,0x08000BE8,func_08000BE8_6C4DA8,460,7,primary,asm/japan_0/jp1686_206_000.s,15c55f0e087ae2190a62eaeb3ea8ffe536ff216fb2e4f03218a8c9b97ca7580a,J6C4DA8,ptr,stack frame,103,50
+japan_0,0x6C67E0,0x08002620,func_08002620_6C67E0,428,7,primary,asm/japan_0/exb011_021_000.s,bb2b505df09f5a25eca8fd99ed861765905daa58797558b86abbac672c8779d4,J6C67E0,ptr,stack frame,100,54
+japan_0,0x6D7CAC,0x080041AC,func_080041AC_6D7CAC,136,2,primary,asm/japan_0/neighbor91_024_tail.s,db03702d015fcdc3e1384c1a2f18a14a633d6353bbec31dbfee38bc702194a86,J6D7CAC,assignSlot,register,4,8
+japan_0,0x6D92D8,0x08000628,func_08000628_6D92D8,196,2,primary,asm/japan_0/astra_sweep2k_191_tail.s,7a9e70a801a888d18bccddb18a7b150ede143d2643d2f72a632b4723193cd8e1,J6D92D8,elapsed,stack frame,40,6
+japan_0,0x6DA998,0x080000F8,func_080000F8_6DA998,172,7,primary,asm/japan_0/astra_sweep2k_199_000.s,a013a906754915047e3c60fd5e2b1fdfa7b260ed4308bd2d22b271a7d8ff641f,J6DA998,ptr,register,15,4
+japan_0,0x6DAA44,0x080001A4,func_080001A4_6DAA44,196,7,primary,asm/japan_0/astra_sweep2k_199_000.s,9b3203452edd065b168440e3a59efa1ba4a98b01f494aa285b9b6e0fe0fd5f6b,J6DAA44,ptr,scheduling,42,6
+japan_0,0x6DAB08,0x08000268,func_08000268_6DAB08,324,7,primary,asm/japan_0/astra_sweep2k_199_000.s,091dd0b02cb09eff8704721334e2e0493c50ce58fc79e06c0192ba340f3c2c49,J6DAB08,parent,branch or delay,42,12
+japan_0,0x6DB31C,0x08000A7C,func_08000A7C_6DB31C,264,3,primary,asm/japan_0/promo367_052_001.s,d790db05b44076cf78dcd317a88b342d4fca98d041236ab449d404383c78a3e9,J6DB31C,ptr,stack frame,58,16
+japan_0,0x6DB81C,0x08000F7C,func_08000F7C_6DB81C,244,3,primary,asm/japan_0/neighbor26_002_tail.s,4abfa3eb2ff8e52cc8b56ea8efb0236cc9ab2065de64fe8e7a4d5f2dfddb7987,J6DB81C,sum,register,4,0
+japan_0,0x6DEBAC,0x0800041C,func_0800041C_6DEBAC,404,7,primary,asm/japan_0/neighbor64_002_tail.s,337c5ef2f2075751aabc25ddb6d915b4709fe70d8db1890677ba4ff20149c50a,J6DEBAC,parent,branch or delay,68,28
+japan_0,0x6EDDC0,0x08000560,func_08000560_6EDDC0,152,2,primary,asm/japan_0/jp1686_223_002.s,21f65c0bf485dde4cfbace3b77dbffc31c4e8378d3b7ccfcf648eb760061a540,J6EDDC0,sound,register,10,12
+japan_0,0x6EDE58,0x080005F8,func_080005F8_6EDE58,220,2,primary,asm/japan_0/jp1686_223_002.s,01002da564d514726f709a4f9875062eb0ef0cb373376c6ef235577df0763b12,J6EDE58,target,scheduling,11,10
+japan_0,0x6F34D4,0x08000464,func_08000464_6F34D4,324,3,primary,asm/japan_0/exb009_010_tail.s,c57babac43f5b9dbb4f7769a86c831b8f8ee39eceb744a93993fe3e62964b45a,J6F34D4,coords,stack frame,10,0
+japan_0,0x6F5F6C,0x0800164C,func_0800164C_6F5F6C,236,3,primary,asm/japan_0/jpactors35_20261209_027_tail.s,d8eeeba85501c176a553abe3d42925c18de0c5691d553f2614c83243633fb72b,J6F5F6C,ptr,compile,,
+japan_0,0x6F8BB0,0x08001020,func_08001020_6F8BB0,536,7,primary,asm/japan_0/jp1686_226_000.s,9368afadfde1396d06ccf6757770680a2e325d56b2b96ee8fa20c4448fae7522,J6F8BB0,base,stack frame,130,60
+japan_0,0x700634,0x08000E64,func_08000E64_700634,272,3,primary,asm/japan_0/aswjp137_069_000.s,a1b2d652a6d4fc66ef000daa3f94bae6e5792c00cf2deebd13b90edc15ac03bb,J700634,base,register,63,7
+japan_0,0x704938,0x08001938,func_08001938_704938,324,7,primary,asm/japan_0/jpactors35_20261209_020_tail.s,7477074144528a6a256b10c61648e030d1252e37b3423947a4b5dc7ebc72dbe6,J704938,ptr,branch or delay,49,10
+japan_0,0x7091D0,0x08003B30,func_08003B30_7091D0,324,2,primary,asm/japan_0/asw1kc_064_000.s,400f2bdfd863b7d14f57576b2fb4d45b33c30d61e4fe93c76d1350fc299ed631,J7091D0,parent,scheduling,73,36
+japan_0,0x709D84,0x080046E4,func_080046E4_709D84,292,5,primary,asm/japan_0/jpport_7056A0_006.s,d6a413c9edecf83bb66452da5765e4f8d9156bc6a3ecfcdea13a5bc53467da06,J709D84,offsets,addressing or immediate,25,4
+japan_0,0x71116C,0x0800041C,func_0800041C_71116C,204,3,primary,asm/japan_0/astra_sweep2k_013_000.s,a2c9b83f2182ff07bd4a9dfe781c29e6af52277133858a8a8710af63950fd7cd,J71116C,callLine,scheduling,6,8
+japan_0,0x71145C,0x0800070C,func_0800070C_71145C,180,3,primary,asm/japan_0/astra_sweep2k_014_000.s,8748d1064e7754779ac8b17da6dd0398e63d41dec910ae4cf49b0566d16899a5,J71145C,callLine,scheduling,6,8
+japan_0,0x711F48,0x080002D8,func_080002D8_711F48,336,3,primary,asm/japan_0/jp1686_241_003.s,73c8d1d35e8318725ab87886bab35bf9b92e6a6c82423b492f4bba49054a1922,J711F48,shared,register,2,4
+japan_0,0x718130,0x08000C90,func_08000C90_718130,208,3,primary,asm/japan_0/promo367_061_000.s,75337d605a714e4f17265125bbff85f901d0c347b997debd49f963d34f823632,J718130,base,register,47,21
+japan_0,0x71CB14,0x08001754,func_08001754_71CB14,384,7,primary,asm/japan_0/exb013_009_tail.s,0c6a643818a2b34215eee38815a0d3084f273f1a5439d377e150c7d49dad6a6c,J71CB14,ptr,stack frame,89,56
+japan_0,0x720914,0x080009C4,func_080009C4_720914,236,3,primary,asm/japan_0/pendingjp33_030_000.s,20051334c5c1562af131838ace70a8c5cd91356758cd41ee7bf16dcce608c693,J720914,base,register,46,34
+japan_0,0x721424,0x080014D4,func_080014D4_721424,144,5,primary,asm/japan_0/aswjp137_080_000.s,82d842de2de23ed06a620c11a120f0b57d924c3b88ce8743cda6fec6002fdf98,J721424,base,branch or delay,28,27
+japan_0,0x72362C,0x0800199C,func_0800199C_72362C,468,7,primary,asm/japan_0/jp1686_038_010.s,3d3199601959d3641a890b31bd5e040c8cffc6716873e4c5a5e175c6213daba4,J72362C,offsets,register,67,12
+japan_0,0x72F478,0x08000668,func_08000668_72F478,468,7,primary,asm/japan_0/jp1686_039_000.s,bd01e14b93ffd5ba3458a1a14773419518db3ae11e5aa757de9ceed4f0bc8afe,J72F478,ptr,stack frame,56,28
+japan_0,0x741660,0x08000000,func_08000000_741660,220,2,primary,asm/japan_0/exb019_000_000.s,3284102aac7fb559ef15811a6b52743524e6fc6cd22ee4e1f68358188e75c9ea,J741660,ptr,stack or spill,25,12
+usa,0x5D7B24,0x8021C654,func_8021C654_5D7B24,240,4,primary,asm/usa/exb006_025_000.s,45481fc2e8bb4c62031e4ffc8172c7187d6b97e643a294fde02c8aa7441d82d6,U5D7B24,base,scheduling,8,4
+usa,0x5DF50C,0x8022403C,func_8022403C_5DF50C,368,4,primary,asm/usa/stock145_029_000.s,526bfe39c53caedcf666aef5a47d6dc1bb0c47e2dacf76dd2b6943b9e1f8c67a,U5DF50C,path,stack frame,79,8
+usa,0x5FE7B8,0x801D33D8,func_801D33D8_5FE7B8,248,4,primary,asm/usa/neighbor350_191_tail.s,60c3a768a0550a720cacd64d0a0d0cb631b038959704dd7f1e3517d5474ab6fa,U5FE7B8,animate,register,28,0
+usa,0x609734,0x801DE354,func_801DE354_609734,568,3,primary,asm/usa/astra_sweep2k_003_000.s,63d42d9e5f1c8df52376c18f51b9f264e6765b5c9d67d339425722b31eeb7fd7,U609734,sequence,stack frame,10,0
+usa,0x60FB10,0x801E4730,func_801E4730_60FB10,140,1,primary,asm/usa/promo195_043_000.s,3a2ff6a7272645456fd7f495a66a80fcbf7c43a8ace1fa23f44509167c9015c3,U60FB10,events,register,9,0
+usa,0x62F45C,0x8020407C,func_8020407C_62F45C,872,6,primary,asm/usa/neighbor350_110_tail.s,da7dc95a9fa9a057e87333c030ed1bc439367e63862f18d2ea00c4d2dc449bac,U62F45C,span,register,211,78
+usa,0x641700,0x801D28B0,func_801D28B0_641700,208,7,primary,asm/usa/stock145_025_000.s,fdb3ba5cf90e0f9b21bf72b2dde419c62c9d74b69895f9e517c44f696b439205,U641700,base,compile,,
+usa,0x641BA0,0x801D2D50,func_801D2D50_641BA0,368,7,primary,asm/usa/stock145_025_tail.s,a9846b9263dd6720a2669b8e2b88a931c82cfe8e0ba2e7e2100a27f41733bf19,U641BA0,base,compile,,
+usa,0x643C20,0x801D4DD0,func_801D4DD0_643C20,232,3,primary,asm/usa/exb008_030_tail.s,6e0b67d633c8fcf6afd73e2c52e2b22d82dc9ebe465d2fee194bb573b4098ff0,U643C20,cursor,scheduling,8,2
+usa,0x645C40,0x801D6DF0,func_801D6DF0_645C40,184,3,primary,asm/usa/neighbor200_103_000.s,6e084c67f3bfc7dd690a851351ba676e62259600786317311ac0a86a95ad491a,U645C40,angle16,register,2,0
+usa,0x647790,0x801D8940,func_801D8940_647790,208,7,primary,asm/usa/stock145_112_000.s,6e3f41ea49328642dca44b4110e62efda9e7ab86144ddab83cf6b0cc904f65cd,U647790,base,compile,,
+usa,0x648A38,0x801D9BE8,func_801D9BE8_648A38,232,7,primary,asm/usa/exb017_001_tail.s,d14c2377fed936b6ee4a89c778a5fbf78116f521680140f359c1567deb3722e8,U648A38,base,branch or delay,35,8
+usa,0x64AA50,0x801DBC00,func_801DBC00_64AA50,208,7,primary,asm/usa/stock145_056_000.s,01823529e75290e30491d64ac2e574c1b5463ff1d2f1e716f94fd5a06266904d,U64AA50,base,compile,,
+usa,0x651EEC,0x801E309C,func_801E309C_651EEC,300,7,primary,asm/usa/neighbor350_011_tail.s,efc11138aef0950596ac3bafb8ff8452fa81a75533dd785a47c973791761ce5d,U651EEC,base,register,38,4
+usa,0x662190,0x801CF2E0,func_801CF2E0_662190,264,7,primary,asm/usa/neighbor34_004_tail.s,2650284e9e81f2cb5093454754c6b42277f39c78fad84fb08d79b406fc69a63f,U662190,base,branch or delay,43,26
+usa,0x663074,0x801D01C4,func_801D01C4_663074,148,7,primary,asm/usa/65E310_cross47_02_n87_04_wm2_00.s,15c4be3c8568e3b1b62db7195b503d48eab6a003c95cc4379371195ff9cf3886,U663074,base,branch or delay,30,24
+usa,0x671FDC,0x8021302C,func_8021302C_671FDC,372,6,primary,asm/usa/neighbor200_050_000.s,6c559935e4b95369698213a612dc8d6b81c01028e3968776eceb3fdf893cf355,U671FDC,base,compile,,
+usa,0x672150,0x802131A0,func_802131A0_672150,296,6,primary,asm/usa/neighbor200_050_000.s,c358f6881a21b080dee0d2a331b14e7e75f5854cc7f594ce3eab880e2160a0af,U672150,base,compile,,
+usa,0x697650,0x8020FC50,func_8020FC50_697650,316,3,regional,asm/usa/neighbor26_013_tail.s,8aa2b4a00ceb734b3f6567cc44199d88f672b8a24ad73c1764200f70d049714e,U697650,base,compile,,
+usa,0x69CE30,0x801CB6C0,func_801CB6C0_69CE30,304,7,primary,asm/usa/69CBD0_n87_00_w132_00.s,86fb7aa5e8d9cf39d6d0681132e2a5c3182fbce0510d1b426ec47fde4348c535,U69CE30,base,compile,,
+usa,0x6ACAA8,0x08000558,func_08000558_6ACAA8,120,1,primary,asm/usa/exb011_027_tail.s,56c226143d5a6c8d341e249c5b6f9bb241cd364e6c2f1be78ae153d8140371a0,U6ACAA8,ptr,register,11,2
+usa,0x6ACB40,0x080005F0,func_080005F0_6ACB40,204,6,primary,asm/usa/file_24_w109_02_wr140_01.s,e6e2fee6939f3099f854d047726068ff1af5c6704cfb0da5d6cf8e2021978524,U6ACB40,parent,register,29,16
+usa,0x6B0A30,0x08001620,func_08001620_6B0A30,268,6,primary,asm/usa/promo367_019_tail.s,b8ababd76282185a2eef7f7c2c5c6f57f2d49761c960cc01170bc3df5720834c,U6B0A30,ptr,compile,,
+usa,0x6BC5EC,0x0800934C,func_0800934C_6BC5EC,176,2,regional,asm/usa/stock145_023_000.s,77f93bc1ae67736a7fcaa91c70aab0fd4aff06174987c184b496caf9b8d7f00d,U6BC5EC,ptr,stack frame,22,2
+usa,0x6BE53C,0x0800B29C,func_0800B29C_6BE53C,208,6,primary,asm/usa/stock145_024_tail.s,f7723c76f5daf33532f4f59bfe9f1a212beca49b931ba5c223483f57f4fc9dde,U6BE53C,parent,branch or delay,31,4
+usa,0x6BFC48,0x080004F8,func_080004F8_6BFC48,352,3,regional,asm/usa/asw1kc_061_000.s,6f1780870e055347ad2678dd6f61d36ba4c9c6d722f3c1ee2b4c73ae4eb08040,U6BFC48,ptr,register,60,10
+usa,0x6C0338,0x08000BE8,func_08000BE8_6C0338,460,7,primary,asm/usa/promo367_031_000.s,882a1c91ebe52d1923b5fbbbc36f17f64183ac597c40c02d3b472e95c7c92921,U6C0338,ptr,stack frame,103,50
+usa,0x6C1D74,0x08002624,func_08002624_6C1D74,424,7,primary,asm/usa/exb011_057_000.s,e2f890d873f6ed0521d0f2158f97c24240847cbd3735dd5c2a1f551b30e86263,U6C1D74,ptr,stack frame,97,54
+usa,0x6D333C,0x0800425C,func_0800425C_6D333C,136,2,regional,asm/usa/neighbor91_025_tail.s,d8a63db21dc1c827fa1a76af9fb6eb06553cfb01540e9fff7ceaa2d6e46be483,U6D333C,base,stack frame,29,14
+usa,0x6D4968,0x08000628,func_08000628_6D4968,196,2,regional,asm/usa/neighbor350_168_tail.s,bc1c81a1eafce9c4ae543bbbf73880d60ce326a62e33b1cc719f7c093723ba40,U6D4968,ptr,stack frame,43,8
+usa,0x6D6138,0x080001E8,func_080001E8_6D6138,212,7,primary,asm/usa/asw1kc_053_tail.s,09a62d6c9963c4f4a6d3619371b35ad0f4f2ddcc5922c13d0377c0f057257c58,U6D6138,ptr,scheduling,37,8
+usa,0x6D620C,0x080002BC,func_080002BC_6D620C,332,7,primary,asm/usa/asw1kc_053_tail.s,fe0b3527d50da02d207f8fcc7d57c92f8bdaa8adb95916e04abeaea2f63bdd38,U6D620C,ptr,branch or delay,42,12
+usa,0x6D6A60,0x08000B10,func_08000B10_6D6A60,264,3,regional,asm/usa/promo367_113_001.s,4d52d161fe41b0b51ea3b89e340a1551d117e920244c3baa1fdd90e9554c4ba6,U6D6A60,ptr,stack frame,58,16
+usa,0x6D6F60,0x08001010,func_08001010_6D6F60,244,3,regional,asm/usa/neighbor26_001_tail.s,7230eddcfa4311199e2c4c1270e199de2e82c6814c4509cabd7f3644a110cf5b,U6D6F60,ptr,stack frame,23,2
+usa,0x6E1834,0x08002694,func_08002694_6E1834,296,2,primary,asm/usa/neighbor350_144_tail.s,4ced2bfa46a1a2d72395662db471466b0230316bd3befbe87615286f76495c87,U6E1834,ptr,register,11,4
+usa,0x6E96B0,0x08000560,func_08000560_6E96B0,152,2,regional,asm/usa/promo367_062_tail.s,2edfb3f68f9c9cbba1e71d9081922f2d289bec9c327863d849543e63eea2ae5d,U6E96B0,ptr,stack frame,23,12
+usa,0x6E9748,0x080005F8,func_080005F8_6E9748,220,2,regional,asm/usa/promo367_062_tail.s,d986ffb4748a32055c9758a481aaf618b2d7c7cee154c5541843416309c02093,U6E9748,ptr,stack frame,31,14
+usa,0x6EEDC4,0x08000464,func_08000464_6EEDC4,324,3,regional,asm/usa/exb009_025_tail.s,d92927a567b8fe3973abd19966d01f1ba300bb8cfb83e7ea4ffcb46f16f9499b,U6EEDC4,ptr,stack frame,22,2
+usa,0x6F185C,0x0800164C,func_0800164C_6F185C,236,3,regional,asm/usa/usaactors30_019_tail.s,3bef6433d14ce850f18cce0d382fa2530551b0c0fb24a66e38d86f58fcb0efa3,U6F185C,ptr,compile,,
+usa,0x6FC064,0x08000E64,func_08000E64_6FC064,272,3,regional,asm/usa/exb017_015_000.s,fce96f057befe34703d94c1ed42fda1ef605e42b0ef888350a4fcb093ee11b31,U6FC064,base,register,63,7
+usa,0x700368,0x08001938,func_08001938_700368,368,7,primary,asm/usa/usaactors30_010_tail.s,322e8fc7fbaae30f213ad8376a26900d9812c31644d9d2f85c446557893adeea,U700368,ptr,branch or delay,60,14
+usa,0x704C4C,0x08003B4C,func_08003B4C_704C4C,324,2,regional,asm/usa/neighbor350_077_000.s,4c4704b0db51cb65a86735a04fa638ce7ba30726763f4a686d592f729cc42bc7,U704C4C,base,stack or spill,79,29
+usa,0x705800,0x08004700,func_08004700_705800,292,6,primary,asm/usa/file_46_w132_01_wr140_01.s,678c25d3ceebe311b490e610a44757091f273cb1ae3dbeb1894e8914f3e12439,U705800,ptr,compile,,
+usa,0x70CC3C,0x0800041C,func_0800041C_70CC3C,204,3,regional,asm/usa/neighbor350_087_000.s,40254158626b1fae8d82205158f5375a3e3a937cdb52142658404a38d390cd7b,U70CC3C,ptr,stack frame,17,2
+usa,0x70CF2C,0x0800070C,func_0800070C_70CF2C,180,3,regional,asm/usa/neighbor122_050_tail.s,1336ee30361cf3b420860f03ac1d28d398d1699863bfdd38dd7f486c04e8116f,U70CF2C,ptr,stack frame,13,2
+usa,0x70DA18,0x080002D8,func_080002D8_70DA18,336,3,regional,asm/usa/promo367_082_tail.s,0f9067803b8c4ca1016b551358179e7c1e7f08f1558237eac1af3f7f45365fd5,U70DA18,ptr,stack frame,16,22
+usa,0x713C00,0x08000C90,func_08000C90_713C00,208,3,primary,asm/usa/promo367_152_000.s,2261026284709292cea33a9fb8cf5107b671bad88d022cdfdfeacf8791d77b32,U713C00,base,register,47,21
+usa,0x7185F4,0x08001754,func_08001754_7185F4,352,7,primary,asm/usa/exb013_021_tail.s,5ba2c109777e99e6c088d5d1d1e3e18911722ce5824b75763e83dc29485f43f7,U7185F4,ptr,stack frame,82,52
+usa,0x71C444,0x080009C4,func_080009C4_71C444,236,3,regional,asm/usa/pendingusa69_053_000.s,4d9133ac0c675d25d3f6f73d87439516cb3e08a0463dd3e9ae87fa36612d0c88,U71C444,base,register,46,34
+usa,0x71C6A4,0x08000C24,func_08000C24_71C6A4,544,3,primary,asm/usa/pendingusa69_053_000.s,e8c3342189c0a061fdd8260108517827d566f96a52d7caa40b2ef7bff7e4ad87,U71C6A4,ptr,register,26,0
+usa,0x73D3D0,0x08000000,func_08000000_73D3D0,220,2,regional,asm/usa/exb019_030_000.s,df0f5cc33aea4f2b81437e69d239464c1beee0aad3bdcfac8149fa809395eff4,U73D3D0,ptr,stack or spill,25,12

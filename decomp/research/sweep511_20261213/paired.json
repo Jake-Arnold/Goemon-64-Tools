@@ -1,0 +1,18 @@
+{
+  "base": "cb25a5e182667f38160e08c2e5f1578e60fb2bb7",
+  "namespace": "sweep511_20261213",
+  "regions": {
+    "japan_0": {
+      "count": 257,
+      "elf": "b88b894086972928f8ec0e21f1e7f9c121764df08047e57af4a5d3c410d835af",
+      "objects": "5be91e9c0b7c95117472510cc90553633359bf6cbeb676ca636deccc17ce01bf",
+      "report": "89ef2989e6698fcb70265057d23d4a02a3f1e1949cd95d1c561c61938df80096"
+    },
+    "usa": {
+      "count": 254,
+      "elf": "02d865dc2398f78734ab587a5f37267a0a8fa32568337e13b21ed8d46b313100",
+      "objects": "55143159d3ac9107901080dd514337398d479866cb7b27440684af7f47408f41",
+      "report": "822bf05fcda48d0a5e8ff9fa68718f49fe033937eaebb61d43a3a9ca27a661a5"
+    }
+  }
+}

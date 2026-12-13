@@ -49,3 +49,7 @@ Refreshed base `0b17b96fc3cdb8f4385565e232cb918ba5c71477` (Batch #20): USA 3,766
 ## Follow-up: 13 December 2026
 
 [Canonical semantic review](CANONICAL_REVIEW_20261213.md) appends 33 regional function annotations from seven published promotion batches, including all 18 JP18 functions and one reciprocal File 22 renderer pair. It documents packed-grid operations, actor setup and callback sequences, audio pan, movement, Controller Pak gates, transition state selectors and spatial/record helpers. Static operations and exact gameplay identities remain distinct. All existing source/proof/ownership is unchanged; pending isolated sweep functions are excluded. Native and live tests NOT_RUN; hosted regression required.
+
+## Follow-up: sweep511 contextual review (13 December 2026)
+
+[Published sweep511 contextual review](SWEEP511_REVIEW_20261213.md) adds 47 regional annotations (9,532 original bytes), 19 reviewed reciprocal links and a complete manifest census separating body-reviewed from manifest-only entries. The bitstream selector resolves the earlier grid-walk uncertainty; paired widget constructors and Pak producers establish stronger subsystem context. Remaining 464 bodies are not individually reviewed. Source/proof/ownership unchanged; native and live tests NOT_RUN; hosted regression required.

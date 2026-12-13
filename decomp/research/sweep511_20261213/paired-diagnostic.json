@@ -1,0 +1,128 @@
+{
+  "base": "cb25a5e182667f38160e08c2e5f1578e60fb2bb7",
+  "checkpoint": "2026-12-13",
+  "regions": {
+    "japan_0": {
+      "added": 257,
+      "candidate_manifest": "73c3e17735174338eeb8e940510e7dbb5771865cd3499d442012d38abc457086",
+      "differing_object_sections": {
+        "func_800040A0_4CA0": [
+          ".mdebug"
+        ],
+        "func_80014854_15454": [
+          ".mdebug"
+        ],
+        "func_80037D38_38938": [
+          ".mdebug"
+        ],
+        "func_80038234_38E34": [
+          ".mdebug"
+        ],
+        "func_80039F40_3AB40": [
+          ".mdebug"
+        ]
+      },
+      "guard_hashes": [
+        "a36051a2454f6ce248ebb9832d2024837811a33e761d317c4b0b65805e4074eb",
+        "6037c8e3c86e33f5ee101b8842d50b1a574a64a980db05da458a0b97f747d82f"
+      ],
+      "guarded_inputs": 30,
+      "independent_runs": {
+        "diagnosis8": {
+          "assembly_parents": 202,
+          "blocked": [],
+          "mixed_owners": 0,
+          "positive_units": 257,
+          "retained_fragments": 155
+        },
+        "diagnosis9": {
+          "assembly_parents": 202,
+          "blocked": [],
+          "mixed_owners": 0,
+          "positive_units": 257,
+          "retained_fragments": 155
+        }
+      },
+      "named_relocations_unchanged": 80636,
+      "original_bytes": 69272,
+      "paired_files_sha256": {
+        "fresh-retail.z64": "a1d288fa352ef185e0499a63b64dfc937c460da15a10456f180ee71298277413",
+        "inventory.json": "9d43d7941134dbdbc5f7936180a71086e50528cae5d8f51c147241fe85c9ceae",
+        "types.elf": "f9a0a10a5de196a179bdb016397287e4c6f75b09700acecb59a3d250c3e93e6b",
+        "types.z64": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271"
+      },
+      "predecessor": {
+        "elf_sha256": "8ccba9662af6a8f6f1bfa534ba2a887ed89e0c30e0716d2dc3f496191410de5b",
+        "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+        "ld_sha256": "abb6e5c16eb4670d519c959d25ad6ec8cd55d668d05ddead9b9405c53bf92ffb",
+        "named_relocations": 80636,
+        "named_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+        "objects": 7558,
+        "objects_sha256": "23a184343f538c939cda479558b798e336df2b322b547aee2d2cc0e47ab92553",
+        "region": "japan_0",
+        "selectors": 8118
+      },
+      "remaining_asm": 2167
+    },
+    "usa": {
+      "added": 254,
+      "candidate_manifest": "fee85703a1c333568ac1a59750e7cd4cc49c26dd82229ad725f004234b12f74c",
+      "differing_object_sections": {
+        "func_800380C8_38CC8": [
+          ".mdebug"
+        ],
+        "func_800385C4_391C4": [
+          ".mdebug"
+        ],
+        "func_8003A2D0_3AED0": [
+          ".mdebug"
+        ],
+        "func_8003BCFC_3C8FC": [
+          ".mdebug"
+        ]
+      },
+      "guard_hashes": [
+        "86020155d3f47a210a87258e3b75394fabb5aa0f278b39626ed12e8e2b102991",
+        "d0f8dfe3e978ea84fe05e5f42cfc9767c1e22001dc55369a78d23ae6c4119c57"
+      ],
+      "guarded_inputs": 125,
+      "independent_runs": {
+        "diagnosis8": {
+          "assembly_parents": 182,
+          "blocked": [],
+          "mixed_owners": 2,
+          "positive_units": 252,
+          "retained_fragments": 171
+        },
+        "diagnosis9": {
+          "assembly_parents": 182,
+          "blocked": [],
+          "mixed_owners": 2,
+          "positive_units": 252,
+          "retained_fragments": 171
+        }
+      },
+      "named_relocations_unchanged": 82106,
+      "original_bytes": 66880,
+      "paired_files_sha256": {
+        "fresh-retail.z64": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80",
+        "inventory.json": "2c297240b170e0b80a38774322d84442564ec865559c2f444788919d5f4d9382",
+        "types.elf": "b4269feecdf73695c4d6545ba36e92fc2df693b1c52db64d22f077e436b6b4e8",
+        "types.z64": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c"
+      },
+      "predecessor": {
+        "elf_sha256": "9c21bd03ad82737066aea3e7563d08b27786622b2e5460364a2dcafe5931ad8c",
+        "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+        "ld_sha256": "9b501055a82000da9b632e08e32f6e845bc9acdee97c1ce19eef7d8b42e81590",
+        "named_relocations": 82106,
+        "named_sha256": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+        "objects": 6624,
+        "objects_sha256": "8ed4e724190ed57c734a955ea19aa578c525520da903838aa32ff38f40dfef21",
+        "region": "usa",
+        "selectors": 7355
+      },
+      "remaining_asm": 2189
+    }
+  },
+  "status": "RESEARCH_ONLY"
+}

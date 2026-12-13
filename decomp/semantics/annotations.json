@@ -161,22 +161,25 @@
         "research/jpwhole18_20261212/sources/japan_0/func_80015920_16520/candidate.c",
         "research/jpwhole18_20261212/sources/japan_0/func_80015F88_16B88/candidate.c",
         "research/jpwhole18_20261212/sources/japan_0/func_80016010_16C10/candidate.c",
-        "research/jpwhole18_20261212/sources/japan_0/func_800160DC_16CDC/candidate.c"
+        "research/jpwhole18_20261212/sources/japan_0/func_800160DC_16CDC/candidate.c",
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_80016480_17080/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_80014854_15454/candidate.c"
       ],
       "functions": [
         {
           "japan_0": "func_800157B4_163B4",
           "confidence": "Medium",
           "alias": "grid_draw_downward_walk_a",
-          "behavior": "Plots the starting cell through 16AE8; conditional loop advances y by one and x by 0, ±1 or ±2; case 0 can terminate. Branch values come from selector 15454.",
-          "unresolved": "Selector distribution and drawing purpose not yet established."
+          "behavior": "Plots the starting cell through 16AE8; conditional loop advances y by one and x by 0, ±1 or ±2; case 0 can terminate. Branch values consume the sequential MSB-first bitstream through 15454.",
+          "unresolved": "Encoded stream and drawing purpose not yet established; branches are stream values, not RNG output."
         },
         {
           "japan_0": "func_80015920_16520",
           "confidence": "Medium",
           "alias": "grid_draw_downward_walk_or",
-          "behavior": "Same downward walk branch structure as 163B4, but uses the OR-based writer 16C10 for every cell.",
-          "unresolved": "No probability or visual identity inferred."
+          "behavior": "Same bitstream-driven downward walk branch structure as 163B4, but uses the OR-based writer 16C10 for every cell.",
+          "unresolved": "Encoded stream and drawing purpose not yet established; branches are stream values, not RNG output."
         },
         {
           "japan_0": "func_80015F88_16B88",
@@ -190,7 +193,9 @@
           "confidence": "High",
           "alias": "grid_or_nibble_and_notify",
           "behavior": "Accepts 0 <= x < width and 0 <= y <= stored Y limit; ORs the value into the selected packed byte and calls 16DF0 with the linear index.",
-          "unresolved": "Value is not masked to four bits before OR; odd index can affect high nibble if value exceeds 15. Y limit may be last row rather than height; consumer and allocation unverified."
+          "unresolved": "Value is not masked to four bits before OR; odd index can affect high nibble if value exceeds 15. Y limit may be last row rather than height; consumer and allocation unverified.",
+          "usa": "func_80016480_17080",
+          "regional_difference": "Same nibble OR, inclusive Y gate, unmasked value and notification; regional globals/helper differ."
         },
         {
           "japan_0": "func_800160DC_16CDC",
@@ -205,7 +210,9 @@
       "subsystem": "audio",
       "evidence": [
         "research/jpwhole18_20261212/japan_0-candidates.json",
-        "research/jpwhole18_20261212/sources/japan_0/func_8003B96C_3C56C/candidate.c"
+        "research/jpwhole18_20261212/sources/japan_0/func_8003B96C_3C56C/candidate.c",
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_8003BCFC_3C8FC/candidate.c"
       ],
       "functions": [
         {
@@ -213,7 +220,9 @@
           "confidence": "High",
           "alias": "audio_voice_pan_update",
           "behavior": "Calls alSynSetPan for a selected 28-byte-stride voice. Override selects pan 64; otherwise takes bits 8–14 of a halfword at voice-relative +0x58.",
-          "unresolved": "Override producer, voice lifetime and USA counterpart not annotated here."
+          "unresolved": "Override producer and voice lifetime remain unresolved.",
+          "usa": "func_8003BCFC_3C8FC",
+          "regional_difference": "Same override-to-64 path, halfword extraction, 28-byte voice stride and SDK call. Synthesizer reference and global symbols differ."
         }
       ]
     },
@@ -261,7 +270,9 @@
       "subsystem": "coordinate_movement",
       "evidence": [
         "research/jpwhole18_20261212/japan_0-candidates.json",
-        "research/jpwhole18_20261212/sources/japan_0/func_80217220_680910/candidate.c"
+        "research/jpwhole18_20261212/sources/japan_0/func_80217220_680910/candidate.c",
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_80212440_67BE20/candidate.c"
       ],
       "functions": [
         {
@@ -269,7 +280,9 @@
           "confidence": "High",
           "alias": "actor_prepare_xz_goal_steps",
           "behavior": "Stores target X/Z at actor +0x6C/+0x84; computes absolute axis differences divided by shared float at +0x64 into +0x70/+0x88; stores angle-helper result masked to 0x3FF at +0x5E.",
-          "unresolved": "No local zero-duration guard; time units, angle orientation, movement consumer and actor identity unverified."
+          "unresolved": "No local zero-duration guard; time units, angle orientation, movement consumer and actor identity unverified.",
+          "usa": "func_80212440_67BE20",
+          "regional_difference": "Same work layout, absolute axis distances divided by duration and masked angle; regional angle-helper symbol differs."
         }
       ]
     },
@@ -277,7 +290,9 @@
       "subsystem": "rendering",
       "evidence": [
         "research/jpwhole18_20261212/japan_0-candidates.json",
-        "research/jpwhole18_20261212/sources/japan_0/func_08006048_6CA208/candidate.c"
+        "research/jpwhole18_20261212/sources/japan_0/func_08006048_6CA208/candidate.c",
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_08006048_6C5798/candidate.c"
       ],
       "functions": [
         {
@@ -285,7 +300,9 @@
           "confidence": "Medium",
           "alias": "render_with_wrapping_byte_parameter",
           "behavior": "Adds supplied delta to actor byte +0xE1 modulo 256; invokes a common drawing-like helper with bytes +0xE0/+0xE1, parameter +0xE4, and resource expression based on object +0x40.",
-          "unresolved": "Scrolling interpretation, exact drawing API, resource and actor identity unresolved."
+          "unresolved": "Scrolling interpretation, exact drawing API, resource and actor identity unresolved.",
+          "usa": "func_08006048_6C5798",
+          "regional_difference": "Same byte increment, resource 09004000 expression from object +0x40, and argument order; regional renderer/global symbols differ."
         }
       ]
     },
@@ -295,7 +312,11 @@
         "research/jpwhole18_20261212/japan_0-candidates.json",
         "research/jpwhole18_20261212/sources/japan_0/func_080001CC_6E3B3C/candidate.c",
         "research/jpwhole18_20261212/sources/japan_0/func_080002AC_6E3C1C/candidate.c",
-        "research/jpwhole18_20261212/sources/japan_0/func_0800038C_6E3CFC/candidate.c"
+        "research/jpwhole18_20261212/sources/japan_0/func_0800038C_6E3CFC/candidate.c",
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_080001CC_6DF36C/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_080002AC_6DF44C/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_0800038C_6DF52C/candidate.c"
       ],
       "functions": [
         {
@@ -303,21 +324,27 @@
           "confidence": "Medium",
           "alias": "effect_sequence_threshold25",
           "behavior": "Calls common helper with 2; on reconstructed postdecrement condition below 25, requests child using callback 6E4050 and (10,3,10,8,0), conditionally invokes identifier 0x259 and initializes child fields; installs callback 6E3C1C even if child creation fails.",
-          "unresolved": "The +0x8A expression is pointer-typed in the matching witness; logical countdown width and ABI require original load/store review. Identifier and actor not identified."
+          "unresolved": "The +0x8A expression is pointer-typed in the matching witness; logical countdown width and ABI require original load/store review. Identifier and actor not identified.",
+          "usa": "func_080001CC_6DF36C",
+          "regional_difference": "Same threshold 25, child arguments (3,10,8), conditional identifier 0x259 and callback transition; regional symbols differ."
         },
         {
           "japan_0": "func_080002AC_6E3C1C",
           "confidence": "Medium",
           "alias": "effect_sequence_threshold19",
           "behavior": "Common helper with 2; threshold 19 requests child at (-3,10,8), same conditional identifier/field writes, then installs 6E3CFC regardless of allocation success.",
-          "unresolved": "As in 6E3B3C, do not infer a valid portable pointer or exact timing from witness type."
+          "unresolved": "As in 6E3B3C, do not infer a valid portable pointer or exact timing from witness type.",
+          "usa": "func_080002AC_6DF44C",
+          "regional_difference": "Same threshold 19, child arguments (-3,10,8), conditional identifier and transition; regional symbols differ."
         },
         {
           "japan_0": "func_0800038C_6E3CFC",
           "confidence": "Medium",
           "alias": "effect_sequence_threshold11",
           "behavior": "Common helper with 4; threshold 11 requests child at (0,14,8), same conditional identifier/field writes, then installs 6E3DDC regardless of allocation success.",
-          "unresolved": "Fourth callback, timer units, child type and identifier meaning unresolved."
+          "unresolved": "Fourth callback, timer units, child type and identifier meaning unresolved.",
+          "usa": "func_0800038C_6DF52C",
+          "regional_difference": "Same threshold 11, child arguments (0,14,8), conditional identifier and next callback; regional symbols differ."
         }
       ]
     },
@@ -506,6 +533,320 @@
           "behavior": "Traverses 32x32 tiles with zero scroll, clipping to 320x240. Resolves block byte then tile halfword using block dimensions and local tile coordinates; reloads texture only on tile change. Selects RGBA16, CI8 or CI4 by format byte +0x1A and emits texture rectangles through regional display-list cursor.",
           "regional_difference": "Identical reconstructed control flow and data layout in both published bodies; regional display-list cursor symbol differs.",
           "unresolved": "Exact image/scene identity, valid format and dimension preconditions, and scrolling sibling behavior not established."
+        }
+      ]
+    },
+    {
+      "subsystem": "packed_grid",
+      "evidence": [
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/japan_0-candidates.json",
+        "research/sweep511_20261213/sources/japan_0/func_80014704_15304/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_800147E4_153E4/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_80014854_15454/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_80015400_16000/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_800159B0_165B0/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_80015540_16140/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_80015AB0_166B0/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_80015640_16240/candidate.c"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_80014704_15304",
+          "alias": "buffer_queue_remove_and_zero",
+          "confidence": "High",
+          "behavior": "Searches queue next chain for matching buffer pointer, unlinks entry with predecessor/successor updates, zeroes entry-size bytes and returns the input buffer; returns null if absent.",
+          "unresolved": "Allocation ownership, size validity and queue lifecycle unknown."
+        },
+        {
+          "japan_0": "func_800147E4_153E4",
+          "alias": "bitstream_read_one_msb",
+          "confidence": "High",
+          "behavior": "Decrements remaining-bit count; returns selected bit from current byte. On exhaustion loads next byte, advances input pointer, sets remaining count to seven and returns bit seven.",
+          "unresolved": "No local input-end check; caller must supply valid stream."
+        },
+        {
+          "japan_0": "func_80014854_15454",
+          "alias": "bitstream_read_n_msb",
+          "confidence": "High",
+          "behavior": "Consumes requested bits most-significant first across byte boundaries, accumulating low remaining bits then refilling from sequential byte pointer; updates remaining count.",
+          "unresolved": "Valid bit count and buffer extent depend on callers; not a random number generator."
+        },
+        {
+          "japan_0": "func_80015400_16000",
+          "alias": "grid_decode_downward_walk_bounded",
+          "confidence": "High",
+          "behavior": "Consumes two-bit branch selectors and optional one-bit choices, changing x by -2,-1,0,1,2. Stops on encoded zero termination or x reaching width; increments y and suppresses writes after y reaches limit while continuing to consume input.",
+          "unresolved": "Left boundary, input length and exact graphics format unknown."
+        },
+        {
+          "usa": "func_800159B0_165B0",
+          "japan_0": "func_80015540_16140",
+          "alias": "grid_decode_sparse_walk_a",
+          "confidence": "High",
+          "behavior": "Writes zero at origin, starts index at -1, advances using a shared index decoder, derives x/y by modulo/division, reads grid->bits bits and invokes the first downward-walk helper for each index below width*height.",
+          "regional_difference": "Same reconstructed algorithm and three-int grid layout; regional symbols differ.",
+          "unresolved": "Index decoder, stream format and visual identity unresolved."
+        },
+        {
+          "usa": "func_80015AB0_166B0",
+          "japan_0": "func_80015640_16240",
+          "alias": "grid_decode_sparse_walk_or",
+          "confidence": "High",
+          "behavior": "Same index-driven decode as sparse walk A but uses OR writer and second downward-walk helper, consuming bitstream values for each selected cell.",
+          "regional_difference": "Same algorithm and grid layout; regional symbols differ.",
+          "unresolved": "Not evidence that existing packed cells are cleared."
+        }
+      ]
+    },
+    {
+      "subsystem": "actor_presentation",
+      "evidence": [
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/japan_0-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_801CB6AC_65E55C/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D0DDC_66332C/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CC5C8_65F478/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D1CD8_664228/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CD910_6607C0/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CDA10_6608C0/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CDACC_66097C/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CDBA4_660A54/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CDD00_660BB0/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CDE24_660CD4/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D33D0_665920/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D352C_665A7C/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D3650_665BA0/candidate.c"
+      ],
+      "functions": [
+        {
+          "usa": "func_801CB6AC_65E55C",
+          "japan_0": "func_801D0DDC_66332C",
+          "alias": "presentation_create_child_element",
+          "confidence": "High",
+          "behavior": "Allocates child with callback, returns null on allocation failure, attaches parent and coordinates, stores supplied value, default geometry/spacing fields and timer zero, selects resource and returns actor.",
+          "regional_difference": "USA default dimensions/spacing are (8,12,1,1); Japan (12,12,2,4).",
+          "unresolved": "Precise interpretation of value, resource and spacing fields unresolved."
+        },
+        {
+          "usa": "func_801CC5C8_65F478",
+          "japan_0": "func_801D1CD8_664228",
+          "alias": "presentation_create_parent_widget",
+          "confidence": "High",
+          "behavior": "Creates child with fixed resource, zero transforms, unit scales and selector 0x4CD; on success stores layer, parent-work reference, coordinates; creates widget at (160,120) with layer-1 and style; queries dimensions, centers widget and records width/height.",
+          "regional_difference": "Matching operation and layout; region-specific resource/callback symbols.",
+          "unresolved": "Widget creation failure handling and exact panel identity not established."
+        },
+        {
+          "usa": "func_801CD910_6607C0",
+          "alias": "panel_setup_style6_a",
+          "confidence": "Medium",
+          "behavior": "Common setup; creates panel at (48,90) layer 9 style 6, configures (0,0,255,128,1), creates element (4,0,10) using resource 6661C4, stores duration 90 and installs callback 660770.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "usa": "func_801CDA10_6608C0",
+          "alias": "panel_setup_style6_b",
+          "confidence": "Medium",
+          "behavior": "Same style-6 setup and element coordinates as 6607C0; resource 6661C8 and callback 660870 distinguish it.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "usa": "func_801CDACC_66097C",
+          "alias": "panel_setup_style7_a",
+          "confidence": "Medium",
+          "behavior": "Creates style-7 panel, element (4,3,10) resource 6661CC, configures element (8,12,1,1), stores 90 and installs callback 660970.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "usa": "func_801CDBA4_660A54",
+          "alias": "panel_setup_style7_b",
+          "confidence": "Medium",
+          "behavior": "Same style-7 geometry as 66097C; resource 6661D0 and callback 660A48.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "usa": "func_801CDD00_660BB0",
+          "alias": "panel_setup_style7_alternate_callback",
+          "confidence": "Medium",
+          "behavior": "Runs two setup helpers, creates style-7 panel and (4,4,10) element resource 6661D4; configures (8,12,1,2) and calls actor-specific callback setter with 660B20 instead of storing 90 in this body.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "usa": "func_801CDE24_660CD4",
+          "alias": "panel_setup_style7_c",
+          "confidence": "Medium",
+          "behavior": "Same style-7 geometry as 66097C; resource 6661D8 and callback 660C80.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "japan_0": "func_801D33D0_665920",
+          "alias": "panel_setup_style7_jp_a",
+          "confidence": "Medium",
+          "behavior": "Creates panel (48,90,9,7), configures common parameters, creates (4,4,10) element resource 66B2A8; sets (10,12,2,4), duration 90 and callback 665914.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "japan_0": "func_801D352C_665A7C",
+          "alias": "panel_setup_style7_jp_alternate_callback",
+          "confidence": "Medium",
+          "behavior": "Runs two setup helpers, creates style-7 panel and (4,4,10) element resource 66B310, configures (10,12,1,4) and registers actor callback 6659EC without duration write.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        },
+        {
+          "japan_0": "func_801D3650_665BA0",
+          "alias": "panel_setup_style7_jp_b",
+          "confidence": "Medium",
+          "behavior": "Creates style-7 panel and element (12,4,10) resource 66B37C, configures (10,12,2,4), stores 90 and installs callback 665B4C.",
+          "unresolved": "Specific panel, text/resource identity and duration units unverified."
+        }
+      ]
+    },
+    {
+      "subsystem": "coordinate_movement",
+      "evidence": [
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/japan_0-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_80213C90_67D670/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_80218A70_682160/candidate.c"
+      ],
+      "functions": [
+        {
+          "usa": "func_80213C90_67D670",
+          "japan_0": "func_80218A70_682160",
+          "alias": "actor_prepare_xz_goal_steps_second_owner",
+          "confidence": "High",
+          "behavior": "Stores target X/Z, computes absolute axis differences divided by shared duration and stores angle-helper result masked to 0x3FF. Same work layout as previously published first helper.",
+          "regional_difference": "Same arithmetic and layout; regional angle helper differs.",
+          "unresolved": "No local zero-duration guard; time units and actor identities unverified."
+        }
+      ]
+    },
+    {
+      "subsystem": "controller_pak",
+      "evidence": [
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/japan_0-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_801CB4A4_6A9964/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D0BD4_6AE454/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CB578_6A9A38/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D0CA8_6AE528/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CB610_6A9AD0/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D0D40_6AE5C0/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_801CB690_6A9B50/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D0DC0_6AE640/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_801D10A8_6AE928/candidate.c"
+      ],
+      "functions": [
+        {
+          "usa": "func_801CB4A4_6A9964",
+          "japan_0": "func_801D0BD4_6AE454",
+          "alias": "pak_initialize_port_gates",
+          "confidence": "High",
+          "behavior": "Iterates four controller status records. If status bit zero is set, calls osPfsInitPak then writes gate zero without checking return; otherwise writes gate one.",
+          "regional_difference": "USA uses separate array symbols; Japan groups files and gates in one structure.",
+          "unresolved": "Zero gate does not imply successful initialization; live device operation not verified."
+        },
+        {
+          "usa": "func_801CB578_6A9A38",
+          "japan_0": "func_801D0CA8_6AE528",
+          "alias": "pak_port_allocate_file",
+          "confidence": "High",
+          "behavior": "Zero per-port gate dispatches osPfsAllocateFile with company/game codes, name/extension, size and output file index from supplied arguments; nonzero returns regional fallback.",
+          "regional_difference": "Same SDK operation and selection; regional storage symbols differ.",
+          "unresolved": "Port 0..3 assumed; no save-format or device-success claim."
+        },
+        {
+          "usa": "func_801CB610_6A9AD0",
+          "japan_0": "func_801D0D40_6AE5C0",
+          "alias": "pak_port_delete_file",
+          "confidence": "High",
+          "behavior": "Zero per-port gate dispatches osPfsDeleteFile using company/game codes, name and extension; otherwise shared port fallback.",
+          "regional_difference": "Same operation; regional storage symbols differ.",
+          "unresolved": "No live deletion performed or save-format claim."
+        },
+        {
+          "usa": "func_801CB690_6A9B50",
+          "japan_0": "func_801D0DC0_6AE640",
+          "alias": "pak_port_find_file",
+          "confidence": "High",
+          "behavior": "Zero per-port gate dispatches osPfsFindFile using identity fields and output index; nonzero returns fallback.",
+          "regional_difference": "Same operation; regional storage symbols differ.",
+          "unresolved": "Port bounds and init success not checked locally."
+        },
+        {
+          "japan_0": "func_801D10A8_6AE928",
+          "alias": "pak_port_resize_file",
+          "confidence": "High",
+          "behavior": "Zero gate dispatches osPfsReSizeFile with identity fields and requested size, otherwise common fallback.",
+          "unresolved": "No USA counterpart in reviewed batch or actual device operation claimed."
+        }
+      ]
+    },
+    {
+      "subsystem": "rendering",
+      "evidence": [
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/japan_0-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_08004398_6C3AE8/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_08005F2C_6C567C/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_08005F2C_6CA0EC/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_08006164_6CA324/candidate.c"
+      ],
+      "functions": [
+        {
+          "usa": "func_08004398_6C3AE8",
+          "alias": "render_wrapping_byte_label_resource",
+          "confidence": "Medium",
+          "behavior": "Adds delta to +0xE1 modulo 256, passes +0xE0/+0xE1 and +0xE4 to common rendering helper with resource expression using object +0x38 and label 6C1AB0; final nonzero pair 5,6.",
+          "unresolved": "Exact rendering parameter meaning and resource identity unknown."
+        },
+        {
+          "usa": "func_08005F2C_6C567C",
+          "japan_0": "func_08005F2C_6CA0EC",
+          "alias": "render_wrapping_byte_resource_09001000",
+          "confidence": "High",
+          "behavior": "Adds delta to +0xE1 modulo 256 and invokes common rendering helper with +0xE0/+0xE1, +0xE4, and segmented 09001000 resource expression using object +0x38.",
+          "regional_difference": "Same parameter order and arithmetic; regional renderer/global names differ.",
+          "unresolved": "Do not assume texture scrolling or actor identity without tracing callee."
+        },
+        {
+          "japan_0": "func_08006164_6CA324",
+          "alias": "render_wrapping_byte_swapped_parameters",
+          "confidence": "Medium",
+          "behavior": "Adds delta to +0xE1 modulo 256; uses resource expression anchored at function-label +8 and object +0x38, swaps +0xE1/+0xE0 argument order relative to siblings and supplies a literal flag 1.",
+          "unresolved": "Label expression is matching witness; asset identity and exact rendering flags not established."
+        }
+      ]
+    },
+    {
+      "subsystem": "actor_effect_sequence",
+      "evidence": [
+        "research/sweep511_20261213/usa-candidates.json",
+        "research/sweep511_20261213/japan_0-candidates.json",
+        "research/sweep511_20261213/sources/usa/func_08000850_6DF9F0/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_08000850_6E41C0/candidate.c",
+        "research/sweep511_20261213/sources/usa/func_08000E34_6DFFD4/candidate.c",
+        "research/sweep511_20261213/sources/japan_0/func_08000E34_6E47A4/candidate.c"
+      ],
+      "functions": [
+        {
+          "usa": "func_08000850_6DF9F0",
+          "japan_0": "func_08000850_6E41C0",
+          "alias": "effect_conditional_child_then_finish_a",
+          "confidence": "Medium",
+          "behavior": "Triggers on postdecrement equality zero, nonzero predicate on second object's fields, or flag mask 0x200. Requests child with selector 8; on success computes parameter from helper result divided by 10 plus double literal; calls finalizer regardless of success.",
+          "regional_difference": "Same branches and arithmetic structure; regional literal symbols differ, numerical literal equality not asserted.",
+          "unresolved": "Pointer-typed field expressions are matching witnesses, not established portable ABI; effect and predicate identity unknown."
+        },
+        {
+          "usa": "func_08000E34_6DFFD4",
+          "japan_0": "func_08000E34_6E47A4",
+          "alias": "effect_conditional_child_then_finish_b",
+          "confidence": "Medium",
+          "behavior": "Same condition, child request and finalizer as variant A, using a distinct double literal symbol for the computed child parameter.",
+          "regional_difference": "Same branches and arithmetic; actual literal equality across regions unverified.",
+          "unresolved": "Exact child effect and field types unconfirmed."
         }
       ]
     }
