@@ -53,3 +53,7 @@ Refreshed base `0b17b96fc3cdb8f4385565e232cb918ba5c71477` (Batch #20): USA 3,766
 ## Follow-up: sweep511 contextual review (13 December 2026)
 
 [Published sweep511 contextual review](SWEEP511_REVIEW_20261213.md) adds 47 regional annotations (9,532 original bytes), 19 reviewed reciprocal links and a complete manifest census separating body-reviewed from manifest-only entries. The bitstream selector resolves the earlier grid-walk uncertainty; paired widget constructors and Pak producers establish stronger subsystem context. Remaining 464 bodies are not individually reviewed. Source/proof/ownership unchanged; native and live tests NOT_RUN; hosted regression required.
+
+## Complete sweep511 coverage (13 December 2026)
+
+[Full body review](SWEEP511_FULL_REVIEW_20261213.md) covers all 511 published functions, including the 464 remaining from the preceding pass. Every identity, extent, manifest hash and accepted source hash is checked. Curated game-code family descriptions and named SDK roles are combined with per-body structural evidence; existing individual annotations and reviewed links are preserved. Implementation, subsystem and specific gameplay confidence remain independent. No counterpart identity is inferred from normalized shapes. Local targeted semantic tests: 12 passed. Full hosted regression and routing required before merge. Native proof and ownership unchanged.

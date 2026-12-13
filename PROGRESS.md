@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: complete sweep511 contextual coverage (DOC_ONLY)
+
+[Full review](decomp/semantics/SWEEP511_FULL_REVIEW_20261213.md): all 511 G2-published regional bodies (136,152 original bytes), including the preceding 464 manifest-only entries, now have source-verified semantic evidence and confidence on independent behavior, subsystem and gameplay axes. Curated 227 game-code families and 67 named SDK identities; retained actual per-body evidence and earlier detailed annotations/reciprocal links. On the standalone stable-base review, behavior High 299 / Medium 212; role Confirmed 130 / High 169 / Medium 212; exact gameplay identity Unknown 511. Verified stable archive, manifests and all body hashes. Targeted semantic tests passed 12/12 locally; combined PR hosted regression pending. Shell Git remote access unavailable, connector publication used. Native and live validation NOT_RUN; accepted C, proofs and counts unchanged.
+
 ## 13 December 2026: sweep511 canonical contextual review (DOC_ONLY)
 
 Reviewed 47 new regional bodies (9,532 original bytes), added 19 reciprocal links, corrected packed-grid selector to deterministic bitstream consumption and recorded [511-entry manifest census and contextual findings](decomp/semantics/SWEEP511_REVIEW_20261213.md). 464 manifest-only entries remain unreviewed. Preserves prior 33-function contextual PR; no unpublished functions, accepted C, native proofs, inventory or counts changed. JSON serialization and duplicate checks passed; local Git DNS unavailable; native/live/local regression NOT_RUN. Require refreshed full hosted regression and routing before merge.

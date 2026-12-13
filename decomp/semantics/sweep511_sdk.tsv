@@ -1,0 +1,68 @@
+# Original named SDK entry; subsystem; source operation. Library role Confirmed; behavior High. No console/device execution.
+osCreateThread	threading	Initializes thread context, priority, stack, status and scheduler linkage.
+osStartThread	threading	Transitions thread state and queues or dispatches it under interrupt exclusion.
+osSetThreadPri	threading	Changes priority, reorders queued thread and checks whether rescheduling is required.
+osViSetSpecialFeatures	video_interface	Updates video feature control masks and mode-dependent bits.
+osRecvMesg	message_queue	Waits or returns on empty queue, consumes queued message and wakes waiting sender.
+osSendMesg	message_queue	Waits or returns on full queue, appends message and wakes waiting receiver.
+osContGetReadData	controller_io	Unpacks per-channel controller response into pad records.
+__osPackReadData	controller_io	Builds controller read command packets and terminator in the PIF buffer.
+osPiStartDma	peripheral_io	Validates DMA request and sends a transfer message to the PI manager.
+__osContGetInitData	controller_io	Extracts controller identification/status responses and connected-channel mask.
+__osPackRequestData	controller_io	Constructs channel identification request packets in the PIF buffer.
+_VirtualToPhysicalTask	signal_processor	Copies task descriptor and translates non-null address fields to physical addresses.
+osPfsInitPak	controller_pak_sdk	Initializes Pak handle, queries status and loads filesystem identification metadata.
+osPfsIsPlug	controller_pak_sdk	Polls controller Pak presence and builds a channel mask.
+__osPfsRequestData	controller_pak_sdk	Builds Pak status request packets for controller channels.
+__osPfsGetInitData	controller_pak_sdk	Extracts Pak initialization/status response fields and channel mask.
+__osClearPage	controller_pak_sdk	Writes zeroed blocks across a filesystem page.
+osPfsFindFile	controller_pak_sdk	Scans directory records comparing file identifiers and names.
+__osPfsGetNextPage	controller_pak_sdk	Traverses inode page-chain links with bank and page checks.
+osPfsFreeBlocks	controller_pak_sdk	Reads inode tables, counts free pages and converts count into free bytes.
+osPfsNumFiles	controller_pak_sdk	Scans directory slots and reports maximum and occupied file counts.
+osPfsRepairId	controller_pak_sdk	Calls ID repair/validation helpers and updates Pak identification state.
+__osPfsReleasePages	controller_pak_sdk	Walks a file page chain and marks released inode entries free.
+__osBlockSum	controller_pak_sdk	Reads a sequence of blocks and accumulates their byte checksum.
+osMotorStop	motor_io	Builds or transmits motor-off command under serial-interface coordination.
+osMotorStart	motor_io	Builds or transmits motor-on command under serial-interface coordination.
+_MakeMotorData	motor_io	Prepares controller motor command packet and repeated data bytes.
+osMotorInit	motor_io	Initializes motor handle and tests bank/status before preparing motor packets.
+osPfsInit	controller_pak_sdk	Initializes Pak context and obtains filesystem information through SDK helpers.
+_allocatePVoice	audio_voice	Chooses a physical voice from available or reclaimable voice lists.
+alSynAllocVoice	audio_voice	Allocates physical voice and sets synthesizer voice parameters and links.
+alSynStartVoiceParams	audio_voice	Packages start-voice parameters and queues a timed update.
+alSynGetFXRef	audio_voice	Returns synthesizer effect reference from selected bus.
+sprintf	formatting	Sets up variadic formatting and terminates destination output.
+osJamMesg	message_queue	Inserts a message at queue front, handling blocking and receiver wakeup.
+osSetTimer	timer	Initializes timer interval/message fields, updates active timer scheduling.
+__osTimerInterrupt	timer	Processes elapsed timer, sends notifications and reinserts periodic timers.
+__osInsertTimer	timer	Inserts timer into ordered relative-time list and adjusts adjacent deltas.
+__osPfsGetStatus	controller_pak_sdk	Queries Pak status and maps response conditions to status/error result.
+__osPfsRequestOneChannel	controller_pak_sdk	Prepares status request for one selected controller channel.
+__osPfsGetOneChannelData	controller_pak_sdk	Parses status response for a selected controller channel.
+__osCheckPackId	controller_pak_sdk	Checks identification data and invokes correction/repair path as needed.
+__osGetId	controller_pak_sdk	Reads and validates redundant Pak identification records and initializes handle fields.
+__osCheckId	controller_pak_sdk	Reads identification data and compares it against stored handle ID.
+__osPfsRWInode	controller_pak_sdk	Reads or writes inode data for selected bank, with checksum and alternate-copy handling.
+__osContRamRead	controller_io	Prepares controller RAM read, performs serial transfer and checks returned data CRC.
+__osPackRamReadData	controller_io	Constructs channel-specific controller RAM read command packet.
+osPfsChecker	controller_pak_sdk	Examines directory and inode chains, detects inconsistencies and updates filesystem bookkeeping.
+corrupted_init	controller_pak_sdk	Initializes state used by Pak consistency checking.
+corrupted	controller_pak_sdk	Checks a page-chain entry against tracked usage and consistency conditions.
+__osContRamWrite	controller_io	Prepares controller RAM write, transfers packet and checks response CRC.
+__osPackRamWriteData	controller_io	Constructs channel-specific controller RAM write command packet.
+alSynAllocFX	audio_effect	Allocates/initializes synthesizer effect and connects effect processing references.
+alMainBusPull	audio_mixer	Pulls audio through the main bus and emits mixer commands.
+alLoadParam	audio_voice	Dispatches parameter commands for sample loading and updates filter state.
+alResamplePull	audio_voice	Calculates sample/resampling state and emits resampler commands.
+alEnvmixerParam	audio_mixer	Dispatches envelope mixer parameter updates and maintains mixer state.
+alAuxBusPull	audio_mixer	Pulls and mixes input voices into auxiliary audio bus.
+alSavePull	audio_mixer	Pulls upstream audio and emits output-buffer save commands.
+__osLeoResume	peripheral_io	Restores disk-interface interrupt/transfer processing state.
+lldiv	arithmetic	Calculates signed long-long quotient and remainder.
+_doModFunc	audio_effect	Advances modulation state and computes modulated delay offset.
+_filterBuffer	audio_effect	Emits filter/mixer operations for a delay buffer.
+_saveBuffer	audio_effect	Emits audio command to save samples into delay buffer with wrap handling.
+_loadBuffer	audio_effect	Emits audio command to load samples from delay buffer with wrap handling.
+_loadOutputBuffer	audio_effect	Loads delayed output samples, optionally applying resampling/modulation processing.
+osDestroyThread	threading	Removes thread from scheduler lists and dispatches replacement when destroying current thread.
