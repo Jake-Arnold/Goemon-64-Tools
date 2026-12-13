@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 13 December 2026: sweep four paired native proof
+
+[The first sweep-four transaction](research/cloud_wave4_20261213/README.md) adds 42 USA functions (10,856 B)
+and 53 Japan-0 functions (15,032 B) after two independent whole-ROM checks
+per region. This brings USA to **5,398 C / 672,212 B / 1,965 ASM** (13
+upstream unmarked entries) and Japan-0 to **5,437 C / 680,364 B / 1,939 ASM**.
+Fourteen isolated matches remain outside this transaction for owner and ABI
+review. The older held queue is unchanged.
+
 ## 13 December 2026: cloud sweep paired native proof
 
 The [cloud sweep transaction](research/cloud_sweep_20261213/README.md) adds 182 USA matches (53,468 B)

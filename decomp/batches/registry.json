@@ -13494,6 +13494,140 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "cloud_wave4_20261213",
+      "namespace": "cloud_wave4_20261213",
+      "research_dir": "research/cloud_wave4_20261213",
+      "base_commit": "16bde6419bab518607e82e25a0efee89a0674005",
+      "japan_0": {
+        "added": 53,
+        "bytes": 15032,
+        "manifest_sha256": "fad8ffc4211b83e996ec5bd819a37857fb4913b71fe4d7086829f8a4cb68a74d",
+        "prior_elf_sha256": "7183c9037fcbf6516cccce17d26b88fad3ed66279920fb339b396b94eefc6270",
+        "sdk_flags": {},
+        "proof": "results/japan_0_cloud_wave4_20261213_g2_20261213.json",
+        "inventory": "results/japan_0_cloud_wave4_20261213_inventory_20261213.json",
+        "proof_sha256": "f4c8a0c627d9de608ac7c4fa2acd90ca7bfb6764827cb747637691f04c4484dd",
+        "elf_sha256": "7c8e624861350170c05e45dbda2439f87a36da4a9ec4999d24153cacc727cc6b",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_801D0C28_63F118.c.o",
+            "D_3ADD2"
+          ],
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_801D0DF0_6A1920.c.o",
+            "D_3ADCA"
+          ],
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_80212090_6A1FD0.c.o",
+            "D_3ADD2"
+          ],
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_802174DC_680BCC.c.o",
+            "D_C2D90"
+          ],
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_802254CC_5E0A5C.c.o",
+            "D_3AE22"
+          ],
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_8022BC20_695310.c.o",
+            "D_C2D90"
+          ],
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_8022C360_695A50.c.o",
+            "D_C2D90"
+          ],
+          [
+            "build/japan_0/src/cloud_wave4_20261213/func_8022CA98_696188.c.o",
+            "D_C2D90"
+          ]
+        ],
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      },
+      "usa": {
+        "added": 42,
+        "bytes": 10856,
+        "manifest_sha256": "c2d8c6ff8ce5a5c6cd7e1ffdf34fc1356213e179257f840e1c9cc796cbe0b55b",
+        "prior_elf_sha256": "233d4576857b77f14cd4e30d35480558f8d7a5af66b7e9335e365b9f2bf9ce8b",
+        "sdk_flags": {},
+        "proof": "results/usa_cloud_wave4_20261213_g2_20261213.json",
+        "inventory": "results/usa_cloud_wave4_20261213_inventory_20261213.json",
+        "proof_sha256": "ab7baf2931c348871ba7dd7c9cef49ccb4ebd58211581ef55d52a420582cd4eb",
+        "elf_sha256": "c83c147f3046d4738ce5456d4103e4aee2201b61f7905670bb08142b3ebb61df",
+        "guarded_abs": [
+          [
+            "build/usa/src/cloud_wave4_20261213/func_08000668_72B098.c.o",
+            "D_8015C718"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_08000668_72B098.c.o",
+            "D_8015C71C"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_08000668_72B098.c.o",
+            "D_8015C720"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_08003A30_704B30.c.o",
+            "D_8015CDC0"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_80015870_16470.c.o",
+            "D_80168174_168D74"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_80015870_16470.c.o",
+            "D_80168178_168D78"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_800163F8_16FF8.c.o",
+            "D_80168174_168D74"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_800163F8_16FF8.c.o",
+            "D_80168490_169090"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_801CB4F8_63A348.c.o",
+            "D_3ADD2"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_801CD410_6602C0.c.o",
+            "D_801E9914_67C7C4"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_801CD410_6602C0.c.o",
+            "D_801E9918_67C7C8"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_801D0FCC_63FE1C.c.o",
+            "D_3ADF4"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_801DD720_599630.c.o",
+            "D_8020D250_5C9160"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_801E026C_59C17C.c.o",
+            "D_800C7DB2"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_801E7338_5A3248.c.o",
+            "D_8020D270_5C9180"
+          ],
+          [
+            "build/usa/src/cloud_wave4_20261213/func_8022075C_5DBC2C.c.o",
+            "D_3AE22"
+          ]
+        ],
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {

@@ -265,6 +265,9 @@ def validate_native_proof(
     jp18.registration(batch, region, fs, proof, root)
     if sweep511.NS in (batch["id"], batch["namespace"]) or batch["research_dir"] == "research/" + sweep511.NS:
         sweep511.validate(batch, region, fs, proof, root)
+    if "cloud_wave4_20261213" in (batch["id"], batch["namespace"]) or batch["research_dir"] == "research/cloud_wave4_20261213":
+        from .research.cloud_wave4_20261213 import scope as wave4
+        wave4.validate(root, batch, region, fs, proof)
     if "cloud_sweep_20261213" in (batch["id"], batch["namespace"]) or batch["research_dir"] == "research/cloud_sweep_20261213":
         from .research.cloud_sweep_20261213 import scope as cloud_sweep
         cloud_sweep.validate(root, batch, region, fs, proof)
