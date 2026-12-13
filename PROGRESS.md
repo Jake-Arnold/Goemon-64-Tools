@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: contextual analysis of #389 (docs only)
+
+[Context and call-site index for all 357 published functions](decomp/semantics/CLOUD_SWEEP357_CONTEXT_20261213.md) matches the canonical release, separates observed calls and address references from gameplay inference, and lists 33 unique opposite-region ASM-marked leads. No new promotion, ownership, runtime code or format changes. Checked index counts, all 357 source links and documentation-only scope locally. Live gameplay was not run; hosted routing and regression remain the merge gates.
+
 ## 13 December 2026: cloud sweep paired native proof
 
 The [cloud sweep transaction](decomp/research/cloud_sweep_20261213/README.md) adds 182 USA matches (53,468 B)
