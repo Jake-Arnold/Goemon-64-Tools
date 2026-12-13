@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: sweep four paired native proof
+
+[The first sweep-four transaction](decomp/research/cloud_wave4_20261213/README.md) adds 42 USA functions (10,856 B)
+and 53 Japan-0 functions (15,032 B) after two independent whole-ROM checks
+per region. This brings USA to **5,398 C / 672,212 B / 1,965 ASM** (13
+upstream unmarked entries) and Japan-0 to **5,437 C / 680,364 B / 1,939 ASM**.
+Fourteen isolated matches remain outside this transaction for owner and ABI
+review. The older held queue is unchanged.
+
 ## 13 December 2026: contextual analysis of #389 (docs only)
 
 [Context and call-site index for all 357 published functions](decomp/semantics/CLOUD_SWEEP357_CONTEXT_20261213.md) matches the canonical release, separates observed calls and address references from gameplay inference, and lists 33 unique opposite-region ASM-marked leads. No new promotion, ownership, runtime code or format changes. Checked index counts, all 357 source links and documentation-only scope locally. Live gameplay was not run; hosted routing and regression remain the merge gates.

@@ -84,6 +84,11 @@ def run_single_region_trial(
     if jp18.reserve(None, namespace, manifest_path, region):
         return jp18.run(region, checkout, pristine, manifest_path, work, namespace,
                         base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "cloud_wave4_20261213":
+        from decomp.paired_replay import Trial
+        from decomp.research.cloud_wave4_20261213 import scope
+        return Trial(scope, region, checkout, pristine, manifest_path, work,
+                     base_commit, expected_prior_elf, uv, jobs).prove()
     if namespace == "cloud_sweep_20261213":
         from decomp.paired_replay import Trial
         from decomp.research.cloud_sweep_20261213 import scope

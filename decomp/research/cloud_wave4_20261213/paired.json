@@ -1,0 +1,18 @@
+{
+  "base": "16bde6419bab518607e82e25a0efee89a0674005",
+  "namespace": "cloud_wave4_20261213",
+  "regions": {
+    "japan_0": {
+      "count": 53,
+      "elf": "7c8e624861350170c05e45dbda2439f87a36da4a9ec4999d24153cacc727cc6b",
+      "objects": "98a6a9d170794fbc3da065ecd7455200954bd482d5ecda7ec39725a0ffc502dc",
+      "report": "f4c8a0c627d9de608ac7c4fa2acd90ca7bfb6764827cb747637691f04c4484dd"
+    },
+    "usa": {
+      "count": 42,
+      "elf": "c83c147f3046d4738ce5456d4103e4aee2201b61f7905670bb08142b3ebb61df",
+      "objects": "9c3409a917002e871eb69de668a0db6dc3500d4973cfa7e3f99f5c79dc8e4eef",
+      "report": "ab7baf2931c348871ba7dd7c9cef49ccb4ebd58211581ef55d52a420582cd4eb"
+    }
+  }
+}

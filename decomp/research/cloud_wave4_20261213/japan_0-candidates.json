@@ -1,0 +1,5261 @@
+[
+  {
+    "active_owner": "asm/japan_0/jp1686_137_002.s",
+    "code_sha256": "71aca1a852446d121bd1b37355baa5b4770e93c2072bc9c79271d63420c3e1d6",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D7D30_593D00",
+    "key": "japan_0:593D00",
+    "name": "func_801D7D30_593D00",
+    "named_text_relocs": [
+      [
+        16,
+        4,
+        "func_801D7BE8_593BB8"
+      ]
+    ],
+    "negative_first_byte": 56,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "b2bd639ef75b26810e6cc19e5c49e3d2b53a00348d3b7bfa40c02c415adcee79",
+    "negative_source": "sources/japan_0/func_801D7D30_593D00/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 112,
+    "owner": "58DB90.s",
+    "primary": true,
+    "raw_sha256": "134f0e555c4409b2e3ca56ebc4d934329132cfd72643b3332f69a9dc22730d41",
+    "region": "japan_0",
+    "relocation_count": 1,
+    "rom_offset": 5848320,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D7D30_593D00/candidate.c",
+    "source_sha256": "03e5fdd268fe1f58a92f4961bfe8a0819501a163e916d39f76fd0a947be58eb8",
+    "vma": 2149416240
+  },
+  {
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_024_000.s",
+    "code_sha256": "54c729b65a02a5c280aa7767b87d09ace8b75f99a86c3227722d2b870439c679",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801E318C_59F15C",
+    "key": "japan_0:59F15C",
+    "name": "func_801E318C_59F15C",
+    "named_text_relocs": [
+      [
+        16,
+        4,
+        "func_801E7988_5A3958"
+      ],
+      [
+        28,
+        5,
+        "g_system"
+      ],
+      [
+        68,
+        6,
+        "g_system"
+      ],
+      [
+        104,
+        4,
+        "func_801E98A0_5A5870"
+      ],
+      [
+        120,
+        4,
+        "func_801ECB1C_5A8AEC"
+      ],
+      [
+        136,
+        4,
+        "func_801EA55C_5A652C"
+      ],
+      [
+        160,
+        4,
+        "func_801E72E8_5A32B8"
+      ],
+      [
+        172,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        188,
+        5,
+        "func_8001B13C_1BD3C"
+      ],
+      [
+        192,
+        6,
+        "func_8001B13C_1BD3C"
+      ],
+      [
+        316,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        340,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        356,
+        4,
+        "func_801E8E18_5A4DE8"
+      ],
+      [
+        368,
+        4,
+        "func_801EDA24_5A99F4"
+      ]
+    ],
+    "negative_first_byte": 27,
+    "negative_reason": "Changed expression literal 0x5C to 0x58 at C line 34.",
+    "negative_sha256": "fd054398d657fd33a3a80a2e6e863f73e75c3e5b7bf92e586a62c0feb02d3805",
+    "negative_source": "sources/japan_0/func_801E318C_59F15C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 396,
+    "owner": "59EC10.s",
+    "primary": true,
+    "raw_sha256": "716b8a451a3e7b3796c953186bdde43f8949afa0ddf8e1efcfca3bb2972779f1",
+    "region": "japan_0",
+    "relocation_count": 14,
+    "rom_offset": 5894492,
+    "section": ".text",
+    "source": "sources/japan_0/func_801E318C_59F15C/candidate.c",
+    "source_sha256": "d9f077e8c799d55b4208c72717a98cdac09fc83e81c8c4ca05724380140b08e8",
+    "vma": 2149462412
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_016_tail.s",
+    "code_sha256": "7bd511172f48f8715012f1ceb8f1c1869f8f11000a2cbc414f41503e73c9aff5",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801E4510_5A04E0",
+    "key": "japan_0:5A04E0",
+    "name": "func_801E4510_5A04E0",
+    "named_text_relocs": [
+      [
+        16,
+        4,
+        "func_801ECF10_5A8EE0"
+      ],
+      [
+        60,
+        4,
+        "func_801E6ED8_5A2EA8"
+      ],
+      [
+        84,
+        4,
+        "func_801E8568_5A4538"
+      ],
+      [
+        96,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        116,
+        5,
+        "g_system"
+      ],
+      [
+        140,
+        6,
+        "g_system"
+      ],
+      [
+        176,
+        4,
+        "func_801E98A0_5A5870"
+      ],
+      [
+        232,
+        4,
+        "func_801E74AC_5A347C"
+      ],
+      [
+        244,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        260,
+        4,
+        "func_801E758C_5A355C"
+      ],
+      [
+        272,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        364,
+        4,
+        "func_801E8538_5A4508"
+      ],
+      [
+        384,
+        4,
+        "func_801E013C_59C10C"
+      ]
+    ],
+    "negative_first_byte": 103,
+    "negative_reason": "Changed 0x3B) to 0x3C) in first expression: one-word control.",
+    "negative_sha256": "b16f6954332def14e32bd12572345513bf97bfc8ddeb54226e036ff6e67de63a",
+    "negative_source": "sources/japan_0/func_801E4510_5A04E0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 412,
+    "owner": "59EC10.s",
+    "primary": true,
+    "raw_sha256": "d0e852080f32ccd7583d589f8ba1624bf50264365c980ec6bf4ec51eb6de6850",
+    "region": "japan_0",
+    "relocation_count": 13,
+    "rom_offset": 5899488,
+    "section": ".text",
+    "source": "sources/japan_0/func_801E4510_5A04E0/candidate.c",
+    "source_sha256": "7438e014643043636edca2bbe6f1a12ae9404ab257d070c646a7790b90a1b91c",
+    "vma": 2149467408
+  },
+  {
+    "active_owner": "asm/japan_0/neighbor64_011_tail.s",
+    "code_sha256": "578bbfa279f069d7fe6f01c3fccd1d4f557771bbe094d87869cb3010217132be",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801EAC50_5A6C20",
+    "key": "japan_0:5A6C20",
+    "name": "func_801EAC50_5A6C20",
+    "named_text_relocs": [],
+    "negative_first_byte": 92,
+    "negative_reason": "Changed expression literal 0 to 1 at C line 33.",
+    "negative_sha256": "a699d72a3a4045350f3a348c3896ef787f53e23c1b7dc0db2460a4ad1c2eb311",
+    "negative_source": "sources/japan_0/func_801EAC50_5A6C20/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 332,
+    "owner": "5A65E0.s",
+    "primary": true,
+    "raw_sha256": "578bbfa279f069d7fe6f01c3fccd1d4f557771bbe094d87869cb3010217132be",
+    "region": "japan_0",
+    "relocation_count": 0,
+    "rom_offset": 5925920,
+    "section": ".text",
+    "source": "sources/japan_0/func_801EAC50_5A6C20/candidate.c",
+    "source_sha256": "e08dac9bcec28222770af07c6fbb22407e1b277eb3fcdff5b57898cf05e775a0",
+    "vma": 2149493840
+  },
+  {
+    "active_owner": "asm/japan_0/exb011_027_tail.s",
+    "code_sha256": "4a5960d9894c0ec9d9105c8522f4c90321fbc2150783e8c333ddc5b3463e9f3b",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801EC488_5A8458",
+    "key": "japan_0:5A8458",
+    "name": "func_801EC488_5A8458",
+    "named_text_relocs": [
+      [
+        12,
+        5,
+        "D_80212060_5CE030"
+      ],
+      [
+        16,
+        6,
+        "D_80212060_5CE030"
+      ],
+      [
+        28,
+        4,
+        "func_801E08A4_59C874"
+      ],
+      [
+        44,
+        5,
+        "D_802095F0_5C55C0"
+      ],
+      [
+        56,
+        6,
+        "D_802095F0_5C55C0"
+      ]
+    ],
+    "negative_first_byte": 11,
+    "negative_reason": "Changed expression literal 0x18 to 0x1c at C line 30.",
+    "negative_sha256": "a6dffadd08ef27df5d8e6eb037784f57f126e5704640ed5544fa7c22482441d8",
+    "negative_source": "sources/japan_0/func_801EC488_5A8458/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 96,
+    "owner": "5A65E0.s",
+    "primary": true,
+    "raw_sha256": "4d65e1a0ca1a83f2f96496f1e6215d2ea54f5d89e44b18488889142f94acf562",
+    "region": "japan_0",
+    "relocation_count": 5,
+    "rom_offset": 5932120,
+    "section": ".text",
+    "source": "sources/japan_0/func_801EC488_5A8458/candidate.c",
+    "source_sha256": "bb29910bd2eee3ddc3d32672ae7df35e83bb56db467bf36ad4d0fbc8049ccf8a",
+    "vma": 2149500040
+  },
+  {
+    "active_owner": "asm/japan_0/exec002_008_000.s",
+    "code_sha256": "53d1e2829b127c123a21d69e2fd541d8a06949d58cc391d73ef344edc408b72e",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801F72EC_5B32BC",
+    "key": "japan_0:5B32BC",
+    "name": "func_801F72EC_5B32BC",
+    "named_text_relocs": [
+      [
+        28,
+        4,
+        "func_801D4B98_590B68"
+      ]
+    ],
+    "negative_first_byte": 111,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "cb3657ca95bded693c0464def3af335b16e2bdfbdef9c37b094451b0bed37e16",
+    "negative_source": "sources/japan_0/func_801F72EC_5B32BC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 140,
+    "owner": "5AF790.s",
+    "primary": true,
+    "raw_sha256": "4b791e8a5b303b5c93a0cfda2a754da40ef31699640b585d01004c6b69d813ee",
+    "region": "japan_0",
+    "relocation_count": 1,
+    "rom_offset": 5976764,
+    "section": ".text",
+    "source": "sources/japan_0/func_801F72EC_5B32BC/candidate.c",
+    "source_sha256": "8c2b1a93207f1f8cbf2c42bf38bdd60b9573b1e882494228f7b1c52bfb1b756f",
+    "vma": 2149544684
+  },
+  {
+    "active_owner": "asm/japan_0/short145_jp1686_005_014_00.s",
+    "code_sha256": "7031c6be9fe5dc431301417dd18b798685750c8f571751c672d3bf8629cf01dc",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801FAF3C_5B6F0C",
+    "key": "japan_0:5B6F0C",
+    "name": "func_801FAF3C_5B6F0C",
+    "named_text_relocs": [
+      [
+        12,
+        4,
+        "func_801E7148_5A3118"
+      ],
+      [
+        48,
+        5,
+        "g_system"
+      ],
+      [
+        68,
+        6,
+        "g_system"
+      ],
+      [
+        116,
+        5,
+        "D_802110C0_5CD090"
+      ],
+      [
+        132,
+        6,
+        "D_802110C0_5CD090"
+      ],
+      [
+        136,
+        4,
+        "func_801E8538_5A4508"
+      ],
+      [
+        156,
+        4,
+        "func_801E013C_59C10C"
+      ],
+      [
+        192,
+        4,
+        "func_801E74AC_5A347C"
+      ],
+      [
+        204,
+        4,
+        "func_801E019C_59C16C"
+      ]
+    ],
+    "negative_first_byte": 23,
+    "negative_reason": "Changed expression literal 0x5C to 0x58 at C line 33.",
+    "negative_sha256": "9afdb42bf7c155248d99219b9fa9af6d79138746ef3492b514a9f4003a610321",
+    "negative_source": "sources/japan_0/func_801FAF3C_5B6F0C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 232,
+    "owner": "5B6880.s",
+    "primary": true,
+    "raw_sha256": "c0bd02f97f43d65e23fdfe2b6b61e757110bc4d135f7867842e38ea6ca0932c9",
+    "region": "japan_0",
+    "relocation_count": 9,
+    "rom_offset": 5992204,
+    "section": ".text",
+    "source": "sources/japan_0/func_801FAF3C_5B6F0C/candidate.c",
+    "source_sha256": "45ebec292b160b2711e7a218dce52526e952fbd19f5f480cfec0b58f8f4cca4d",
+    "vma": 2149560124
+  },
+  {
+    "active_owner": "asm/japan_0/promo367_016_002.s",
+    "code_sha256": "ae0ba2e2c56a0b3bc5d607257c8a223b0189024227e4d7ad8d84588894aa5a76",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801FBA18_5B79E8",
+    "key": "japan_0:5B79E8",
+    "name": "func_801FBA18_5B79E8",
+    "named_text_relocs": [
+      [
+        16,
+        4,
+        "func_801ED058_5A9028"
+      ],
+      [
+        28,
+        4,
+        "func_801E2AD0_59EAA0"
+      ],
+      [
+        60,
+        5,
+        "g_system"
+      ],
+      [
+        64,
+        6,
+        "g_system"
+      ],
+      [
+        168,
+        4,
+        "func_801FC024_5B7FF4"
+      ],
+      [
+        180,
+        5,
+        "g_system"
+      ],
+      [
+        204,
+        6,
+        "g_system"
+      ],
+      [
+        220,
+        4,
+        "func_801E019C_59C16C"
+      ],
+      [
+        236,
+        4,
+        "func_801FBF94_5B7F64"
+      ],
+      [
+        264,
+        4,
+        "func_801E019C_59C16C"
+      ]
+    ],
+    "negative_first_byte": 35,
+    "negative_reason": "Changed expression literal 0x10 to 0x14 at C line 33.",
+    "negative_sha256": "4aaa3277e5ac2fb21490a0a735d5ad38a450b8418264dbc63de9e511ff41436e",
+    "negative_source": "sources/japan_0/func_801FBA18_5B79E8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 292,
+    "owner": "5B7160.s",
+    "primary": true,
+    "raw_sha256": "a11379eeb9a604cde3c7852104f403cd50098ef5606dab6bbc0d2f5af1cb10d6",
+    "region": "japan_0",
+    "relocation_count": 10,
+    "rom_offset": 5994984,
+    "section": ".text",
+    "source": "sources/japan_0/func_801FBA18_5B79E8/candidate.c",
+    "source_sha256": "52e28f7659d10f656d33e6515100eaee51b0bdc4dc8e0c2d412f44c3290eea97",
+    "vma": 2149562904
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_078_tail.s",
+    "code_sha256": "39557ccc79cbc76340077914bc9c92ccc46ee63935d0beda9147cc114c1c88da",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80218354_5D38E4",
+    "key": "japan_0:5D38E4",
+    "name": "func_80218354_5D38E4",
+    "named_text_relocs": [
+      [
+        52,
+        5,
+        "D_8020151C_5BD4EC"
+      ],
+      [
+        56,
+        6,
+        "D_8020151C_5BD4EC"
+      ],
+      [
+        60,
+        5,
+        "func_8021FB40_5DB0D0"
+      ],
+      [
+        64,
+        6,
+        "func_8021FB40_5DB0D0"
+      ],
+      [
+        112,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        120,
+        6,
+        "func_80003D40_4940"
+      ],
+      [
+        148,
+        5,
+        "func_80003DD0_49D0"
+      ],
+      [
+        152,
+        6,
+        "func_80003DD0_49D0"
+      ],
+      [
+        180,
+        5,
+        "func_8000F1E0_FDE0"
+      ],
+      [
+        184,
+        6,
+        "func_8000F1E0_FDE0"
+      ],
+      [
+        192,
+        5,
+        "D_802119E0_5CD9B0"
+      ],
+      [
+        196,
+        6,
+        "D_802119E0_5CD9B0"
+      ],
+      [
+        220,
+        5,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        224,
+        6,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        228,
+        5,
+        "func_802188B8_5D3E48"
+      ],
+      [
+        232,
+        6,
+        "func_802188B8_5D3E48"
+      ],
+      [
+        288,
+        5,
+        "func_802184A4_5D3A34"
+      ],
+      [
+        304,
+        6,
+        "func_802184A4_5D3A34"
+      ],
+      [
+        308,
+        4,
+        "func_80034E8C_35A8C"
+      ]
+    ],
+    "negative_first_byte": 255,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "bf3d14a8efbe49ca77b85e2c6ec801731f2342b187bdedf5179c8814ee161c40",
+    "negative_source": "sources/japan_0/func_80218354_5D38E4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 336,
+    "owner": "5D16C0.s",
+    "primary": true,
+    "raw_sha256": "ddaf68077a7b4d2510037177b959bd0cb8b0e0345cd7944189ff152b29fdd545",
+    "region": "japan_0",
+    "relocation_count": 19,
+    "rom_offset": 6109412,
+    "section": ".text",
+    "source": "sources/japan_0/func_80218354_5D38E4/candidate.c",
+    "source_sha256": "26ca950e3fae0ccbd22b1612229e1a4d1c8fb795b9ec0bb64a9745a803d49869",
+    "vma": 2149679956
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_057_000.s",
+    "code_sha256": "cb4e86cb117f43757d659dd7d119363968c4933e07305796086b4c975bd28308",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_8021CFA4_5D8534",
+    "key": "japan_0:5D8534",
+    "name": "func_8021CFA4_5D8534",
+    "named_text_relocs": [
+      [
+        12,
+        5,
+        "func_80217898_5D2E28"
+      ],
+      [
+        16,
+        6,
+        "func_80217898_5D2E28"
+      ],
+      [
+        28,
+        4,
+        "func_8021BF18_5D74A8"
+      ]
+    ],
+    "negative_first_byte": 51,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "9c4c365770befd5e069ab30587fce39a0da48d86f49a1ad1d24f0fed52989a5a",
+    "negative_source": "sources/japan_0/func_8021CFA4_5D8534/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 136,
+    "owner": "5D6940.s",
+    "primary": true,
+    "raw_sha256": "87b732006b2eae5d9bd639e726af557eb86b82275e7a3a91ddf0e22fda003e8c",
+    "region": "japan_0",
+    "relocation_count": 3,
+    "rom_offset": 6128948,
+    "section": ".text",
+    "source": "sources/japan_0/func_8021CFA4_5D8534/candidate.c",
+    "source_sha256": "9923b8dcf1f06c18ab5ba8bda17e00f2943c81f521bb74fc10f95166701d7fef",
+    "vma": 2149699492
+  },
+  {
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_133_tail.s",
+    "code_sha256": "f3bcf52c9682cc15448fa7f4b1064a5f80ff9aa19440c399bd1c2c2efa82c1a7",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_8021FA14_5DAFA4",
+    "key": "japan_0:5DAFA4",
+    "name": "func_8021FA14_5DAFA4",
+    "named_text_relocs": [
+      [
+        24,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        28,
+        6,
+        "func_80003D40_4940"
+      ],
+      [
+        48,
+        5,
+        "func_80003DD0_49D0"
+      ],
+      [
+        56,
+        6,
+        "func_80003DD0_49D0"
+      ],
+      [
+        140,
+        5,
+        "func_80029A88_2A688"
+      ],
+      [
+        144,
+        6,
+        "func_80029A88_2A688"
+      ]
+    ],
+    "negative_first_byte": 263,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "5ed7934a9794361c5372220f9f6cc76c60afe45f6de6b4b60b376f80d28146ea",
+    "negative_source": "sources/japan_0/func_8021FA14_5DAFA4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 288,
+    "owner": "5D6940.s",
+    "primary": true,
+    "raw_sha256": "1a04450aa3c44b37d4c03577cafae32025eb5078e381a07321e2b0483aecb2f7",
+    "region": "japan_0",
+    "relocation_count": 6,
+    "rom_offset": 6139812,
+    "section": ".text",
+    "source": "sources/japan_0/func_8021FA14_5DAFA4/candidate.c",
+    "source_sha256": "400bbaf65bd6aed42c30be07ea8270a165fc39f3cfbe16b9f4365775fddfccd2",
+    "vma": 2149710356
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_055_tail.s",
+    "code_sha256": "c72afddcf8eb0a0626efb5bdca6a11e7234bf6f647cc96370610cba8d4b4eeda",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80224A14_5DFFA4",
+    "key": "japan_0:5DFFA4",
+    "name": "func_80224A14_5DFFA4",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_8023D4A4_5F8A34"
+      ],
+      [
+        16,
+        6,
+        "D_8023D4A4_5F8A34"
+      ],
+      [
+        28,
+        5,
+        "D_8023D4B0_5F8A40"
+      ],
+      [
+        40,
+        6,
+        "D_8023D4B0_5F8A40"
+      ],
+      [
+        140,
+        4,
+        "func_80033510_34110"
+      ],
+      [
+        188,
+        4,
+        "func_8022444C_5DF9DC"
+      ],
+      [
+        212,
+        4,
+        "func_8001D694_1E294"
+      ]
+    ],
+    "negative_first_byte": 243,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "6ce359cad576566e38b3c44c9359ce70a19194aa46974b25c531bdde7b14add1",
+    "negative_source": "sources/japan_0/func_80224A14_5DFFA4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 264,
+    "owner": "5DB0D0.s",
+    "primary": true,
+    "raw_sha256": "d1a306ddc73b35a61fc503e1df8d0db770465c9baafba838ba5c97a9597d2115",
+    "region": "japan_0",
+    "relocation_count": 7,
+    "rom_offset": 6160292,
+    "section": ".text",
+    "source": "sources/japan_0/func_80224A14_5DFFA4/candidate.c",
+    "source_sha256": "05c72989ffdf2325ad8d7b2b4e2f63eda497c51dc077840bcd9a242a0bb0f8a6",
+    "vma": 2149730836
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_033_000.s",
+    "code_sha256": "5ac339a2ce0d9d7688294217506e2f1f478f48762d6888830fc766ff10dd7429",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_802254CC_5E0A5C",
+    "key": "japan_0:5E0A5C",
+    "name": "func_802254CC_5E0A5C",
+    "named_text_relocs": [
+      [
+        20,
+        4,
+        "func_802268EC_5E1E7C"
+      ],
+      [
+        52,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        64,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        68,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        72,
+        5,
+        "D_3AE22"
+      ],
+      [
+        108,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        120,
+        6,
+        "D_3AE22"
+      ],
+      [
+        152,
+        4,
+        "func_8022697C_5E1F0C"
+      ],
+      [
+        160,
+        5,
+        "func_80225D98_5E1328"
+      ],
+      [
+        164,
+        6,
+        "func_80225D98_5E1328"
+      ],
+      [
+        168,
+        5,
+        "func_80226C60_5E21F0"
+      ],
+      [
+        172,
+        6,
+        "func_80226C60_5E21F0"
+      ],
+      [
+        176,
+        4,
+        "func_80034E8C_35A8C"
+      ]
+    ],
+    "negative_first_byte": 187,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "240dfebf45c86e302ce55664fdd51df755144b4b0069509c5398b0045880f6cf",
+    "negative_source": "sources/japan_0/func_802254CC_5E0A5C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 208,
+    "owner": "5DB0D0.s",
+    "primary": true,
+    "raw_sha256": "c31d47085f9c60e3fa49f1ae94a6316b7da37a626e4507e5dd50dd3969d0fb53",
+    "region": "japan_0",
+    "relocation_count": 13,
+    "rom_offset": 6163036,
+    "section": ".text",
+    "source": "sources/japan_0/func_802254CC_5E0A5C/candidate.c",
+    "source_sha256": "29bc96914e2fa184f7e18388efba1f271326fe5e3dd5ae2820a9b02b6af0f4d0",
+    "vma": 2149733580
+  },
+  {
+    "active_owner": "asm/japan_0/astra_sweep2k_050_tail.s",
+    "code_sha256": "2bede378d977a6925e3c7de051cbfca9536b9284720217b9a912a2cd4957fb25",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80229970_5E4F00",
+    "key": "japan_0:5E4F00",
+    "name": "func_80229970_5E4F00",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "D_8023B674_5F6C04"
+      ],
+      [
+        24,
+        6,
+        "D_8023B674_5F6C04"
+      ]
+    ],
+    "negative_first_byte": 159,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "a0cb3d48cebce329ebc792effa608f75315d3d615dbf9fb23d7d5d99528357e5",
+    "negative_source": "sources/japan_0/func_80229970_5E4F00/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 224,
+    "owner": "5E3FE0.s",
+    "primary": true,
+    "raw_sha256": "ec8153eb1c777a6f3d053afcc37e9dcf8b844f5316ee4360fda0661c4bdffca5",
+    "region": "japan_0",
+    "relocation_count": 2,
+    "rom_offset": 6180608,
+    "section": ".text",
+    "source": "sources/japan_0/func_80229970_5E4F00/candidate.c",
+    "source_sha256": "d35130ce90b837125fd536f7b3dbbbd2f3f19725465269623039288bd31fc99f",
+    "vma": 2149751152
+  },
+  {
+    "active_owner": "asm/japan_0/colabwave125_012_tail.s",
+    "code_sha256": "d1752309281ea634c03b7b56f1cd62ccf23981440034a6cf0999c1891f29e50c",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80229AC0_5E5050",
+    "key": "japan_0:5E5050",
+    "name": "func_80229AC0_5E5050",
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "func_8021F4D4_5DAA64"
+      ],
+      [
+        48,
+        6,
+        "func_8021F4D4_5DAA64"
+      ],
+      [
+        72,
+        5,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        76,
+        6,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        116,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        120,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        140,
+        5,
+        "func_8021F4D4_5DAA64"
+      ],
+      [
+        144,
+        6,
+        "func_8021F4D4_5DAA64"
+      ]
+    ],
+    "negative_first_byte": 175,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "9d6b74316cd5f74b98535d213d22da3daece42a9e8a2aa324f95188127ea7dc8",
+    "negative_source": "sources/japan_0/func_80229AC0_5E5050/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 200,
+    "owner": "5E3FE0.s",
+    "primary": true,
+    "raw_sha256": "0951237b63e731d162918fe41aba6ba330c311dccf60994e2f3408c29d47bdf3",
+    "region": "japan_0",
+    "relocation_count": 8,
+    "rom_offset": 6180944,
+    "section": ".text",
+    "source": "sources/japan_0/func_80229AC0_5E5050/candidate.c",
+    "source_sha256": "0a49a8256ac1c220899fc8f0ab8ccfec6508ef617b9ca06dbe3531b3bd95452b",
+    "vma": 2149751488
+  },
+  {
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_009_tail.s",
+    "code_sha256": "c3ccd9dee08cebd14642fcda63fef7b59521da6d8674b9f415164dc87dcf6518",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D8BF0_603670",
+    "key": "japan_0:603670",
+    "name": "func_801D8BF0_603670",
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "D_8020F410_639E90"
+      ],
+      [
+        60,
+        6,
+        "D_8020F410_639E90"
+      ]
+    ],
+    "negative_first_byte": 12,
+    "negative_reason": "First if (actor) { changed to if (!(actor)) {",
+    "negative_sha256": "d426e07b6723b7076323a0dedd8f7d56d38f8856cf09d41b4180d4dba60d5083",
+    "negative_source": "sources/japan_0/func_801D8BF0_603670/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 100,
+    "owner": "602FA0.s",
+    "primary": true,
+    "raw_sha256": "588a771a864b83f8e70a014ee1e13bf11efbc476c83d11cda322514d2c58613d",
+    "region": "japan_0",
+    "relocation_count": 2,
+    "rom_offset": 6305392,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D8BF0_603670/candidate.c",
+    "source_sha256": "8a5c68ef9cafd98c6a2f3898b87020f4e0eda3eab7372ec5146a2a74e015d3ff",
+    "vma": 2149420016
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_149_000.s",
+    "code_sha256": "df98ca4e1e311e4ffe9b2358e66928f60d82dd43550e68fa0b5aad507935285e",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D9658_6040D8",
+    "key": "japan_0:6040D8",
+    "name": "func_801D9658_6040D8",
+    "named_text_relocs": [],
+    "negative_first_byte": 95,
+    "negative_reason": "First if (a >= goal && a - goal <= 0x200) { changed to if (a >= goal && a - goal <= 0x201) {",
+    "negative_sha256": "1feb51482840fa480bb5b457620257e45ed226d84df87612f755c3d45810a501",
+    "negative_source": "sources/japan_0/func_801D9658_6040D8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 148,
+    "owner": "602FA0.s",
+    "primary": true,
+    "raw_sha256": "df98ca4e1e311e4ffe9b2358e66928f60d82dd43550e68fa0b5aad507935285e",
+    "region": "japan_0",
+    "relocation_count": 0,
+    "rom_offset": 6308056,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D9658_6040D8/candidate.c",
+    "source_sha256": "f54ab0e4990d5de3d0ab3cdc4da8403fd6aa30859ec0342b58bc6805b64e9d2d",
+    "vma": 2149422680
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_149_004.s",
+    "code_sha256": "90d04badce4485ce668d0dbe81740cb9e0edf05eefebb996dde8e74819b2b08b",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D9A58_6044D8",
+    "key": "japan_0:6044D8",
+    "name": "func_801D9A58_6044D8",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8016E740_16F340"
+      ],
+      [
+        4,
+        6,
+        "D_8016E740_16F340"
+      ],
+      [
+        40,
+        5,
+        "D_8016E744_16F344"
+      ],
+      [
+        44,
+        6,
+        "D_8016E744_16F344"
+      ],
+      [
+        68,
+        5,
+        "D_80214600_63F080"
+      ],
+      [
+        80,
+        6,
+        "D_80214600_63F080"
+      ],
+      [
+        100,
+        4,
+        "func_801D96EC_60416C"
+      ],
+      [
+        124,
+        4,
+        "func_801D96EC_60416C"
+      ],
+      [
+        156,
+        4,
+        "func_801D96EC_60416C"
+      ]
+    ],
+    "negative_first_byte": 191,
+    "negative_reason": "First if (hit) return 1; changed to if (hit) return 2;",
+    "negative_sha256": "a797f0071b247a136f835344b51eda48131da5bd2ff68e2b81804d49386c1fa4",
+    "negative_source": "sources/japan_0/func_801D9A58_6044D8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 208,
+    "owner": "602FA0.s",
+    "primary": true,
+    "raw_sha256": "ee356e444b6db1bdf56da1d6b51b0527390399b4e6a8ecf4699711c1135babb7",
+    "region": "japan_0",
+    "relocation_count": 9,
+    "rom_offset": 6309080,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D9A58_6044D8/candidate.c",
+    "source_sha256": "2e79c890a173fceb316556ecf9da4d5ae891e794b23c32cfceb01c561aee6650",
+    "vma": 2149423704
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_149_004.s",
+    "code_sha256": "b38f6b64c72d63fc81c4837d46ae2f29c45587c0db3e8a19a4bf3a262aced288",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D9B28_6045A8",
+    "key": "japan_0:6045A8",
+    "name": "func_801D9B28_6045A8",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8016E740_16F340"
+      ],
+      [
+        4,
+        6,
+        "D_8016E740_16F340"
+      ],
+      [
+        40,
+        5,
+        "D_8016E744_16F344"
+      ],
+      [
+        44,
+        6,
+        "D_8016E744_16F344"
+      ],
+      [
+        68,
+        5,
+        "D_80214600_63F080"
+      ],
+      [
+        80,
+        6,
+        "D_80214600_63F080"
+      ],
+      [
+        100,
+        4,
+        "func_801D97C0_604240"
+      ],
+      [
+        124,
+        4,
+        "func_801D97C0_604240"
+      ],
+      [
+        156,
+        4,
+        "func_801D97C0_604240"
+      ]
+    ],
+    "negative_first_byte": 191,
+    "negative_reason": "First if (hit) return 1; changed to if (hit) return 2;",
+    "negative_sha256": "2f91dbb24e10a93a5954b4b87fdc5d47efcb0afecfdc222105476f2c2c05d27c",
+    "negative_source": "sources/japan_0/func_801D9B28_6045A8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 208,
+    "owner": "602FA0.s",
+    "primary": true,
+    "raw_sha256": "ee356e444b6db1bdf56da1d6b51b0527390399b4e6a8ecf4699711c1135babb7",
+    "region": "japan_0",
+    "relocation_count": 9,
+    "rom_offset": 6309288,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D9B28_6045A8/candidate.c",
+    "source_sha256": "161b3bfdccd83a7e3a7ed7b3c99941b814ed5fc1d15bb8446073419f7c484f75",
+    "vma": 2149423912
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_075_tail.s",
+    "code_sha256": "677af6399b14d998f1b930370f8a21def2a2018ff591d5517115bf14670f108e",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801F21A4_61CC24",
+    "key": "japan_0:61CC24",
+    "name": "func_801F21A4_61CC24",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_80214600_63F080"
+      ],
+      [
+        4,
+        6,
+        "D_80214600_63F080"
+      ],
+      [
+        32,
+        4,
+        "func_801F260C_61D08C"
+      ],
+      [
+        48,
+        4,
+        "func_801F2578_61CFF8"
+      ],
+      [
+        60,
+        5,
+        "D_80214600_63F080"
+      ],
+      [
+        64,
+        6,
+        "D_80214600_63F080"
+      ],
+      [
+        140,
+        4,
+        "func_80038838_39438"
+      ],
+      [
+        180,
+        4,
+        "func_801D8660_6030E0"
+      ],
+      [
+        232,
+        5,
+        "D_802108D8_63B358"
+      ],
+      [
+        236,
+        6,
+        "D_802108D8_63B358"
+      ],
+      [
+        268,
+        4,
+        "func_801D8604_603084"
+      ],
+      [
+        276,
+        5,
+        "func_801F1D4C_61C7CC"
+      ],
+      [
+        280,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        284,
+        6,
+        "func_801F1D4C_61C7CC"
+      ],
+      [
+        304,
+        4,
+        "func_8000E3F0_EFF0"
+      ]
+    ],
+    "negative_first_byte": 311,
+    "negative_reason": "First func_8000E3F0_EFF0(M2C_FIELD(arg0, f32 *, 0x90), M2C_FIELD(arg0, u16 *, 0x96), arg1 + 8, arg1 + 0x10); changed to func_8000E3F0_EFF0(M2C_FIELD(arg0, f32 *, 0x90), M2C_FIELD(arg0, u16 *, 0x96), arg1 + 8, arg1 + 17);",
+    "negative_sha256": "14e350cee68fa62e74d9aaa471da8d726108f1b023c710d944feea99c44e525e",
+    "negative_source": "sources/japan_0/func_801F21A4_61CC24/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 332,
+    "owner": "6143A0.s",
+    "primary": true,
+    "raw_sha256": "e655b1a620a5783054d2f150bbd2843c0fe90c65643af9e004c1d22e91714cb8",
+    "region": "japan_0",
+    "relocation_count": 15,
+    "rom_offset": 6409252,
+    "section": ".text",
+    "source": "sources/japan_0/func_801F21A4_61CC24/candidate.c",
+    "source_sha256": "b1b1373f1b36976629c240870121340f880da7913edc94479a8183481cdfd6c5",
+    "vma": 2149523876
+  },
+  {
+    "active_owner": "asm/japan_0/promo195_034_tail.s",
+    "code_sha256": "14b2e6e33ed836d0deebb9a45628c8e22907ccb4c6d7981dc3d86f534082e8d7",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801F9B6C_6245EC",
+    "key": "japan_0:6245EC",
+    "name": "func_801F9B6C_6245EC",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_80214600_63F080"
+      ],
+      [
+        4,
+        6,
+        "D_80214600_63F080"
+      ],
+      [
+        32,
+        4,
+        "func_801D8D7C_6037FC"
+      ],
+      [
+        40,
+        5,
+        "D_80214600_63F080"
+      ],
+      [
+        44,
+        6,
+        "D_80214600_63F080"
+      ],
+      [
+        104,
+        4,
+        "func_80038838_39438"
+      ],
+      [
+        112,
+        4,
+        "func_801D8DE4_603864"
+      ],
+      [
+        216,
+        4,
+        "func_801D8DE4_603864"
+      ],
+      [
+        224,
+        5,
+        "func_801F9C6C_6246EC"
+      ],
+      [
+        228,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        232,
+        6,
+        "func_801F9C6C_6246EC"
+      ]
+    ],
+    "negative_first_byte": 99,
+    "negative_reason": "First func_80038838_39438(0x24A); changed to func_80038838_39438(0x24B);",
+    "negative_sha256": "4e3c58475245143a7ef0b9531abd7de7151a26325eb03bb4217aabf2a6718b8d",
+    "negative_source": "sources/japan_0/func_801F9B6C_6245EC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 256,
+    "owner": "6143A0.s",
+    "primary": true,
+    "raw_sha256": "32a5d0cc3b831e8305572074b2ef142e66f23bd8afd4b6403e824fa45001a90c",
+    "region": "japan_0",
+    "relocation_count": 11,
+    "rom_offset": 6440428,
+    "section": ".text",
+    "source": "sources/japan_0/func_801F9B6C_6245EC/candidate.c",
+    "source_sha256": "f389ad5b9226e62662c4f7c1b94fa71b457f3fce875735a4f22bbbc5441efa42",
+    "vma": 2149555052
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_106_tail.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_80214110_63EB90"
+    },
+    "code_sha256": "5fb4d29668894901ae7ece7d73667762d09532e9a4a69733bcbebba6b42fa3b3",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80201704_62C184",
+    "key": "japan_0:62C184",
+    "name": "func_80201704_62C184",
+    "named_text_relocs": [
+      [
+        24,
+        5,
+        "jtbl_80214110_63EB90"
+      ],
+      [
+        32,
+        6,
+        "jtbl_80214110_63EB90"
+      ],
+      [
+        48,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        68,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        88,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        108,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        128,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        148,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        168,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        188,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        208,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        228,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        252,
+        4,
+        "func_80201A58_62C4D8"
+      ]
+    ],
+    "negative_first_byte": 55,
+    "negative_reason": "First (a, 2, 100) changed to (a, 2, 101)",
+    "negative_sha256": "2da2e2ba333f41751b211b645d1107e093f99d73c08b5e816c45f0de32c16c46",
+    "negative_source": "sources/japan_0/func_80201704_62C184/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 284,
+    "owner": "627C80.s",
+    "primary": true,
+    "raw_sha256": "8add2e2c6aac577eef7edad356852826cb493d24a2bcca63208532c8c0495478",
+    "region": "japan_0",
+    "relocation_count": 13,
+    "rom_offset": 6472068,
+    "section": ".text",
+    "source": "sources/japan_0/func_80201704_62C184/candidate.c",
+    "source_sha256": "0dd7b1baff1995a7a8720a64f365071a8dfdd19dbb8301844dfb50730cfcfb9b",
+    "table_count": 11,
+    "vma": 2149586692
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_106_tail.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_8021413C_63EBBC"
+    },
+    "code_sha256": "04ed3133cf33a8ac96b6c6b4a626e72677790b561094f6418201e55de0d886c8",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80201820_62C2A0",
+    "key": "japan_0:62C2A0",
+    "name": "func_80201820_62C2A0",
+    "named_text_relocs": [
+      [
+        24,
+        5,
+        "jtbl_8021413C_63EBBC"
+      ],
+      [
+        32,
+        6,
+        "jtbl_8021413C_63EBBC"
+      ],
+      [
+        48,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        68,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        88,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        108,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        128,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        148,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        168,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        188,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        208,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        228,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        252,
+        4,
+        "func_80201A58_62C4D8"
+      ]
+    ],
+    "negative_first_byte": 55,
+    "negative_reason": "First (a, 5, 40) changed to (a, 5, 41)",
+    "negative_sha256": "b43ea346751d0875e6d4938fab87bf71e4aa8ca3655204f9b4318e60afa0a3bd",
+    "negative_source": "sources/japan_0/func_80201820_62C2A0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 284,
+    "owner": "627C80.s",
+    "primary": true,
+    "raw_sha256": "993133c7979041164b148a9a28790fd33b444f072194bfdce05e27fbe9a3a32f",
+    "region": "japan_0",
+    "relocation_count": 13,
+    "rom_offset": 6472352,
+    "section": ".text",
+    "source": "sources/japan_0/func_80201820_62C2A0/candidate.c",
+    "source_sha256": "a5fd60b12209e2199297501c16839d349613d66f5bc4a23e48ed7f1dfeb1aa3f",
+    "table_count": 11,
+    "vma": 2149586976
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_106_tail.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_80214168_63EBE8"
+    },
+    "code_sha256": "6c208b7bfca224e85b11f25fe8d4abb349b94a8c57027b42f439860d60252aea",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_8020193C_62C3BC",
+    "key": "japan_0:62C3BC",
+    "name": "func_8020193C_62C3BC",
+    "named_text_relocs": [
+      [
+        24,
+        5,
+        "jtbl_80214168_63EBE8"
+      ],
+      [
+        32,
+        6,
+        "jtbl_80214168_63EBE8"
+      ],
+      [
+        48,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        68,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        88,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        108,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        128,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        148,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        168,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        188,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        208,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        228,
+        4,
+        "func_80201A58_62C4D8"
+      ],
+      [
+        252,
+        4,
+        "func_80201A58_62C4D8"
+      ]
+    ],
+    "negative_first_byte": 55,
+    "negative_reason": "First (a, 4, 80) changed to (a, 4, 81)",
+    "negative_sha256": "71cc215a45cbb4f178623ad867dd53f22c277c7fcc1af4ff3a6f0453d188a2c4",
+    "negative_source": "sources/japan_0/func_8020193C_62C3BC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 284,
+    "owner": "627C80.s",
+    "primary": true,
+    "raw_sha256": "76c8eb0502a4127cc47b36f4ffae863f03323e4e1c09ce38e026587b7317904f",
+    "region": "japan_0",
+    "relocation_count": 13,
+    "rom_offset": 6472636,
+    "section": ".text",
+    "source": "sources/japan_0/func_8020193C_62C3BC/candidate.c",
+    "source_sha256": "c8d9bf88025b8d23718ead4adabea535e3a596d98168da7db6a6c00ddd16ac76",
+    "table_count": 11,
+    "vma": 2149587260
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_106_tail.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_80214194_63EC14"
+    },
+    "code_sha256": "8a5ac25d4d27f65db5ca73e4b5e977483ad84807e717261284eb931feb9d7bc8",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80201A58_62C4D8",
+    "key": "japan_0:62C4D8",
+    "name": "func_80201A58_62C4D8",
+    "named_text_relocs": [
+      [
+        48,
+        5,
+        "jtbl_80214194_63EC14"
+      ],
+      [
+        56,
+        6,
+        "jtbl_80214194_63EC14"
+      ],
+      [
+        84,
+        5,
+        "func_80201B90_62C610"
+      ],
+      [
+        88,
+        4,
+        "func_80034E9C_35A9C"
+      ],
+      [
+        92,
+        6,
+        "func_80201B90_62C610"
+      ],
+      [
+        104,
+        5,
+        "func_802021E4_62CC64"
+      ],
+      [
+        108,
+        4,
+        "func_80034E9C_35A9C"
+      ],
+      [
+        112,
+        6,
+        "func_802021E4_62CC64"
+      ],
+      [
+        124,
+        5,
+        "func_802024DC_62CF5C"
+      ],
+      [
+        128,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        132,
+        6,
+        "func_802024DC_62CF5C"
+      ],
+      [
+        144,
+        5,
+        "func_802027B8_62D238"
+      ],
+      [
+        148,
+        4,
+        "func_80034E9C_35A9C"
+      ],
+      [
+        152,
+        6,
+        "func_802027B8_62D238"
+      ],
+      [
+        164,
+        5,
+        "func_80202B9C_62D61C"
+      ],
+      [
+        168,
+        4,
+        "func_80034E9C_35A9C"
+      ],
+      [
+        172,
+        6,
+        "func_80202B9C_62D61C"
+      ],
+      [
+        184,
+        5,
+        "func_80202FB8_62DA38"
+      ],
+      [
+        188,
+        4,
+        "func_80034E9C_35A9C"
+      ],
+      [
+        192,
+        6,
+        "func_80202FB8_62DA38"
+      ]
+    ],
+    "negative_first_byte": 71,
+    "negative_reason": "First = 10; changed to = 11;",
+    "negative_sha256": "698b43aed9114f50b7ae9def7a2e98c2fbe9090293866ea3212194b96c375a17",
+    "negative_source": "sources/japan_0/func_80201A58_62C4D8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 212,
+    "owner": "627C80.s",
+    "primary": true,
+    "raw_sha256": "a141645e066ec9cb2a92d858222525aa9990e68367d630308983edbfa819e544",
+    "region": "japan_0",
+    "relocation_count": 20,
+    "rom_offset": 6472920,
+    "section": ".text",
+    "source": "sources/japan_0/func_80201A58_62C4D8/candidate.c",
+    "source_sha256": "836f7a02c1b9d8db6317cb7d8b577bf9993e80c92f1e2ca8303b0ae4bdb4ff1a",
+    "table_count": 7,
+    "vma": 2149587544
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_099_000.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_802143A8_63EE28"
+    },
+    "code_sha256": "a559f3b740ef15f2f84b21423c01e4c4f67e47370930e101bf9da8b2c67f9d98",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_802060A8_630B28",
+    "key": "japan_0:630B28",
+    "name": "func_802060A8_630B28",
+    "named_text_relocs": [
+      [
+        24,
+        5,
+        "jtbl_802143A8_63EE28"
+      ],
+      [
+        32,
+        6,
+        "jtbl_802143A8_63EE28"
+      ],
+      [
+        44,
+        5,
+        "func_80214670_5CFC00"
+      ],
+      [
+        48,
+        6,
+        "func_80214670_5CFC00"
+      ],
+      [
+        72,
+        4,
+        "func_80206200_630C80"
+      ],
+      [
+        92,
+        5,
+        "func_80214670_5CFC00"
+      ],
+      [
+        96,
+        6,
+        "func_80214670_5CFC00"
+      ],
+      [
+        120,
+        4,
+        "func_80206200_630C80"
+      ],
+      [
+        148,
+        5,
+        "func_80214670_5CFC00"
+      ],
+      [
+        152,
+        6,
+        "func_80214670_5CFC00"
+      ],
+      [
+        172,
+        4,
+        "func_80206200_630C80"
+      ],
+      [
+        200,
+        5,
+        "func_80214670_5CFC00"
+      ],
+      [
+        204,
+        6,
+        "func_80214670_5CFC00"
+      ],
+      [
+        224,
+        4,
+        "func_80206200_630C80"
+      ],
+      [
+        252,
+        5,
+        "func_80214670_5CFC00"
+      ],
+      [
+        256,
+        6,
+        "func_80214670_5CFC00"
+      ],
+      [
+        276,
+        4,
+        "func_80206200_630C80"
+      ],
+      [
+        312,
+        4,
+        "func_80206200_630C80"
+      ]
+    ],
+    "negative_first_byte": 311,
+    "negative_reason": "First (actor, 6, 100) changed to (actor, 6, 101)",
+    "negative_sha256": "8aae058c54cbe0a6def3f15bd729b85d5f71d797cab06b9a7e75667e82d7768e",
+    "negative_source": "sources/japan_0/func_802060A8_630B28/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 344,
+    "owner": "6303B0.s",
+    "primary": true,
+    "raw_sha256": "0e595df3495103185279d50af26e068f1d4c13a6a98d4e7d451b7d6687eba2c0",
+    "region": "japan_0",
+    "relocation_count": 18,
+    "rom_offset": 6490920,
+    "section": ".text",
+    "source": "sources/japan_0/func_802060A8_630B28/candidate.c",
+    "source_sha256": "37fc28aae85a0e00f5a47aa88f11e63991c52bbeffc48e0268f438aaa00091d3",
+    "table_count": 6,
+    "vma": 2149605544
+  },
+  {
+    "active_owner": "asm/japan_0/wave194_065_tail.s",
+    "code_sha256": "7cace8399a3466345a80aae908da4edd7e7cee4fe7fac93169cf4eafbc77145d",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D0C28_63F118",
+    "key": "japan_0:63F118",
+    "name": "func_801D0C28_63F118",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        4,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        36,
+        5,
+        "D_3ADD2"
+      ],
+      [
+        48,
+        6,
+        "D_3ADD2"
+      ],
+      [
+        76,
+        4,
+        "func_8000339C_3F9C"
+      ],
+      [
+        92,
+        4,
+        "func_800343A4_34FA4"
+      ]
+    ],
+    "negative_first_byte": 47,
+    "negative_reason": "Changed  + 1; to  + 2; in first expression: one-word control.",
+    "negative_sha256": "a3d434e1d6ea7855bce9e80cb74457fe2e25e09ee231c23e796fdf48fbf72bc6",
+    "negative_source": "sources/japan_0/func_801D0C28_63F118/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 116,
+    "owner": "63F080.s",
+    "primary": true,
+    "raw_sha256": "a74c9e229dad033f57031d6e8ffee0d4eaefedf09f0e3f3a749c50fa20771c6f",
+    "region": "japan_0",
+    "relocation_count": 6,
+    "rom_offset": 6549784,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D0C28_63F118/candidate.c",
+    "source_sha256": "fc6f04af24c9a936c95104f4732785e5e3867f2711d679b29e6699503e043e46",
+    "vma": 2149387304
+  },
+  {
+    "active_owner": "asm/japan_0/exb005_012_tail.s",
+    "code_sha256": "dae69f5bb862b4aac7e74cf17de39692f0f8ada5910ceeb4dcaaea39d4df8065",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D1CFC_6401EC",
+    "key": "japan_0:6401EC",
+    "name": "func_801D1CFC_6401EC",
+    "named_text_relocs": [
+      [
+        60,
+        4,
+        "func_801D1628_63FB18"
+      ],
+      [
+        128,
+        4,
+        "func_801D1628_63FB18"
+      ],
+      [
+        172,
+        4,
+        "func_800039C4_45C4"
+      ]
+    ],
+    "negative_first_byte": 115,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "1cb74a4c13a039f208ebe3ba7bf0664fcb0991c6cf5048ea3ea031ea9e6d2e19",
+    "negative_source": "sources/japan_0/func_801D1CFC_6401EC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 208,
+    "owner": "63F660.s",
+    "primary": true,
+    "raw_sha256": "3b698de5ed8e997985d33e8f486024d61d820f99f88eeae24c2f66bff3db93d2",
+    "region": "japan_0",
+    "relocation_count": 3,
+    "rom_offset": 6554092,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D1CFC_6401EC/candidate.c",
+    "source_sha256": "525c6cbbf0640e8602d6582d0414a2120ff1051e8ac9a840ed84f1ec97349f1d",
+    "vma": 2149391612
+  },
+  {
+    "active_owner": "asm/japan_0/exb005_012_tail.s",
+    "code_sha256": "5f23edb2eafe4bb1ab959e717fc1fbfb853fa1c714b0534a9858ca82e4c3b113",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D1DCC_6402BC",
+    "key": "japan_0:6402BC",
+    "name": "func_801D1DCC_6402BC",
+    "named_text_relocs": [
+      [
+        72,
+        5,
+        "D_801F4518_662A08"
+      ],
+      [
+        76,
+        6,
+        "D_801F4518_662A08"
+      ],
+      [
+        108,
+        4,
+        "__sinf"
+      ],
+      [
+        124,
+        4,
+        "__cosf"
+      ],
+      [
+        172,
+        5,
+        "D_801F4520_662A10"
+      ],
+      [
+        176,
+        6,
+        "D_801F4520_662A10"
+      ],
+      [
+        204,
+        4,
+        "__sinf"
+      ],
+      [
+        256,
+        5,
+        "D_801F4528_662A18"
+      ],
+      [
+        260,
+        6,
+        "D_801F4528_662A18"
+      ],
+      [
+        288,
+        4,
+        "__cosf"
+      ]
+    ],
+    "negative_first_byte": 131,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "6de451c15cb2d91c86983addefbf7f20f0b183686800f5c576d3eff916e2575c",
+    "negative_source": "sources/japan_0/func_801D1DCC_6402BC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 324,
+    "owner": "63F660.s",
+    "primary": true,
+    "raw_sha256": "618a53dc791d7f1a185ffa32e85b3e6ea24c4ac6e6a1fa8a53293f5167047eb9",
+    "region": "japan_0",
+    "relocation_count": 10,
+    "rom_offset": 6554300,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D1DCC_6402BC/candidate.c",
+    "source_sha256": "be2508ad2c976e8faf9e12a836617dc083c129bb64edce0f30d5145204c1fa91",
+    "vma": 2149391820
+  },
+  {
+    "active_owner": "asm/japan_0/jp1686_058_002.s",
+    "code_sha256": "72394620eb4cbab6a791814ab4712b1dcc7c8b3ded8762cdc3a716f005ce3f3e",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D1FAC_64049C",
+    "key": "japan_0:64049C",
+    "name": "func_801D1FAC_64049C",
+    "named_text_relocs": [
+      [
+        76,
+        4,
+        "func_80035B5C_3675C"
+      ]
+    ],
+    "negative_first_byte": 167,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "c69d5ff86187c3aad9a4142d60c86e70d8d611bbf6ca79038d41019febf5cd7e",
+    "negative_source": "sources/japan_0/func_801D1FAC_64049C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 224,
+    "owner": "63F660.s",
+    "primary": true,
+    "raw_sha256": "2d9ff65252176d240b005eff00a09f249cf977ad829a9702d4c821ee6bed3780",
+    "region": "japan_0",
+    "relocation_count": 1,
+    "rom_offset": 6554780,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D1FAC_64049C/candidate.c",
+    "source_sha256": "ab8970c3a65acb08d464f100d4e4af65d3a4bee060ecbba75d10c90ad39aa2f1",
+    "vma": 2149392300
+  },
+  {
+    "active_owner": "asm/japan_0/jp1686_058_002.s",
+    "code_sha256": "0de451be8c4c5e849503feeb26cedefc8c75b51027c2f3562f480334e9f3aba0",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D208C_64057C",
+    "key": "japan_0:64057C",
+    "name": "func_801D208C_64057C",
+    "named_text_relocs": [],
+    "negative_first_byte": 87,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "2f584db77ef795464f042f286902d4f26b7d97606438c252f7c79a1d94a4d691",
+    "negative_source": "sources/japan_0/func_801D208C_64057C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 148,
+    "owner": "63F660.s",
+    "primary": true,
+    "raw_sha256": "0de451be8c4c5e849503feeb26cedefc8c75b51027c2f3562f480334e9f3aba0",
+    "region": "japan_0",
+    "relocation_count": 0,
+    "rom_offset": 6555004,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D208C_64057C/candidate.c",
+    "source_sha256": "0372b036fc4804c290cf3f66d73d830169771550a82728f5ae8d036747b79352",
+    "vma": 2149392524
+  },
+  {
+    "active_owner": "asm/japan_0/aswjp137_020_000.s",
+    "code_sha256": "3caada644ef49fa5abba2c493b867d8a3566014cfa6cbe9f268b294ff72140ff",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D2300_6407F0",
+    "key": "japan_0:6407F0",
+    "name": "func_801D2300_6407F0",
+    "named_text_relocs": [],
+    "negative_first_byte": 251,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "0025ec462313e9fa4a64e8e83dde5dc9c6869bbddfb4a2d144c7dc2f1ddb1eaf",
+    "negative_source": "sources/japan_0/func_801D2300_6407F0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 320,
+    "owner": "63F660.s",
+    "primary": true,
+    "raw_sha256": "3caada644ef49fa5abba2c493b867d8a3566014cfa6cbe9f268b294ff72140ff",
+    "region": "japan_0",
+    "relocation_count": 0,
+    "rom_offset": 6555632,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D2300_6407F0/candidate.c",
+    "source_sha256": "50dfb13f0d4aea1ba06aec707cecf780873fce82ae71bdacdda64cfec689f4a4",
+    "vma": 2149393152
+  },
+  {
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_004_tail.s",
+    "code_sha256": "06d825ba4c7c36b8e2896d07f0b09d8e12334c29841ad0645ae0d58012e0bc3d",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D2D64_641254",
+    "key": "japan_0:641254",
+    "name": "func_801D2D64_641254",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_801F4548_662A38"
+      ],
+      [
+        8,
+        6,
+        "D_801F4548_662A38"
+      ]
+    ],
+    "negative_first_byte": 3,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "c54993f0f08f92acd968cadede7a937fb85c6eaa5439214adb61dcb99601bfff",
+    "negative_source": "sources/japan_0/func_801D2D64_641254/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 92,
+    "owner": "63F660.s",
+    "primary": true,
+    "raw_sha256": "585a8b3a4eeb9bdeb8215983d57cc5880a6182303f824dc131cd91ce02aa85e1",
+    "region": "japan_0",
+    "relocation_count": 2,
+    "rom_offset": 6558292,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D2D64_641254/candidate.c",
+    "source_sha256": "8d227054c82de0995e5f2396183a1bfe76393d3bc992859a268d05eed9f9e336",
+    "vma": 2149395812
+  },
+  {
+    "active_owner": "asm/japan_0/stock146_061_000.s",
+    "code_sha256": "5d3efea038386f449bfb1f13eb4a90e985a0dbd3add26893ee44c77f1e73ec32",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D36A4_641B94",
+    "key": "japan_0:641B94",
+    "name": "func_801D36A4_641B94",
+    "named_text_relocs": [],
+    "negative_first_byte": 7,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "4ee3028fc36ae11ad399740c2fdd4f087b5768c5049a8e17afe94cbc44275f8f",
+    "negative_source": "sources/japan_0/func_801D36A4_641B94/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 112,
+    "owner": "63F660.s",
+    "primary": true,
+    "raw_sha256": "5d3efea038386f449bfb1f13eb4a90e985a0dbd3add26893ee44c77f1e73ec32",
+    "region": "japan_0",
+    "relocation_count": 0,
+    "rom_offset": 6560660,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D36A4_641B94/candidate.c",
+    "source_sha256": "3779807b42da2f254f02f4ba3742c7904014ef240e2f39c08e4a9a27fdd0078c",
+    "vma": 2149398180
+  },
+  {
+    "active_owner": "asm/japan_0/aswjp137_104_tail.s",
+    "code_sha256": "1e2168cd77178f9a495c0741dce8542733d1cc5d9e4f8fc5c668169b0a92adba",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801DF318_64D808",
+    "key": "japan_0:64D808",
+    "name": "func_801DF318_64D808",
+    "named_text_relocs": [
+      [
+        40,
+        5,
+        "func_801DF400_64D8F0"
+      ],
+      [
+        44,
+        4,
+        "func_80034F5C_35B5C"
+      ],
+      [
+        48,
+        6,
+        "func_801DF400_64D8F0"
+      ],
+      [
+        60,
+        4,
+        "func_801D2C34_641124"
+      ],
+      [
+        76,
+        4,
+        "func_801DE320_64C810"
+      ],
+      [
+        92,
+        4,
+        "func_801D2D64_641254"
+      ],
+      [
+        132,
+        4,
+        "func_8001CF24_1DB24"
+      ],
+      [
+        164,
+        4,
+        "func_8001CCDC_1D8DC"
+      ],
+      [
+        192,
+        4,
+        "func_8001D694_1E294"
+      ],
+      [
+        204,
+        4,
+        "func_801D2EB0_6413A0"
+      ]
+    ],
+    "negative_first_byte": 19,
+    "negative_reason": "Changed 0x74 to 0x75 in first expression: one-word control.",
+    "negative_sha256": "7b4f00ace97ee695c8fff2accb4fdcc08327cb2b137acca82225d52eff56c238",
+    "negative_source": "sources/japan_0/func_801DF318_64D808/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 232,
+    "owner": "64D400.s",
+    "primary": true,
+    "raw_sha256": "b615183464067d2d9d53e348fb386e39c64d0c5bd53d3e83802b58a54bca4913",
+    "region": "japan_0",
+    "relocation_count": 10,
+    "rom_offset": 6608904,
+    "section": ".text",
+    "source": "sources/japan_0/func_801DF318_64D808/candidate.c",
+    "source_sha256": "d95ca6ab519b9b01b0ee0e1ed91c33380053509e74f55868287b03c0f02e7467",
+    "vma": 2149446424
+  },
+  {
+    "active_owner": "asm/japan_0/batch302_058_tail.s",
+    "code_sha256": "dfcd696f75e46aa4c0c13e97d124e5797c28997a17c5bfe085314bfaa03e3928",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801E362C_651B1C",
+    "key": "japan_0:651B1C",
+    "name": "func_801E362C_651B1C",
+    "named_text_relocs": [
+      [
+        68,
+        4,
+        "func_801D13C4_63F8B4"
+      ],
+      [
+        96,
+        5,
+        "D_801F4A40_662F30"
+      ],
+      [
+        120,
+        6,
+        "D_801F4A40_662F30"
+      ],
+      [
+        172,
+        4,
+        "func_80038808_39408"
+      ]
+    ],
+    "negative_first_byte": 39,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "55bf853db529090459f24eb6c35ca006e70e19f34fc301da0e83c5fecc9b363b",
+    "negative_source": "sources/japan_0/func_801E362C_651B1C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 224,
+    "owner": "651990.s",
+    "primary": true,
+    "raw_sha256": "a70a4c7804e8cf0c1d3c35f31669a06466ce9a91e1a5a7096ef4a16dc3f0650e",
+    "region": "japan_0",
+    "relocation_count": 4,
+    "rom_offset": 6626076,
+    "section": ".text",
+    "source": "sources/japan_0/func_801E362C_651B1C/candidate.c",
+    "source_sha256": "898efb05e2221b75deb8f21796d338e81d228a8de85638a73a5348c1833d1054",
+    "vma": 2149463596
+  },
+  {
+    "active_owner": "asm/japan_0/stock146_048_000.s",
+    "code_sha256": "f0627a195840c31bf9865e12d1eaa2b0897f7c6cc10281bedc2725be098910d5",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801E9D5C_65824C",
+    "key": "japan_0:65824C",
+    "name": "func_801E9D5C_65824C",
+    "named_text_relocs": [
+      [
+        80,
+        5,
+        "D_801F39C0_661EB0"
+      ],
+      [
+        84,
+        6,
+        "D_801F39C0_661EB0"
+      ]
+    ],
+    "negative_first_byte": 131,
+    "negative_reason": "Adapted USA changed-source control.",
+    "negative_sha256": "0cf630461e8605eea0295b636abec86da4cb90bc8aaa38067060d950fa82697d",
+    "negative_source": "sources/japan_0/func_801E9D5C_65824C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 312,
+    "owner": "656EE0.s",
+    "primary": true,
+    "raw_sha256": "34939b5569682de5bd6a391a16f47b5279c9bde1d3b5f3d3b21d9b94cc3b6665",
+    "region": "japan_0",
+    "relocation_count": 2,
+    "rom_offset": 6652492,
+    "section": ".text",
+    "source": "sources/japan_0/func_801E9D5C_65824C/candidate.c",
+    "source_sha256": "6afd589d69abde0187562150f807da19f62a810e7637e4b5dd1af9b98d54f1b7",
+    "vma": 2149490012
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_156_tail.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_801D9EC0_66C410"
+    },
+    "code_sha256": "3365f4d4c85d976ccc700e7d7a6ab033aea5e7d206d8876e7da8d73473673ccb",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D1640_663B90",
+    "key": "japan_0:663B90",
+    "name": "func_801D1640_663B90",
+    "named_text_relocs": [
+      [
+        24,
+        5,
+        "jtbl_801D9EC0_66C410"
+      ],
+      [
+        32,
+        6,
+        "jtbl_801D9EC0_66C410"
+      ],
+      [
+        52,
+        5,
+        "func_080001A4_6B1274"
+      ],
+      [
+        60,
+        6,
+        "func_080001A4_6B1274"
+      ],
+      [
+        64,
+        5,
+        "func_08000348_6B36A8"
+      ],
+      [
+        72,
+        6,
+        "func_08000348_6B36A8"
+      ],
+      [
+        76,
+        5,
+        "func_08000490_6B1560"
+      ],
+      [
+        84,
+        6,
+        "func_08000490_6B1560"
+      ],
+      [
+        88,
+        5,
+        "func_080005F0_6B16C0"
+      ],
+      [
+        96,
+        6,
+        "func_080005F0_6B16C0"
+      ],
+      [
+        100,
+        5,
+        "func_080008BC_6B198C"
+      ],
+      [
+        108,
+        6,
+        "func_080008BC_6B198C"
+      ],
+      [
+        112,
+        5,
+        "func_08000A34_6D4534"
+      ],
+      [
+        120,
+        6,
+        "func_08000A34_6D4534"
+      ],
+      [
+        124,
+        5,
+        "func_08000B7C_6B4A7C"
+      ],
+      [
+        128,
+        6,
+        "func_08000B7C_6B4A7C"
+      ]
+    ],
+    "negative_first_byte": 138,
+    "negative_reason": "First 0x08000000 changed to 0x09000000",
+    "negative_sha256": "10a12aa2609db9d9510a936459d9874c7c273cb84b824bed4f206522b1123105",
+    "negative_source": "sources/japan_0/func_801D1640_663B90/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 156,
+    "owner": "6630E0.s",
+    "primary": true,
+    "raw_sha256": "7f58e1761ad518b1b7827cd4e36464c5736ad0c30af1614aae4857536854bb82",
+    "region": "japan_0",
+    "relocation_count": 16,
+    "rom_offset": 6699920,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D1640_663B90/candidate.c",
+    "source_sha256": "3a0557a6c2a976d5ffd058464fb9b7ad657afa9f78dda672c4b247a028762980",
+    "table_count": 7,
+    "vma": 2149389888
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_149_001.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_801DA0CC_66C61C"
+    },
+    "code_sha256": "438e36176b9244c4d7e056bbb40bb46990be2fe7935289ce2ac174b8070c52b6",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D3980_665ED0",
+    "key": "japan_0:665ED0",
+    "name": "func_801D3980_665ED0",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "func_801D352C_665A7C"
+      ],
+      [
+        52,
+        5,
+        "jtbl_801DA0CC_66C61C"
+      ],
+      [
+        60,
+        6,
+        "jtbl_801DA0CC_66C61C"
+      ],
+      [
+        72,
+        6,
+        "func_801D352C_665A7C"
+      ],
+      [
+        76,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        92,
+        5,
+        "func_801D32F8_665848"
+      ],
+      [
+        96,
+        6,
+        "func_801D32F8_665848"
+      ],
+      [
+        100,
+        4,
+        "func_80034E8C_35A8C"
+      ]
+    ],
+    "negative_first_byte": 23,
+    "negative_reason": "First case 0x200: changed to case 0x201:",
+    "negative_sha256": "9e2dc08bf3886baf37d57a0f8f8cd1c85922dae64fbf337d640d16092593c2ca",
+    "negative_source": "sources/japan_0/func_801D3980_665ED0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 132,
+    "owner": "6648E0.s",
+    "primary": true,
+    "raw_sha256": "4b1355009898acd26b12be1bdb4ff3ae6dd062911ebbf97aed727d7219c9acca",
+    "region": "japan_0",
+    "relocation_count": 8,
+    "rom_offset": 6708944,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D3980_665ED0/candidate.c",
+    "source_sha256": "c74d5a5918da9c9f89ca49faf44436612bb5600943fdc40294db0ed2ab5ba2f9",
+    "table_count": 12,
+    "vma": 2149398912
+  },
+  {
+    "active_owner": "asm/japan_0/neighbor122_006_000.s",
+    "code_sha256": "c93f10be480d1c08dae63f2e8cd0fb8473d31a0c460d8b49508e3cbb4d020ae5",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D36FC_66F3AC",
+    "key": "japan_0:66F3AC",
+    "name": "func_801D36FC_66F3AC",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_801D5250_670F00"
+      ],
+      [
+        12,
+        6,
+        "D_801D5250_670F00"
+      ]
+    ],
+    "negative_first_byte": 11,
+    "negative_reason": "First M2C_FIELD(arg1, s8 *, 5) = 6; changed to M2C_FIELD(arg1, s8 *, 5) = 7;",
+    "negative_sha256": "d2c0f725fe72b8e44f9fdb929d1013c34d1e869ff649a80ecc7651886fbde00e",
+    "negative_source": "sources/japan_0/func_801D36FC_66F3AC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 280,
+    "owner": "66C840.s",
+    "primary": true,
+    "raw_sha256": "1860beaf32ae4732f4472016a7c714f129bbb271070b3b6df95d88083b229315",
+    "region": "japan_0",
+    "relocation_count": 2,
+    "rom_offset": 6747052,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D36FC_66F3AC/candidate.c",
+    "source_sha256": "5f66b1596b1cd2015cb5c75fc6a44666466563b6063b38e336fb9b1494a424a9",
+    "vma": 2149398268
+  },
+  {
+    "active_owner": "asm/japan_0/consolidate42_001_tail.s",
+    "code_sha256": "9762b2c0a1a79dfeddd52d58cfcc6b32da00e13c5ff1e39df2c25ed0795e2181",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_802174DC_680BCC",
+    "key": "japan_0:680BCC",
+    "name": "func_802174DC_680BCC",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "D_8022F640_698D30"
+      ],
+      [
+        32,
+        6,
+        "D_8022F640_698D30"
+      ],
+      [
+        340,
+        5,
+        "D_8022F648_698D38"
+      ],
+      [
+        344,
+        6,
+        "D_8022F648_698D38"
+      ],
+      [
+        396,
+        4,
+        "func_8001B13C_1BD3C"
+      ],
+      [
+        480,
+        5,
+        "D_80233FA0_69D690"
+      ],
+      [
+        524,
+        6,
+        "D_80233FA0_69D690"
+      ],
+      [
+        532,
+        5,
+        "D_80233FA4_69D694"
+      ],
+      [
+        536,
+        6,
+        "D_80233FA4_69D694"
+      ],
+      [
+        568,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        572,
+        5,
+        "D_C2D90"
+      ],
+      [
+        632,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        644,
+        6,
+        "D_C2D90"
+      ],
+      [
+        684,
+        4,
+        "func_80013DA8_149A8"
+      ],
+      [
+        700,
+        5,
+        "D_8020152C_5BD4FC"
+      ],
+      [
+        720,
+        6,
+        "D_8020152C_5BD4FC"
+      ]
+    ],
+    "negative_first_byte": 330,
+    "negative_reason": "First M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x3FF); changed to M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x1FF);",
+    "negative_sha256": "ae09d38a1e441c5a58e9ecfdb8d31172c859715f0e08eaa70704d27ab29b2c76",
+    "negative_source": "sources/japan_0/func_802174DC_680BCC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 776,
+    "owner": "680430.s",
+    "primary": true,
+    "raw_sha256": "1c01da9002ded7a3940f2120ef905d178ab6147a255ffe71a13b1d1f0edbd61d",
+    "region": "japan_0",
+    "relocation_count": 16,
+    "rom_offset": 6818764,
+    "section": ".text",
+    "source": "sources/japan_0/func_802174DC_680BCC/candidate.c",
+    "source_sha256": "146261b858c225681b14f8e9519ffefb78ffd930ac016939e1ceb128ed098ae0",
+    "vma": 2149676252
+  },
+  {
+    "active_owner": "asm/japan_0/astra_sweep2k_139_tail.s",
+    "binding": {
+      "purpose": "label",
+      "symbol": ".L080051A0_6C9360"
+    },
+    "code_sha256": "e8ab8298bd557c999946b6c14447a11dde574c42f71a6ceebe25e1ef6e807b58",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80219320_682A10",
+    "key": "japan_0:682A10",
+    "name": "func_80219320_682A10",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_80218E98_682588"
+      ],
+      [
+        24,
+        6,
+        "func_80218E98_682588"
+      ],
+      [
+        28,
+        4,
+        "func_80034A78_35678"
+      ],
+      [
+        68,
+        5,
+        "func_0800421C_6C83DC"
+      ],
+      [
+        72,
+        6,
+        "func_0800421C_6C83DC"
+      ],
+      [
+        76,
+        5,
+        "D_8022EC60_698350"
+      ],
+      [
+        88,
+        6,
+        "D_8022EC60_698350"
+      ],
+      [
+        136,
+        4,
+        "func_8000D9B0_E5B0"
+      ],
+      [
+        172,
+        5,
+        ".L080051A0_6C9360"
+      ],
+      [
+        176,
+        6,
+        ".L080051A0_6C9360"
+      ],
+      [
+        184,
+        5,
+        "D_8022EDD8_6984C8"
+      ],
+      [
+        196,
+        6,
+        "D_8022EDD8_6984C8"
+      ],
+      [
+        244,
+        4,
+        "func_8000D9B0_E5B0"
+      ]
+    ],
+    "negative_first_byte": 263,
+    "negative_reason": "First M2C_FIELD(temp_v0_2, s8 *, 0x64) = 1; changed to M2C_FIELD(temp_v0_2, s8 *, 0x64) = 2;",
+    "negative_sha256": "35bc460a669e4b065faf1354372c86344bad45e381426e36c5124ab6628834c0",
+    "negative_source": "sources/japan_0/func_80219320_682A10/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 316,
+    "owner": "682300.s",
+    "primary": true,
+    "raw_sha256": "9bfde63583e9d18f868d499b80ce344fa41f15fc413ed4554d5439908aa54c5b",
+    "region": "japan_0",
+    "relocation_count": 13,
+    "rom_offset": 6826512,
+    "section": ".text",
+    "source": "sources/japan_0/func_80219320_682A10/candidate.c",
+    "source_sha256": "605477f8123e3107f6d5819e53e227f21eabfa3397cd5cb13ebca3aa21ffa9f0",
+    "vma": 2149684000
+  },
+  {
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_005_001.s",
+    "binding": {
+      "purpose": "jump table",
+      "symbol": "jtbl_8022F770_698E60"
+    },
+    "code_sha256": "4e3d1556f64b9271feae07b54a5e361465022d817c5e589a555a3916e2625ef9",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_8021A500_683BF0",
+    "key": "japan_0:683BF0",
+    "name": "func_8021A500_683BF0",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "jtbl_8022F770_698E60"
+      ],
+      [
+        24,
+        6,
+        "jtbl_8022F770_698E60"
+      ],
+      [
+        44,
+        5,
+        "D_8022F790_698E80"
+      ],
+      [
+        64,
+        6,
+        "D_8022F790_698E80"
+      ],
+      [
+        84,
+        5,
+        "D_8022F794_698E84"
+      ],
+      [
+        104,
+        6,
+        "D_8022F794_698E84"
+      ]
+    ],
+    "negative_first_byte": 151,
+    "negative_reason": "First frame->phase++; changed to frame->phase += 2;",
+    "negative_sha256": "36503b8aa82602483db4a7394867c517790ed5d6581890c69f68e2b4a8d2249c",
+    "negative_source": "sources/japan_0/func_8021A500_683BF0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 160,
+    "owner": "682300.s",
+    "primary": true,
+    "raw_sha256": "f7c8200cfb09b4d6a2f5bb32dc057dcad62810ff48843e6d20009525028373b4",
+    "region": "japan_0",
+    "relocation_count": 6,
+    "rom_offset": 6831088,
+    "section": ".text",
+    "source": "sources/japan_0/func_8021A500_683BF0/candidate.c",
+    "source_sha256": "79e2360b5d0f20d87201b239a9885c45d0380eb67e739ac2ef85d251501fd04c",
+    "table_count": 8,
+    "vma": 2149688576
+  },
+  {
+    "active_owner": "asm/japan_0/jp1686_192_000.s",
+    "code_sha256": "9c9a87d3a6d21b1a67173ee4e50b7a83705f96c5dd38f409f128ee9f8c47bbfd",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_8022BC20_695310",
+    "key": "japan_0:695310",
+    "name": "func_8022BC20_695310",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "D_8022FF58_699648"
+      ],
+      [
+        32,
+        6,
+        "D_8022FF58_699648"
+      ],
+      [
+        340,
+        5,
+        "D_8022FF60_699650"
+      ],
+      [
+        344,
+        6,
+        "D_8022FF60_699650"
+      ],
+      [
+        396,
+        4,
+        "func_8001B13C_1BD3C"
+      ],
+      [
+        544,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        548,
+        5,
+        "D_C2D90"
+      ],
+      [
+        608,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        620,
+        6,
+        "D_C2D90"
+      ],
+      [
+        660,
+        4,
+        "func_80013DA8_149A8"
+      ],
+      [
+        676,
+        5,
+        "D_8020152C_5BD4FC"
+      ],
+      [
+        696,
+        6,
+        "D_8020152C_5BD4FC"
+      ]
+    ],
+    "negative_first_byte": 330,
+    "negative_reason": "First M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x3FF); changed to M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x1FF);",
+    "negative_sha256": "9bb7c2d3d5adb96455b2c20512aa1f9b3f64c53d63c9f684ed91aa5c89abf76f",
+    "negative_source": "sources/japan_0/func_8022BC20_695310/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 752,
+    "owner": "695310.s",
+    "primary": true,
+    "raw_sha256": "6cbbfa96dd35d93d673f9f298e03ff41af8e920dcb3cf0a620962bde93f42975",
+    "region": "japan_0",
+    "relocation_count": 12,
+    "rom_offset": 6902544,
+    "section": ".text",
+    "source": "sources/japan_0/func_8022BC20_695310/candidate.c",
+    "source_sha256": "c27755f1479fa054e521945c69c0d4271c2860b399d058896d3d5d890d20bb06",
+    "vma": 2149760032
+  },
+  {
+    "active_owner": "asm/japan_0/astra_sweep2k_140_tail.s",
+    "code_sha256": "6c576cb4315362e8a0cf9d6900a3c0abc36d3f5bb6a378f9529f9a89aa634a18",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_8022C360_695A50",
+    "key": "japan_0:695A50",
+    "name": "func_8022C360_695A50",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "D_8022FF90_699680"
+      ],
+      [
+        32,
+        6,
+        "D_8022FF90_699680"
+      ],
+      [
+        340,
+        5,
+        "D_8022FF98_699688"
+      ],
+      [
+        344,
+        6,
+        "D_8022FF98_699688"
+      ],
+      [
+        396,
+        4,
+        "func_8001B13C_1BD3C"
+      ],
+      [
+        544,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        548,
+        5,
+        "D_C2D90"
+      ],
+      [
+        608,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        620,
+        6,
+        "D_C2D90"
+      ],
+      [
+        660,
+        4,
+        "func_80013DA8_149A8"
+      ],
+      [
+        676,
+        5,
+        "D_8020152C_5BD4FC"
+      ],
+      [
+        696,
+        6,
+        "D_8020152C_5BD4FC"
+      ]
+    ],
+    "negative_first_byte": 330,
+    "negative_reason": "First M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x3FF); changed to M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x1FF);",
+    "negative_sha256": "32477db16b8ebb150b111d96bce4c4a09cb2b84bff83696e792a48717bf682fa",
+    "negative_source": "sources/japan_0/func_8022C360_695A50/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 752,
+    "owner": "695310.s",
+    "primary": true,
+    "raw_sha256": "6cbbfa96dd35d93d673f9f298e03ff41af8e920dcb3cf0a620962bde93f42975",
+    "region": "japan_0",
+    "relocation_count": 12,
+    "rom_offset": 6904400,
+    "section": ".text",
+    "source": "sources/japan_0/func_8022C360_695A50/candidate.c",
+    "source_sha256": "abf9af9a5c6e9c0e02ed8b16f5d9b823c620c7d0aff62c3fe1ad2110cf74991e",
+    "vma": 2149761888
+  },
+  {
+    "active_owner": "asm/japan_0/astra_sweep2k_141_tail.s",
+    "code_sha256": "f52e1727ac9f3c9d9a27258e375a969405c5bfa61925c4fb33b0135f6f2c93cd",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_8022CA98_696188",
+    "key": "japan_0:696188",
+    "name": "func_8022CA98_696188",
+    "named_text_relocs": [
+      [
+        28,
+        5,
+        "D_8022FFC8_6996B8"
+      ],
+      [
+        32,
+        6,
+        "D_8022FFC8_6996B8"
+      ],
+      [
+        340,
+        5,
+        "D_8022FFD0_6996C0"
+      ],
+      [
+        344,
+        6,
+        "D_8022FFD0_6996C0"
+      ],
+      [
+        396,
+        4,
+        "func_8001B13C_1BD3C"
+      ],
+      [
+        544,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        548,
+        5,
+        "D_C2D90"
+      ],
+      [
+        608,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        620,
+        6,
+        "D_C2D90"
+      ],
+      [
+        660,
+        4,
+        "func_80013DA8_149A8"
+      ],
+      [
+        676,
+        5,
+        "D_8020152C_5BD4FC"
+      ],
+      [
+        696,
+        6,
+        "D_8020152C_5BD4FC"
+      ]
+    ],
+    "negative_first_byte": 330,
+    "negative_reason": "First M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x3FF); changed to M2C_FIELD(temp_v0, u16 *, 0x30) = (u16) ((M2C_FIELD(temp_v0, s16 *, 0x34) + M2C_FIELD(temp_v0, u16 *, 0x30)) & 0x1FF);",
+    "negative_sha256": "f0c2ee296245bd33ceb714294444949d28173e8f242be454c8bf1a3a56158ece",
+    "negative_source": "sources/japan_0/func_8022CA98_696188/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 752,
+    "owner": "695310.s",
+    "primary": true,
+    "raw_sha256": "6cbbfa96dd35d93d673f9f298e03ff41af8e920dcb3cf0a620962bde93f42975",
+    "region": "japan_0",
+    "relocation_count": 12,
+    "rom_offset": 6906248,
+    "section": ".text",
+    "source": "sources/japan_0/func_8022CA98_696188/candidate.c",
+    "source_sha256": "911a7620a68bc9f0a968c455e7e5bfe6d3abbbfb35842b956b6d76b8d232b212",
+    "vma": 2149763736
+  },
+  {
+    "active_owner": "asm/japan_0/jp1686_196_000.s",
+    "code_sha256": "cbb971da17b943b6380758df5046a8504f9740a69f25746944b25896129d794b",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_801D0DF0_6A1920",
+    "key": "japan_0:6A1920",
+    "name": "func_801D0DF0_6A1920",
+    "named_text_relocs": [
+      [
+        16,
+        4,
+        "func_80013D54_14954"
+      ],
+      [
+        36,
+        4,
+        "func_800136A4_142A4"
+      ],
+      [
+        44,
+        5,
+        "func_801D0B90_6A16C0"
+      ],
+      [
+        48,
+        4,
+        "func_800344FC_350FC"
+      ],
+      [
+        52,
+        6,
+        "func_801D0B90_6A16C0"
+      ],
+      [
+        56,
+        5,
+        "D_80072E08_73A08"
+      ],
+      [
+        60,
+        6,
+        "D_80072E08_73A08"
+      ],
+      [
+        68,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        76,
+        5,
+        "D_3ADCA"
+      ],
+      [
+        88,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        104,
+        6,
+        "D_3ADCA"
+      ],
+      [
+        120,
+        4,
+        "func_800124D0_130D0"
+      ],
+      [
+        140,
+        4,
+        "func_80012090_12C90"
+      ],
+      [
+        148,
+        4,
+        "func_800124C8_130C8"
+      ],
+      [
+        196,
+        4,
+        "func_800133AC_13FAC"
+      ],
+      [
+        232,
+        4,
+        "func_80012F70_13B70"
+      ],
+      [
+        252,
+        4,
+        "func_80012F90_13B90"
+      ],
+      [
+        272,
+        4,
+        "func_80013014_13C14"
+      ]
+    ],
+    "negative_first_byte": 67,
+    "negative_reason": "First D_3ADCA[g_system_ptr] = 1; changed to D_3ADCA[g_system_ptr] = 2;",
+    "negative_sha256": "adec19c39ba8443c8821e19444f2d38b408bafb705c2e8171a4c349acf7b3136",
+    "negative_source": "sources/japan_0/func_801D0DF0_6A1920/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 304,
+    "owner": "6A16C0.s",
+    "primary": true,
+    "raw_sha256": "ea37d4cc203281d5fc9f067fc6f1d46510d5bb9d523e86dccaba17de9c2eadad",
+    "region": "japan_0",
+    "relocation_count": 18,
+    "rom_offset": 6953248,
+    "section": ".text",
+    "source": "sources/japan_0/func_801D0DF0_6A1920/candidate.c",
+    "source_sha256": "f33abe8e45006666e665871d024818a3ffb26a833f60884f0afb5326d3e21347",
+    "vma": 2149387760
+  },
+  {
+    "active_owner": "asm/japan_0/jp1686_027_000.s",
+    "code_sha256": "a2e7556dcf132790bdf792ab0084fca7a931114c0c6bcc12ecc783c218009332",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_80212090_6A1FD0",
+    "key": "japan_0:6A1FD0",
+    "name": "func_80212090_6A1FD0",
+    "named_text_relocs": [
+      [
+        24,
+        4,
+        "osViBlack"
+      ],
+      [
+        32,
+        4,
+        "func_80004170_4D70"
+      ],
+      [
+        40,
+        4,
+        "func_80004170_4D70"
+      ],
+      [
+        48,
+        4,
+        "osViSetSpecialFeatures"
+      ],
+      [
+        64,
+        4,
+        "func_8001B234_1BE34"
+      ],
+      [
+        72,
+        4,
+        "func_800134D0_140D0"
+      ],
+      [
+        80,
+        5,
+        "D_80212718_6A2658"
+      ],
+      [
+        84,
+        4,
+        "func_80013654_14254"
+      ],
+      [
+        88,
+        6,
+        "D_80212718_6A2658"
+      ],
+      [
+        104,
+        5,
+        "D_80212638_6A2578"
+      ],
+      [
+        108,
+        6,
+        "D_80212638_6A2578"
+      ],
+      [
+        116,
+        5,
+        "func_80212524_6A2464"
+      ],
+      [
+        120,
+        5,
+        "D_800734D0"
+      ],
+      [
+        128,
+        6,
+        "D_800734D0"
+      ],
+      [
+        132,
+        6,
+        "func_80212524_6A2464"
+      ],
+      [
+        176,
+        4,
+        "func_800354C4_360C4"
+      ],
+      [
+        184,
+        5,
+        "D_80212698_6A25D8"
+      ],
+      [
+        188,
+        6,
+        "D_80212698_6A25D8"
+      ],
+      [
+        192,
+        5,
+        "func_80212534_6A2474"
+      ],
+      [
+        208,
+        6,
+        "func_80212534_6A2474"
+      ],
+      [
+        252,
+        4,
+        "func_800354C4_360C4"
+      ],
+      [
+        260,
+        5,
+        "D_802126F8_6A2638"
+      ],
+      [
+        264,
+        6,
+        "D_802126F8_6A2638"
+      ],
+      [
+        268,
+        5,
+        "func_80212554_6A2494"
+      ],
+      [
+        276,
+        5,
+        "D_80073400_74000"
+      ],
+      [
+        284,
+        6,
+        "D_80073400_74000"
+      ],
+      [
+        292,
+        6,
+        "func_80212554_6A2494"
+      ],
+      [
+        332,
+        4,
+        "func_800354C4_360C4"
+      ],
+      [
+        340,
+        5,
+        "D_80212700_6A2640"
+      ],
+      [
+        344,
+        6,
+        "D_80212700_6A2640"
+      ],
+      [
+        348,
+        5,
+        "func_80212560_6A24A0"
+      ],
+      [
+        356,
+        5,
+        "D_80073400_74000"
+      ],
+      [
+        364,
+        6,
+        "D_80073400_74000"
+      ],
+      [
+        372,
+        6,
+        "func_80212560_6A24A0"
+      ],
+      [
+        412,
+        4,
+        "func_800354C4_360C4"
+      ],
+      [
+        420,
+        4,
+        "func_80038838_39438"
+      ],
+      [
+        428,
+        5,
+        "D_80212C00_6A2B40"
+      ],
+      [
+        432,
+        6,
+        "D_80212C00_6A2B40"
+      ],
+      [
+        444,
+        4,
+        "func_800041DC_4DDC"
+      ],
+      [
+        452,
+        5,
+        "g_system"
+      ],
+      [
+        456,
+        6,
+        "g_system"
+      ],
+      [
+        464,
+        4,
+        "func_801FFDD0_5BBDA0"
+      ],
+      [
+        472,
+        4,
+        "func_80036624_37224"
+      ],
+      [
+        480,
+        5,
+        "g_system_ptr"
+      ],
+      [
+        484,
+        6,
+        "g_system_ptr"
+      ],
+      [
+        488,
+        5,
+        "D_3ADD2"
+      ],
+      [
+        492,
+        5,
+        "func_802122A4_6A21E4"
+      ],
+      [
+        500,
+        6,
+        "D_3ADD2"
+      ],
+      [
+        504,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        508,
+        6,
+        "func_802122A4_6A21E4"
+      ]
+    ],
+    "negative_first_byte": 471,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "aeb6c2da1b4e2d1221611dcfbeaf5f3ba63d63cd67c2ed58f3d1b00df55aad80",
+    "negative_source": "sources/japan_0/func_80212090_6A1FD0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 532,
+    "owner": "6A1FD0.s",
+    "primary": true,
+    "raw_sha256": "119a937e5a7e1de9d9608f1c47d599c26b4b068723e229acb8607129e16f9f15",
+    "region": "japan_0",
+    "relocation_count": 50,
+    "rom_offset": 6954960,
+    "section": ".text",
+    "source": "sources/japan_0/func_80212090_6A1FD0/candidate.c",
+    "source_sha256": "94be6e9224c0b2dfc91091bd8d06cfbb75cd180288f3109d567762f8bf98fd1c",
+    "vma": 2149654672
+  },
+  {
+    "active_owner": "asm/japan_0/neighbor64_002_tail.s",
+    "code_sha256": "d1ae87b5c6658433bae6cc0fc479433c81317be681e615be8903ca8cef9e931c",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_080006D4_6DEE64",
+    "key": "japan_0:6DEE64",
+    "name": "func_080006D4_6DEE64",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_08005130_6E38C0"
+      ],
+      [
+        24,
+        6,
+        "D_08005130_6E38C0"
+      ],
+      [
+        32,
+        5,
+        "D_08005138_6E38C8"
+      ],
+      [
+        40,
+        5,
+        "func_08004D10_6E34A0"
+      ],
+      [
+        56,
+        6,
+        "func_08004D10_6E34A0"
+      ],
+      [
+        68,
+        6,
+        "D_08005138_6E38C8"
+      ],
+      [
+        72,
+        5,
+        "D_08005140_6E38D0"
+      ],
+      [
+        96,
+        6,
+        "D_08005140_6E38D0"
+      ],
+      [
+        152,
+        5,
+        "func_80034B68_35768"
+      ],
+      [
+        156,
+        6,
+        "func_80034B68_35768"
+      ],
+      [
+        176,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        180,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        228,
+        5,
+        "func_80033510_34110"
+      ],
+      [
+        232,
+        6,
+        "func_80033510_34110"
+      ],
+      [
+        272,
+        5,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        276,
+        6,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        280,
+        5,
+        "func_080009B8_6DF148"
+      ],
+      [
+        284,
+        6,
+        "func_080009B8_6DF148"
+      ],
+      [
+        308,
+        5,
+        "func_80013D54_14954"
+      ],
+      [
+        316,
+        6,
+        "func_80013D54_14954"
+      ],
+      [
+        456,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        460,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        464,
+        5,
+        "func_080008C4_6DF054"
+      ],
+      [
+        472,
+        6,
+        "func_080008C4_6DF054"
+      ]
+    ],
+    "negative_first_byte": 331,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "70776f77e1b865eccf4684d09ce5a667b5bda35c55d41643347c1f045483cd41",
+    "negative_source": "sources/japan_0/func_080006D4_6DEE64/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 496,
+    "owner": "6DE790.s",
+    "primary": true,
+    "raw_sha256": "36d11c9a320ad8e8153e298068b89f5eddc7b1c71785fea896a5aa6991225d75",
+    "region": "japan_0",
+    "relocation_count": 24,
+    "rom_offset": 7204452,
+    "section": ".text",
+    "source": "sources/japan_0/func_080006D4_6DEE64/candidate.c",
+    "source_sha256": "27bc52e865f17abe5b75e10b61598dd54703f6d33631d8a4b38426506017d230",
+    "vma": 134219476
+  },
+  {
+    "active_owner": "asm/japan_0/sweep511_20261213_019_000.s",
+    "code_sha256": "a7c28f90cd32b7c36455a6654ae5e5b569e8778cad404d97db44ff7ec1bcee88",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_080017C8_6DFF58",
+    "key": "japan_0:6DFF58",
+    "name": "func_080017C8_6DFF58",
+    "named_text_relocs": [
+      [
+        28,
+        4,
+        "func_08004CB4_6E3444"
+      ],
+      [
+        56,
+        5,
+        "func_802204AC_5DBA3C"
+      ],
+      [
+        60,
+        6,
+        "func_802204AC_5DBA3C"
+      ],
+      [
+        84,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        88,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        108,
+        5,
+        "func_8021DB3C_5D90CC"
+      ],
+      [
+        112,
+        6,
+        "func_8021DB3C_5D90CC"
+      ],
+      [
+        128,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        132,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        136,
+        5,
+        "func_080018BC_6E004C"
+      ],
+      [
+        144,
+        6,
+        "func_080018BC_6E004C"
+      ],
+      [
+        176,
+        5,
+        "func_8021E548_5D9AD8"
+      ],
+      [
+        180,
+        6,
+        "func_8021E548_5D9AD8"
+      ],
+      [
+        200,
+        5,
+        "func_80222718_5DDCA8"
+      ],
+      [
+        204,
+        6,
+        "func_80222718_5DDCA8"
+      ]
+    ],
+    "negative_first_byte": 159,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "69d076c24bf9ca7fe0ecdc93debc828c7a0d497237ea7c564bd749d858ec79e0",
+    "negative_source": "sources/japan_0/func_080017C8_6DFF58/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 244,
+    "owner": "6DE790.s",
+    "primary": true,
+    "raw_sha256": "ab46047bf681800e59e08d5c917b3b7f71509843b143a5c00c31a8ec03c5c34d",
+    "region": "japan_0",
+    "relocation_count": 15,
+    "rom_offset": 7208792,
+    "section": ".text",
+    "source": "sources/japan_0/func_080017C8_6DFF58/candidate.c",
+    "source_sha256": "536b88357e3157f81fe3fba4db9e970d7b92b50414150da6562821bdb85d43ce",
+    "vma": 134223816
+  },
+  {
+    "active_owner": "asm/japan_0/neighbor200_026_000.s",
+    "code_sha256": "49335a9f23a395a3aaf105062d17b2106c9dfc9caaec2ec3580bff0aac97c428",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_08003B14_6E7484",
+    "key": "japan_0:6E7484",
+    "name": "func_08003B14_6E7484",
+    "named_text_relocs": [
+      [
+        36,
+        5,
+        "func_8021DFEC_5D957C"
+      ],
+      [
+        56,
+        6,
+        "func_8021DFEC_5D957C"
+      ],
+      [
+        88,
+        5,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        92,
+        6,
+        "func_8021BB8C_5D711C"
+      ],
+      [
+        108,
+        5,
+        "D_08004D98_6E8708"
+      ],
+      [
+        112,
+        6,
+        "D_08004D98_6E8708"
+      ],
+      [
+        120,
+        5,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        124,
+        6,
+        "func_8021DAEC_5D907C"
+      ],
+      [
+        160,
+        5,
+        "func_8021DB18_5D90A8"
+      ],
+      [
+        164,
+        6,
+        "func_8021DB18_5D90A8"
+      ],
+      [
+        188,
+        5,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        192,
+        6,
+        "func_8021EBE0_5DA170"
+      ],
+      [
+        212,
+        5,
+        "func_80220194_5DB724"
+      ],
+      [
+        216,
+        6,
+        "func_80220194_5DB724"
+      ],
+      [
+        236,
+        5,
+        "func_8021F080_5DA610"
+      ],
+      [
+        240,
+        6,
+        "func_8021F080_5DA610"
+      ],
+      [
+        252,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        256,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        260,
+        5,
+        "func_08003C38_6E75A8"
+      ],
+      [
+        268,
+        6,
+        "func_08003C38_6E75A8"
+      ]
+    ],
+    "negative_first_byte": 43,
+    "negative_reason": "First M2C_FIELD(arg0, s16 *, 0x5E) = 0x13E; changed to M2C_FIELD(arg0, s16 *, 0x5E) = 0x13F;",
+    "negative_sha256": "700d2b2240ce8773c2a30cdb514f7e575f459850cdd899e59968368257a295f8",
+    "negative_source": "sources/japan_0/func_08003B14_6E7484/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 292,
+    "owner": "6E3970.s",
+    "primary": true,
+    "raw_sha256": "3c16eb750e2198545f46bbf7cb400cfc04e5944f5030b5553fdbb7cc790bf051",
+    "region": "japan_0",
+    "relocation_count": 20,
+    "rom_offset": 7238788,
+    "section": ".text",
+    "source": "sources/japan_0/func_08003B14_6E7484/candidate.c",
+    "source_sha256": "b916e2c7cc2be4e65b6f3c2bd744396db5150b7549e433fefe39dddd144b5212",
+    "vma": 134232852
+  },
+  {
+    "active_owner": "asm/japan_0/asw1kc_064_000.s",
+    "code_sha256": "5b87cd1028c0ffabe0c74bcdf633411cde2477f4a97c85c4d986aac49a498852",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_08003A14_7090B4",
+    "key": "japan_0:7090B4",
+    "name": "func_08003A14_7090B4",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_801624C8_1630C8"
+      ],
+      [
+        4,
+        6,
+        "D_801624C8_1630C8"
+      ],
+      [
+        36,
+        5,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        40,
+        6,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        68,
+        5,
+        "func_802163EC_5D197C"
+      ],
+      [
+        76,
+        6,
+        "func_802163EC_5D197C"
+      ],
+      [
+        80,
+        5,
+        "func_8021613C_5D16CC"
+      ],
+      [
+        84,
+        6,
+        "func_8021613C_5D16CC"
+      ],
+      [
+        88,
+        5,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        92,
+        6,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        116,
+        5,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        120,
+        6,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        224,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        228,
+        6,
+        "D_80162420_163020"
+      ]
+    ],
+    "negative_first_byte": 155,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "01a62887ace21cdf0729f4c1586ea9586a5f425b58b68ec18cc42a822aa337a5",
+    "negative_source": "sources/japan_0/func_08003A14_7090B4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 284,
+    "owner": "7056A0.s",
+    "primary": true,
+    "raw_sha256": "57484fb3bfb72e64f2310312d18158566bd61d80e4e2b9f11f134ca6b77ddb4c",
+    "region": "japan_0",
+    "relocation_count": 14,
+    "rom_offset": 7377076,
+    "section": ".text",
+    "source": "sources/japan_0/func_08003A14_7090B4/candidate.c",
+    "source_sha256": "f98a40c2b3189769a5d1de3161780774d1c4afe2b5d2f136a47d29688e0dd579",
+    "vma": 134232596
+  },
+  {
+    "active_owner": "asm/japan_0/colabwave125_013_tail.s",
+    "code_sha256": "0bb0da901da37d3056b21867a6cb476beb9df5bb7492f49bc191cc71a4b1119d",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/cloud_wave4_20261213/sources/japan_0/func_08002A24_728454",
+    "key": "japan_0:728454",
+    "name": "func_08002A24_728454",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_8023C6E0_5F7C70"
+      ],
+      [
+        28,
+        6,
+        "D_8023C6E0_5F7C70"
+      ],
+      [
+        104,
+        5,
+        "osWritebackDCache"
+      ],
+      [
+        108,
+        6,
+        "osWritebackDCache"
+      ]
+    ],
+    "negative_first_byte": 95,
+    "negative_reason": "Single C line changed. Native comparator rejected; identical extent and named relocations, one changed linked word.",
+    "negative_sha256": "6bb6b23390f143fb5ebaa9799d0b123c8e541438f26e1c438ff62a2417b173f8",
+    "negative_source": "sources/japan_0/func_08002A24_728454/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 164,
+    "owner": "725A30.s",
+    "primary": true,
+    "raw_sha256": "67a9975fd3a0e6c11cbb2121325834a05680ab1abedf32dbf9823e22be953e74",
+    "region": "japan_0",
+    "relocation_count": 4,
+    "rom_offset": 7504980,
+    "section": ".text",
+    "source": "sources/japan_0/func_08002A24_728454/candidate.c",
+    "source_sha256": "48862150b077a27fcacd8298472a22d0c45ddabe7b185903cf1d94940ff34c6a",
+    "vma": 134228516
+  }
+]
