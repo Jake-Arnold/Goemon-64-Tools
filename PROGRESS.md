@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: uncredited native-match intake (research-only)
+
+[Source/control intake and stock-link evidence](decomp/research/native_held_20261213/README.md) stages 77 USA candidates (19,260 B) and 81 Japan-0 candidates (21,356 B), all uncredited at #391. Stock-address candidate links matched and changed-source controls rejected. Current-base canonical native G2 has not run. No ownership, production code, canonical manifests or counts change; mixed owner, ABI, flags, and relocation reviews remain mandatory.
+
 ## 13 December 2026: sweep four paired native proof
 
 [The first sweep-four transaction](decomp/research/cloud_wave4_20261213/README.md) adds 42 USA functions (10,856 B)
