@@ -1,5 +1,21 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 13 December 2026 — paired promotion of 511 native functions
+
+Read the [operator guide](PAIRED_PROMOTION.md) before generating any new
+candidate packet. The [sweep record](research/sweep511_20261213/README.md)
+contains the two regional manifests and proof links. USA has 5,174 C,
+607,888 B and 2,189 ASM. Japan-0 has 5,209 C, 617,640 B and 2,167 ASM.
+
+Start the next trial from the installed successors only after verifying
+the merged archive and both live registry heads. The exact ELF and active
+object hashes are in [paired.json](research/sweep511_20261213/paired.json).
+Preserve the independent A and B roots, the JP18 witness, existing data
+owners and all label guards. The source packet is reproducible with
+`python3 -m decomp.sweep_kit`. Compare the [101-address snapshot](research/sweep511_20261213/remaining.csv)
+against the live linked sources before beginning another batch. Some
+owners were split in this one. Do not count already registered entries.
+
 ## 13 December 2026: JP18
 
 The [JP18 successor](research/jpwhole18_20261212/README.md) is Japan-0 only:

@@ -84,6 +84,11 @@ def run_single_region_trial(
     if jp18.reserve(None, namespace, manifest_path, region):
         return jp18.run(region, checkout, pristine, manifest_path, work, namespace,
                         base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "sweep511_20261213":
+        from decomp.paired_replay import Trial
+        from decomp.research.sweep511_20261213 import scope
+        return Trial(scope, region, checkout, pristine, manifest_path, work,
+                     base_commit, expected_prior_elf, uv, jobs).prove()
     if namespace == "warp276six_20261210":
         from decomp.research.warp276six_20261210 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -503,6 +508,8 @@ def main() -> None:
         jp18.cli(args, root)
     except (ValueError, OSError) as exc:
         parser.error(str(exc))
+    if "sweep511_20261213" in (args.namespace, args.batch_id, bdir.name):
+        parser.error("Use python3 -m decomp.paired_promotion with two independent inputs for this batch")
     pak = "jpfile23_pak_20261212"
     if pak in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / pak:
         from decomp.research.jpfile23_pak_20261212 import adapter as pak_adapter
