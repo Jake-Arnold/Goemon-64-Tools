@@ -849,6 +849,250 @@
           "unresolved": "Exact child effect and field types unconfirmed."
         }
       ]
+    },
+    {
+      "subsystem": "object_state",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_08000E2C_6F103C/candidate.c",
+        "research/combined_held_diag_20261213/sources/japan_0/func_08000E2C_6F574C/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_08000E2C_6F103C",
+          "japan_0": "func_08000E2C_6F574C",
+          "alias": "begin_two_phase_child_setup",
+          "confidence": "Confirmed",
+          "behavior": "Reads phase +0xD0. Phase 0 issues request 0x293 with three fields from the second input, sets flags and advances to 1. In phase 1, when bit 0x20 at +0x68 is clear, optionally issues request 0x107, attempts two children with selectors 0 and 1, sets successful children to ID 0x2A with distinct bits, and calls a final helper.",
+          "unresolved": "No exact actor, trigger, or effect identity; region-specific request data and callback addresses differ.",
+          "regional_difference": "No exact actor, trigger, or effect identity; region-specific request data and callback addresses differ."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_state",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_801E8964_5A4874/candidate.c",
+        "research/combined_held_diag_20261213/sources/japan_0/func_801EDA24_5A99F4/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_801E8964_5A4874",
+          "japan_0": "func_801EDA24_5A99F4",
+          "alias": "dispatch_target_action_id",
+          "confidence": "Confirmed",
+          "behavior": "Uses the byte ID to dispatch 1–42 to a corresponding static handler with the actor's target pointer. ID 1 also passes the ID itself. Zero and unhandled IDs perform no handler call; returns no value.",
+          "unresolved": "Individual action names and regional handler equivalence require separate review, especially where their originals remain ASM.",
+          "regional_difference": "Individual action names and regional handler equivalence require separate review, especially where their originals remain ASM."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_motion",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_802139C4_67D3A4/candidate.c",
+        "research/combined_held_diag_20261213/sources/japan_0/func_802187A4_681E94/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_802139C4_67D3A4",
+          "japan_0": "func_802187A4_681E94",
+          "alias": "step_two_targets_and_update_output",
+          "confidence": "Confirmed",
+          "behavior": "When the leading state byte is zero, moves two floats toward targets in steps above 0.001; snaps and clears each step when the remaining distance is smaller. Adds a rate to output +0x28 and clamps or resets it at helper result minus one. Copies three floats and one 16-bit field to the output object.",
+          "unresolved": "Which model, specific animation, or game event uses these fields is not established.",
+          "regional_difference": "Which model, specific animation, or game event uses these fields is not established."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_motion",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_80228454_691E34/candidate.c",
+        "research/combined_held_diag_20261213/sources/japan_0/func_8022D234_696924/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80228454_691E34",
+          "japan_0": "func_8022D234_696924",
+          "alias": "step_three_targets_and_wrap_linked_counter",
+          "confidence": "Confirmed",
+          "behavior": "Steps up to three floats toward targets with a 0.0001 cutoff, snaps when nearer than a step and clears that step. Copies the three outputs and a 16-bit field to a linked object, then adds a region-local constant to its float +0x28 and resets it above helper result minus one.",
+          "unresolved": "Do not assume the regional data constants or a particular animation identity are identical without comparing them.",
+          "regional_difference": "Do not assume the regional data constants or a particular animation identity are identical without comparing them."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_motion",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_80228A74_692454/candidate.c",
+        "research/combined_held_diag_20261213/sources/japan_0/func_8022D854_696F44/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80228A74_692454",
+          "japan_0": "func_8022D854_696F44",
+          "alias": "step_three_targets_and_copy_linked_state",
+          "confidence": "Confirmed",
+          "behavior": "Steps up to three floats toward targets with the same cutoff and snap rule, then copies three floats and one 16-bit field to the linked output. Does not advance the float +0x28 as the neighbouring update does.",
+          "unresolved": "Coordinates and counter roles are inferred from related code rather than observed gameplay.",
+          "regional_difference": "Coordinates and counter roles are inferred from related code rather than observed gameplay."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_motion",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/japan_0/func_0800038C_6B22CC/candidate.c",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_0800038C_6B22CC",
+          "alias": "fill_tick_driven_float_grid",
+          "confidence": "Confirmed",
+          "behavior": "Clears the width+2 by height+2 grid. Recomputes only x=2…width−1 and y=2…height−1 from the sum of two helper samples, indexed by tick and coordinate formulas masked to 10 bits. Writes to the actor's grid and returns no value.",
+          "unresolved": "Do not infer water, terrain or specific visual effects from the numeric waveform alone."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_motion",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/japan_0/func_080017D8_6DC078/candidate.c",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_080017D8_6DC078",
+          "alias": "phase_update_three_short_fields",
+          "confidence": "Confirmed",
+          "behavior": "Computes an actor float from a phase-driven helper and regional double, increments three 16-bit fields on the second input, then forwards derived values and actor fields to two helpers.",
+          "unresolved": "Compare against USA 0x6D77BC for a possible relationship; the exact actor, timebase and field names are not established."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_state",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/japan_0/func_801E5B5C_5A1B2C/candidate.c",
+        "results/japan_0_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "japan_0": "func_801E5B5C_5A1B2C",
+          "alias": "advance_saved_mode_sequence",
+          "confidence": "Confirmed",
+          "behavior": "Clears one flag and runs six numbered steps; waits five updates in step 0, compares a saved per-player mode in step 1, polls completion in step 3, sets action 0xBA in step 4, and at timer 24 selects one of three callbacks in step 5 according to two conditions.",
+          "unresolved": "Sequence identity and player-facing meaning of the mode and callback choices are not established."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_state",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_080002D8_70DA18/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_080002D8_70DA18",
+          "alias": "initialize_offset_object_and_choose_callback",
+          "confidence": "Confirmed",
+          "behavior": "Initializes actor fields and passes fixed resource references to helpers. If the selector-1 predicate succeeds, adjusts output +8 by ±15 depending on a 16-bit field, increases +0x10 by 20, and installs the first callback; otherwise installs the other callback.",
+          "unresolved": "Neither the exact game object nor the selector meaning is confirmed."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_state",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_08000338_721958/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_08000338_721958",
+          "alias": "prepare_child_and_select_flagged_continuation",
+          "confidence": "Confirmed",
+          "behavior": "Requests a child with fixed offsets, sets resource ID 0x3E if it was allocated, creates two handles and sets bounds. One continuation is selected when any of three flag queries succeeds; that path clears one handle, while the other assigns ID 0xB92 and two triples. Resets two local state fields.",
+          "unresolved": "The on-screen presentation and the semantics of the three selectors are not verified."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_motion",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_08001E54_723474/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_08001E54_723474",
+          "alias": "adjust_three_floats_around_count_nine",
+          "confidence": "Confirmed",
+          "behavior": "Below count nine, increases three output floats with fixed increments. Above nine, uses a different set of constants and subtracts from the middle float. At exactly nine neither update block runs. Calls the finalizer when the middle float is nonpositive; otherwise increments the count.",
+          "unresolved": "The floats may describe scaling, but units, appearance and the gameplay trigger are unknown."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_motion",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_08002330_723950/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_08002330_723950",
+          "alias": "update_and_recycle_linked_nodes",
+          "confidence": "Confirmed",
+          "behavior": "Visits at most 20 linked nodes starting from the second input. Adds 0.1 to the middle float and helper-derived integer steps to the other two. On reaching 4.0, resets from the second input with wider helper-derived offsets.",
+          "unresolved": "The exact rendered object and distribution of helper outputs have not been demonstrated."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_state",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_08003818_6EC968/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_08003818_6EC968",
+          "alias": "choose_five_setup_variants_and_apply_uniform_float",
+          "confidence": "Confirmed",
+          "behavior": "Writes two flags and clears a byte, asks a helper for a selector, dispatches cases 0–4, copies one float to three adjacent fields on the second input, and registers a fixed callback address.",
+          "unresolved": "The helper distribution and exact gameplay object are unknown; the native proof retains all five original case destinations."
+        }
+      ]
+    },
+    {
+      "subsystem": "object_construction",
+      "evidence": [
+        "research/combined_held_diag_20261213/sources/usa/func_8020FCA0_66EC50/candidate.c",
+        "results/usa_combined_held_diag_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_8020FCA0_66EC50",
+          "alias": "build_numbered_linked_model_chain",
+          "confidence": "Confirmed",
+          "behavior": "Attempts to create a child; returns null on failure. For IDs 1–7 selects encoded model data, passes one float for all three scale arguments and recursively builds ID+1 until seven, saving the link at +0x8C. IDs 2–4 share one resource. Unsupported IDs return null after the initial setup calls.",
+          "unresolved": "Model identities and the in-game meaning of this seven-part chain are not identified."
+        }
+      ]
     }
   ],
   "structures": [
