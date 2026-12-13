@@ -1,0 +1,35 @@
+{
+  "japan_0": [],
+  "usa": [
+    [
+      "build/usa/src/combined_held_diag_20261213/func_080002D8_70DA18.c.o",
+      "D_9002000",
+      4
+    ],
+    [
+      "build/usa/src/combined_held_diag_20261213/func_080002D8_70DA18.c.o",
+      "D_9003000",
+      4
+    ],
+    [
+      "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+      "D_800F4D0",
+      0
+    ],
+    [
+      "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+      "D_800F8F0",
+      0
+    ],
+    [
+      "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+      "D_8010220",
+      0
+    ],
+    [
+      "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+      "D_80104C0",
+      0
+    ]
+  ]
+}

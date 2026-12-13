@@ -1,0 +1,18 @@
+{
+  "base": "18b7f0d45a7f5077df0dff01050cbf604fa3d759",
+  "namespace": "combined_held_diag_20261213",
+  "regions": {
+    "japan_0": {
+      "count": 8,
+      "elf": "74ca9dbdf961fe3edbea3aa9530875770c263c9757e21fca821e8af6a5160185",
+      "objects": "6ba5cfedfd8a7ff0bf93a5efa5fecddc87dd352d4aa91f049993eadcf5a3ba96",
+      "report": "1ced8962484d4647fbe3e0c13396e8b8fa3d0aa2f2562160102779b0c7346736"
+    },
+    "usa": {
+      "count": 11,
+      "elf": "59fb5b878a0b95f1e9ae56316a9f0bdfdffa4c66d684550dd8652b2ec5b679fc",
+      "objects": "72e4e56e9f0416c5b07ea7184cee7b0bef89e8bdae15e27d017f257e64192f3e",
+      "report": "9ce500fe6ec7afead81c516df170fe6131f14d18e9a2043686839b11f5f1d706"
+    }
+  }
+}

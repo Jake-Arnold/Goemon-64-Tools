@@ -14668,6 +14668,67 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "combined_held_diag_20261213",
+      "namespace": "combined_held_diag_20261213",
+      "research_dir": "research/combined_held_diag_20261213",
+      "base_commit": "18b7f0d45a7f5077df0dff01050cbf604fa3d759",
+      "japan_0": {
+        "added": 8,
+        "bytes": 5240,
+        "manifest_sha256": "909b8994149927c2627dc45cfda6ec92d49a7876833df5152d92164cc79fe516",
+        "prior_elf_sha256": "5c1e39bfae641a4bd89c3cae33fc72f498cfa9269bd17f845c893c63d4dc5974",
+        "sdk_flags": {},
+        "proof": "results/japan_0_combined_held_diag_20261213_g2_20261213.json",
+        "inventory": "results/japan_0_combined_held_diag_20261213_inventory_20261213.json",
+        "proof_sha256": "1ced8962484d4647fbe3e0c13396e8b8fa3d0aa2f2562160102779b0c7346736",
+        "elf_sha256": "74ca9dbdf961fe3edbea3aa9530875770c263c9757e21fca821e8af6a5160185",
+        "guarded_abs": [],
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      },
+      "usa": {
+        "added": 11,
+        "bytes": 5260,
+        "manifest_sha256": "5f4e0f959f815f48e644c54f957606919b396305089d92d718b31e1164e6c8f7",
+        "prior_elf_sha256": "aed6e29cf12f52110d77f4cbc6793e786d647f576b495a4c06f45cfec9e7e6a9",
+        "sdk_flags": {},
+        "proof": "results/usa_combined_held_diag_20261213_g2_20261213.json",
+        "inventory": "results/usa_combined_held_diag_20261213_inventory_20261213.json",
+        "proof_sha256": "9ce500fe6ec7afead81c516df170fe6131f14d18e9a2043686839b11f5f1d706",
+        "elf_sha256": "59fb5b878a0b95f1e9ae56316a9f0bdfdffa4c66d684550dd8652b2ec5b679fc",
+        "guarded_abs": [
+          [
+            "build/usa/src/combined_held_diag_20261213/func_080002D8_70DA18.c.o",
+            "D_9002000"
+          ],
+          [
+            "build/usa/src/combined_held_diag_20261213/func_080002D8_70DA18.c.o",
+            "D_9003000"
+          ],
+          [
+            "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+            "D_800F4D0"
+          ],
+          [
+            "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+            "D_800F8F0"
+          ],
+          [
+            "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+            "D_8010220"
+          ],
+          [
+            "build/usa/src/combined_held_diag_20261213/func_8020FCA0_66EC50.c.o",
+            "D_80104C0"
+          ]
+        ],
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {
