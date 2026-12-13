@@ -1,0 +1,43 @@
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef float f32;
+typedef signed int M2C_UNK;
+#define M2C_FIELD(base, type, offset) (*(type)((s8 *)(base) + (offset)))
+
+extern unsigned char func_80034E8C_35A8C[];
+#define call_func_80034E8C_35A8C ((void (*)(M2C_UNK *))func_80034E8C_35A8C)
+extern unsigned char func_80034EB4_35AB4[];
+#define call_func_80034EB4_35AB4 ((void (*)(void *, M2C_UNK *))func_80034EB4_35AB4)
+extern unsigned char func_8021BB8C_5D711C[];
+#define call_func_8021BB8C_5D711C ((void (*)(void *, M2C_UNK))func_8021BB8C_5D711C)
+extern unsigned char func_8021DAEC_5D907C[];
+#define call_func_8021DAEC_5D907C ((void (*)(void *, M2C_UNK, M2C_UNK, M2C_UNK))func_8021DAEC_5D907C)
+extern unsigned char func_8021EBE0_5DA170[];
+#define call_func_8021EBE0_5DA170 ((void (*)(void *, M2C_UNK, M2C_UNK))func_8021EBE0_5DA170)
+extern unsigned char func_80222D6C_5DE2FC[];
+#define call_func_80222D6C_5DE2FC ((s32 (*)(void *, M2C_UNK, M2C_UNK, M2C_UNK, s32))func_80222D6C_5DE2FC)
+extern f32 D_08006DF8_6D3A78;
+extern M2C_UNK func_08003F2C_6D0BAC;
+extern M2C_UNK func_08003F38_6D0BB8;
+
+void func_08003E18_6D0A98(void *arg0, void *arg1) {
+    void *view1;
+    f32 scale;
+    M2C_FIELD(arg0, s32 *, 0x60) = 0x20029f;
+    M2C_FIELD(arg0, s32 *, 0x64) = 2;
+    M2C_FIELD(arg0, s16 *, 0x5E) = 0xCC;
+    M2C_FIELD(arg0, s8 *, 0xD1) = 0xC;
+    M2C_FIELD(arg0, s8 *, 0x8D) = 0xC;
+    call_func_80034EB4_35AB4(arg0, &func_08003F38_6D0BB8);
+    M2C_FIELD(arg1, s32 *, 0x30) = (s32) (call_func_80222D6C_5DE2FC(arg0, 0xFF, 0xFF, 0x40, 0xFF) | 0x40000000 | 0x20000000);
+    call_func_8021DAEC_5D907C(arg0, 0x28, 0x50, 0);
+    call_func_8021BB8C_5D711C(arg0, 0x14);
+    scale = D_08006DF8_6D3A78;
+    view1 = *(void *  *)&arg1;
+    M2C_FIELD(view1, f32 *, 0x24) = scale;
+    M2C_FIELD(view1, f32 *, 0x20) = scale;
+    M2C_FIELD(view1, f32 *, 0x1C) = scale;
+    call_func_8021EBE0_5DA170(arg0, 0x23, 0);
+    call_func_80034E8C_35A8C(&func_08003F2C_6D0BAC);
+}

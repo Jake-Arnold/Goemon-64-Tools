@@ -29,7 +29,10 @@ class JP18Review(unittest.TestCase):
                           outcome["original_bytes"]), (18, 13, 182, 3640))
         self.assertEqual(outcome["usa_promotions"], 0)
         self.assertEqual(outcome["unresolved_usa_counterparts"], 17)
-        self.assertEqual(reg.validate_jp()["accepted_C"], 4952)
+        batches = reg.jp_batches()
+        index = next(i for i, batch in enumerate(batches) if batch["id"] == s.NS)
+        successors = sum(b[s.REGION]["added"] for b in batches[index+1:])
+        self.assertEqual(reg.validate_jp()["accepted_C"], 4952 + successors)
 
     def test_published_baseline_is_not_relative(self):
         self.assertNotEqual(a.PUBLISHED, a.RELATIVE)

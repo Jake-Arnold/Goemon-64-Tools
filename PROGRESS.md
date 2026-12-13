@@ -1,5 +1,36 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026 — PR 384 sweep, 511 native C matches
+
+One [paired promotion](decomp/research/sweep511_20261213/README.md) on
+`cb25a5e182667f38160e08c2e5f1578e60fb2bb7` adds 254 USA functions
+(66,880 original bytes) and 257 Japan-0 functions (69,272 bytes).
+USA reaches 5,174 C / 607,888 B / 2,189 ASM, with 13 upstream entries.
+Japan-0 reaches 5,209 C / 617,640 B / 2,167 ASM.
+
+Both independent runs in each region reproduced all original expanded
+and recompressed retail bytes, 7,376 function identities, stable globals,
+82,106 USA and 80,636 Japan-0 named relocations and the exact strict
+inventory change. All 511 altered C controls and 121 ordinary flag
+controls rejected. The ten tables preserve 114 destinations. The two
+whole mixed owners preserve their neighbors. The earlier label and
+debug differences, bounded corrections, failed variants, and local
+successor fingerprints are documented with the batch.
+
+JP18's preflight still checks its original 127,748-byte compiler
+ledger prefix. It also checks the entire extended ledger against the
+successor proof. Historical totals are asserted at the original batch
+boundary and subsequent additions are checked separately. All 23 focused
+tests passed after this correction.
+
+The [operator guide](decomp/PAIRED_PROMOTION.md) explains how to preserve
+candidate/control pairs, reuse verified objects, stage 386 current
+owners once per pass, and recover after an interruption. The ROM-free
+tests include 73,043 behavior checks and a rejected mutant. No console
+gameplay test or toolkit change. The 101 unresolved entries at this
+checkpoint stay separate from the new total. After hosted CI, merge
+and archive verification, re-resolve them on the new active owners.
+
 ## 13 December 2026: 18 Japan-0 matching C functions
 
 [JP18](decomp/research/jpwhole18_20261212/README.md) adds 18 functions

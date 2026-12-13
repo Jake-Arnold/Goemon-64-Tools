@@ -737,3 +737,24 @@ origins schedule under stock IDO 5.3 -O2 -mips2. The earlier witness first
 diverged at word 72. All 452 words now match. The 320 → 288 clip control
 changes only byte +259. Both named fixups still refer to D_801D701C_6A9C3C.
 This observation applies to [the USA witness](research/usatile332_20261212/README.md).
+
+### 12 December sweep replay, 13 December 2026
+
+The paired sweep reproduces the existing IDO 5.3 float-pool and jump-table
+ownership constraint. A literal can schedule differently from an external
+float even with identical contents. The native object has a section-relative
+HI16/LO16 pair. Test its untouched link at both original VMAs, every resolved
+table destination, any trailing zero alignment, and a changed-data control
+before using the existing immutable data owner. Compare raw text and raw
+text relocation bytes again after the split. Five other source arguments
+name non-C dot labels. Only the leading character of the undefined symbol
+spelling may change, with its address authenticated in both original ELFs.
+The scope is limited to the named rows in the
+[sweep replay](research/sweep511_20261213/README.md).
+
+The nine debug builds in the earlier two runs differed only in input
+.mdebug. Reuse the JP18 clock control in IDO subprocesses only, then compare
+the complete object sets from independent trials. The 18 audio -O3 cases
+remain bound to their region, source and manifest. Each requires a separate
+default-flags rejection. Per-source outcomes and the unsuccessful variants
+are recorded alongside the sweep.

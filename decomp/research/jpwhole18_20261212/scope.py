@@ -127,7 +127,17 @@ def predecessor(root):
 
     batches = reg.load_registry(root)
     positions = [i for i, row in enumerate(batches["batches"]) if row["id"] == NS]
-    pin(root / "COMPILER_QUIRKS.md", LEDGER)
+    # Once a later promotion appends findings, require BOTH the original
+    # JP18 ledger and the complete ledger hash in the latest native receipt.
+    if positions and positions[0] + 1 < len(batches["batches"]):
+        successor = batches["batches"][-1]
+        ledgers = {reg.read(root / successor[r]["proof"])["ledger_sha256"]
+                   for r in ("usa", REGION) if r in successor}
+        need(len(ledgers) == 1, "successor ledger disagreement")
+        ledger = pin(root / "COMPILER_QUIRKS.md", ledgers.pop())
+        need(hashlib.sha256(ledger[:127748]).hexdigest() == LEDGER, "JP18 ledger prefix drift")
+    else:
+        pin(root / "COMPILER_QUIRKS.md", LEDGER)
     pin(root / pak.t.PROOF, "4e8fa614b5b403797a46faded13f3cba0cbf9ec82092b72cf8cff338977a8e3e")
     if positions:
         exact = dict(batches, batches=batches["batches"][:positions[0]])

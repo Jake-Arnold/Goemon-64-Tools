@@ -20,6 +20,7 @@ from . import consolidated_batch_promotion as native
 from . import promo36_promotion as base_stage
 from .research.neighbor6_20261205.sdk_scope import sdk_o3_allowed
 from .research.neighbor7_20261205.sdk_scope import sdk_o3_audio_allowed
+from .research.sweep511_20261213 import scope as sweep511
 from .research.neighbor8_20261205.sdk_scope import sdk_o0_callback_allowed
 from decomp.research.emptycallbacks16_20261208.sdk_scope import sdk_donor_o0_allowed
 from .research.neighbor4_20261205.flags_scope import USA_MIXED_OWNERS, sdk_flags_allowed
@@ -121,7 +122,7 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
         expected_flags = sdk_flags.get(n, native.FLAGS)
         need(f["flags"] == expected_flags, f"flags {n}")
         if n in sdk_flags:
-            need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o0_callback_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_donor_o0_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
+            need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sweep511.sdk(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o0_callback_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_donor_o0_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
         else:
             need(not f.get("nonstandard_sdk_flags"), f"unexpected nonstandard flag {n}")
         need(f["compiler_quirk_outcome"] in ALLOWED_OUTCOMES, f"compiler outcome {n}")
@@ -262,6 +263,8 @@ def validate_native_proof(
     fs = batch_rows(batch, region, root)
     from .research.jpwhole18_20261212 import adapter as jp18
     jp18.registration(batch, region, fs, proof, root)
+    if sweep511.NS in (batch["id"], batch["namespace"]) or batch["research_dir"] == "research/" + sweep511.NS:
+        sweep511.validate(batch, region, fs, proof, root)
     if batch["namespace"] == "aswfile3":
         from . import file_table_mixed3
         need(region == "usa", "mixed file table is USA-only")
