@@ -1,0 +1,268 @@
+"""Strict opt-in File 23 replay v2. This does not register or activate a new batch.
+
+V1 remains the immutable published evidence. A valid v2 replay has its own exact
+raw object hashes and aggregate, plus every other field of v1, unchanged.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+import tempfile
+
+from decomp import batch_registry as reg
+from decomp.consolidated_batch_promotion import FLAGS
+from decomp import probe
+from decomp.research.jp_transition_20261211 import adapter as a
+from decomp.research.jpfile12_pair_20261212.scope import fingerprint, pin
+from decomp.research.jpfile12_three_20261212 import scope as held
+from . import adapter, scope as v1, targets as t
+
+KIT = Path(__file__).resolve().parent
+R, NS = t.REGION, t.NS
+ARCHIVE = '4e8fa614b5b403797a46faded13f3cba0cbf9ec82092b72cf8cff338977a8e3e'
+REGISTRY = '4730954133e884b98aedfc3912b1b3ae7283b8a075749165e5f35f924ac32ea2'
+PINS = '8c207287812af72a8200a745967ae38a26fac2364cc124651f6fdd65d86f9c8e'
+COMPILER = '76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0'
+ACTIVE = '0e73290b64f24304246deaf6d7360a91203b7372736c4d5efd43bdfc2f08e6d2'
+CONSERVED = 'fb2361598b0553ffcb2fe8a3a3a1ad2c9658b55124c637015cb228bdcccd926c'
+INVARIANTS = '9f70d19c0ba3fc0b8dee3e502ea7ecaa8cde31ed7c7f437dd1beb9041d374768'
+DETAILS = '1552c305de6be29fbd774bd5a9a0575f73a48c8a5cb07bab96b2cf8048fdbe0d'
+OBSERVATION = 'd3cdecb098d7308f1312d975b14540ef72e53d72cf2e171af7fecea6f9388f32'
+VERSION = 'jpfile23-pak-relative-v2'
+# Recompute the aggregate from the actual objects. Never substitute reference
+# digests for files that are missing, altered, or derived from the v1 run.
+
+
+def need(condition, reason):
+    if not condition:
+        raise ValueError(f'File 23 replay v2: {reason}')
+
+
+def object_key(n, negative):
+    return f'build/{R}/kit/{n}.negative.c.o' if negative else f'build/{R}/src/{NS}/{n}.c.o'
+
+
+def object_pins():
+    p = KIT/'relative-pins.json'
+    pin(p, PINS)
+    table = reg.read(p)
+    need(set(table) == {object_key(n,b) for n in t.N for b in (True,False)}, 'object keys')
+    return table
+
+
+def non_object_digest(doc):
+    # Compare every untouched field including the set of fields. The two
+    # excluded items are checked independently AND by the whole receipt hash.
+    detail = {k:v for k,v in doc['file23_pak'].items() if k not in ('installed','active_digest')}
+    return fingerprint({**doc, 'file23_pak':detail})
+
+
+def archive():
+    need(__debug__, 'Python assertions required')
+    pin(reg.ROOT/'batches/registry.json', REGISTRY)
+    pin(reg.ROOT/t.PROOF, ARCHIVE)
+    pin(reg.ROOT/'COMPILER_QUIRKS.md', t.LEDGER)
+    pin(KIT/'scope.py', '4c1d71fa6bb9ed00570c8046c2691ab9f4576ff48375d488b1ee1fb5f69af823')
+    pin(KIT/'targets.py', '98b8301e7c863e296bcdf98c16a7285ef4329e58b8cc88a36a9779d72fbb2ff6')
+    pin(reg.ROOT/'batch_registry.py', 'b689913b19996e846aee19456ab3083dee1b634fbd81973a2f26edf58a3aff39')
+    old = reg.read(reg.ROOT/t.PROOF)
+    entry = reg.jp_batches()[-1]
+    need(fingerprint(entry)==fingerprint(v1.entry()), 'not #383 registry')
+    v1.check(reg.ROOT, R, reg.batch_rows(entry,R), entry, old, t.HEAD)
+    need(non_object_digest(old)==INVARIANTS, 'historic fields drifted')
+    return old
+
+
+def check_observation(doc):
+    """Fixed v2 contract. Never rewrite a v2 observation to resemble v1."""
+    old = archive()
+    section = doc['file23_pak']
+    hashes = object_pins()
+    positive = {object_key(n,False) for n in t.N}
+    prior = old['file23_pak']['installed']
+    actual = section['installed']
+    need(set(actual)==set(prior) and len(actual)==7, 'installed key set')
+    need({k for k in prior if actual[k]!=prior[k]}==positive, 'only five C objects must change')
+    for key in positive:
+        need(actual[key]==hashes[key][1], 'wrong complete packed object digest')
+    need(section['active_digest']==ACTIVE, 'wrong full installed object digest')
+    need(non_object_digest(doc)==INVARIANTS, 'owner, link, control, inventory or other historic field changed')
+    need(fingerprint(section)==DETAILS and fingerprint(doc)==OBSERVATION, 'wrong v2 proof fingerprint')
+    reg.ordinary_relocation_fields(doc,t.HEAD)
+
+
+def prepare_kit(co):
+    """Exclusive relative include root in a disposable, validated checkout."""
+    need(co.resolve()==co and co.is_dir(), 'checkout path')
+    new = co/'kit'
+    output = co/'build'/R/'kit'
+    need(not any(p.resolve()!=p or p.exists() or p.is_symlink() for p in (new,output)), 'kit path in use')
+    new.mkdir(mode=0o700)
+    output.mkdir(mode=0o700,parents=True)
+    pin(KIT/'pak_file23.h', t.frozen['HEADER'])
+    with (new/'pak_file23.h').open('xb') as f:
+        f.write((KIT/'pak_file23.h').read_bytes())
+    pin(new/'pak_file23.h', t.frozen['HEADER'])
+
+
+def compile_one(co, i, rejected, source, obj, *, probe_toolchain=None):
+    """Relative paths for inputs, outputs and header; no editing debug bytes."""
+    from decomp.research.jpfile12_pair_20261212.proof import run
+    n = t.N[i]
+    key = object_key(n,rejected)
+    target = co/key
+    source_hash = t.SOURCE_PINS[i][int(rejected)]
+    need(co.resolve()==co and source.resolve()==source and obj.resolve()==obj, 'aliased path')
+    pin(reg.ROOT/'COMPILER_QUIRKS.md', t.LEDGER)
+    compiler = (co if probe_toolchain is None else probe_toolchain)/'tools/ido-5.3/cc'
+    pin(compiler,COMPILER)
+    pin(co/'kit/pak_file23.h', t.frozen['HEADER'])
+    pin(source, source_hash)
+    need(not any(p.exists() or p.is_symlink() or p.resolve()!=p for p in (target,obj)), 'object exists or alias')
+    if rejected:
+        need(source==KIT/'sources'/R/n/'negative.c' and obj==co.parent/'trial'/(n+'.negative.o'),
+             'negative locations')
+        local = co/'kit'/(n+'.negative.c')
+        with local.open('xb') as f:
+            f.write(source.read_bytes())
+        pin(local,source_hash)
+    else:
+        need(source==co/'src'/NS/(n+'.c') and obj==target,'positive locations')
+        local = source
+    run([compiler,*FLAGS,'-Ikit','-o',Path(key),local.relative_to(co)],co)
+    pin(target,object_pins()[key][0])
+    if rejected:
+        # Keep the canonical ../trial/*.negative.o path in each control LD.
+        # Move only the verified complete file, before the stock packer runs.
+        target.rename(obj)
+    pin(obj,object_pins()[key][0])
+
+
+def packed(i,rejected,obj):
+    pin(obj,object_pins()[object_key(t.N[i],rejected)][1])
+
+
+def verify_installed(co, doc):
+    """A retained snapshot and proof are both required, not just one or the other."""
+    check_observation(doc)
+    pin(co/a.LD,v1.PLAN)
+    pin(co/a.ELF,v1.CANDIDATE)
+    pin(co/a.ELF.with_suffix('.z64'),t.trans.EXPANDED)
+    pin(co/'config/japan_0/baserom.decompressed.z64',t.trans.EXPANDED)
+    pin(co/'tools/ido-5.3/cc',COMPILER)
+    selected = a.inputs((co/a.LD).read_text())
+    need((len(selected),len(set(selected)))==(8112,7552), 'installed selectors')
+    changed = doc['file23_pak']['installed']
+    need(set(changed)<=set(selected), 'missing installed selector')
+    for name,digest in changed.items():
+        pin(co/name,digest)
+    kept = set(selected)-set(changed)
+    need(len(kept)==7545 and a.fingerprint(co,kept)==CONSERVED, 'conserved input changed')
+    need(a.fingerprint(co,selected)==ACTIVE, 'live input digest')
+    for i,n in enumerate(t.N):
+        pin(co/'src'/NS/(n+'.c'), t.SOURCE_PINS[i][0])
+    pin(co/'kit/pak_file23.h',t.frozen['HEADER'])
+
+
+def receipt(doc):
+    check_observation(doc)
+    return dict(schema=VERSION, archived_sha256=ARCHIVE, prior_active=held.ACTIVE, ledger=t.LEDGER,
+                v1_active=v1.ACTIVE, v2_active=ACTIVE, conserved=CONSERVED, object_pins=PINS,
+                observation_sha256=fingerprint(doc), details_sha256=DETAILS,
+                retained_fields=INVARIANTS, elf=v1.CANDIDATE, plan=v1.PLAN)
+
+
+def verify_bundle(co,evidence):
+    need(evidence.is_dir() and evidence.resolve()==evidence and not (evidence/'FAILED').exists()
+         and not (evidence/'FAILED').is_symlink(), 'failed or missing evidence')
+    for rel in ('summary.json','observed.json','relative-v2.json'):
+        p = evidence/rel
+        need(p.is_file() and p.resolve()==p and p.stat().st_nlink==1, 'missing or aliased '+rel)
+    doc = reg.read(evidence/'summary.json')
+    verify_installed(co,doc)
+    need((evidence/'summary.json').read_bytes()==(evidence/'observed.json').read_bytes(),
+         'observation and summary disagree')
+    need(fingerprint(reg.read(evidence/'relative-v2.json'))==fingerprint(receipt(doc)), 'bad envelope')
+    for name,link in doc['file23_pak']['links'].items():
+        p = evidence/(name+'.json')
+        need(p.resolve()==p and p.is_file() and fingerprint(reg.read(p))==fingerprint(link),'link evidence '+name)
+    return doc
+
+
+def run_native_batch(batch,region,co,pristine,work,uv='uv',jobs=1):
+    """Dedicated last step, on a fresh #382 disposable checkout; never --activate."""
+    need(__debug__ and region==R and fingerprint(batch)==fingerprint(v1.entry()),'scope or registry entry')
+    archive()
+    need(reg.validate_jp()['accepted_C']==4934, 'canonical Japan proof chain')
+    co,pristine,work = map(Path,(co,pristine,work))
+    a.separate(co,pristine,work)
+    need(all(p.is_absolute() and p==p.resolve() for p in (co,pristine,work)), 'disjoint absolute paths')
+    need(co.is_dir() and pristine.is_dir() and jobs==1,'one worker and two input directories required')
+    pin(co/a.ELF,held.CANDIDATE)
+    pin(co/a.LD,held.PLAN)
+    need(a.fingerprint(co,a.inputs((co/a.LD).read_text()))==held.ACTIVE,'not an exact #382 input')
+    refs = co.parent/'trial'
+    need(not refs.is_symlink() and not refs.exists(), 'need a fresh trial sibling')
+    proof = adapter.run(R,co,pristine,KIT/(R+'-candidates.json'),work,t.BASE,held.CANDIDATE,
+                        uv,jobs,relative_v2=True)
+    try:
+        verify_installed(co,proof)
+        with (work/'relative-v2.json').open('x') as out:
+            json.dump(receipt(proof),out,sort_keys=True,indent=2)
+            out.write('\n')
+        return verify_bundle(co,work)
+    except BaseException:
+        (work/'FAILED').touch(exist_ok=True)
+        raise
+
+
+def probe_objects(stock):
+    """Rebuild the ten complete raw and packed objects in two unrelated roots. No private link."""
+    from decomp.research.jpfile12_pair_20261212.proof import pack
+    archive()
+    pin(stock/'tools/ido-5.3/cc',COMPILER)
+    rows=reg.batch_rows(v1.entry(),R)
+    for prefix in ('first-', 'different-long-path-'):
+        with tempfile.TemporaryDirectory(prefix=prefix) as tmp:
+            root = Path(tmp).resolve()
+            co = root/'checkout'
+            co.mkdir()
+            (root/'trial').mkdir()
+            (co/'src'/NS).mkdir(parents=True)
+            (co/'build'/R/'src'/NS).mkdir(parents=True)
+            for name in ('include','libultra'):
+                (co/name).symlink_to(stock/name,target_is_directory=True)
+            prepare_kit(co)
+            for i,n in enumerate(t.N):
+                positive = co/'src'/NS/(n+'.c')
+                positive.write_bytes((KIT/rows[i]['source']).read_bytes())
+                bad = KIT/rows[i]['negative_source']
+                for rejected,src,obj in ((False,positive,co/object_key(n,False)),
+                                         (True,bad,root/'trial'/(n+'.negative.o'))):
+                    compile_one(co,i,rejected,src,obj,probe_toolchain=stock)
+                    e = probe.Elf32(obj.read_bytes())
+                    f = e.function(n)
+                    need(f.size==t.SIZE[i] and e.layout_reason(n) is None,'symbol extent')
+                    body = e.code(f)
+                    need(t.h(body)==(t.REJECTED[i] if rejected else rows[i]['raw_text_sha256']),'code mismatch')
+                    graph = sorted([r.offset,r.relocation_type,r.symbol.name] for r in e.relocations(f.section))
+                    need(graph==sorted(rows[i]['named_text_relocs']), 'named fixups')
+                    meta = pack(obj,t.SIZE[i])
+                    need(meta['zero_padding_removed']==12, 'unexpected padding')
+                    packed(i,rejected,obj)
+    print('PASS: 2 clean roots x (5 sources + 5 controls), full untrimmed and packed digests; not a link.')
+
+
+if __name__=='__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--probe-objects',type=Path,metavar='LOCAL_STOCK')
+    args = parser.parse_args()
+    if args.probe_objects:
+        probe_objects(args.probe_objects.resolve())
+    else:
+        archive()
+        object_pins()
+        need(reg.validate_jp()['accepted_C']==4934,'canonical chain')
+        print('PASS: #383 archived v1 chain and exact v2 pins. No private build.')
+

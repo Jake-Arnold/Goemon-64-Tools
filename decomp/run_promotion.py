@@ -80,6 +80,10 @@ def run_single_region_trial(
     uv: str,
     jobs: int,
 ) -> dict:
+    from decomp.research.jpwhole18_20261212 import adapter as jp18
+    if jp18.reserve(None, namespace, manifest_path, region):
+        return jp18.run(region, checkout, pristine, manifest_path, work, namespace,
+                        base_commit, expected_prior_elf, uv, jobs)
     if namespace == "warp276six_20261210":
         from decomp.research.warp276six_20261210 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
@@ -117,6 +121,21 @@ def run_single_region_trial(
         from decomp.research.cutscene17k_20261204 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf)
 
+    return _run_trial_body(region=region, checkout=checkout, pristine=pristine,
+                           manifest_path=manifest_path, work=work, namespace=namespace,
+                           base_commit=base_commit, expected_prior_elf=expected_prior_elf,
+                           uv=uv, jobs=jobs)
+
+
+def _run_trial_body(
+    *, region, checkout, pristine, manifest_path, work, namespace,
+    base_commit, expected_prior_elf, uv, jobs,
+    run_tool=None, finish_trial=None, stage_tools=None,
+):
+    """Internal trial body; the public dispatch and its admission checks stay above."""
+    run_tool = _run if run_tool is None else run_tool
+    finish_trial = finish if finish_trial is None else finish_trial
+    stage_tools = stage if stage_tools is None else stage_tools
     if namespace == "wave1_files11_12_20261211":
         from decomp.research.wave1_files11_12_20261211 import scope as wave1
         wave1.check_inputs(region, base_commit, expected_prior_elf, manifest_path)
@@ -169,7 +188,7 @@ def run_single_region_trial(
     bd = co / f"build/{region}"
     elf = bd / "mnsg.elf"
     prior = w / "prior.elf"
-    rom = stage.original(co, region)
+    rom = stage_tools.original(co, region)
     report = w / "summary.json"
     d: dict = {
         "region": region,
@@ -184,9 +203,9 @@ def run_single_region_trial(
 
     try:
         assert _sha(elf.read_bytes()) == expected_prior_elf, "canonical predecessor ELF hash mismatch"
-        assert (bd / "mnsg.z64").read_bytes() == rom and stage.original(base, region) == rom, "canonical original ROM mismatch"
+        assert (bd / "mnsg.z64").read_bytes() == rom and stage_tools.original(base, region) == rom, "canonical original ROM mismatch"
         assert subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=co, text=True).strip() == "7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee"
-        assert _sha((co / "tools/ido-5.3/cc").read_bytes()) == stage.COMPILER_SHA
+        assert _sha((co / "tools/ido-5.3/cc").read_bytes()) == stage_tools.COMPILER_SHA
 
         shutil.copyfile(elf, prior)
         oldtxt = subprocess.check_output(["readelf", "-Ws", str(prior)], text=True)
@@ -201,7 +220,7 @@ def run_single_region_trial(
             assert _sha(Path(x["negative_source"]).read_bytes()) == x["negative_sha256"]
             assert _sha(rom[x["rom_offset"] : x["rom_offset"] + x["original_bytes"]]) == x["code_sha256"]
 
-        ledger = Path(stage.ROOT) / "COMPILER_QUIRKS.md"
+        ledger = Path(stage_tools.ROOT) / "COMPILER_QUIRKS.md"
         ledger.read_text()
         d["ledger_sha256"] = _sha(ledger.read_bytes())
         d["prior_elf_sha256"] = expected_prior_elf
@@ -239,7 +258,7 @@ def run_single_region_trial(
         d["stage"] = "native_objects"
         _write_json(report, d)
         if doc["fragments"]:
-            stage.runmake(co, region, ld, [f"build/{region}/{x['path']}.o" for x in doc["fragments"]], w / "make.log", uv, jobs)
+            stage_tools.runmake(co, region, ld, [f"build/{region}/{x['path']}.o" for x in doc["fragments"]], w / "make.log", uv, jobs)
 
         for f in doc["functions"]:
             n = f["name"]
@@ -267,9 +286,9 @@ def run_single_region_trial(
                 header = raw[: ms[0].start()]
                 header = header if ".include" in header else '.include "macro.inc"\n.set noat\n.set noreorder\n.set gp=64\n.section .text, "ax"\n'
                 src.write_text(header + raw[m.start() : m.end()] + "\n")
-                _run(["mips-linux-gnu-as", "-EB", "-mtune=vr4300", "-march=vr4300", "-mabi=32", "-Iinclude", "-I.", "-o", ref, src], co, w / (n + ".as.log"))
+                run_tool(["mips-linux-gnu-as", "-EB", "-mtune=vr4300", "-march=vr4300", "-mabi=32", "-Iinclude", "-I.", "-o", ref, src], co, w / (n + ".as.log"))
 
-                inc = Path(stage.ROOT).parent / f["include_dir"]
+                inc = Path(stage_tools.ROOT).parent / f["include_dir"]
                 assert inc.is_dir()
                 obj.parent.mkdir(parents=True, exist_ok=True)
                 bad = w / (n + ".negative.o")
@@ -277,20 +296,20 @@ def run_single_region_trial(
                 if is_1952:
                     rec["fixed_asset_bindings"] = us1952.compile_checked(co, base, prior, w, f, inc, obj, ref, bad)
                 else:
-                    _run([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", obj, co / f["staged_path"]], co, w / (n + ".compile.log"))
+                    run_tool([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", obj, co / f["staged_path"]], co, w / (n + ".compile.log"))
                 rec["native_exact"] = exact(obj, ref, f)
                 assert rec["native_exact"], "original object instructions, relocation or extent mismatch"
                 glitch.check_nontext(obj)
                 cross._trim_object(obj, z, rom[off : off + z])
 
                 if not is_1952:
-                    _run([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", bad, Path(f["negative_source"])], co, w / (n + ".negative.log"))
+                    run_tool([co / "tools/ido-5.3/cc", *f["flags"], "-I" + str(inc), "-o", bad, Path(f["negative_source"])], co, w / (n + ".negative.log"))
                 rec["negative_rejected"] = not exact(bad, ref, f)
                 assert rec["negative_rejected"], "negative unexpectedly exact"
 
                 if f.get("nonstandard_sdk_flags"):
                     default_o = w / (n + ".default.o")
-                    _run([co / "tools/ido-5.3/cc", *FLAGS, "-I" + str(inc), "-o", default_o, co / f["staged_path"]], co, w / (n + ".default.log"))
+                    run_tool([co / "tools/ido-5.3/cc", *FLAGS, "-I" + str(inc), "-o", default_o, co / f["staged_path"]], co, w / (n + ".default.log"))
                     rec["default_flags_rejected"] = not exact(default_o, ref, f)
                     assert rec["default_flags_rejected"], "default flags also exact; use standard flags"
                 if sdk_flags_allowed(namespace, namespace, region, f, FLAGS):
@@ -354,7 +373,7 @@ def run_single_region_trial(
         if neighbor233_dual:
             # Stock omission is a negative control; no other link failure is excused.
             try:
-                finish(region, co, base, w, uv, jobs, d, doc)
+                finish_trial(region, co, base, w, uv, jobs, d, doc)
             except subprocess.CalledProcessError:
                 link_log = (w / "link-retry.log").read_text()
                 bad = set(re.findall(r"undefined reference to `([^']+)'", link_log))
@@ -366,77 +385,77 @@ def run_single_region_trial(
             d = pc16.canonical(local)
         else:
             if donor4:
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=donor.restore_label)
             elif namespace == "wave1_files11_12_20261211" and region == "usa":
-                finish(region, co, base, w, uv, jobs, d, doc,
+                finish_trial(region, co, base, w, uv, jobs, d, doc,
                        inline_extra=wave1.inherit, guarded_before_link=wave1.before_link)
             elif namespace == "ghostentrance2_20261210" and region == "usa":
                 from decomp.research.ghostentrance2_20261210 import inherited as ghost
                 ghost.check_inputs(manifest_path, base_commit, expected_prior_elf)
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=ghost.restore)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=ghost.restore)
             elif namespace == "c11c_20261210" and region == "usa":
                 from decomp.research.c11c_20261210 import inherited_label as c11c
                 if base_commit != c11c.BASE or expected_prior_elf != c11c.ELF:
                     raise ValueError("Wrong C11C base")
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=c11c.restore)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=c11c.restore)
             elif namespace == "gfxcallback2_20261210" and region == "usa":
                 from decomp.research.gfxcallback2_20261210 import inherited_label as callers
                 callers.scope(region,resolved_rows,base_commit,expected_prior_elf)
-                finish(region,co,base,w,uv,jobs,d,doc,inline_extra=callers.restore)
+                finish_trial(region,co,base,w,uv,jobs,d,doc,inline_extra=callers.restore)
             elif namespace == "gfxcall4_20261210" and region == "usa":
                 from decomp.research.gfxcall4_20261210 import inherited_label as callers
                 callers.scope(region,resolved_rows,base_commit,expected_prior_elf)
-                finish(region,co,base,w,uv,jobs,d,doc,inline_extra=callers.restore)
+                finish_trial(region,co,base,w,uv,jobs,d,doc,inline_extra=callers.restore)
             elif namespace == "gfx6_20261210" and region == "usa":
                 from decomp.research.gfx6_20261210 import inherited_label as gfx
                 gfx.scope(region,resolved_rows,base_commit,expected_prior_elf)
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=gfx.restore)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=gfx.restore)
             elif namespace == "file59pair_20261209" and region == "usa":
                 from decomp.research.file59pair_20261209 import inherited_label as file59
                 file59.scope(resolved_rows, base_commit, expected_prior_elf)
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=file59.restore)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=file59.restore)
             elif namespace == "pemo_callbacks_20261209" and region == "usa":
                 from decomp.research.pemo_callbacks_20261209 import inherited_label as pemo
                 pemo.scope(resolved_rows, base_commit, expected_prior_elf)
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=pemo.restore)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=pemo.restore)
             elif namespace == "file22dispatch_20261209" and region == "usa":
                 from decomp.research.file22dispatch_20261209 import inherited_label as file22
                 if base_commit != file22.BASE:
                     raise ValueError("Wrong USA File 22 base")
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=file22.restore)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=file22.restore)
             elif namespace == "usactor1_20261209" and region == "usa":
                 from decomp.research.usactor1_20261209 import inline_label as us_actor
                 if base_commit != us_actor.BASE: raise ValueError("Wrong USA actor base")
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=us_actor.restore)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=us_actor.restore)
             elif namespace == "neighbor122" and region == "usa":
                 from decomp.research.neighbor6_20261205.inline_label import restore_usa_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_usa_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_usa_label)
             elif namespace == "neighbor34" and region == "usa":
                 from decomp.research.neighbor7_20261205.inherited_label import restore_inherited_usa_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_usa_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_usa_label)
             elif namespace == "neighbor26" and region == "usa":
                 from decomp.research.neighbor8_20261205.inherited_label import restore_published_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_published_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_published_label)
             elif namespace == "emptycallbacks16_20261208" and region == "usa":
                 from decomp.research.emptycallbacks16_20261208.inherited_label import restore_inherited_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
             elif namespace == "usaactors30" and region == "usa":
                 from decomp.research.usaactors30_20261208.inherited_label import restore_inherited_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
             elif namespace == "usascene10" and region == "usa":
                 from decomp.research.usascene10_20261208.inherited_label import restore_inherited_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
             elif namespace == "warpdec8b" and region == "usa":
                 from decomp.research.warpdec8b_20261208.inherited_label import restore_next_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_next_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_next_label)
             elif namespace == "warpdec8a" and region == "usa":
                 from decomp.research.warpdec8a_20261208.inherited_label import restore_inherited_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_inherited_label)
             elif namespace == "stock145" and region == "usa":
                 from decomp.research.stock145_20261206.inherited_label import restore_stock145_label
-                finish(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_stock145_label)
+                finish_trial(region, co, base, w, uv, jobs, d, doc, inline_extra=restore_stock145_label)
             else:
-                finish(region, co, base, w, uv, jobs, d, doc)
+                finish_trial(region, co, base, w, uv, jobs, d, doc)
         if neighbor and region == "japan_0":
             assert _sha(obj.read_bytes()) == before
             assert neighbor_adapter.ORIGINAL_ENTRY in opening.stable_globals(elf)
@@ -479,6 +498,11 @@ def main() -> None:
     reg = regmod.load_registry(root)
     bdir = root / args.research_dir
     receipt: dict = {"batch_id": args.batch_id, "namespace": args.namespace, "regions": {}}
+    from decomp.research.jpwhole18_20261212 import adapter as jp18
+    try:
+        jp18.cli(args, root)
+    except (ValueError, OSError) as exc:
+        parser.error(str(exc))
     pak = "jpfile23_pak_20261212"
     if pak in (args.namespace, args.batch_id) or bdir.resolve() == root / "research" / pak:
         from decomp.research.jpfile23_pak_20261212 import adapter as pak_adapter

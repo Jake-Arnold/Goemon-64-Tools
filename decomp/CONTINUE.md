@@ -1,5 +1,18 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 13 December 2026: JP18
+
+The [JP18 successor](research/jpwhole18_20261212/README.md) is Japan-0 only:
+4,952 C / 548,368 B / 2,424 ASM. USA is unchanged. After hosted regression,
+merge and archive verification, use the installed successor ELF
+`8ccba9662af6a8f6f1bfa534ba2a887ed89e0c30e0716d2dc3f496191410de5b`
+and the 80,636 preserved named relocations. Preserve the two independent
+build roots, exact raw object proof and File 23 historical receipt. The
+separate relative File 23 proof authenticates an alternative predecessor
+presentation; it does not claim the historical raw objects were reproduced.
+Continue with grouped owner candidates, checking USA counterparts
+independently before any regional credit.
+
 ## 12 December 2026 — USA File 22 renderer
 
 [USA tilemap #332](research/usatile332_20261212/README.md) follows #383.
