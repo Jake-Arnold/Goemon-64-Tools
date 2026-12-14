@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 14 December 2026: USA File 43 context
+
+Add the [confidence table and source context](decomp/semantics/FILE43_CONTEXT_20261214.md)
+for seven USA matches published in #397. Code and native proof are unchanged.
+Validation: local semantic tests and full index generation; hosted regression
+remains required before this documentation PR merges.
+
 ## 14 December 2026: seven USA File 43 matching C functions
 
 The [USA File 43 batch](decomp/research/file43_usa_20261214/README.md) adds
