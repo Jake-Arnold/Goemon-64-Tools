@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 14 December 2026: published mixed-owner context review
+
+[Context and confidence](decomp/semantics/HELD_395_CONTEXT.md) records the 13 USA
+functions from PR #395. Static code operations and broader purpose use
+separate confidence levels. The source and proof are unchanged.
+
 ## 13 December 2026: mixed-owner held USA follow-up
 
 The [whole-owner follow-up](decomp/research/combined_held_mixed_20261213/README.md)
