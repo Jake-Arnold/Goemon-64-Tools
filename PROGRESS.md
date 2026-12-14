@@ -1,5 +1,16 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 13 December 2026: mixed-owner held USA follow-up
+
+The [whole-owner follow-up](decomp/research/combined_held_mixed_20261213/README.md)
+adds the final 13 held USA functions (2,124 original bytes) across seven
+existing owners. Two independent full replays agree on both ROMs, named
+relocations, raw successor ELF and the strict function inventory. The
+expected post-promotion USA count is **5,597 C / 741,100 B / 1,766 ASM**;
+Japan-0 is unchanged at **5,612 C / 742,108 B / 1,764 ASM**.
+The context and confidence update is separate from these native proofs. The historical VM audit
+recognizes the one new explicit registry claim without changing its old evidence.
+
 ## 13 December 2026: standalone held matches after #392
 The [paired whole-ROM replay](decomp/research/combined_held_diag_20261213/README.md)
 adds 11 USA (5,260 original bytes) and eight Japan-0 (5,240 bytes) after

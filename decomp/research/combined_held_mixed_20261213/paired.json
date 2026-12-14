@@ -1,0 +1,12 @@
+{
+  "base": "44b3c9b105fc44adca016706781be172c12af15c",
+  "namespace": "combined_held_mixed_20261213",
+  "regions": {
+    "usa": {
+      "count": 13,
+      "elf": "41d7a3c53032e3005f8a1f0edf34724be6a210be3bb54c06886133b8250e5e11",
+      "objects": "bb3314a71da47b4789d67fa92f57b9a148986c738c579a853db29afcef2ccfd8",
+      "report": "119f22af62d94b78c29af5027c12bc9cb543980f215c202de5e15d0d17a6ba11"
+    }
+  }
+}

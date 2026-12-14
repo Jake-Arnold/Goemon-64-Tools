@@ -43,7 +43,7 @@ def names_from(value):
     return []
 
 
-def effective_vm_assembly(manifest, combined):
+def effective_vm_assembly(manifest, combined, decomp_root=None):
     """Reconcile explicit validated additive stages with the immutable VM unit.
 
     Do not subtract arbitrary accepted names: each retirement must have an
@@ -54,6 +54,7 @@ def effective_vm_assembly(manifest, combined):
     from decomp import usa_script_vm436_promotion as vm436
     from decomp import usa_script_vm440_promotion as vm440
     from decomp import usa_script_vm_dual_reference as vmdual
+    from decomp import batch_registry
 
     unit = next(u for u in manifest['units'] if u['source'] == 'script_vm.c')
     original = list(unit['assembly_functions'])
@@ -69,6 +70,14 @@ def effective_vm_assembly(manifest, combined):
         retired.append(vm440.NAME)
     if manifest.get(vmdual.KEY) is not None:
         retired.extend(f['name'] for f in vmdual.claims())
+    mixed = "combined_held_mixed_20261213"
+    if mixed in manifest.get(batch_registry.KEY, {}).get("batches", []):
+        root = batch_registry.ROOT if decomp_root is None else decomp_root
+        entry, = [x for x in batch_registry.usa_batches(root) if x["id"] == mixed]
+        rows = batch_registry.batch_rows(entry, "usa", root)
+        mixed_vm = [f["name"] for f in rows if f["active_owner"] == "src/script_vm.c"]
+        assert mixed_vm == ["func_8003F038_3FC38"]
+        retired.extend(mixed_vm)
     assert len(retired) == len(set(retired))
     for name in retired:
         assert original.count(name) == 1 and name in claims and name in accepted
@@ -153,7 +162,7 @@ def main(root: Path, out: Path):
     # predecessor before reconciling effective current script VM ownership.
     from decomp.verify import load_manifest
     man = load_manifest(d/'manifest.json')
-    live_vm_asm = effective_vm_assembly(man, combined)
+    live_vm_asm = effective_vm_assembly(man, combined, d)
     old_registry=read_json(d/'data/candidate_registry_782_pending_20261117.json')
     assert len(old_registry['candidates'])==87
     assert all(c['name'] in (usa if c['region']=='usa' else japan) for c in old_registry['candidates'])

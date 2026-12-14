@@ -30,9 +30,15 @@ class HistoricalAuditTests(unittest.TestCase):
         manifest = load_manifest(ROOT/'decomp/manifest.json')
         proof = json.loads((ROOT/'decomp/results/combined.json').read_text())
         remaining = audit.effective_vm_assembly(manifest, proof)
-        self.assertEqual(len(remaining), 9)
+        self.assertEqual(len(remaining), 8)
         promoted = ('func_8003EBAC_3F7AC', 'func_8003E234_3EE34',
-                    'func_8003F37C_3FF7C', 'func_8003DF98_3EB98')
+                    'func_8003F37C_3FF7C', 'func_8003DF98_3EB98',
+                    'func_8003F038_3FC38')
+        from decomp.batch_registry import KEY
+        stale_manifest = copy.deepcopy(manifest)
+        stale_manifest[KEY]['batches'].remove('combined_held_mixed_20261213')
+        with self.assertRaisesRegex(ValueError, "USA registry manifest drift"):
+            audit.effective_vm_assembly(stale_manifest, proof)
         self.assertFalse(set(remaining) & set(promoted))
         for name in promoted:
             with self.subTest(name=name):
