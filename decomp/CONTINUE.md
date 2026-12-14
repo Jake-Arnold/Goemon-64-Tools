@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 14 December 2026: paired USA File 43 replay
+
+[File 43](research/file43_usa_20261214/README.md) records seven exact source
+matches and their already-published Japan-0 counterparts. Five unresolved
+File 43 leads were excluded. This is a USA-only batch; follow the exact
+hosted regression and archive gates before treating its counts as live.
+
 ## 13 December 2026: mixed-owner USA follow-up
 
 [Exact paired USA witness](research/combined_held_mixed_20261213/README.md)
