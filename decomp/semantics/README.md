@@ -57,3 +57,5 @@ Refreshed base `0b17b96fc3cdb8f4385565e232cb918ba5c71477` (Batch #20): USA 3,766
 ## Complete sweep511 coverage (13 December 2026)
 
 [Full body review](SWEEP511_FULL_REVIEW_20261213.md) covers all 511 published functions, including the 464 remaining from the preceding pass. Every identity, extent, manifest hash and accepted source hash is checked. Curated game-code family descriptions and named SDK roles are combined with per-body structural evidence; existing individual annotations and reviewed links are preserved. Implementation, subsystem and specific gameplay confidence remain independent. No counterpart identity is inferred from normalized shapes. Local targeted semantic tests: 12 passed. Full hosted regression and routing required before merge. Native proof and ownership unchanged.
+
+The [PR #395 mixed-owner report](HELD_395_CONTEXT.md) and [confidence table](held_395_confidence.tsv) document the 13 USA additions separately from Japan shape leads.

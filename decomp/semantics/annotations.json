@@ -849,6 +849,214 @@
           "unresolved": "Exact child effect and field types unconfirmed."
         }
       ]
+    },
+    {
+      "subsystem": "graphics",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_80006B44_7744/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80006B44_7744",
+          "alias": "emit_spaced_rectangle_commands",
+          "confidence": "Confirmed",
+          "behavior": "Advances the display-list pointer, writes a synchronization and fill-color command, then emits one rectangle per index from zero through the configured global count. The X coordinates use 40 plus the index times the input stride truncated to an integer.",
+          "unresolved": "The screen or gameplay purpose of the marks is not established."
+        }
+      ]
+    },
+    {
+      "subsystem": "scheduler",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_80007160_7D60/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80007160_7D60",
+          "alias": "update_scheduler_on_changed_value",
+          "confidence": "Confirmed",
+          "behavior": "Advances the pointer at context +0x2B4. A changed value updates the cached global and calls a refresh helper, then forms a two-bit mask from whether +0x2B0 and +0x2AC are empty. It calls the final helper only when the returned mask differs and the global suppress flag is clear.",
+          "unresolved": "The units and gameplay meaning of the input and mask are unconfirmed."
+        }
+      ]
+    },
+    {
+      "subsystem": "dialogue",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_8000C260_CE60/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_8000C260_CE60",
+          "alias": "open_dialogue_window_from_entry_if_empty",
+          "confidence": "Confirmed",
+          "behavior": "If the selected dialogue-window pointer slot is empty, indexes a table of 36-byte entries and passes five entry fields plus the caller arguments and literal 1 to the window helper. Leaves an occupied slot alone.",
+          "unresolved": "Descriptor field meanings and window style numbers are not resolved."
+        }
+      ]
+    },
+    {
+      "subsystem": "dialogue",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_8000C878_D478/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_8000C878_D478",
+          "alias": "release_dialogue_window_slot",
+          "confidence": "Confirmed",
+          "behavior": "If the indexed dialogue-window pointer exists, passes it and the fixed queue location to the buffer-removal helper, then clears the pointer slot. Does nothing for an empty slot.",
+          "unresolved": "No assumption that a particular scene closes the window; the helper return value is ignored."
+        }
+      ]
+    },
+    {
+      "subsystem": "lookup",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_800139A4_145A4/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_800139A4_145A4",
+          "alias": "clear_lookup_table_tail_fields",
+          "confidence": "Confirmed",
+          "behavior": "If the initial index is below 48, clears that entry's 16-bit key and increments the index. Then the loop compares and post-increments the index before clearing the key and 32-bit value at the incremented index.",
+          "unresolved": "The source's exact post-increment indexing is intentional here; the number of allocated entries and ownership are not inferred."
+        }
+      ]
+    },
+    {
+      "subsystem": "memory",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_80014B74_15774/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80014B74_15774",
+          "alias": "unlink_buffer_record_and_zero_data",
+          "confidence": "Confirmed",
+          "behavior": "Searches the queue for the exact buffer pointer. Returns null if absent; otherwise repairs next/previous links, zeros the recorded number of bytes at that buffer, and returns the input pointer.",
+          "unresolved": "It does not call an operating-system free routine in this body."
+        }
+      ]
+    },
+    {
+      "subsystem": "data-stream",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_80014C54_15854/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80014C54_15854",
+          "alias": "read_next_msb_first_bit",
+          "confidence": "Confirmed",
+          "behavior": "Decrements the remaining-bit position and returns the indexed bit as 0 or 1. If the bit position is exhausted, reads the next global input byte, advances the source pointer, resets the index to 7 and returns the new byte's high bit.",
+          "unresolved": "The complete encoded data format is not shown by the reader alone."
+        }
+      ]
+    },
+    {
+      "subsystem": "save-storage",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_80023698_24298/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80023698_24298",
+          "alias": "write_controller_pak_record_and_compare",
+          "confidence": "Confirmed",
+          "behavior": "Copies a 12-byte record, computes its checksum, writes back 16 bytes of cache and calls the Controller Pak service with a 256-byte write request. After a successful write and readback, a differing record byte sets status 6. Notifies a status helper, stores the resulting status globally and returns it.",
+          "unresolved": "The gameplay data carried in the record and meaning of status 6 beyond mismatch here are not identified."
+        }
+      ]
+    },
+    {
+      "subsystem": "save-storage",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_800238D0_244D0/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_800238D0_244D0",
+          "alias": "scan_controller_pak_file_slots",
+          "confidence": "Confirmed",
+          "behavior": "Requests and records N64 Controller Pak file state for up to 16 slots. Returns and stores the first status equal to 2, 3 or 4; otherwise stores and returns zero.",
+          "unresolved": "Other return codes are recorded but not treated as terminal by this routine."
+        }
+      ]
+    },
+    {
+      "subsystem": "audio",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_80039F84_3AB84/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_80039F84_3AB84",
+          "alias": "restore_stored_pan_on_active_voices",
+          "confidence": "Confirmed",
+          "behavior": "When the pan-override flag is set, clears it and iterates 16 voice slots. For each in-use voice it sets bit 0 of its flags and passes the stored high-byte seven-bit pan value to the synth. Advances the global voice pointer while walking the slots.",
+          "unresolved": "The player-facing trigger for the override is unconfirmed."
+        }
+      ]
+    },
+    {
+      "subsystem": "audio",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_8003A060_3AC60/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_8003A060_3AC60",
+          "alias": "center_pan_on_active_voices",
+          "confidence": "Confirmed",
+          "behavior": "When the override flag is clear, sets it and iterates 16 voice slots. For each in-use voice sets bit 0 of its flags and sends pan 0x40 to the synth, updating the global current-voice pointer as it iterates.",
+          "unresolved": "No claim that an options-menu setting calls it without extra runtime evidence."
+        }
+      ]
+    },
+    {
+      "subsystem": "audio",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_8003A1E8_3ADE8/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_8003A1E8_3ADE8",
+          "alias": "zero_two_audio_control_fields",
+          "confidence": "Confirmed",
+          "behavior": "Writes zero to a global 16-bit field, then copies that zero to a global signed 8-bit field. No arguments or return value.",
+          "unresolved": "The semantic names of these two fields are unknown."
+        }
+      ]
+    },
+    {
+      "subsystem": "resource",
+      "evidence": [
+        "research/combined_held_mixed_20261213/sources/func_8003F038_3FC38/candidate.c",
+        "results/usa_combined_held_mixed_20261213_g2_20261213.json"
+      ],
+      "functions": [
+        {
+          "usa": "func_8003F038_3FC38",
+          "alias": "look_up_or_request_indexed_resource",
+          "confidence": "Confirmed",
+          "behavior": "Returns zero for input 256. For other inputs it looks up the signed table entry at input divided by two, requests it if the first lookup returns -1, and retries. Returns zero if the retry still returns -1; otherwise adds input times 1024 when the divided index is below four and returns the value.",
+          "unresolved": "The result may be an address or offset; the exact resource type and unused second argument are unresolved."
+        }
+      ]
     }
   ],
   "structures": [
