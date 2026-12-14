@@ -2,6 +2,88 @@
   "format": "goemon-semantic-annotations-v1",
   "groups": [
     {
+      "subsystem": "file43_object_updates",
+      "evidence": [
+        "results/usa_file43_usa_20261214_g2_20261213.json",
+        "research/file43_usa_20261214/usa-candidates.json",
+        "research/neighbor350_20261205/usa/func_0800072C_6F3C0C/candidate.c",
+        "research/exec_batch20_20261201/sources/usa/func_0800533C_6F881C/candidate.c",
+        "research/file43_usa_20261214/sources/func_080007F4_6F3CD4/candidate.c",
+        "research/combined_dec13_20261213/sources/japan_0/func_080007F4_6F8384/candidate.c",
+        "research/file43_usa_20261214/sources/func_08002CC0_6F61A0/candidate.c",
+        "research/combined_dec13_20261213/sources/japan_0/func_08002CBC_6FA84C/candidate.c",
+        "research/file43_usa_20261214/sources/func_08003038_6F6518/candidate.c",
+        "research/combined_dec13_20261213/sources/japan_0/func_08003034_6FABC4/candidate.c",
+        "research/file43_usa_20261214/sources/func_08003A14_6F6EF4/candidate.c",
+        "research/combined_dec13_20261213/sources/japan_0/func_08003A08_6FB598/candidate.c",
+        "research/file43_usa_20261214/sources/func_0800437C_6F785C/candidate.c",
+        "research/combined_dec13_20261213/sources/japan_0/func_08004370_6FBF00/candidate.c",
+        "research/file43_usa_20261214/sources/func_08004750_6F7C30/candidate.c",
+        "research/combined_dec13_20261213/sources/japan_0/func_08004744_6FC2D4/candidate.c",
+        "research/file43_usa_20261214/sources/func_080053E8_6F88C8/candidate.c",
+        "research/combined_dec13_20261213/sources/japan_0/func_080053D8_6FCF68/candidate.c",
+        "semantics/FILE43_CONTEXT_20261214.md"
+      ],
+      "functions": [
+        {
+          "usa": "func_080007F4_6F3CD4",
+          "japan_0": "func_080007F4_6F8384",
+          "confidence": "Confirmed",
+          "alias": "file43_angle_and_child_setup",
+          "behavior": "Advances a 10-bit angle. While an object float is negative, increments it and calls a helper; otherwise attempts six child allocations, initializes three randomized fields and a Y adjustment on success, sets a flag, and installs the next callback.",
+          "unresolved": "Likely an object transition with a visual effect. The exact children and effect are unknown."
+        },
+        {
+          "usa": "func_08002CC0_6F61A0",
+          "japan_0": "func_08002CBC_6FA84C",
+          "confidence": "Confirmed",
+          "alias": "file43_eight_variant_setup",
+          "behavior": "Selects from eight object presets, sets flags or a state byte and a uniform scale, then chooses one of two follow-up callbacks based on a separate object byte.",
+          "unresolved": "Likely object variant initialization. Variant and callback gameplay labels are unknown."
+        },
+        {
+          "usa": "func_08003038_6F6518",
+          "japan_0": "func_08003034_6FABC4",
+          "confidence": "Confirmed",
+          "alias": "file43_flag_gated_object_setup",
+          "behavior": "Sets variant-dependent state and scale. Variants 3 and 4 call an early-return helper if saved bank C flags 0x1C2 or 0x1C3 are set, respectively. Other paths install one of two callbacks; variant 4 can also store a tagged pointer.",
+          "unresolved": "Likely persistent-state-aware object initialization. The saved flags’ gameplay meanings and exact object remain unknown."
+        },
+        {
+          "usa": "func_08003A14_6F6EF4",
+          "japan_0": "func_08003A08_6FB598",
+          "confidence": "Confirmed",
+          "alias": "file43_variant_callback_selector",
+          "behavior": "Sets object flags, state, and two secondary scale fields, then chooses a callback by variant. Variant 3 takes different paths for saved bank C flag 0xA4 and sets flag bit 0x01000000 when that saved flag is clear.",
+          "unresolved": "Likely object or encounter setup; the scene and the meaning of 0xA4 are not established."
+        },
+        {
+          "usa": "func_0800437C_6F785C",
+          "japan_0": "func_08004370_6FBF00",
+          "confidence": "Confirmed",
+          "alias": "file43_five_presets_shared_callback",
+          "behavior": "For selectors 0–4 sets a numeric preset and a state byte, writes three equal scale fields, then installs one common callback. Out-of-range values skip the preset but still install the callback.",
+          "unresolved": "Likely configures five object appearances or behaviours. No game-facing variant names are established."
+        },
+        {
+          "usa": "func_08004750_6F7C30",
+          "japan_0": "func_08004744_6FC2D4",
+          "confidence": "Confirmed",
+          "alias": "file43_six_presets_alternate_callback",
+          "behavior": "For selectors 0–4 applies preset IDs 1, 4, 7, 10 and 13, state, and uniform scale. The sixth variant uses another setup call, a different flag word and halfword 0x1A2, and a separate callback.",
+          "unresolved": "Likely sibling object setup with a special final variant. Preset meanings remain unverified."
+        },
+        {
+          "usa": "func_080053E8_6F88C8",
+          "japan_0": "func_080053D8_6FCF68",
+          "confidence": "Confirmed",
+          "alias": "file43_sample_height_and_angles",
+          "behavior": "Samples the centre, Z minus four, and X plus four, all six units below input Y. On a centre hit it adds the centre result to Y and writes two wrapped angles from the sample differences; otherwise leaves those fields alone.",
+          "unresolved": "Likely alignment to a supporting surface. The exact object and surface material are unverified."
+        }
+      ]
+    },
+    {
       "subsystem": "player_movement",
       "evidence": ["research/ebi_slide9_20261126/README.md", "research/ebi_slide9_20261126/usa-candidates.json", "research/ebi_slide9_20261126/japan_0-candidates.json", "research/pending_isolated233_20261120/sources/iso233_240.c", "research/usa_mini_selector_20261123/mini_selector.c"],
       "functions": [
