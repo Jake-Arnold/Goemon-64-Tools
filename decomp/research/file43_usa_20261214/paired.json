@@ -1,0 +1,12 @@
+{
+  "base": "24aca9afa97c9dea510d6256308c40a611954f62",
+  "namespace": "file43_usa_20261214",
+  "regions": {
+    "usa": {
+      "count": 7,
+      "elf": "fc96addff64e6469f3fb9fd66d8faa48dcbe3f2cdeccef37636168125da9c240",
+      "objects": "024b57ede9168837c691facaba94fc8cd9256c69cb1c3396bd9201ec58fa1def",
+      "report": "ff59876befb6a8d5b9cf9344ae3bfea2af78ce0420c9991ea38047cd6b3eddd0"
+    }
+  }
+}

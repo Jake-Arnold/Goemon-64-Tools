@@ -22,8 +22,10 @@ from decomp.research.combined_dec13_20261213 import scope as combined_dec13
 from decomp.research.combined_held_diag_20261213 import scope as held_diag
 from decomp.research.combined_held_mixed_20261213 import scope as held_mixed
 
+from decomp.research.file43_usa_20261214 import scope as file43
+
 PROFILES = {sweep511.NS: sweep511, cloud_sweep.NS: cloud_sweep, wave4.NS: wave4,
-            combined_dec13.NS: combined_dec13, held_diag.NS: held_diag, held_mixed.NS: held_mixed}
+            combined_dec13.NS: combined_dec13, held_diag.NS: held_diag, held_mixed.NS: held_mixed, file43.NS: file43}
 PARENTS = (
     "manifest.json",
     "regions/japan_0.json",

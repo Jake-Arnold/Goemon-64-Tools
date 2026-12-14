@@ -1,0 +1,1350 @@
+[
+  {
+    "active_owner": "asm/usa/neighbor350_085_tail.s",
+    "asm": true,
+    "code_sha256": "992403d0e822abc363d32b034f327a0a0ace3ad44835b1c0bc0f4dc828a13de7",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_080007F4_6F8384",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/file43_usa_20261214/sources/func_080007F4_6F3CD4",
+    "intake_origin": "USA original File 43; adapted names from published Japan C",
+    "key": "japan_0:6F8384",
+    "name": "func_080007F4_6F3CD4",
+    "named_text_relocs": [
+      [
+        64,
+        5,
+        "func_8021804C_5D351C"
+      ],
+      [
+        96,
+        6,
+        "func_8021804C_5D351C"
+      ],
+      [
+        116,
+        5,
+        "D_08007B88_6FB068"
+      ],
+      [
+        120,
+        6,
+        "D_08007B88_6FB068"
+      ],
+      [
+        128,
+        5,
+        "func_80219E40_5D5310"
+      ],
+      [
+        136,
+        6,
+        "func_80219E40_5D5310"
+      ],
+      [
+        188,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        208,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        240,
+        5,
+        "func_802192B4_5D4784"
+      ],
+      [
+        244,
+        6,
+        "func_802192B4_5D4784"
+      ],
+      [
+        396,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        404,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        408,
+        5,
+        "func_080009D8_6F3EB8"
+      ],
+      [
+        420,
+        6,
+        "func_080009D8_6F3EB8"
+      ]
+    ],
+    "negative_first_byte": 71,
+    "negative_reason": "Changed expression literal 0x40 to 0x44 at C line 41.",
+    "negative_sha256": "40eb21e034b9c4a05aeaa691d6a64e72e53b0a28602df8b90ea956d18dcf34ec",
+    "negative_source": "sources/func_080007F4_6F3CD4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 484,
+    "owner": "file_43.s",
+    "primary": true,
+    "raw_sha256": "391dfbef386e83986e3d47accb19a08808178eef18a2ac530355f101604d4935",
+    "region": "usa",
+    "relocation_count": 14,
+    "rom_offset": 7290068,
+    "section": ".text",
+    "source": "sources/func_080007F4_6F3CD4/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "2bf93f29ae23202b0bad3a21027cb8fceb39b2da6ca9ed6c673f4a81068f80f9",
+    "vma": 134219764
+  },
+  {
+    "active_owner": "asm/usa/neighbor122_065_000.s",
+    "asm": true,
+    "code_sha256": "c833c220349bcffe9b575b6c6d07517728b7a320d2e59efd6cb58dbcab92bbe0",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_08002CBC_6FA84C",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/file43_usa_20261214/sources/func_08002CC0_6F61A0",
+    "intake_origin": "USA original File 43; adapted names from published Japan C",
+    "key": "japan_0:6FA84C",
+    "name": "func_08002CC0_6F61A0",
+    "named_text_relocs": [
+      [
+        56,
+        5,
+        "D_08007C24_6FB104"
+      ],
+      [
+        60,
+        6,
+        "D_08007C24_6FB104"
+      ],
+      [
+        64,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        68,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        120,
+        5,
+        "D_08007C28_6FB108"
+      ],
+      [
+        124,
+        6,
+        "D_08007C28_6FB108"
+      ],
+      [
+        128,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        132,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        184,
+        5,
+        "D_08007C2C_6FB10C"
+      ],
+      [
+        188,
+        6,
+        "D_08007C2C_6FB10C"
+      ],
+      [
+        192,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        196,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        252,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        256,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        280,
+        5,
+        "D_08007C30_6FB110"
+      ],
+      [
+        284,
+        6,
+        "D_08007C30_6FB110"
+      ],
+      [
+        324,
+        5,
+        "D_08007C34_6FB114"
+      ],
+      [
+        328,
+        6,
+        "D_08007C34_6FB114"
+      ],
+      [
+        332,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        336,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        388,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        392,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        460,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        464,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        488,
+        5,
+        "D_08007C38_6FB118"
+      ],
+      [
+        492,
+        6,
+        "D_08007C38_6FB118"
+      ],
+      [
+        536,
+        5,
+        "D_08007C3C_6FB11C"
+      ],
+      [
+        540,
+        6,
+        "D_08007C3C_6FB11C"
+      ],
+      [
+        544,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        548,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        596,
+        5,
+        "func_08002F60_6F6440"
+      ],
+      [
+        604,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        608,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        612,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        616,
+        5,
+        "func_080022F0_6F57D0"
+      ],
+      [
+        624,
+        6,
+        "func_080022F0_6F57D0"
+      ],
+      [
+        636,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        644,
+        6,
+        "func_08002F60_6F6440"
+      ]
+    ],
+    "negative_first_byte": 23,
+    "negative_reason": "Changed expression literal 0xD0 to 0xd4 at C line 40.",
+    "negative_sha256": "a7b47c337a92f3756a6ffe643acb9026fba9b0672b02a1493ec4c987a6b8fb3d",
+    "negative_source": "sources/func_08002CC0_6F61A0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 672,
+    "owner": "file_43.s",
+    "primary": true,
+    "raw_sha256": "328444732f5267c2799bb5cf012e4a108338b3532501e34e1d91b8c41dcfb430",
+    "region": "usa",
+    "relocation_count": 38,
+    "rom_offset": 7299488,
+    "section": ".text",
+    "source": "sources/func_08002CC0_6F61A0/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "0e6fe60ac351db2c48022d96970578b5be694237bb8bdc674de2affde58ba1ee",
+    "vma": 134229184
+  },
+  {
+    "active_owner": "asm/usa/neighbor122_065_tail.s",
+    "asm": true,
+    "code_sha256": "8f752fd9f0a52bf48b70c4ac6d1f1f9e1322b545299f48abdfe030f2a7ef4f63",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_08003034_6FABC4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/file43_usa_20261214/sources/func_08003038_6F6518",
+    "intake_origin": "USA original File 43; adapted names from published Japan C",
+    "key": "japan_0:6FABC4",
+    "name": "func_08003038_6F6518",
+    "named_text_relocs": [
+      [
+        52,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        60,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        112,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        124,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        160,
+        5,
+        "D_08007C40_6FB120"
+      ],
+      [
+        164,
+        6,
+        "D_08007C40_6FB120"
+      ],
+      [
+        176,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        180,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        184,
+        5,
+        "func_08003410_6F68F0"
+      ],
+      [
+        188,
+        6,
+        "func_08003410_6F68F0"
+      ],
+      [
+        228,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        232,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        284,
+        5,
+        "func_800240DC_24CDC"
+      ],
+      [
+        288,
+        6,
+        "func_800240DC_24CDC"
+      ],
+      [
+        308,
+        5,
+        "func_80034ED4_35AD4"
+      ],
+      [
+        312,
+        6,
+        "func_80034ED4_35AD4"
+      ],
+      [
+        332,
+        5,
+        "func_80216DF8_5D22C8"
+      ],
+      [
+        336,
+        6,
+        "func_80216DF8_5D22C8"
+      ],
+      [
+        356,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        364,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        368,
+        5,
+        "func_08003410_6F68F0"
+      ],
+      [
+        380,
+        6,
+        "func_08003410_6F68F0"
+      ],
+      [
+        384,
+        5,
+        "D_08007C44_6FB124"
+      ],
+      [
+        388,
+        6,
+        "D_08007C44_6FB124"
+      ],
+      [
+        416,
+        5,
+        "func_080032C0_6F67A0"
+      ],
+      [
+        420,
+        5,
+        "func_800240DC_24CDC"
+      ],
+      [
+        424,
+        6,
+        "func_800240DC_24CDC"
+      ],
+      [
+        440,
+        5,
+        "D_80237B58_5F3028"
+      ],
+      [
+        444,
+        5,
+        "func_80034ED4_35AD4"
+      ],
+      [
+        448,
+        6,
+        "func_80034ED4_35AD4"
+      ],
+      [
+        468,
+        6,
+        "D_80237B58_5F3028"
+      ],
+      [
+        484,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        500,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        536,
+        5,
+        "D_08007C48_6FB128"
+      ],
+      [
+        540,
+        6,
+        "D_08007C48_6FB128"
+      ],
+      [
+        552,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        556,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        560,
+        5,
+        "func_08003410_6F68F0"
+      ],
+      [
+        564,
+        6,
+        "func_08003410_6F68F0"
+      ],
+      [
+        592,
+        5,
+        "D_08007C4C_6FB12C"
+      ],
+      [
+        596,
+        6,
+        "D_08007C4C_6FB12C"
+      ],
+      [
+        600,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        604,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        608,
+        6,
+        "func_080032C0_6F67A0"
+      ]
+    ],
+    "negative_first_byte": 19,
+    "negative_reason": "Changed expression literal 0xD0 to 0xd4 at C line 43.",
+    "negative_sha256": "7d7d0c13e8dcacb776d3ab733e0286ffc4f9512d920d41891144ae71cd84bc9c",
+    "negative_source": "sources/func_08003038_6F6518/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 648,
+    "owner": "file_43.s",
+    "primary": true,
+    "raw_sha256": "ab1f4c82a8c78f3fa43f40824083740e685cfa7dad51be64527ab2238a8efa2e",
+    "region": "usa",
+    "relocation_count": 44,
+    "rom_offset": 7300376,
+    "section": ".text",
+    "source": "sources/func_08003038_6F6518/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "30b2607bf0aa1b25bd0e5c698fbce36e5b718e8e1ac8443d2f622e5027706667",
+    "vma": 134230072
+  },
+  {
+    "active_owner": "asm/usa/exb012_035_000.s",
+    "asm": true,
+    "code_sha256": "4653331c8b66730957ca08d334ddfa8be7c4d2ee0017f01704eae8b1c7f8d3f6",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_08003A08_6FB598",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/file43_usa_20261214/sources/func_08003A14_6F6EF4",
+    "intake_origin": "USA original File 43; adapted names from published Japan C",
+    "key": "japan_0:6FB598",
+    "name": "func_08003A14_6F6EF4",
+    "named_text_relocs": [
+      [
+        32,
+        5,
+        "D_08007C60_6FB140"
+      ],
+      [
+        36,
+        6,
+        "D_08007C60_6FB140"
+      ],
+      [
+        40,
+        5,
+        "D_08007C64_6FB144"
+      ],
+      [
+        52,
+        6,
+        "D_08007C64_6FB144"
+      ],
+      [
+        96,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        100,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        124,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        128,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        132,
+        5,
+        "func_08003C90_6F7170"
+      ],
+      [
+        140,
+        6,
+        "func_08003C90_6F7170"
+      ],
+      [
+        164,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        168,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        192,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        196,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        200,
+        5,
+        "func_08003CC8_6F71A8"
+      ],
+      [
+        208,
+        6,
+        "func_08003CC8_6F71A8"
+      ],
+      [
+        232,
+        5,
+        "func_800240DC_24CDC"
+      ],
+      [
+        236,
+        6,
+        "func_800240DC_24CDC"
+      ],
+      [
+        256,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        260,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        288,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        292,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        296,
+        5,
+        "func_08003F54_6F7434"
+      ],
+      [
+        304,
+        6,
+        "func_08003F54_6F7434"
+      ],
+      [
+        320,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        324,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        368,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        372,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        376,
+        5,
+        "func_08003DC8_6F72A8"
+      ],
+      [
+        392,
+        6,
+        "func_08003DC8_6F72A8"
+      ],
+      [
+        404,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        408,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        432,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        436,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        440,
+        5,
+        "func_08003BEC_6F70CC"
+      ],
+      [
+        448,
+        6,
+        "func_08003BEC_6F70CC"
+      ]
+    ],
+    "negative_first_byte": 23,
+    "negative_reason": "Changed expression literal 2 to 3 at C line 39.",
+    "negative_sha256": "a39f98987bdb9bbd1c3a50546b0408894c5de260ccd22189d914c9272fc2aaba",
+    "negative_source": "sources/func_08003A14_6F6EF4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 472,
+    "owner": "file_43.s",
+    "primary": true,
+    "raw_sha256": "0a2eb26b478119d528db4ce1e948ca176b9a48048cc3baf2805f3911ab1a94d7",
+    "region": "usa",
+    "relocation_count": 36,
+    "rom_offset": 7302900,
+    "section": ".text",
+    "source": "sources/func_08003A14_6F6EF4/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "2b71787a73cd356532d59bba43d439ffddfe32553675f2a92b34c61c4c65ce90",
+    "vma": 134232596
+  },
+  {
+    "active_owner": "asm/usa/neighbor350_171_000.s",
+    "asm": true,
+    "code_sha256": "0df3f34ba7b4e5ce43d45bbef25563d2b540feccdcbd3c54a671a0baf8fb902e",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_08004370_6FBF00",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/file43_usa_20261214/sources/func_0800437C_6F785C",
+    "intake_origin": "USA original File 43; adapted names from published Japan C",
+    "key": "japan_0:6FBF00",
+    "name": "func_0800437C_6F785C",
+    "named_text_relocs": [
+      [
+        56,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        60,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        84,
+        5,
+        "D_08007C70_6FB150"
+      ],
+      [
+        88,
+        6,
+        "D_08007C70_6FB150"
+      ],
+      [
+        124,
+        5,
+        "D_08007C74_6FB154"
+      ],
+      [
+        128,
+        6,
+        "D_08007C74_6FB154"
+      ],
+      [
+        132,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        136,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        192,
+        5,
+        "D_08007C78_6FB158"
+      ],
+      [
+        196,
+        6,
+        "D_08007C78_6FB158"
+      ],
+      [
+        200,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        204,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        260,
+        5,
+        "D_08007C7C_6FB15C"
+      ],
+      [
+        264,
+        6,
+        "D_08007C7C_6FB15C"
+      ],
+      [
+        268,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        272,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        328,
+        5,
+        "D_08007C80_6FB160"
+      ],
+      [
+        332,
+        6,
+        "D_08007C80_6FB160"
+      ],
+      [
+        336,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        340,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        380,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        384,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        388,
+        5,
+        "func_08004524_6F7A04"
+      ],
+      [
+        396,
+        6,
+        "func_08004524_6F7A04"
+      ]
+    ],
+    "negative_first_byte": 23,
+    "negative_reason": "Changed expression literal 0xD0 to 0xd4 at C line 36.",
+    "negative_sha256": "88f9e70ff295693f641b4c8f64fc15e9c344421bb26ae79eeecdee20cedad8cc",
+    "negative_source": "sources/func_0800437C_6F785C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 424,
+    "owner": "file_43.s",
+    "primary": true,
+    "raw_sha256": "5dd188905349ebeea71c2ddf14ed698d3f7d8d0d115d10f05d231795453dbea5",
+    "region": "usa",
+    "relocation_count": 24,
+    "rom_offset": 7305308,
+    "section": ".text",
+    "source": "sources/func_0800437C_6F785C/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "c1cefb276e31843f6c371d19e8070f2dcae33c0e7d5a704264529126780a4b23",
+    "vma": 134235004
+  },
+  {
+    "active_owner": "asm/usa/neighbor34_020_000.s",
+    "asm": true,
+    "code_sha256": "fbd8aeb8b8e751914faa0f289639e0efac88d1f62ed8e7bc3a0c702546a30361",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_08004744_6FC2D4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/file43_usa_20261214/sources/func_08004750_6F7C30",
+    "intake_origin": "USA original File 43; adapted names from published Japan C",
+    "key": "japan_0:6FC2D4",
+    "name": "func_08004750_6F7C30",
+    "named_text_relocs": [
+      [
+        52,
+        5,
+        "D_08007C94_6FB174"
+      ],
+      [
+        56,
+        6,
+        "D_08007C94_6FB174"
+      ],
+      [
+        60,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        64,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        84,
+        5,
+        "D_08007C98_6FB178"
+      ],
+      [
+        88,
+        6,
+        "D_08007C98_6FB178"
+      ],
+      [
+        124,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        128,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        152,
+        5,
+        "D_08007C9C_6FB17C"
+      ],
+      [
+        156,
+        6,
+        "D_08007C9C_6FB17C"
+      ],
+      [
+        196,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        200,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        224,
+        5,
+        "D_08007CA0_6FB180"
+      ],
+      [
+        228,
+        6,
+        "D_08007CA0_6FB180"
+      ],
+      [
+        268,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        272,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        296,
+        5,
+        "D_08007CA4_6FB184"
+      ],
+      [
+        300,
+        6,
+        "D_08007CA4_6FB184"
+      ],
+      [
+        340,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        344,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        368,
+        5,
+        "D_08007CA8_6FB188"
+      ],
+      [
+        372,
+        6,
+        "D_08007CA8_6FB188"
+      ],
+      [
+        416,
+        5,
+        "func_80216DF8_5D22C8"
+      ],
+      [
+        424,
+        6,
+        "func_80216DF8_5D22C8"
+      ],
+      [
+        448,
+        5,
+        "D_08007CAC_6FB18C"
+      ],
+      [
+        452,
+        6,
+        "D_08007CAC_6FB18C"
+      ],
+      [
+        460,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        464,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        468,
+        5,
+        "func_08004A74_6F7F54"
+      ],
+      [
+        472,
+        6,
+        "func_08004A74_6F7F54"
+      ],
+      [
+        500,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        504,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        508,
+        5,
+        "func_0800496C_6F7E4C"
+      ],
+      [
+        516,
+        6,
+        "func_0800496C_6F7E4C"
+      ]
+    ],
+    "negative_first_byte": 19,
+    "negative_reason": "Changed expression literal 0xD0 to 0xd4 at C line 41.",
+    "negative_sha256": "705c5a4b034b71796723836aa74bd5cc2fb5f443020d3ce52acc85a9e6d1dad8",
+    "negative_source": "sources/func_08004750_6F7C30/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 540,
+    "owner": "file_43.s",
+    "primary": true,
+    "raw_sha256": "09cfab5d6873cb7c83c383ebd5c02e04438d87abf0d05d3cc7819e744582d75d",
+    "region": "usa",
+    "relocation_count": 34,
+    "rom_offset": 7306288,
+    "section": ".text",
+    "source": "sources/func_08004750_6F7C30/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "4315082a58fb6bb8b1299de6398623528442e69362f6d2f33820fd1eb483f70e",
+    "vma": 134235984
+  },
+  {
+    "active_owner": "asm/usa/exb020_048_tail.s",
+    "asm": true,
+    "code_sha256": "eddffed93875f43b0a279d01e549218229d6e2c1e870d732b03b94eac12be9fa",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_080053D8_6FCF68",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/file43_usa_20261214/sources/func_080053E8_6F88C8",
+    "intake_origin": "USA original File 43; adapted names from published Japan C",
+    "key": "japan_0:6FCF68",
+    "name": "func_080053E8_6F88C8",
+    "named_text_relocs": [
+      [
+        32,
+        5,
+        "func_80032850_33450"
+      ],
+      [
+        36,
+        6,
+        "func_80032850_33450"
+      ],
+      [
+        212,
+        5,
+        "func_8021ADD0_5D62A0"
+      ],
+      [
+        220,
+        6,
+        "func_8021ADD0_5D62A0"
+      ]
+    ],
+    "negative_first_byte": 47,
+    "negative_reason": "Changed expression literal 0x10 to 0x14 at C line 28.",
+    "negative_sha256": "edf3528bb5909d3aeaef37a52cc3cb904a09d037ce59d6507c209c34453da6b7",
+    "negative_source": "sources/func_080053E8_6F88C8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 324,
+    "owner": "file_43.s",
+    "primary": true,
+    "raw_sha256": "4b22cf12256f2a673f0965a525aa5c01527a08a96466d19fc65113acebb5ec88",
+    "region": "usa",
+    "relocation_count": 4,
+    "rom_offset": 7309512,
+    "section": ".text",
+    "source": "sources/func_080053E8_6F88C8/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "363f25ac2a7413e582df3655b6b646d8d4c9a5c9a79106873b2f2a64f45ab778",
+    "vma": 134239208
+  }
+]

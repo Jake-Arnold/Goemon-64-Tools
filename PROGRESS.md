@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 14 December 2026: seven USA File 43 matching C functions
+
+The [USA File 43 batch](decomp/research/file43_usa_20261214/README.md) adds
+seven source matches (3,564 original bytes) from published Japan-0 donor
+counterparts. Identical independent USA proofs preserve the original retail
+and expanded ROMs and all 82,106 named relocations. Other functions in the
+shared ASM owner are retained. Expected USA totals are **5,604 C /
+744,664 B / 1,759 ASM**; Japan-0 remains unchanged. Hosted ROM-free regression
+and exact source archive verification remain publication gates.
+
 ## 13 December 2026: mixed-owner held USA follow-up
 
 The [whole-owner follow-up](decomp/research/combined_held_mixed_20261213/README.md)
