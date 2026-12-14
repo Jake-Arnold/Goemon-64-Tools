@@ -1,0 +1,2323 @@
+[
+  {
+    "active_marker": "asm/usa/nonmatchings/float_state/func_80006B44_7744.s",
+    "active_owner": "src/float_state.c",
+    "active_owner_sha256": "2ac652d7af8475af82c8b71b26209c012d0f3056c3847325932f9c66d6b4a42b",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "f3c812c09c4c4edd635eb3d47e081fe7ab07be3d0461bf4b2cfdddcd712b25fa",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "eb539688325407b3340d166e43c7f90737bfae45850aa92aaea43fdf206db105",
+      "lane": null,
+      "name": "func_800069F4_75F4",
+      "original_bytes": 180,
+      "region": "japan_0",
+      "rom_offset": 30196,
+      "vma": 2147510772
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": "func_80006BF8_77F8",
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "eb539688325407b3340d166e43c7f90737bfae45850aa92aaea43fdf206db105",
+      "lane": null,
+      "name": "func_800069F4_75F4",
+      "original_bytes": 180,
+      "region": "japan_0",
+      "rom_offset": 30196,
+      "vma": 2147510772
+    },
+    "key": "usa:7744",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        32,
+        5,
+        "D_8005B230_5BE30"
+      ],
+      [
+        52,
+        6,
+        "D_8005B230_5BE30"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_80006B44_7744",
+    "named_text_relocs": [
+      [
+        32,
+        5,
+        "D_8005B230_5BE30"
+      ],
+      [
+        52,
+        6,
+        "D_8005B230_5BE30"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 127,
+    "negative_reason": "Changed body expression:  + 40); to  + 41);",
+    "negative_sha256": "9dcb5a75242362a5c0cc2ddc85b23a0ef78e5e68fa4fe78a3b565b9668166e51",
+    "negative_source": "sources/func_80006B44_7744/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 180,
+    "owner": "6F50.s",
+    "owner_boundaries": {
+      "active_source_sha256": "2ac652d7af8475af82c8b71b26209c012d0f3056c3847325932f9c66d6b4a42b",
+      "following": [
+        1992,
+        "func_80006BF8_77F8",
+        504
+      ],
+      "offset": 1812,
+      "owner_funcs": 6,
+      "previous": [
+        1292,
+        "func_8000693C_753C",
+        520
+      ]
+    },
+    "owner_count": 5,
+    "owner_index": 3,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_8000693C_753C",
+    "primary": true,
+    "priority": "",
+    "provenance": "gfx typed stride",
+    "raw_sha256": "23d8a18b955d95797510f94613c53f2b51aedd9e7d4dccd36ccd29c844b89825",
+    "region": "usa",
+    "relocation_count": 2,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 30532,
+    "section": "mixed",
+    "source": "sources/func_80006B44_7744/candidate.c",
+    "source_sha256": "3e3c2e1003695c670d4daa0b0c68788a9280704fd33340e6f0cd427885937c83",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147511108,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/scheduler_queue/func_80007160_7D60.s",
+    "active_owner": "src/scheduler_queue.c",
+    "active_owner_sha256": "4fc57d559824dc05ce75ed0c997d17bd5b20973ccd8b0cf87e6e64a8b8173312",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "7aa677204c6a77ba9160f9b0cea482ceecb46376f6178d59e0a3e977a006bc0a",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": false,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "already canonical",
+      "code_sha256": "8f9fefb8fca4f3b9d3c5cbee41122fe5183e3f44a53a1dd4c6d199d9fdd54073",
+      "lane": null,
+      "name": "func_80007010_7C10",
+      "original_bytes": 164,
+      "region": "japan_0",
+      "rom_offset": 31760,
+      "vma": 2147512336
+    },
+    "donor_sha256": "ef8b8660dd92e09749e6905a62a43397791c33e5e59ba787b69a2aff909f791d",
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": null,
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": false,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "already canonical",
+      "code_sha256": "8f9fefb8fca4f3b9d3c5cbee41122fe5183e3f44a53a1dd4c6d199d9fdd54073",
+      "lane": null,
+      "name": "func_80007010_7C10",
+      "original_bytes": 164,
+      "region": "japan_0",
+      "rom_offset": 31760,
+      "vma": 2147512336
+    },
+    "key": "usa:7D60",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        20,
+        5,
+        "D_80167854_168454"
+      ],
+      [
+        24,
+        6,
+        "D_80167854_168454"
+      ],
+      [
+        52,
+        4,
+        "func_80007634_8234"
+      ],
+      [
+        96,
+        4,
+        "func_800077B8_83B8"
+      ],
+      [
+        112,
+        5,
+        "D_80167858_168458"
+      ],
+      [
+        124,
+        6,
+        "D_80167858_168458"
+      ],
+      [
+        140,
+        4,
+        "func_8000769C_829C"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_80007160_7D60",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_80167854_168454"
+      ],
+      [
+        24,
+        6,
+        "D_80167854_168454"
+      ],
+      [
+        52,
+        4,
+        "func_80007634_8234"
+      ],
+      [
+        96,
+        4,
+        "func_800077B8_83B8"
+      ],
+      [
+        112,
+        5,
+        "D_80167858_168458"
+      ],
+      [
+        124,
+        6,
+        "D_80167858_168458"
+      ],
+      [
+        140,
+        4,
+        "func_8000769C_829C"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 31,
+    "negative_reason": "Changed body expression:  + 1); to  + 2);",
+    "negative_sha256": "dd8db57bc99a203d33ff1967805f5922c5fb10f2c920bf2db7862a4a35c5ee1a",
+    "negative_source": "sources/func_80007160_7D60/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 164,
+    "owner": "79F0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "4fc57d559824dc05ce75ed0c997d17bd5b20973ccd8b0cf87e6e64a8b8173312",
+      "following": null,
+      "offset": 316,
+      "owner_funcs": 3,
+      "previous": [
+        8,
+        "func_8000702C_7C2C",
+        308
+      ]
+    },
+    "owner_count": 2,
+    "owner_index": 1,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_8000702C_7C2C",
+    "primary": true,
+    "priority": "",
+    "provenance": "JP donor src/cloud_sweep_20261213/func_80007010_7C10.c",
+    "raw_sha256": "7ffd490d3f87bb32e69ec98599f50446f98f830d6867e95422a0eae0c5145aca",
+    "region": "usa",
+    "relocation_count": 7,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 32096,
+    "section": "mixed",
+    "source": "sources/func_80007160_7D60/candidate.c",
+    "source_sha256": "0aa21c9a08c421b0bbcf526965ab4686218ab4007e2e78d9819b17b2440678fa",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147512672,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/dialogue_window/func_8000C260_CE60.s",
+    "active_owner": "src/dialogue_window.c",
+    "active_owner_sha256": "4748d0cfa1fa5e612bfaa708848b9feb15d3406dfc80e8b4a2f3be31fac12b96",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "91fdf1be4256e2d7d8ce57fa48b8ab06fbce661a6001cc3661eba62257c718f6",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "ce4f73196eb794c2797d2e846edda293084e16faf19d10aaf84a2ca365db0b4c",
+      "lane": null,
+      "name": "func_8000BF48_CB48",
+      "original_bytes": 180,
+      "region": "japan_0",
+      "rom_offset": 52040,
+      "vma": 2147532616
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": "func_8000C6A8_D2A8",
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "ce4f73196eb794c2797d2e846edda293084e16faf19d10aaf84a2ca365db0b4c",
+      "lane": null,
+      "name": "func_8000BF48_CB48",
+      "original_bytes": 180,
+      "region": "japan_0",
+      "rom_offset": 52040,
+      "vma": 2147532616
+    },
+    "key": "usa:CE60",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        4,
+        5,
+        "D_80167C48_168848"
+      ],
+      [
+        12,
+        6,
+        "D_80167C48_168848"
+      ],
+      [
+        44,
+        5,
+        "D_80167C54_168854"
+      ],
+      [
+        48,
+        6,
+        "D_80167C54_168854"
+      ],
+      [
+        156,
+        4,
+        "func_8000C6A8_D2A8"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_8000C260_CE60",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_80167C48_168848"
+      ],
+      [
+        12,
+        6,
+        "D_80167C48_168848"
+      ],
+      [
+        44,
+        5,
+        "D_80167C54_168854"
+      ],
+      [
+        48,
+        6,
+        "D_80167C54_168854"
+      ],
+      [
+        156,
+        4,
+        "func_8000C6A8_D2A8"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 115,
+    "negative_reason": "Changed body expression: 1ULL to 2ULL",
+    "negative_sha256": "735a370c0a9ef76c661775bea7e822bf2623ede0c86741c6c83ddb39a4db9f22",
+    "negative_source": "sources/func_8000C260_CE60/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 180,
+    "owner": "C4F0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "4748d0cfa1fa5e612bfaa708848b9feb15d3406dfc80e8b4a2f3be31fac12b96",
+      "following": [
+        2596,
+        "func_8000C314_CF14",
+        140
+      ],
+      "offset": 2416,
+      "owner_funcs": 30,
+      "previous": [
+        0,
+        "func_8000B8F0_C4F0",
+        2416
+      ]
+    },
+    "owner_count": 8,
+    "owner_index": 1,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_8000B8F0_C4F0",
+    "primary": true,
+    "priority": "",
+    "provenance": "dialogue argument recovery",
+    "raw_sha256": "3a036c59a3bf8351c9faf18ae5ad280cc57ac5271338709b480bdfc0af46bcbc",
+    "region": "usa",
+    "relocation_count": 5,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 52832,
+    "section": "mixed",
+    "source": "sources/func_8000C260_CE60/candidate.c",
+    "source_sha256": "6c560a4e933aca51b8ad331793ea0b3ce25df65ee95ee7dc5f6801953efc5a55",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147533408,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/dialogue_window/func_8000C878_D478.s",
+    "active_owner": "src/dialogue_window.c",
+    "active_owner_sha256": "4748d0cfa1fa5e612bfaa708848b9feb15d3406dfc80e8b4a2f3be31fac12b96",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "edfaa7e7f0c008892e40873a32093157b18d09a73807aa57bb7c2c19c7193110",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "e17fad518d89f353a245ca8ff15971c67be8a4c3e7e7384e44a1666e623fd81b",
+      "lane": null,
+      "name": "func_8000C5A8_D1A8",
+      "original_bytes": 88,
+      "region": "japan_0",
+      "rom_offset": 53672,
+      "vma": 2147534248
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": "func_8000C904_D504",
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "e17fad518d89f353a245ca8ff15971c67be8a4c3e7e7384e44a1666e623fd81b",
+      "lane": null,
+      "name": "func_8000C5A8_D1A8",
+      "original_bytes": 88,
+      "region": "japan_0",
+      "rom_offset": 53672,
+      "vma": 2147534248
+    },
+    "key": "usa:D478",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        0,
+        5,
+        "D_80167C48_168848"
+      ],
+      [
+        4,
+        6,
+        "D_80167C48_168848"
+      ],
+      [
+        36,
+        5,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        40,
+        6,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        56,
+        4,
+        "func_80014B74_15774"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_8000C878_D478",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_80167C48_168848"
+      ],
+      [
+        4,
+        6,
+        "D_80167C48_168848"
+      ],
+      [
+        36,
+        5,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        40,
+        6,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        56,
+        4,
+        "func_80014B74_15774"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 51,
+    "negative_reason": "Changed body expression: 0xC7FA4 to 0xC7FA8",
+    "negative_sha256": "ad09ced5faa9241c583f9a07a996c58c99b0651a418075e69afbeedf15188628",
+    "negative_source": "sources/func_8000C878_D478/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 88,
+    "owner": "C4F0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "4748d0cfa1fa5e612bfaa708848b9feb15d3406dfc80e8b4a2f3be31fac12b96",
+      "following": [
+        4064,
+        "func_8000C8D0_D4D0",
+        52
+      ],
+      "offset": 3976,
+      "owner_funcs": 30,
+      "previous": [
+        3912,
+        "func_8000C838_D438",
+        64
+      ]
+    },
+    "owner_count": 8,
+    "owner_index": 3,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_8000C6A8_D2A8",
+    "primary": true,
+    "priority": "",
+    "provenance": "direct slot conversion",
+    "raw_sha256": "16425bef1ddb15047512ea22d9efc0bac3ba3c83fa82dfa496d2a9624551a82f",
+    "region": "usa",
+    "relocation_count": 5,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 54392,
+    "section": "mixed",
+    "source": "sources/func_8000C878_D478/candidate.c",
+    "source_sha256": "71deaa93df55f28dabc0deb3dbd9f54bf3ef9ab4b9a91f7be7bb6a037be25a37",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147534968,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_owner": "src/wave_uty.c",
+    "active_owner_sha256": "b48d1efed7f22d9f51c9e0eea63f47eb1e50039ee6b7642d2b499ddc63c6a260",
+    "checks": {
+      "control": "compiled changed C, rejected by original text",
+      "data": "no owned rodata, tables or initialized data emitted by candidate; external targets left in place",
+      "linked_at_original_vma": "pass",
+      "named_relocations": "pass",
+      "original_asm": "pass",
+      "owner": "identified; full-owner replay and inventory pending",
+      "raw_text": "pass"
+    },
+    "code_sha256": "ff3c2c12bfbdfa141a84bd987113e40ad56401e3526a96a2968eaa602107791c",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "donor_sha256": "f773fc15826d97bd26f58beeea13602d92cb56201c1daf5437448a580601d1af",
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": null,
+    "frozen_base": "16bde6419bab518607e82e25a0efee89a0674005",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "classification": "already canonical",
+      "code_sha256": "4d287951c70bf122b6c17443e60ca3268cae816fb6d4634599376b32e49564da",
+      "lane": null,
+      "name": "func_80013534_14134",
+      "original_bytes": 128,
+      "region": "japan_0",
+      "rom_offset": 82228,
+      "vma": 2147562804
+    },
+    "key": "usa:145A4",
+    "lane": "usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        20,
+        5,
+        "D_80167FC0_168BC0"
+      ],
+      [
+        32,
+        6,
+        "D_80167FC0_168BC0"
+      ],
+      [
+        60,
+        5,
+        "D_80167FC0_168BC0"
+      ],
+      [
+        68,
+        6,
+        "D_80167FC0_168BC0"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_800139A4_145A4",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_80167FC0_168BC0"
+      ],
+      [
+        32,
+        6,
+        "D_80167FC0_168BC0"
+      ],
+      [
+        60,
+        5,
+        "D_80167FC0_168BC0"
+      ],
+      [
+        68,
+        6,
+        "D_80167FC0_168BC0"
+      ]
+    ],
+    "negative_first_byte": 45,
+    "negative_reason": "Changed body integer literal 48 by one.",
+    "negative_sha256": "d468bbef9eb5a25e63627c4dd1c8a3f318862e5368c4f2dcbfed1f697ee3a59a",
+    "negative_source": "sources/func_800139A4_145A4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 128,
+    "owner": "nonmatchings/wave_uty/func_800139A4_145A4.s",
+    "owner_count": null,
+    "owner_index": null,
+    "pending": "full owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": null,
+    "primary": true,
+    "priority": "func_80013534_14134",
+    "provenance": "JP donor src/cloud_sweep_20261213/func_80013534_14134.c",
+    "raw_sha256": "5cb4e9371873939b17ce5d9dbfbf0ceb2651d351eae4b94cab28628b80aecb4e",
+    "region": "usa",
+    "relocation_count": 4,
+    "retained_fragments": "retain all other C/ASM boundaries and labels; coordinated mixed-TU replay required",
+    "rom_offset": 83364,
+    "section": "mixed",
+    "source": "sources/func_800139A4_145A4/candidate.c",
+    "source_sha256": "feb6291b1ff5c0b9dbc920fbf33e790e497ebe633a04097331b69234aba22eff",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147563940,
+    "cohorts": [
+      "wave4"
+    ],
+    "source_manifest": "Goemon-wave-4-source-handoff/usa-2/usa2-final-10-evidence/usa-candidates.json",
+    "intake_origin": "PR392"
+  },
+  {
+    "active_owner": "src/wave_uty.c",
+    "active_owner_sha256": "b48d1efed7f22d9f51c9e0eea63f47eb1e50039ee6b7642d2b499ddc63c6a260",
+    "checks": {
+      "control": "compiled changed C, rejected by original text",
+      "data": "no owned rodata, tables or initialized data emitted by candidate; external targets left in place",
+      "linked_at_original_vma": "pass",
+      "named_relocations": "pass",
+      "original_asm": "pass",
+      "owner": "identified; full-owner replay and inventory pending",
+      "raw_text": "pass"
+    },
+    "code_sha256": "fa6c65eec23dcccdb66bcb2f5061c11853ad4384c3b5b0706ea0ce30ea6b3051",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "donor_sha256": "6b2ca1a9897c328a0d674b8805f205a43710e439f0f25d8a9c6302743d7e5b65",
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": null,
+    "frozen_base": "16bde6419bab518607e82e25a0efee89a0674005",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "classification": "already canonical",
+      "code_sha256": "fa6c65eec23dcccdb66bcb2f5061c11853ad4384c3b5b0706ea0ce30ea6b3051",
+      "lane": null,
+      "name": "func_80014704_15304",
+      "original_bytes": 140,
+      "region": "japan_0",
+      "rom_offset": 86788,
+      "vma": 2147567364
+    },
+    "key": "usa:15774",
+    "lane": "usa-2",
+    "ledger_ids": [],
+    "linked_rels": [],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_80014B74_15774",
+    "named_text_relocs": [],
+    "negative_first_byte": 48,
+    "negative_reason": "Changed body integer literal 0 by one.",
+    "negative_sha256": "c7b5a1e40f9b7e709b703d02d07386f391ae6b3b0c7adc2d877cf02e630b1a4f",
+    "negative_source": "sources/func_80014B74_15774/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 140,
+    "owner": "nonmatchings/wave_uty/func_80014B74_15774.s",
+    "owner_count": null,
+    "owner_index": null,
+    "pending": "full owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": null,
+    "primary": true,
+    "priority": "",
+    "provenance": "JP donor src/sweep511_20261213/func_80014704_15304.c",
+    "raw_sha256": "fa6c65eec23dcccdb66bcb2f5061c11853ad4384c3b5b0706ea0ce30ea6b3051",
+    "region": "usa",
+    "relocation_count": 0,
+    "retained_fragments": "retain all other C/ASM boundaries and labels; coordinated mixed-TU replay required",
+    "rom_offset": 87924,
+    "section": "mixed",
+    "source": "sources/func_80014B74_15774/candidate.c",
+    "source_sha256": "b18cb82f2f9aa63faca447192ba12c2017ff4b200dd3eb779675baf5994b0cf7",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147568500,
+    "cohorts": [
+      "wave4"
+    ],
+    "source_manifest": "Goemon-wave-4-source-handoff/usa-2/usa2-final-10-evidence/usa-candidates.json",
+    "intake_origin": "PR392"
+  },
+  {
+    "active_owner": "src/wave_uty.c",
+    "active_owner_sha256": "b48d1efed7f22d9f51c9e0eea63f47eb1e50039ee6b7642d2b499ddc63c6a260",
+    "checks": {
+      "control": "compiled changed C, rejected by original text",
+      "data": "no owned rodata, tables or initialized data emitted by candidate; external targets left in place",
+      "linked_at_original_vma": "pass",
+      "named_relocations": "pass",
+      "original_asm": "pass",
+      "owner": "identified; full-owner replay and inventory pending",
+      "raw_text": "pass"
+    },
+    "code_sha256": "9546f6f4f33aa0141a1a6a929d76c9db760844a372e178cf7747b44048357d87",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "donor_sha256": "85f00dc1d76fd89aff9f04359d90f6f29bae7509e2b0173553fa8ee7beac7189",
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": null,
+    "frozen_base": "16bde6419bab518607e82e25a0efee89a0674005",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "classification": "already canonical",
+      "code_sha256": "7c356a48336cf39c90c6292ccbbeba5514fa75a4c07eb069ac732988766602b9",
+      "lane": null,
+      "name": "func_800147E4_153E4",
+      "original_bytes": 112,
+      "region": "japan_0",
+      "rom_offset": 87012,
+      "vma": 2147567588
+    },
+    "key": "usa:15854",
+    "lane": "usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        0,
+        5,
+        "D_8006ADC4_6B9C4"
+      ],
+      [
+        4,
+        6,
+        "D_8006ADC4_6B9C4"
+      ],
+      [
+        12,
+        5,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        16,
+        6,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        32,
+        5,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        36,
+        6,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        60,
+        5,
+        "D_80168160_168D60"
+      ],
+      [
+        64,
+        6,
+        "D_80168160_168D60"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_80014C54_15854",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8006ADC4_6B9C4"
+      ],
+      [
+        4,
+        6,
+        "D_8006ADC4_6B9C4"
+      ],
+      [
+        12,
+        5,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        16,
+        6,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        32,
+        5,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        36,
+        6,
+        "D_8006ADCC_6B9CC"
+      ],
+      [
+        60,
+        5,
+        "D_80168160_168D60"
+      ],
+      [
+        64,
+        6,
+        "D_80168160_168D60"
+      ]
+    ],
+    "negative_first_byte": 24,
+    "negative_reason": "Changed body integer literal 0 by one.",
+    "negative_sha256": "2c2ec3c6f2358efee45576cc0898ac29f7b6bec0c6de82032a9b3de75964f4c1",
+    "negative_source": "sources/func_80014C54_15854/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 112,
+    "owner": "nonmatchings/wave_uty/func_80014C54_15854.s",
+    "owner_count": null,
+    "owner_index": null,
+    "pending": "full owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": null,
+    "primary": true,
+    "priority": "",
+    "provenance": "JP donor src/sweep511_20261213/func_800147E4_153E4.c",
+    "raw_sha256": "414514aad026fc8b27f1e8c18f02cd0d01dbebc5212900f3f674f34be48d2515",
+    "region": "usa",
+    "relocation_count": 8,
+    "retained_fragments": "retain all other C/ASM boundaries and labels; coordinated mixed-TU replay required",
+    "rom_offset": 88148,
+    "section": "mixed",
+    "source": "sources/func_80014C54_15854/candidate.c",
+    "source_sha256": "dd706d22b97dbf4276f31b967d6c323ee348dd3300afa5c764b305b6c805152f",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147568724,
+    "cohorts": [
+      "wave4"
+    ],
+    "source_manifest": "Goemon-wave-4-source-handoff/usa-2/usa2-final-10-evidence/usa-candidates.json",
+    "intake_origin": "PR392"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/return_zero/func_80023698_24298.s",
+    "active_owner": "src/return_zero.c",
+    "active_owner_sha256": "51c79e6f6e1f88a6809844f14c5feed6b5332f308906d0521446da92f641b69b",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "f2e20da2607ab29202b417493eafc060845cbb8832b035a95c04edd12e68e0f4",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "Tentative only, .main, 95.73% normalized opcode/register sequence similarity, divergent length and instructions. Not reciprocal-exact.",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "bf8b23fdf891cb77a3ca074fc22a4b2a0de48034972a5b52b087de136368e262",
+      "name": "func_8002336C_23F6C",
+      "original_bytes": 228,
+      "region": "japan_0",
+      "rom_offset": 147308,
+      "vma": 2147627884
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": "func_800238D0_244D0",
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "Tentative only, .main, 95.73% normalized opcode/register sequence similarity, divergent length and instructions. Not reciprocal-exact.",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "bf8b23fdf891cb77a3ca074fc22a4b2a0de48034972a5b52b087de136368e262",
+      "name": "func_8002336C_23F6C",
+      "original_bytes": 228,
+      "region": "japan_0",
+      "rom_offset": 147308,
+      "vma": 2147627884
+    },
+    "key": "usa:24298",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        40,
+        4,
+        "func_80023A1C_2461C"
+      ],
+      [
+        56,
+        4,
+        "osWritebackDCache"
+      ],
+      [
+        64,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        68,
+        6,
+        "D_80168E84_169A84"
+      ],
+      [
+        96,
+        4,
+        "osPfsReadWriteFile"
+      ],
+      [
+        116,
+        4,
+        "func_80023560_24160"
+      ],
+      [
+        192,
+        4,
+        "func_80023ADC_246DC"
+      ],
+      [
+        200,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        204,
+        6,
+        "D_80168E84_169A84"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_80023698_24298",
+    "named_text_relocs": [
+      [
+        40,
+        4,
+        "func_80023A1C_2461C"
+      ],
+      [
+        56,
+        4,
+        "osWritebackDCache"
+      ],
+      [
+        64,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        68,
+        6,
+        "D_80168E84_169A84"
+      ],
+      [
+        96,
+        4,
+        "osPfsReadWriteFile"
+      ],
+      [
+        116,
+        4,
+        "func_80023560_24160"
+      ],
+      [
+        192,
+        4,
+        "func_80023ADC_246DC"
+      ],
+      [
+        200,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        204,
+        6,
+        "D_80168E84_169A84"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 179,
+    "negative_reason": "Changed body expression: error = 6; to error = 7;",
+    "negative_sha256": "d36ad78cd2cd84acb0b732f99a27e08d8cdb8609cda481fc64526d6d439f5ed6",
+    "negative_source": "sources/func_80023698_24298/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 240,
+    "owner": "23DE0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "51c79e6f6e1f88a6809844f14c5feed6b5332f308906d0521446da92f641b69b",
+      "following": [
+        1020,
+        "func_80023788_24388",
+        104
+      ],
+      "offset": 780,
+      "owner_funcs": 14,
+      "previous": [
+        644,
+        "func_80023610_24210",
+        136
+      ]
+    },
+    "owner_count": 2,
+    "owner_index": 0,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": null,
+    "primary": true,
+    "priority": "",
+    "provenance": "readback lifetime",
+    "raw_sha256": "dd82e507e48ef6154aba2ba62ca17ed0009930cf7bd3ad53fe1cf63e49307687",
+    "region": "usa",
+    "relocation_count": 9,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 148120,
+    "section": "mixed",
+    "source": "sources/func_80023698_24298/candidate.c",
+    "source_sha256": "20a04b95d31310a01383b09a6b5cde2765f465a091f9bfb50985700e41a5ca3e",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147628696,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/return_zero/func_800238D0_244D0.s",
+    "active_owner": "src/return_zero.c",
+    "active_owner_sha256": "51c79e6f6e1f88a6809844f14c5feed6b5332f308906d0521446da92f641b69b",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "2f318b6111eca5177f367c7818b876819feeadd22329f728c1386dc71a77ec14",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "e72b3ba76024824028e3fd5cb1b145c35d756d661886c562df7bcf894cb11c8a",
+      "lane": null,
+      "name": "func_80023598_24198",
+      "original_bytes": 232,
+      "region": "japan_0",
+      "rom_offset": 147864,
+      "vma": 2147628440
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": null,
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "e72b3ba76024824028e3fd5cb1b145c35d756d661886c562df7bcf894cb11c8a",
+      "lane": null,
+      "name": "func_80023598_24198",
+      "original_bytes": 232,
+      "region": "japan_0",
+      "rom_offset": 147864,
+      "vma": 2147628440
+    },
+    "key": "usa:244D0",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        36,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        40,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        48,
+        6,
+        "D_80168E84_169A84"
+      ],
+      [
+        52,
+        6,
+        "D_80168E84_169A84"
+      ],
+      [
+        92,
+        4,
+        "osPfsFileState"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_800238D0_244D0",
+    "named_text_relocs": [
+      [
+        36,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        40,
+        5,
+        "D_80168E84_169A84"
+      ],
+      [
+        48,
+        6,
+        "D_80168E84_169A84"
+      ],
+      [
+        52,
+        6,
+        "D_80168E84_169A84"
+      ],
+      [
+        92,
+        4,
+        "osPfsFileState"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 67,
+    "negative_reason": "Changed body expression: == 4 to == 5",
+    "negative_sha256": "7135bb1b9ce2cf1d07e54bf7a495d5390bfda595af8557b6815b94a68b20dfa9",
+    "negative_source": "sources/func_800238D0_244D0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 232,
+    "owner": "23DE0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "51c79e6f6e1f88a6809844f14c5feed6b5332f308906d0521446da92f641b69b",
+      "following": [
+        1580,
+        "func_800239B8_245B8",
+        100
+      ],
+      "offset": 1348,
+      "owner_funcs": 14,
+      "previous": [
+        1268,
+        "func_80023880_24480",
+        80
+      ]
+    },
+    "owner_count": 2,
+    "owner_index": 1,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_80023698_24298",
+    "primary": true,
+    "priority": "",
+    "provenance": "typed pak slots",
+    "raw_sha256": "ff63768d97c360cdf6168028cb46faa61f5dd442013f2867debd3fb97f5e9a8c",
+    "region": "usa",
+    "relocation_count": 5,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 148688,
+    "section": "mixed",
+    "source": "sources/func_800238D0_244D0/candidate.c",
+    "source_sha256": "8e21c9a99bb3a09f4dfcf4b95eff0527c12d25b126d0be46e63b72a185daed87",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147629264,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/engine_state/func_80039F84_3AB84.s",
+    "active_owner": "src/engine_state.c",
+    "active_owner_sha256": "1a2fde8abbcf0ed23b8c1abb5bf5c2fb9e17115101641cee22faea0bc1420212",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "c555231e249081308f3a83e55b705ad0f37ef49725d5e9c20ce5e40b0ec9a1f6",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "395c910edafc85c19047da8be1ff2ddaf1fbe301adae3536d5a31a7bb00af98e",
+      "lane": null,
+      "name": "func_80039BF4_3A7F4",
+      "original_bytes": 220,
+      "region": "japan_0",
+      "rom_offset": 239604,
+      "vma": 2147720180
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2",
+      "-g3"
+    ],
+    "following": "func_8003A060_3AC60",
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "395c910edafc85c19047da8be1ff2ddaf1fbe301adae3536d5a31a7bb00af98e",
+      "lane": null,
+      "name": "func_80039BF4_3A7F4",
+      "original_bytes": 220,
+      "region": "japan_0",
+      "rom_offset": 239604,
+      "vma": 2147720180
+    },
+    "key": "usa:3AB84",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        4,
+        5,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        8,
+        6,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        48,
+        5,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        52,
+        6,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        64,
+        5,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        68,
+        5,
+        "D_8007A230_7AE30"
+      ],
+      [
+        72,
+        5,
+        "D_801C1728_1C2328"
+      ],
+      [
+        80,
+        6,
+        "D_801C1728_1C2328"
+      ],
+      [
+        84,
+        6,
+        "D_8007A230_7AE30"
+      ],
+      [
+        88,
+        6,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        160,
+        4,
+        "alSynSetPan"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_80039F84_3AB84",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        8,
+        6,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        48,
+        5,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        52,
+        6,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        64,
+        5,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        68,
+        5,
+        "D_8007A230_7AE30"
+      ],
+      [
+        72,
+        5,
+        "D_801C1728_1C2328"
+      ],
+      [
+        80,
+        6,
+        "D_801C1728_1C2328"
+      ],
+      [
+        84,
+        6,
+        "D_8007A230_7AE30"
+      ],
+      [
+        88,
+        6,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        160,
+        4,
+        "alSynSetPan"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 95,
+    "negative_reason": "Changed body expression: != 16 to != 15",
+    "negative_sha256": "77e2f551eaec7f0fc100261a7f017bf2e89fecb7f2758f4845f87071d77e8f8b",
+    "negative_source": "sources/func_80039F84_3AB84/negative.c",
+    "nonstandard_sdk_flags": true,
+    "original_bytes": 220,
+    "owner": "392E0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "1a2fde8abbcf0ed23b8c1abb5bf5c2fb9e17115101641cee22faea0bc1420212",
+      "following": [
+        292,
+        "func_8003A060_3AC60",
+        216
+      ],
+      "offset": 72,
+      "owner_funcs": 9,
+      "previous": [
+        36,
+        "func_80039F60_3AB60",
+        36
+      ]
+    },
+    "owner_count": 3,
+    "owner_index": 0,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": null,
+    "primary": true,
+    "priority": "",
+    "provenance": "pan debug variants",
+    "raw_sha256": "97546845931c684ac05fc395065b7d4aec81494a9c17c7cada722833f629207e",
+    "region": "usa",
+    "relocation_count": 11,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 240516,
+    "section": "mixed",
+    "source": "sources/func_80039F84_3AB84/candidate.c",
+    "source_sha256": "0199003f2667a935190c113eb6c378a6f92f5cf12e6f5696ab516470ec1a41a4",
+    "status": "ISOLATED_EXACT",
+    "stock_flags_rejection": {
+      "actual_sha256": "7d8e30184a5b53af9c624e89b1de3757da384cd17d15b4af973909a872d8ca84",
+      "actual_size": 220,
+      "byte_differences": 41,
+      "delta": "opcode",
+      "expected_sha256": "97546845931c684ac05fc395065b7d4aec81494a9c17c7cada722833f629207e",
+      "expected_size": 220,
+      "first_mismatch_offset": 12,
+      "flags": "default",
+      "generated_size": 220,
+      "layout": null,
+      "matches": 38,
+      "name": "func_80039F84_3AB84",
+      "named_relocations": false,
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "rom": 240516,
+      "sha256": "d374bb9eea637becdbc2ed4c128db4508d362ea8d212881b152a39de4a998276",
+      "tag": "fresh stock flags rejected",
+      "vma": 2147721092,
+      "word_differences": 17
+    },
+    "vma": 2147721092,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/engine_state/func_8003A060_3AC60.s",
+    "active_owner": "src/engine_state.c",
+    "active_owner_sha256": "1a2fde8abbcf0ed23b8c1abb5bf5c2fb9e17115101641cee22faea0bc1420212",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "90c5b12bcf073596e9ca25b9c5e9d25e2f1750228fa6972669ba0e928cf8f6ef",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "5243e162e6916a5ee4790dec1e4161183622e70f2a8e7ed8eb53daa95ffde55f",
+      "lane": null,
+      "name": "func_80039CD0_3A8D0",
+      "original_bytes": 216,
+      "region": "japan_0",
+      "rom_offset": 239824,
+      "vma": 2147720400
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2",
+      "-g3"
+    ],
+    "following": "func_8003A1E8_3ADE8",
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "5243e162e6916a5ee4790dec1e4161183622e70f2a8e7ed8eb53daa95ffde55f",
+      "lane": null,
+      "name": "func_80039CD0_3A8D0",
+      "original_bytes": 216,
+      "region": "japan_0",
+      "rom_offset": 239824,
+      "vma": 2147720400
+    },
+    "key": "usa:3AC60",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        4,
+        5,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        8,
+        6,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        60,
+        5,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        64,
+        5,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        68,
+        5,
+        "D_8007A230_7AE30"
+      ],
+      [
+        72,
+        5,
+        "D_801C1728_1C2328"
+      ],
+      [
+        80,
+        6,
+        "D_801C1728_1C2328"
+      ],
+      [
+        84,
+        6,
+        "D_8007A230_7AE30"
+      ],
+      [
+        88,
+        6,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        92,
+        6,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        156,
+        4,
+        "alSynSetPan"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_8003A060_3AC60",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        8,
+        6,
+        "D_801C09D0_1C15D0"
+      ],
+      [
+        60,
+        5,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        64,
+        5,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        68,
+        5,
+        "D_8007A230_7AE30"
+      ],
+      [
+        72,
+        5,
+        "D_801C1728_1C2328"
+      ],
+      [
+        80,
+        6,
+        "D_801C1728_1C2328"
+      ],
+      [
+        84,
+        6,
+        "D_8007A230_7AE30"
+      ],
+      [
+        88,
+        6,
+        "D_801C0A68_1C1668"
+      ],
+      [
+        92,
+        6,
+        "D_801C0C28_1C1828"
+      ],
+      [
+        156,
+        4,
+        "alSynSetPan"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 135,
+    "negative_reason": "Changed body expression: 0x40 to 0x41",
+    "negative_sha256": "8ea432c7b9790d084b327a51e6ec33c7b209b933a0e7d21ec968ba8ddb6d0e78",
+    "negative_source": "sources/func_8003A060_3AC60/negative.c",
+    "nonstandard_sdk_flags": true,
+    "original_bytes": 216,
+    "owner": "392E0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "1a2fde8abbcf0ed23b8c1abb5bf5c2fb9e17115101641cee22faea0bc1420212",
+      "following": [
+        508,
+        "func_8003A138_3AD38",
+        140
+      ],
+      "offset": 292,
+      "owner_funcs": 9,
+      "previous": [
+        72,
+        "func_80039F84_3AB84",
+        220
+      ]
+    },
+    "owner_count": 3,
+    "owner_index": 1,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_80039F84_3AB84",
+    "primary": true,
+    "priority": "",
+    "provenance": "voice debug variants",
+    "raw_sha256": "ec06f30913601ecf90e7aa4923f47cb464f60950e000bcc3f5a620b6e83ae6a8",
+    "region": "usa",
+    "relocation_count": 11,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 240736,
+    "section": "mixed",
+    "source": "sources/func_8003A060_3AC60/candidate.c",
+    "source_sha256": "733331a96c09e392d8e9b0455eb9cca6dd87c4fbc8896e61f43c4f9d15969541",
+    "status": "ISOLATED_EXACT",
+    "stock_flags_rejection": {
+      "actual_sha256": "3f1a31c2cc04b252fdca10765be4641c91a702eb844b94e955f90cd54fc2d38e",
+      "actual_size": 216,
+      "byte_differences": 39,
+      "delta": "opcode",
+      "expected_sha256": "ec06f30913601ecf90e7aa4923f47cb464f60950e000bcc3f5a620b6e83ae6a8",
+      "expected_size": 216,
+      "first_mismatch_offset": 12,
+      "flags": "default",
+      "generated_size": 216,
+      "layout": null,
+      "matches": 37,
+      "name": "func_8003A060_3AC60",
+      "named_relocations": false,
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "rom": 240736,
+      "sha256": "2b38b2f361b19fc42dca72e7289d1a051d912840c43e3d509303c57d0515d399",
+      "tag": "fresh stock flags rejected",
+      "vma": 2147721312,
+      "word_differences": 17
+    },
+    "vma": 2147721312,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/engine_state/func_8003A1E8_3ADE8.s",
+    "active_owner": "src/engine_state.c",
+    "active_owner_sha256": "1a2fde8abbcf0ed23b8c1abb5bf5c2fb9e17115101641cee22faea0bc1420212",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "67a34a9f05ad07e9b774a39beb484f80f3207f0287120a29b3357af426608838",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "bb1c847fb2977a4d0fe3a72c2ca699e7228cab592519c15bd21873a0d8d44748",
+      "lane": null,
+      "name": "func_80039E58_3AA58",
+      "original_bytes": 28,
+      "region": "japan_0",
+      "rom_offset": 240216,
+      "vma": 2147720792
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2",
+      "-g3"
+    ],
+    "following": null,
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "bb1c847fb2977a4d0fe3a72c2ca699e7228cab592519c15bd21873a0d8d44748",
+      "lane": null,
+      "name": "func_80039E58_3AA58",
+      "original_bytes": 28,
+      "region": "japan_0",
+      "rom_offset": 240216,
+      "vma": 2147720792
+    },
+    "key": "usa:3ADE8",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        0,
+        5,
+        "D_801C09D8_1C15D8"
+      ],
+      [
+        4,
+        6,
+        "D_801C09D8_1C15D8"
+      ],
+      [
+        12,
+        5,
+        "D_801C09DA_1C15DA"
+      ],
+      [
+        16,
+        6,
+        "D_801C09DA_1C15DA"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_8003A1E8_3ADE8",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_801C09D8_1C15D8"
+      ],
+      [
+        4,
+        6,
+        "D_801C09D8_1C15D8"
+      ],
+      [
+        12,
+        5,
+        "D_801C09DA_1C15DA"
+      ],
+      [
+        16,
+        6,
+        "D_801C09DA_1C15DA"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 8,
+    "negative_reason": "Changed body expression: *p = 0;\n    D_801C09DA_1C15DA = *p; to *(unsigned char *)p = 0;\n    D_801C09DA_1C15DA = *(unsigned char *)p;",
+    "negative_sha256": "1f2d55ad95fca36ace3eabd08b017c415aa5b3d3e8a81f3fcef37000281c9b86",
+    "negative_source": "sources/func_8003A1E8_3ADE8/negative.c",
+    "nonstandard_sdk_flags": true,
+    "original_bytes": 28,
+    "owner": "392E0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "1a2fde8abbcf0ed23b8c1abb5bf5c2fb9e17115101641cee22faea0bc1420212",
+      "following": [
+        712,
+        "func_8003A204_3AE04",
+        36
+      ],
+      "offset": 684,
+      "owner_funcs": 9,
+      "previous": [
+        648,
+        "func_8003A1C4_3ADC4",
+        36
+      ]
+    },
+    "owner_count": 3,
+    "owner_index": 2,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_8003A060_3AC60",
+    "primary": true,
+    "priority": "",
+    "provenance": "alternate flags hypothesis",
+    "raw_sha256": "362e666db1e3db023fe0431897b2bb8df99b7c12e32b0ea48f67ed6ca7cd1e7b",
+    "region": "usa",
+    "relocation_count": 4,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 241128,
+    "section": "mixed",
+    "source": "sources/func_8003A1E8_3ADE8/candidate.c",
+    "source_sha256": "e0a12686e114a0c97a3c9cbdbef3a75ea9f3d8714dec4cf0f79d5920c3af3f9a",
+    "status": "ISOLATED_EXACT",
+    "stock_flags_rejection": {
+      "actual_sha256": "d34bd6a657fdb6c4b9e71a41fa776c09b0cdebd8e2a7da557744045fd298639d",
+      "actual_size": 24,
+      "byte_differences": 10,
+      "delta": "opcode",
+      "expected_sha256": "362e666db1e3db023fe0431897b2bb8df99b7c12e32b0ea48f67ed6ca7cd1e7b",
+      "expected_size": 28,
+      "first_mismatch_offset": 16,
+      "flags": "default",
+      "generated_size": 24,
+      "layout": null,
+      "matches": 4,
+      "name": "func_8003A1E8_3ADE8",
+      "named_relocations": false,
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "rom": 241128,
+      "sha256": "e0a12686e114a0c97a3c9cbdbef3a75ea9f3d8714dec4cf0f79d5920c3af3f9a",
+      "tag": "fresh stock flags rejected",
+      "vma": 2147721704,
+      "word_differences": 3
+    },
+    "vma": 2147721704,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  },
+  {
+    "active_marker": "asm/usa/nonmatchings/script_vm/func_8003F038_3FC38.s",
+    "active_owner": "src/script_vm.c",
+    "active_owner_sha256": "e95c02d7215f61aa15a5395dd21368607f626cdf43eeae67ffe13e199b01cfbb",
+    "check_scope": "Isolated only. Stock reference reassembled and named, active owner object and linked relocations matched. No candidate-owned data or tables. Active mixed C owner must be rebuilt intact.",
+    "checks": {
+      "active_object_offsets_relocations_equal": true,
+      "candidate_link": true,
+      "changed_source_rejected": true,
+      "independent_positive_replay": true,
+      "pristine_and_active_address_and_extent": true,
+      "reference_link": true
+    },
+    "code_sha256": "7a258b9eae36120d3971f1997070c2a988fb9636cbd4c96f1f52ea888e7b9719",
+    "compiler": "IDO 5.3",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "dffc2fab810ad4475d0e65ba17bcaf1ea083523dd13160516f30560448ad4003",
+      "lane": null,
+      "name": "func_8003ECA4_3F8A4",
+      "original_bytes": 196,
+      "region": "japan_0",
+      "rom_offset": 260260,
+      "vma": 2147740836
+    },
+    "evidence_tier": "ISOLATED_EXACT",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "following": "func_8003F480_40080",
+    "frozen_base": "623c94b4682e86d528a63e58749d993a586ea94f",
+    "include_dir": "decomp/research/combined_held_mixed_20261213",
+    "jp": {
+      "asm": true,
+      "basis": "unique reciprocal section, extent, opcode shape masking relocation fields and preserving equal target partition",
+      "candidate_probed": false,
+      "classification": "unresolved",
+      "code_sha256": "dffc2fab810ad4475d0e65ba17bcaf1ea083523dd13160516f30560448ad4003",
+      "lane": null,
+      "name": "func_8003ECA4_3F8A4",
+      "original_bytes": 196,
+      "region": "japan_0",
+      "rom_offset": 260260,
+      "vma": 2147740836
+    },
+    "key": "usa:3FC38",
+    "lane": "w5-usa-2",
+    "ledger_ids": [],
+    "linked_rels": [
+      [
+        56,
+        5,
+        "D_80077894_78494"
+      ],
+      [
+        64,
+        6,
+        "D_80077894_78494"
+      ],
+      [
+        80,
+        4,
+        "func_800141C4_14DC4"
+      ],
+      [
+        100,
+        4,
+        "func_80013B14_14714"
+      ],
+      [
+        108,
+        4,
+        "func_800141C4_14DC4"
+      ]
+    ],
+    "linked_section": ".main",
+    "mixed": true,
+    "name": "func_8003F038_3FC38",
+    "named_text_relocs": [
+      [
+        56,
+        5,
+        "D_80077894_78494"
+      ],
+      [
+        64,
+        6,
+        "D_80077894_78494"
+      ],
+      [
+        80,
+        4,
+        "func_800141C4_14DC4"
+      ],
+      [
+        100,
+        4,
+        "func_80013B14_14714"
+      ],
+      [
+        108,
+        4,
+        "func_800141C4_14DC4"
+      ]
+    ],
+    "negative_changed_words": 1,
+    "negative_first_byte": 11,
+    "negative_reason": "Changed body expression: == 256 to == 257",
+    "negative_sha256": "50cc5840509284ee53cf60cce66f20cfce8c410aa126528ede24c368e16e5c99",
+    "negative_source": "sources/func_8003F038_3FC38/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 196,
+    "owner": "3DBA0.s",
+    "owner_boundaries": {
+      "active_source_sha256": "e95c02d7215f61aa15a5395dd21368607f626cdf43eeae67ffe13e199b01cfbb",
+      "following": [
+        8540,
+        "func_8003F0FC_3FCFC",
+        80
+      ],
+      "offset": 8344,
+      "owner_funcs": 69,
+      "previous": [
+        8208,
+        "func_8003EFB0_3FBB0",
+        136
+      ]
+    },
+    "owner_count": 9,
+    "owner_index": 6,
+    "owner_index_basis": "original GLOBAL_ASM marker order in active C owner",
+    "pending": "whole mixed owner replay, independent clean-root builds, whole-ROM, inventory, CI",
+    "preceding": "func_8003ED60_3F960",
+    "primary": true,
+    "priority": "",
+    "provenance": "slot reuse",
+    "raw_sha256": "7c099504d4c1b96cd09158dcd60f6b4ef0d0d35de2da0d257ffbaecd22586dc5",
+    "region": "usa",
+    "relocation_count": 5,
+    "retained_fragments": "Retain all other C/ASM boundaries, relocations, external tables and labels. Coordinated mixed-TU replay required.",
+    "rom_offset": 261176,
+    "section": "mixed",
+    "source": "sources/func_8003F038_3FC38/candidate.c",
+    "source_sha256": "80eb263fea859607e0068a111d49b2ecb5c5e21b0f30d098c7bc52198e5459b8",
+    "status": "ISOLATED_EXACT",
+    "vma": 2147741752,
+    "intake_origin": "Goemon-wave-5-source-handoff.zip!w5-usa-2/w5-usa-2.zip!"
+  }
+]

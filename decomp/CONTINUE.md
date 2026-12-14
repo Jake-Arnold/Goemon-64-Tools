@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 13 December 2026: mixed-owner USA follow-up
+
+[Exact paired USA witness](research/combined_held_mixed_20261213/README.md)
+covers the 13 remaining mixed C/ASM functions from the combined sweep
+after #393. Use only an authenticated registered successor after hosted
+regression, live ref and source archive verification. Context analysis
+and Japan-0 counterpart hints do not count as new native matches.
+
 ## 13 December 2026: retained-owner standalone follow-up
 
 [Standalone proof](research/combined_held_diag_20261213/README.md) adds

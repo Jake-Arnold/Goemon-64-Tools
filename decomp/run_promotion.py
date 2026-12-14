@@ -84,6 +84,10 @@ def run_single_region_trial(
     if jp18.reserve(None, namespace, manifest_path, region):
         return jp18.run(region, checkout, pristine, manifest_path, work, namespace,
                         base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "combined_held_mixed_20261213":
+        from decomp.research.combined_held_mixed_20261213 import replay
+        return replay.run(region, checkout, pristine, manifest_path, work,
+                          base_commit, expected_prior_elf, uv, jobs)
     if namespace == "combined_held_diag_20261213":
         from decomp.research.combined_held_diag_20261213 import replay
         return replay.run(region, checkout, pristine, manifest_path, work,

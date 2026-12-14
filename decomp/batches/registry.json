@@ -14729,6 +14729,153 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "combined_held_mixed_20261213",
+      "namespace": "combined_held_mixed_20261213",
+      "research_dir": "research/combined_held_mixed_20261213",
+      "base_commit": "44b3c9b105fc44adca016706781be172c12af15c",
+      "usa": {
+        "added": 13,
+        "bytes": 2124,
+        "manifest_sha256": "e1948e1ec3bf45accee2ef575c8756b141745820da661c8853d2756d80bac26c",
+        "prior_elf_sha256": "59fb5b878a0b95f1e9ae56316a9f0bdfdffa4c66d684550dd8652b2ec5b679fc",
+        "sdk_flags": {
+          "func_80039F84_3AB84": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003A060_3AC60": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ],
+          "func_8003A1E8_3ADE8": [
+            "-c",
+            "-G",
+            "0",
+            "-non_shared",
+            "-Xfullwarn",
+            "-Xcpluscomm",
+            "-Iinclude",
+            "-Ilibultra/include",
+            "-Ilibultra/include/PR",
+            "-Isrc",
+            "-I.",
+            "-Wab,-r4300_mul",
+            "-woff",
+            "649,838,712",
+            "-D_LANGUAGE_C",
+            "-D_FINALROM",
+            "-DF3DEX_GBI",
+            "-D__sgi",
+            "-DNDEBUG",
+            "-O2",
+            "-mips2",
+            "-g3"
+          ]
+        },
+        "proof": "results/usa_combined_held_mixed_20261213_g2_20261213.json",
+        "inventory": "results/usa_combined_held_mixed_20261213_inventory_20261213.json",
+        "proof_sha256": "119f22af62d94b78c29af5027c12bc9cb543980f215c202de5e15d0d17a6ba11",
+        "elf_sha256": "41d7a3c53032e3005f8a1f0edf34724be6a210be3bb54c06886133b8250e5e11",
+        "guarded_abs": [
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C09D0_1C15D0"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C09D1_1C15D1"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C09D2_1C15D2"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C09D3_1C15D3"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C09D4_1C15D4"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C09D5_1C15D5"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C09D6_1C15D6"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C0A68_1C1668"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C0C28_1C1828"
+          ],
+          [
+            "build/usa/src/engine_state.c.o",
+            "D_801C1728_1C2328"
+          ],
+          [
+            "build/usa/src/scheduler_queue.c.o",
+            "D_80167854_168454"
+          ],
+          [
+            "build/usa/src/scheduler_queue.c.o",
+            "D_80167858_168458"
+          ],
+          [
+            "build/usa/src/script_vm.c.o",
+            "D_801C78DC_1C84DC"
+          ]
+        ],
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {
