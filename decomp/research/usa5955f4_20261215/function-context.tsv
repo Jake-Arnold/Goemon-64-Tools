@@ -1,0 +1,2 @@
+region	rom_offset	bytes	function	observed_operation	operation_confidence	gameplay_role	gameplay_confidence	counterpart
+usa	0x5955F4	168	func_801D96E4_5955F4	Clamp two signed steps to ±512 and ±256; add to state halfwords at 0x80 and 0x82	Confirmed	Unresolved	Unknown	Unresolved

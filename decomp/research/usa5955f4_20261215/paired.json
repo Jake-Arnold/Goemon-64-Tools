@@ -1,0 +1,12 @@
+{
+  "base": "c5b85934e0c4e1c0a344f16f18164c6a23c5b311",
+  "namespace": "usa5955f4_20261215",
+  "regions": {
+    "usa": {
+      "count": 1,
+      "elf": "0dfb804166309fbfc4cc567a5b6219af8ab6aaf55200f11e5e95dea76f42ece8",
+      "objects": "78655d6dcbdad953bd232d5b6ca59216b9f607517630c9740b5568ab4c92faa0",
+      "report": "8c4a03a0de2597d6d731ab0f1f8e8d2896daefdab935232fc31a2fb385e20ad8"
+    }
+  }
+}
