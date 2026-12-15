@@ -15496,6 +15496,128 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "usa_dec15night_w1_20261215",
+      "namespace": "usa_dec15night_w1_20261215",
+      "research_dir": "research/usa_dec15night_w1_20261215",
+      "base_commit": "297cdad94b1f84be25437d962ac09dd4bfad70a7",
+      "usa": {
+        "added": 52,
+        "bytes": 19260,
+        "manifest_sha256": "a68dc79c6c1bad5ffed58f9aaf90ab8513257e8d95b63b7cd625ede7a497ef3e",
+        "prior_elf_sha256": "1b553820a1a3f9dfc4b00b103477edda8d0cdd28e6340d3fd075dda9812796e2",
+        "proof": "results/usa_usa_dec15night_w1_20261215_g2_20261213.json",
+        "inventory": "results/usa_usa_dec15night_w1_20261215_inventory_20261213.json",
+        "proof_sha256": "38eb28e86455fbaf87cb8c23228f82c40f62bd0b07d857340a1196beffe7eb72",
+        "elf_sha256": "fbf04c3c62332d0f109b130b358df9dbe5c66cb7f6a175d433520fb55ca600cf",
+        "guarded_abs": [
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D25EC_58E4FC.c.o",
+            "D_800C7AA4"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D628C_59219C.c.o",
+            "D_8020D1D0_5C90E0"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D628C_59219C.c.o",
+            "D_8020D1D6_5C90E6"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D628C_59219C.c.o",
+            "D_8020D1E8_5C90F8"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D7C20_593B30.c.o",
+            "D_8020D1C0_5C90D0"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D7C20_593B30.c.o",
+            "D_8020D1D0_5C90E0"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D7C20_593B30.c.o",
+            "D_8020D1D6_5C90E6"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D8290_603670.c.o",
+            "D_3B07C"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801D85B0_5944C0.c.o",
+            "D_8020D1A2_5C90B2"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801E3EBC_59FDCC.c.o",
+            "D_8015C5E4"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801E4ED4_5A0DE4.c.o",
+            "D_8015C6AC"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801E8194_5A40A4.c.o",
+            "D_800C7DB4"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801ECF30_618310.c.o",
+            "D_800BAB0"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801ED5D8_6189B8.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_801F9CA0_625080.c.o",
+            "D_8020EF30_63A310"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_802065B8_631998.c.o",
+            "D_80199E0"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_80208D3C_63411C.c.o",
+            "D_3ADE4"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_80224E20_5E02F0.c.o",
+            "D_8015CD8C"
+          ],
+          [
+            "build/usa/src/usa_dec15night_w1_20261215/func_80224E20_5E02F0.c.o",
+            "D_8023B410_5F68E0"
+          ]
+        ],
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
+    },
+    {
+      "id": "japan_dec15night_w1_20261215",
+      "namespace": "japan_dec15night_w1_20261215",
+      "research_dir": "research/japan_dec15night_w1_20261215",
+      "base_commit": "297cdad94b1f84be25437d962ac09dd4bfad70a7",
+      "japan_0": {
+        "added": 11,
+        "bytes": 14092,
+        "manifest_sha256": "f273eb8789ead031fb3c379be571a9e04c3086d3e5d2435f573f75dc299adb76",
+        "prior_elf_sha256": "29ae3ccf8bad5dadbec1bf0b7bf0e6935bb31cfdb3087d4da4c1d3f79b387b1c",
+        "proof": "results/japan_0_japan_dec15night_w1_20261215_g2_20261213.json",
+        "inventory": "results/japan_0_japan_dec15night_w1_20261215_inventory_20261213.json",
+        "proof_sha256": "269d69cb9943e6131d93e139baba3f0e10d1eb0618ad9dc3fb886491c084523f",
+        "elf_sha256": "e68d8907dbf6d50d303c3a61d5f4c9bc9f2f656cff42900cb945c99c929f8a8e",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/japan_dec15night_w1_20261215/func_801F2660_61D0E0.c.o",
+            "D_800BAF0"
+          ]
+        ],
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
     }
   ],
   "frozen_usa_before_registry": {

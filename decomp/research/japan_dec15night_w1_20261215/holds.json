@@ -1,0 +1,12 @@
+{
+  "__osPfsDeclearPage": "Separate SDK O1 and ABI/scope review",
+  "__osRepairPackId": "Separate SDK O1 and ABI/scope review",
+  "func_8021AFA0_5D6530": "Type annotation review",
+  "guMtxL2F": "Active split source must be recovered from independently pinned object",
+  "init_lpfilter": "Active split source must be recovered from independently pinned object",
+  "osContInit": "Separate SDK O1 and ABI/scope review",
+  "osPfsDeleteFile": "Separate SDK O1 and ABI/scope review",
+  "osPfsFileState": "Separate SDK O1 and ABI/scope review",
+  "osPfsInitPak": "Separate SDK O1 and ABI/scope review",
+  "osPfsReadWriteFile": "Separate SDK O1 and ABI/scope review"
+}

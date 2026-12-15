@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: evening Wave 1 promotion
+
+usa: 52 functions / 19,260 original bytes, japan_0: 11 functions / 14,092 original bytes. Independent exact ROM, relocation and identity checks passed.
+Unverified and scoped-review candidates stay excluded. Hosted CI and
+verified source publication remain separate checks.
+
+
 ## 15 December 2026: Japan tilemap palette helper
 
 See [the isolated prefix replacement](research/jptilehelper_20261215/README.md).
