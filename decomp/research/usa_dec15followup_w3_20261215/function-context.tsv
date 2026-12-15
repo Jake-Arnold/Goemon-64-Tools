@@ -1,0 +1,2 @@
+region	original ROM offset	bytes	function	owner	confirmed code structure	behavior confidence	other region
+usa	0x35B44	220	func_80034F44_35B44	35280.s	Detaches the run of successor tasks whose priority exceeds the input task’s. It decrements the active count, resets each removed task, repairs the remaining queue links and puts the run on the free list.	Confirmed source behavior; higher-level purpose not assumed	Unresolved
