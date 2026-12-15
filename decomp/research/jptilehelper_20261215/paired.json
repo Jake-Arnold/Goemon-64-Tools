@@ -1,0 +1,12 @@
+{
+  "base": "67433392d76320cf2d1bfcc9d79600f11d07b071",
+  "bytes": 300,
+  "count": 1,
+  "regions": {
+    "japan_0": {
+      "elf": "29ae3ccf8bad5dadbec1bf0b7bf0e6935bb31cfdb3087d4da4c1d3f79b387b1c",
+      "objects": "22819b918d314eca660bcaa061da81464deb8fc9301899c7d24ea2a43e3bad62",
+      "report_sha256": "8ee39b18ec3ffa17d7f7ab2dc96068995219f8ea992e5739a8599d1125cdafea"
+    }
+  }
+}
