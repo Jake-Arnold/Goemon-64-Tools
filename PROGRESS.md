@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: one USA File 11 matching C after #397 recovery
+
+The [USA File 11 pilot](decomp/research/usa5955f4_20261215/README.md)
+adds one verified 168-byte function. Both ROMs are exact; named relocations
+and strict identities are unchanged. Proposed USA: **5,605 C / 744,832 B /
+1,758 ASM**. Japan-0 unchanged. Hosted exact-merge CI and source-archive
+verification are still required for publication.
+
+
 ## 14 December 2026: seven USA File 43 matching C functions
 
 The [USA File 43 batch](decomp/research/file43_usa_20261214/README.md) adds

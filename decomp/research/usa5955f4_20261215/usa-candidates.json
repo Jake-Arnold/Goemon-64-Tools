@@ -1,0 +1,65 @@
+[
+  {
+    "active_owner": "asm/usa/cloud_sweep_20261213_114_000.s",
+    "asm": true,
+    "code_sha256": "d04e70dd0c249de232a2e261b15c731d1aafcd1883c4cb6ff63c6acc6b6c6699",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": null,
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa5955f4_20261215/sources/func_801D96E4_5955F4",
+    "key": "usa:5955F4",
+    "name": "func_801D96E4_5955F4",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_801FC62C_5B853C"
+      ],
+      [
+        4,
+        6,
+        "D_801FC62C_5B853C"
+      ]
+    ],
+    "negative_first_byte": 63,
+    "negative_reason": "Increase the positive X-delta clamp from 0x200 to 0x201.",
+    "negative_sha256": "77ae43e637afa8e995784ec054cd1b7f2da92a565a392ef005a7d4d913a77d78",
+    "negative_source": "sources/func_801D96E4_5955F4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 168,
+    "owner": "587370.s",
+    "primary": true,
+    "raw_sha256": "f55685b6b3d1d713278ee45f84633b701db87ce78333eff0fb6c4a2aa89bb729",
+    "region": "usa",
+    "relocation_count": 2,
+    "rom_offset": 5854708,
+    "section": ".text",
+    "source": "sources/func_801D96E4_5955F4/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "b61bafbb7068d0743e18c87f90204677846baacca4465837fa337ec355f55a80",
+    "vma": 2149422820
+  }
+]

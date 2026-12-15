@@ -1,0 +1,30 @@
+{
+  "approved_scope": "USA #397 predecessor only, 2026-12-15. No waiver for the new batch.",
+  "archived_raw_objects_sha256": "024b57ede9168837c691facaba94fc8cd9256c69cb1c3396bd9201ec58fa1def",
+  "base_commit": "c5b85934e0c4e1c0a344f16f18164c6a23c5b311",
+  "debug_only_variation_between_fresh_lanes": [
+    "build/usa/src/combined_dec13_20261213/func_8003889C_3949C.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003A71C_3B31C.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003AC0C_3B80C.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003AD28_3B928.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003B564_3C164.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003B83C_3C43C.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003B9B8_3C5B8.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003BB00_3C700.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003BB70_3C770.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003C970_3D570.c.o",
+    "build/usa/src/combined_dec13_20261213/func_8003CA6C_3D66C.c.o"
+  ],
+  "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+  "format": "one-time-usa397-recovery-v1",
+  "fresh_raw_objects_sha256": [
+    "39c7e07109f49bdb440afc6c598b2dba848832ca3fa0ef382933ec298afd320c",
+    "35c3630ea7589b605f87c12292401769cb5bf5470634ac5ebd7e5085f176f7c1"
+  ],
+  "historical_receipt_sha256": "ff59876befb6a8d5b9cf9344ae3bfea2af78ce0420c9991ea38047cd6b3eddd0",
+  "intermediate_audit_archive_sha256": "7b72338761fe34b31006a4b701f3c855c030c0b127304c00465c6aaf4466add2",
+  "linked_elf_sha256": "fc96addff64e6469f3fb9fd66d8faa48dcbe3f2cdeccef37636168125da9c240",
+  "recovered_pinned_raw_objects_sha256": "39c7e07109f49bdb440afc6c598b2dba848832ca3fa0ef382933ec298afd320c",
+  "retail_sha256": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80",
+  "unresolved_archival_raw_fields": 29
+}

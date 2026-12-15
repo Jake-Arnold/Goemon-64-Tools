@@ -1,0 +1,26 @@
+{
+  "usa": {
+    "active_sources": {
+      "asm/usa/cloud_sweep_20261213_114_000.s": "6f0cc8c13723a9a3bfb57d479b1faec4514596800802802fd3d16d403202cd7c"
+    },
+    "bytes": 168,
+    "count": 1,
+    "elf_sha256": "fc96addff64e6469f3fb9fd66d8faa48dcbe3f2cdeccef37636168125da9c240",
+    "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+    "ld_sha256": "0d486c57831e3e1fb099aaaf36fb8cfd5972a692ebcce7535e424d715bd0563d",
+    "link_inputs": {
+      "undefined_funcs_auto.ld": "2db9e05dd5bdf8abe770487922569cd205bb687d3f82b88717f9fdf0e77674ae",
+      "undefined_syms_auto.ld": "2ae771110ce86a3f52bd9d14bca4b2189711f8470e412bbaa72e00902bbdc732"
+    },
+    "manifest": "41184b567e876569789695b3e15708ea432a7f74ff999756263c97e662072e27",
+    "named_relocations": 82106,
+    "named_sha256": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+    "objects": 7125,
+    "objects_sha256": "39c7e07109f49bdb440afc6c598b2dba848832ca3fa0ef382933ec298afd320c",
+    "pristine_sources": {
+      "587370.s": "e936f86295b8d8795369fd6db6a42da5b13184b9856058878066b9448e4a5f8b"
+    },
+    "selectors": 7844,
+    "stock_elf": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038"
+  }
+}

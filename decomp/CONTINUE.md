@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: one-time USA #397 recovery and File 11 pilot
+
+See [the pilot](research/usa5955f4_20261215/README.md) and its
+[recovery scope](research/usa5955f4_20261215/recovery.json).
+Use the newly installed successor only after publication verifies. The
+recovery approval does not carry over to another region or baseline.
+
+
 ## 14 December 2026: paired USA File 43 replay
 
 [File 43](research/file43_usa_20261214/README.md) records seven exact source
