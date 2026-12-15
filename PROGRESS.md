@@ -1,5 +1,16 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: USA #397 recovery evidence (review only)
+
+[Recovery research](decomp/research/usa397_recovery/README.md) preserves an
+exact stage-66 anchor, then audits independent cloud replays of stages 67–70.
+Both lanes reproduce the original USA retail and expanded ROMs and every
+published successor ELF. The audit covers 206 native/changed-code pairs
+per lane and rejects six digest/control mutations. The historical raw
+object receipts still differ; no archived proof pins, publication counts
+or candidate gates were changed. Next: review eligibility of a separate
+recovery certificate before using this as a new promotion parent.
+
 ## 14 December 2026: seven USA File 43 matching C functions
 
 The [USA File 43 batch](decomp/research/file43_usa_20261214/README.md) adds
