@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: Japan tilemap palette helper
+
+[File 22 proof](decomp/research/jptilehelper_20261215/README.md) adds one Japan-0 function
+(300 bytes). Both original ROMs and the full linked inventory were
+verified independently; the previous tilemap renderer is unchanged.
+Japan-0: **5,914 C / 847,240 B / 1,462 ASM**. USA unchanged.
+
+
 ## 15 December 2026: pooled Japan-0 backlog promotion
 
 The [Japan batch](decomp/research/japan_backlog_pool_20261215/README.md)

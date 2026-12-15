@@ -15476,6 +15476,26 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "jptilehelper_20261215",
+      "namespace": "jptilehelper_20261215",
+      "research_dir": "research/jptilehelper_20261215",
+      "base_commit": "67433392d76320cf2d1bfcc9d79600f11d07b071",
+      "japan_0": {
+        "added": 1,
+        "bytes": 300,
+        "manifest_sha256": "b83804267cee900a8d3240605c13ffdaec06f3f8a63f7e3ee65559366f3d1b51",
+        "prior_elf_sha256": "1f763dda862cfc6a8e8125cd0d64ba0375224762aafaa02b55920b33fcaceca7",
+        "proof": "results/japan_0_jptilehelper_20261215_g2_20261213.json",
+        "inventory": "results/japan_0_jptilehelper_20261215_inventory_20261213.json",
+        "proof_sha256": "8ee39b18ec3ffa17d7f7ab2dc96068995219f8ea992e5739a8599d1125cdafea",
+        "elf_sha256": "29ae3ccf8bad5dadbec1bf0b7bf0e6935bb31cfdb3087d4da4c1d3f79b387b1c",
+        "guarded_abs": [],
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
     }
   ],
   "frozen_usa_before_registry": {

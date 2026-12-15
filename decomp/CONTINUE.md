@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: Japan tilemap palette helper
+
+See [the isolated prefix replacement](research/jptilehelper_20261215/README.md).
+Use the independently restored successor only after hosted verification.
+
+
 ## 15 December 2026: pooled Japan-0 backlog promotion
 
 See [Japan proof](research/japan_backlog_pool_20261215/README.md).

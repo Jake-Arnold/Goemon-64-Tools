@@ -143,6 +143,10 @@ def run_single_region_trial(
     if namespace == "usatile332_20261212":
         from decomp.research.usatile332_20261212 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "jptilehelper_20261215":
+        from decomp.research.jptilehelper_20261215 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work,
+                           base_commit, expected_prior_elf, uv, jobs)
     if namespace == "jptile332_20261211":
         from decomp.research.jptile332_20261211 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work, base_commit, expected_prior_elf, uv, jobs)
