@@ -1,0 +1,38 @@
+typedef signed char s8;
+typedef unsigned char u8;
+typedef short s16;
+typedef unsigned short u16;
+typedef int s32;
+typedef unsigned int u32;
+typedef float f32;
+typedef double f64;
+extern f32 func_80003F30_4B30(u16, f32 *);
+void func_8001E4A4_1F0A4(f32 *m, u16 x, u16 y, u16 z) {
+    f32 a, b, c, d, e, f;
+    f32 extra[5];
+    f32 bc, ac;
+    x = x == 0x8000 ? 0 : x;
+    y = y == 0x8000 ? 0 : y;
+    z = z == 0x8000 ? 0 : z;
+    a = func_80003F30_4B30(x, &b);
+    c = func_80003F30_4B30(y, &d);
+    e = func_80003F30_4B30(z, &f);
+    bc = b*c;
+    ac = a*c;
+    m[0] = d*f;
+    m[1] = d*e;
+    m[2] = -c;
+    m[4] = ac*f - b*e;
+    m[5] = ac*e - b*f;
+    m[6] = a*d;
+    m[8] = bc*f + a*e;
+    m[9] = bc*e - a*f;
+    m[10] = b*d;
+    m[3] = 0.0f;
+    m[7] = 0.0f;
+    m[11] = 0.0f;
+    m[12] = 0.0f;
+    m[13] = 0.0f;
+    m[14] = 0.0f;
+    m[15] = 1.0f;
+}

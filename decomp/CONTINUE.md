@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: pooled USA backlog promotion
+
+See [the pooled proof](research/usa_backlog_pool_20261215/README.md)
+and keep its three linker metadata cases separate. Use the pinned
+successor only after stable publication is verified.
+
+
 ## 15 December 2026: queued USA File 29 batch
 
 See [the File 29 proof](research/usa_file29_queued_20261215/README.md).

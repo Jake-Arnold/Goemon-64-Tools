@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: pooled USA backlog promotion
+
+The [pooled batch](decomp/research/usa_backlog_pool_20261215/README.md)
+adds 281 USA functions (112,908 original bytes) after #402. Both ROMs,
+named relocations and strict identities are verified. Three full-link
+metadata cases remain held. Proposed USA: **5,909 C / 869,720 B /
+1,454 ASM**; Japan-0 unchanged. Hosted CI and a verified published
+source archive remain required.
+
+
 ## 15 December 2026: fourteen USA File 29 matches
 
 The [File 29 batch](decomp/research/usa_file29_queued_20261215/README.md)

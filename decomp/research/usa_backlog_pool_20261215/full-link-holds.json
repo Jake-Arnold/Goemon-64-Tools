@@ -1,0 +1,5 @@
+{
+  "func_08000AC0_721390": "Would change D_8003B10 from NOTYPE to FUNC",
+  "func_08000FCC_708A0C": "Would discard embedded FUNC label D_08001000_708A40",
+  "func_0800342C_6D250C": "Would discard embedded FUNC label D_080034A0_6D2580"
+}
