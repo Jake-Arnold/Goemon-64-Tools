@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: nine USA File 11 and 14 matches
+
+The [first queued batch](decomp/research/usa_wave1_9_20261215/README.md)
+adds nine USA matching C functions (4,044 B), following #400.
+Both original ROMs are exact in two native builds. Relocations and
+strict identities are unchanged. Three ABS metadata cases remain
+separate. Projected USA: **5,614 C / 748,876 B / 1,749 ASM**; Japan-0
+unchanged. Hosted exact-merge CI and source archive remain publication gates.
+
+
 ## 15 December 2026: one USA File 11 matching C after #397 recovery
 
 The [USA File 11 pilot](decomp/research/usa5955f4_20261215/README.md)

@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: first queued USA batch after #400
+
+See [the nine verified matches](research/usa_wave1_9_20261215/README.md).
+Keep the three ABS metadata cases separate and use the pinned successor
+only after verifying the stable archive.
+
+
 ## 15 December 2026: one-time USA #397 recovery and File 11 pilot
 
 See [the pilot](research/usa5955f4_20261215/README.md) and its
