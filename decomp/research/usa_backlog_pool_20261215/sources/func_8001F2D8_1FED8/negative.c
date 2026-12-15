@@ -1,0 +1,40 @@
+typedef signed char s8;
+typedef unsigned char u8;
+typedef short s16;
+typedef unsigned short u16;
+typedef int s32;
+typedef unsigned int u32;
+typedef float f32;
+typedef double f64;
+void func_8001F2D8_1FED8(f32 *arg0, f32 *arg1) {
+    f32 m[16];
+
+    m[0] = arg0[0] * arg1[0] - arg0[4] * arg1[1] + arg0[8] * arg1[2];
+    m[1] = arg0[1] * arg1[0] + arg0[5] * arg1[1] + arg0[9] * arg1[2];
+    m[2] = arg0[2] * arg1[0] + arg0[6] * arg1[1] + arg0[10] * arg1[2];
+    m[4] = arg0[0] * arg1[4] + arg0[4] * arg1[5] + arg0[8] * arg1[6];
+    m[5] = arg0[1] * arg1[4] + arg0[5] * arg1[5] + arg0[9] * arg1[6];
+    m[6] = arg0[2] * arg1[4] + arg0[6] * arg1[5] + arg0[10] * arg1[6];
+    m[8] = arg0[0] * arg1[8] + arg0[4] * arg1[9] + arg0[8] * arg1[10];
+    m[9] = arg0[1] * arg1[8] + arg0[5] * arg1[9] + arg0[9] * arg1[10];
+    m[10] = arg0[2] * arg1[8] + arg0[6] * arg1[9] + arg0[10] * arg1[10];
+    m[12] = arg0[0] * arg1[12] + arg0[4] * arg1[13] + arg0[8] * arg1[14] + arg0[12] * arg1[15];
+    m[13] = arg0[1] * arg1[12] + arg0[5] * arg1[13] + arg0[9] * arg1[14] + arg0[13] * arg1[15];
+    m[14] = arg0[2] * arg1[12] + arg0[6] * arg1[13] + arg0[10] * arg1[14] + arg0[14] * arg1[15];
+    arg1[0] = m[0];
+    arg1[1] = m[1];
+    arg1[2] = m[2];
+    arg1[4] = m[4];
+    arg1[5] = m[5];
+    arg1[6] = m[6];
+    arg1[8] = m[8];
+    arg1[9] = m[9];
+    arg1[10] = m[10];
+    arg1[12] = m[12];
+    arg1[13] = m[13];
+    arg1[14] = m[14];
+    arg1[3] = 0.0f;
+    arg1[7] = 0.0f;
+    arg1[11] = 0.0f;
+    arg1[15] = 1.0f;
+}

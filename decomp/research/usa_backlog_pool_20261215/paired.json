@@ -1,0 +1,12 @@
+{
+  "base": "cce5dc5217034b48ecb8da50f00e78e3e8115c01",
+  "namespace": "usa_backlog_pool_20261215",
+  "regions": {
+    "usa": {
+      "count": 281,
+      "elf": "1b553820a1a3f9dfc4b00b103477edda8d0cdd28e6340d3fd075dda9812796e2",
+      "objects": "57adb45bf2dbe0a536303fad8b2d54093bd2c2a8abbaf3a4147f2dc87d2e0fc1",
+      "report": "2d8f82c89406498bb1f96f6a7322751818a59644bce4c6e7da7bb95b85a4cbcc"
+    }
+  }
+}
