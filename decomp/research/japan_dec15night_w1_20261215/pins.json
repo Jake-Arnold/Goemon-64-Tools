@@ -1,0 +1,38 @@
+{
+  "japan_0": {
+    "active_sources": {
+      "asm/japan_0/asw1kc_023_tail.s": "d04c29a156bd8230144b5aa3bc609a53b132d2d05b6ead4efb1cfb80b5242e0d",
+      "asm/japan_0/asw1kc_024_tail.s": "f9ac5fc09f83a54a8e0a5cd66ffb7082865b54529a84ac316d83a10ed00fd5ea",
+      "asm/japan_0/asw1kc_046_000.s": "25086580c0beb35add2e3e5cd638c215529f192acdb7d59b3773fa650934649c",
+      "asm/japan_0/asw1kc_046_tail.s": "4b3c9c8092eb16ae36a15eac7e50c1349db009beb754d3c963498cdcf8e515e4",
+      "asm/japan_0/combined_dec13_20261213_016_000.s": "e71e4c21ca8595e4827767a75f69d1b9e8f6742ee952f8474624dca5a4299f7c",
+      "asm/japan_0/combined_dec13_20261213_057_000.s": "9cd2d41f82844422332c3de830b66b183500cb96579cac1eeb81da1d1a7143cd",
+      "asm/japan_0/combined_dec13_20261213_092_tail.s": "2bd165d2280a941f1567398ad4dfb96767b1dfde6def0bc0f351380d2cf6d058",
+      "asm/japan_0/japan_backlog_pool_20261215_059_tail.s": "687217356d67b309a24508dd1e10138b30cea35ca6ab9bfce2df6585bfb854b4",
+      "asm/japan_0/stock146_052_000.s": "6704f15a6ed514133f2e668437e92ac256f94fdbd83c9640e7e1ba53353596b6",
+      "asm/japan_0/sweep511_20261213_029_tail.s": "62c3d8fd68bc195041798c80be125c47fc6c9c6c667561d28d395cae2aeb0454",
+      "asm/japan_0/sweep511_20261213_055_000.s": "a4b679d9efd6c88d9ed053f3dd569d86976d3b44e2f9dfa1f20260c1bf24ce00"
+    },
+    "elf_sha256": "29ae3ccf8bad5dadbec1bf0b7bf0e6935bb31cfdb3087d4da4c1d3f79b387b1c",
+    "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+    "ld_sha256": "b46ce9db5a41bc7beccb1c86aca7706c6e0b6e120ac9cc35811468d7c9a590e6",
+    "link_inputs": {
+      "mnsg.ld": "b46ce9db5a41bc7beccb1c86aca7706c6e0b6e120ac9cc35811468d7c9a590e6",
+      "undefined_funcs_auto.ld": "f6fbb2c24be262812a4a171cc406935629d35158ab573d0736c6176054d91658",
+      "undefined_syms_auto.ld": "13a09d5984096d9ca561f915239f5c15ad9c4430fa10272865fc05488a0943ac"
+    },
+    "manifest": "f273eb8789ead031fb3c379be571a9e04c3086d3e5d2435f573f75dc299adb76",
+    "named_relocations": 80636,
+    "named_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+    "objects": 8262,
+    "objects_sha256": "22819b918d314eca660bcaa061da81464deb8fc9301899c7d24ea2a43e3bad62",
+    "pristine_sources": {
+      "5A65E0.s": "00596df705d0bb78235bd93bfaeb725b401d7de9bc9f5940084a01a5bc2ce50b",
+      "5DB0D0.s": "67790ec94b179aa7860e65f27dbbf2397b7efb592d8ba5b6f40b4fc4d81a1129",
+      "5FB7D0.s": "58fa981f3c80b5a2bf24591cf73a6992c93dec30571f33eacb6475100919137f",
+      "6143A0.s": "c3116041176ad1ca0a3350c81a7ae43bb529795368d90878c95eb7611c89938a"
+    },
+    "selectors": 8657,
+    "stock_elf": "8c2e1aacddba42641fe91dd36adf080383ce1f96287b6e768c4cf687c12c8c00"
+  }
+}

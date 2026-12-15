@@ -1,0 +1,13 @@
+{
+  "__osPfsDeclearPage": "Separate exact SDK compiler-profile review",
+  "func_801D2F64_58EE74": "Unreferenced intrinsic symbol metadata needs inspection",
+  "func_801D6A30_601E10": "Separate ABI or semantic review",
+  "func_801DBD1C_597C2C": "Unreferenced intrinsic symbol metadata needs inspection",
+  "func_801DBEC8_597DD8": "Unreferenced intrinsic symbol metadata needs inspection",
+  "func_801E2458_59E368": "Separate ABI or semantic review",
+  "func_801E29A0_59E8B0": "Unreferenced intrinsic symbol metadata needs inspection",
+  "func_8021F6DC_5DABAC": "Unreferenced intrinsic symbol metadata needs inspection",
+  "osDestroyThread": "Separate exact SDK compiler-profile review",
+  "osPfsDeleteFile": "Separate exact SDK compiler-profile review",
+  "osPfsFileState": "Separate exact SDK compiler-profile review"
+}
