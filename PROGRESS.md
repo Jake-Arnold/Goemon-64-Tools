@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: pooled Japan-0 backlog promotion
+
+The [Japan batch](decomp/research/japan_backlog_pool_20261215/README.md)
+adds 301 native matches (104,832 original bytes). Both original ROM
+images, named relocations and the full linked inventory agree across
+independent runs. Proposed Japan-0: **5,913 C / 846,940 B / 1,463 ASM**.
+USA unchanged. Hosted regression and archive verification remain gates.
+
+
 ## 15 December 2026: pooled USA backlog promotion
 
 The [pooled batch](decomp/research/usa_backlog_pool_20261215/README.md)

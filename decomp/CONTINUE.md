@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: pooled Japan-0 backlog promotion
+
+See [Japan proof](research/japan_backlog_pool_20261215/README.md).
+Use the pinned, independently backed-up successor after the published
+archive is verified. Keep the mixed-owner hold separate.
+
+
 ## 15 December 2026: pooled USA backlog promotion
 
 See [the pooled proof](research/usa_backlog_pool_20261215/README.md)
