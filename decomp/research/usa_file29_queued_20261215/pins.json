@@ -1,0 +1,36 @@
+{
+  "usa": {
+    "active_sources": {
+      "asm/usa/astra_sweep2k_014_tail.s": "9f1a8bbc71c6f18072b241daa9fe0348482c3beaffbd825dcaa8f82171febc2d",
+      "asm/usa/cloud_sweep_20261213_086_000.s": "ba70f25159e6272f99d11838a7006c7e3c1312c5b8f65b6f75c7b811a2f423b1",
+      "asm/usa/combined_dec13_20261213_135_tail.s": "78cd6dbdb1f8ca459291a09eb4ac22ccf067701ba80d9baa220826dd0b49351c",
+      "asm/usa/neighbor91_016_tail.s": "f4b8b4e41c968fa674ba3cecc8a81f73d26d885de77266d0f2a3fbb95216b40f",
+      "asm/usa/promo251_047_tail.s": "b4a01159bd2250f4565b15894c9eb5dc9ae4409ccfcfb3c78fc445d84e3764c7",
+      "asm/usa/promo367_098_000.s": "0f53e02ec19581f2d3e1664561b207ad55e0cd134b0f2e5e6c7c24132b1f4601",
+      "asm/usa/promo36_012_tail.s": "1d42d9c64380536cde87b9a0818e7c93d96366d03b7b77f32159cc1e425828d3",
+      "asm/usa/stock145_023_tail.s": "6480ff5f02420f80c5e65bb4a27df9ac1c053afe18acafd4c2439e8885b98a0c",
+      "asm/usa/stock145_024_000.s": "3a3c6f932ba89ac59448025a2d4e67dc3a70527a61ee57fd198e58292ba410a7",
+      "asm/usa/stock145_058_000.s": "675eca4a988fd5d7838fd1039d43783be9a8b28b8afe0d208e31d441949990f5",
+      "asm/usa/stock145_095_000.s": "88880052a942803df1988da8cb913c0cee894ddf5572cab673c88e575f5da30a"
+    },
+    "bytes": 7936,
+    "count": 14,
+    "elf_sha256": "6b811cec2a9e9e42eb036b094a9b966c8ef992db38f52fefe8d96f496b12f6ef",
+    "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+    "ld_sha256": "4cbf3b03c33cf768cf30c58ad6487c3befc543b807720182416ee9b04994dc92",
+    "link_inputs": {
+      "undefined_funcs_auto.ld": "2db9e05dd5bdf8abe770487922569cd205bb687d3f82b88717f9fdf0e77674ae",
+      "undefined_syms_auto.ld": "2ae771110ce86a3f52bd9d14bca4b2189711f8470e412bbaa72e00902bbdc732"
+    },
+    "manifest": "88edd9bef835b111e9d2e3352e1296c7a6a549e97047e4bb12cf9aa615671b39",
+    "named_relocations": 82106,
+    "named_sha256": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+    "objects": 7133,
+    "objects_sha256": "89a8d62dd25906d067a5b157e1a3a4b7ab3ac8ed80fa8966dcf3746aadb9929a",
+    "pristine_sources": {
+      "file_29.s": "4556278e7e38b6828db8d7d2dcac8c231db85e90d8eba2f58924e1a5b830ad74"
+    },
+    "selectors": 7852,
+    "stock_elf": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038"
+  }
+}

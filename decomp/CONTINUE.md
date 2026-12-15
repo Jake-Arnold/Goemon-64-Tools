@@ -1,5 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: queued USA File 29 batch
+
+See [the File 29 proof](research/usa_file29_queued_20261215/README.md).
+Keep the seven ABS holds separate until independently resolved.
+
+
 ## 15 December 2026: first queued USA batch after #400
 
 See [the nine verified matches](research/usa_wave1_9_20261215/README.md).
