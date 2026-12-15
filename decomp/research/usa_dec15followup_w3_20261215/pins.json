@@ -1,0 +1,25 @@
+{
+  "usa": {
+    "active_sources": {
+      "asm/usa/35B44_wa61_00.s": "83cfda9dcac7384ea5051450cb37f3017ea0b348546c92184b04f713164ce3ed"
+    },
+    "elf_sha256": "fc94bec505e60676b0a9db111c4154290d6bca5254c8f3ba7bc9b2980a1fa893",
+    "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+    "ld_sha256": "d7ec74d766dcb31e71ebf1a0f7fcb091b99f074f27a7cd37cce51740ddeefc49",
+    "link_inputs": {
+      "mnsg.ld": "d7ec74d766dcb31e71ebf1a0f7fcb091b99f074f27a7cd37cce51740ddeefc49",
+      "undefined_funcs_auto.ld": "2db9e05dd5bdf8abe770487922569cd205bb687d3f82b88717f9fdf0e77674ae",
+      "undefined_syms_auto.ld": "2ae771110ce86a3f52bd9d14bca4b2189711f8470e412bbaa72e00902bbdc732"
+    },
+    "manifest": "28dbb67a89748df0eeb26537aa1f3f7c9163fdba2d0876da00e35bd0bcade6e4",
+    "named_relocations": 82106,
+    "named_sha256": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+    "objects": 7388,
+    "objects_sha256": "1ca8bc6600d03088f9db18a37499f3c60ebb5a755feec0812be2029d71a3ecd7",
+    "pristine_sources": {
+      "35280.s": "556e96d23d272f84128b5e3ca82899046212dfe34d9fca256bd4e35bcfba3e61"
+    },
+    "selectors": 8098,
+    "stock_elf": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038"
+  }
+}

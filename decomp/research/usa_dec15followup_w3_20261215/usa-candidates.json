@@ -1,0 +1,148 @@
+[
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/usa/35B44_wa61_00.s",
+    "active_owner_object_sha256": "c3fe9790d6ac250e5272b471749a815ecb281bbcb7c0edcd4cbf842e9898af8b",
+    "active_owner_offset": 0,
+    "active_owner_status": "verified under #407; re-resolve before promotion",
+    "asm": true,
+    "code_sha256": "ee6e69bc100f64390c5ad0d279027abc186f45e0b0f3e92f835cd313b6da679c",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_80034BB4_357B4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec15followup_w3_20261215/sources/func_80034F44_35B44",
+    "intake_origin": "Stock m2c baseline and manual reconstruction",
+    "japan_0_counterpart": {
+      "bijection": true,
+      "code_sha256": "6275a1c77c72c63d1d4ccf02976647058d0cf532521f11b4cca41df3f827b054",
+      "credit": 0,
+      "hash": "48f8e8af7ba9b857d749a7cf26e0081ea044c296f3eaaf0d68ba8805728090fe",
+      "map": {
+        "D_80072E08_73A08": "D_8006D328_6DF28",
+        "func_80034BB4_357B4": "func_80034F44_35B44",
+        "func_80034E24_35A24": "func_800351B4_35DB4",
+        "func_80035124_35D24": "func_800354B4_360B4"
+      },
+      "name": "func_80034BB4_357B4",
+      "named_text_relocs": [
+        [
+          56,
+          5,
+          "func_80035124_35D24"
+        ],
+        [
+          72,
+          6,
+          "func_80035124_35D24"
+        ],
+        [
+          76,
+          5,
+          "D_80072E08_73A08"
+        ],
+        [
+          80,
+          6,
+          "D_80072E08_73A08"
+        ],
+        [
+          100,
+          4,
+          "func_80034E24_35A24"
+        ]
+      ],
+      "original_bytes": 220,
+      "owner": "main_34EF0.s",
+      "published": false,
+      "raw_deltas": [],
+      "raw_exact": true,
+      "region": "japan_0",
+      "rom_offset": 219060,
+      "splat_sha256": "9a013eee1b4ea5e70f65045d91d7f1681cb7fc46060ce14d18802cd402aadced",
+      "stock_object_sha256": "5f2495c8b74ce225c35c8dc7ef73ef90c95f91b73d9a76f57bb335e88be3bbc3",
+      "vma": 2147699636
+    },
+    "key": "usa:35B44",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "ee6e69bc100f64390c5ad0d279027abc186f45e0b0f3e92f835cd313b6da679c",
+    "name": "func_80034F44_35B44",
+    "named_text_relocs": [
+      [
+        56,
+        5,
+        "func_800354B4_360B4"
+      ],
+      [
+        72,
+        6,
+        "func_800354B4_360B4"
+      ],
+      [
+        76,
+        5,
+        "D_8006D328_6DF28"
+      ],
+      [
+        80,
+        6,
+        "D_8006D328_6DF28"
+      ],
+      [
+        100,
+        4,
+        "func_800351B4_35DB4"
+      ]
+    ],
+    "negative_changed_word_offset": 88,
+    "negative_first_byte": 91,
+    "negative_linked_sha256": "9d72196aeda2712791b87d585cdf1debe62bcb5c4ebbc225fb4c842f8d65abf4",
+    "negative_raw_sha256": "b1fcf6a632d63bd41fe74e699c6a7aa8ba06f8767393f8654c1b74fc1bad7741",
+    "negative_reason": "One changed token: 1 to 2",
+    "negative_rejected": true,
+    "negative_sha256": "f5dd33639910d168c6bc839bb5d75c078757f19765c9f0245687a47a199700c9",
+    "negative_source": "sources/func_80034F44_35B44/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 220,
+    "owner": "35280.s",
+    "owner_min": 217728,
+    "owner_offset": 2244,
+    "owner_start": 217728,
+    "primary": true,
+    "raw_sha256": "48f8e8af7ba9b857d749a7cf26e0081ea044c296f3eaaf0d68ba8805728090fe",
+    "region": "usa",
+    "relocation_count": 5,
+    "rom_offset": 219972,
+    "section": ".text",
+    "source": "sources/func_80034F44_35B44/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "0074259724fbeedb1691ebb0e55ea6737300181cdbd924fa4f2b7e2c38af0c50",
+    "stock_asm_sha256": "556e96d23d272f84128b5e3ca82899046212dfe34d9fca256bd4e35bcfba3e61",
+    "stock_tu_sha256": "5db4e06d63fa227756bba832e0bf94bf7476f62d2fa8c17f695a68b9371f280c",
+    "vma": 2147700548
+  }
+]
