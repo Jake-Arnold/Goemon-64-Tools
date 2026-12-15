@@ -1,0 +1,12 @@
+{
+  "base": "261e5a91fd904614d4984f9106e2a9ae316dd73a",
+  "namespace": "usa_wave1_9_20261215",
+  "regions": {
+    "usa": {
+      "count": 9,
+      "elf": "6b811cec2a9e9e42eb036b094a9b966c8ef992db38f52fefe8d96f496b12f6ef",
+      "objects": "89a8d62dd25906d067a5b157e1a3a4b7ab3ac8ed80fa8966dcf3746aadb9929a",
+      "report": "62d54a765c5b8fb3beb793c3ce4be3057db57b46f9377e5f9948adfd5587ce77"
+    }
+  }
+}

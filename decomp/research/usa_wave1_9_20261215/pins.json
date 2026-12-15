@@ -1,0 +1,35 @@
+{
+  "usa": {
+    "active_sources": {
+      "asm/usa/aswusa26_002_000.s": "ecb18066c5cf48e47355ebce0d306ebafa982fc207f37864aea51dffc9bd95ab",
+      "asm/usa/batch302_032_000.s": "99b14d7ff49aa817ba8fc2ddc9b198fbb7d63bb58f083311752c25da73e8b30c",
+      "asm/usa/batch302_115_000.s": "60ef665804db6e412800ea592b02e0af7ae0082f4a58d2be5af6bf58001d59d9",
+      "asm/usa/cloud_wave4_20261213_012_tail.s": "5f4f4093ac48e12788719510f289a894632889563b85a02cfab6a06c0bed6821",
+      "asm/usa/exb011_071_tail.s": "156df40ea43e8295e4d24736fe999af6a5646046124123634279f4ebe3a3e684",
+      "asm/usa/exb020_006_000.s": "f3a52bb9932f0f4507e401a74c0f08686b63a095a46d04dd41a71ab523e5bf30",
+      "asm/usa/exb022_007_tail.s": "2021c23ed41f1ddca84a73b2efb7b0fe2cb4e28b146d9ff625a3117106c8b4bd",
+      "asm/usa/neighbor200_055_000.s": "fed7db2d73f733eb4da415813f457851546f19540a37c1ef245b84fa6d965bfd",
+      "asm/usa/sweep511_20261213_150_tail.s": "c02c6043e32a7ee8d33a104e048eef05533d1fd5542dcfc46d4daebafa41c6a3"
+    },
+    "bytes": 4044,
+    "count": 9,
+    "elf_sha256": "0dfb804166309fbfc4cc567a5b6219af8ab6aaf55200f11e5e95dea76f42ece8",
+    "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+    "ld_sha256": "999eebcf98d16b9c8808b9b060fb506f74bf483152694fae89a9eff4eb3f3c2d",
+    "link_inputs": {
+      "undefined_funcs_auto.ld": "2db9e05dd5bdf8abe770487922569cd205bb687d3f82b88717f9fdf0e77674ae",
+      "undefined_syms_auto.ld": "2ae771110ce86a3f52bd9d14bca4b2189711f8470e412bbaa72e00902bbdc732"
+    },
+    "manifest": "4101fd40d301095b8b25cca7b33f0f08a2e72b83b281161036eb091c859c4977",
+    "named_relocations": 82106,
+    "named_sha256": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+    "objects": 7127,
+    "objects_sha256": "78655d6dcbdad953bd232d5b6ca59216b9f607517630c9740b5568ab4c92faa0",
+    "pristine_sources": {
+      "587370.s": "e936f86295b8d8795369fd6db6a42da5b13184b9856058878066b9448e4a5f8b",
+      "63A2B0.s": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d"
+    },
+    "selectors": 7846,
+    "stock_elf": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038"
+  }
+}
