@@ -1,0 +1,12 @@
+{
+  "base": "7f3b433cbcd385708511ba54da6a75620e115724",
+  "namespace": "usa_file29_queued_20261215",
+  "regions": {
+    "usa": {
+      "count": 14,
+      "elf": "ae3a289e89fdf85696eacfe0cf0eb29d045299179f0f855f1d824fe9ceb74c4a",
+      "objects": "e32714063fd4851d7606a10dfb50bf49635058b20c0e0ca0394afaf61b642d5b",
+      "report": "8cf7fb393c675d99b596bb486ec558a1cfd96a956662c283ca3b683c1e6494fd"
+    }
+  }
+}

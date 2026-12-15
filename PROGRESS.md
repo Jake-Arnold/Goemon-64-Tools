@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: fourteen USA File 29 matches
+
+The [File 29 batch](decomp/research/usa_file29_queued_20261215/README.md)
+adds 14 USA functions (7,936 original bytes). Both ROMs and the complete
+named relocation and identity sets are exact. Seven ABS cases remain held.
+Projected USA: **5,628 C / 756,812 B / 1,735 ASM**; Japan-0 unchanged.
+Hosted exact-revision CI and source archive remain publication gates.
+
+
 ## 15 December 2026: nine USA File 11 and 14 matches
 
 The [first queued batch](decomp/research/usa_wave1_9_20261215/README.md)
