@@ -1,0 +1,51 @@
+{
+  "japan_0": {
+    "active_sources": {
+      "asm/japan_0/astra_sweep2k_045_000.s": "ea9db331bddd1e3c3f3bce3f776aab956cce0c9155d30f9e9faa62cd8a8b970f",
+      "asm/japan_0/asw1kc_003_009.s": "c3895877e003989232ab17c1289ebe8998713981712a71d956aed8433d2729d8",
+      "asm/japan_0/asw1kc_004_tail.s": "701406c29f50e5012f6ba701655cc8b277298c505704326d23f7f4c8f070f97c",
+      "asm/japan_0/asw1kc_094_000.s": "3327ea13bd5854432e664186655dd4d8b45e16bbade7aa598ba8d0f9445542a8",
+      "asm/japan_0/aswjp137_111_tail.s": "6a0c86cb3c4f6983e9a836df480770cd3c59c9a60aa128bd4219d2be6a703826",
+      "asm/japan_0/cloud_sweep_20261213_101_000.s": "47d5aa761aee1f6e5029bc9b8fad17fb68a029f21113f49d74346128519db681",
+      "asm/japan_0/cloud_sweep_20261213_129_000.s": "149fe89e4cd7c83f8fb1c372763d9246f38e6f4c38b3628e5f427bb040676977",
+      "asm/japan_0/cloud_sweep_20261213_129_tail.s": "27d39933bd8987b4db9745fcbfeb278c1021079e9f70e6f07a0315e77d9e1003",
+      "asm/japan_0/exb011_033_000.s": "d5f25e2ebb212796861db3898b8368e098d12e0b64b91519e9a3bdd94f533f23",
+      "asm/japan_0/exb013_010_tail.s": "dc572a00e979014ddd56995cf2a24b0d9e3364cf73c82cf4f898218a2beb33ec",
+      "asm/japan_0/exb018_000_tail.s": "e1f5e389e051d93f51de072ba3473cfa7020f202e5752359954cbbe77b39b0b5",
+      "asm/japan_0/japan_dec15night_w23_20261215_038_000.s": "90db094df50df82cd79eded6146e04d3de2d0d319bffe9d3c875f9576e10644b",
+      "asm/japan_0/japan_dec15night_w23_20261215_045_000.s": "edbb97d7cfd8210badcee60f19c364a38b7ec5e125ce9846d27c294291d03ceb",
+      "asm/japan_0/japan_dec15night_w23_20261215_045_tail.s": "27476a61656316e8791b2eed9b31656f27e0f63c7675f0625fbe41b1ddd71742",
+      "asm/japan_0/japan_dec15night_w23_20261215_054_000.s": "c97b07f6d3d43fab578338eb104c22d05b9607de9a96d6513d6db0715731d636",
+      "asm/japan_0/japan_dec15night_w23_20261215_100_001.s": "35c5e8b48c9846ff7b214d93d924e71a907ec809dd7eb35b9aaadca6971d5d4e",
+      "asm/japan_0/neighbor350_072_tail.s": "8d450a258108f5740ea5e7bd36926de6ef7618c7d001362cf48d94769c88f540",
+      "asm/japan_0/neighbor44_011_000.s": "d0b2cbc8ba87b8474b39b32bbaa419ef56dad57eaa82852690776c651cc332d4",
+      "asm/japan_0/promo195_076_tail.s": "e56471d184863e343c773660f3f083fd4848b6d8c2a9e559f314537155c85324",
+      "asm/japan_0/promo251_014_tail.s": "59ce0ea8e899df2651362fcfbcafc819ffc43cd8583bfd90be469b7ac6df1ba0",
+      "asm/japan_0/promo36_004_000.s": "a1b792a42b1e908f85693a1e32b6807dede6ad2857a806c4a8ed7fb0ac88435c",
+      "asm/japan_0/stock146_015_tail.s": "9f31c27cd129f4f6b5494067be77e254cdda7dd7d4e026435591cef24fbb7e57",
+      "asm/japan_0/sweep511_20261213_022_tail.s": "75f5090418b168fdce98e660a08074b2c860d89d9c80228d50a4aeeb0ad83701"
+    },
+    "elf_sha256": "26b6c751ef53f8c173fb93e3f9a43e699c615fb9443a177551805cd26d9b02fd",
+    "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+    "ld_sha256": "0acc57da78facde87fc60d06e2f193669672b391d2c1205846c5476699f8fba3",
+    "link_inputs": {
+      "mnsg.ld": "0acc57da78facde87fc60d06e2f193669672b391d2c1205846c5476699f8fba3",
+      "undefined_funcs_auto.ld": "f6fbb2c24be262812a4a171cc406935629d35158ab573d0736c6176054d91658",
+      "undefined_syms_auto.ld": "13a09d5984096d9ca561f915239f5c15ad9c4430fa10272865fc05488a0943ac"
+    },
+    "manifest": "a9f62f8b5c20bcc2df64cb8bff9b95bcccaa1ccd4c720e70a02d4ff4b6649813",
+    "named_relocations": 80636,
+    "named_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+    "objects": 8344,
+    "objects_sha256": "ef711d5e8e6d1bded552f114240398688701792a2b36db6ea20c2ec7d2e65de9",
+    "pristine_sources": {
+      "607810.s": "334b09e0c82848c3c00c914fe94c025b9000a8a8f7f20868255537831e9c34fd",
+      "627C80.s": "72428bb90c203b9eb1733c6121ac2759885b0a424f91fde7c55b9a415084eb5f",
+      "6303B0.s": "27b21b70520f506e74ab7cd85d56d9d8b73e784e4852308218be1fae48754a4f",
+      "6348A0.s": "862b0ecd2f07c282c5759244c0952d4c5bd82d36c4a2efa8b78ef54baec477a7",
+      "641CF0.s": "3cb7572ddc004fa26719a4a473fed37c1479ef89dd25415be2e71eefd4e6b39e"
+    },
+    "selectors": 8727,
+    "stock_elf": "8c2e1aacddba42641fe91dd36adf080383ce1f96287b6e768c4cf687c12c8c00"
+  }
+}
