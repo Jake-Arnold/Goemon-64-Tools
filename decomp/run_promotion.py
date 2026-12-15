@@ -84,6 +84,11 @@ def run_single_region_trial(
     if jp18.reserve(None, namespace, manifest_path, region):
         return jp18.run(region, checkout, pristine, manifest_path, work, namespace,
                         base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "japan_backlog_pool_20261215":
+        from decomp.paired_replay import Trial
+        from decomp.research.japan_backlog_pool_20261215 import scope
+        return Trial(scope, region, checkout, pristine, manifest_path, work,
+                     base_commit, expected_prior_elf, uv, jobs).prove()
     if namespace == "file43_usa_20261214":
         from decomp.paired_replay import Trial
         from decomp.research.file43_usa_20261214 import scope

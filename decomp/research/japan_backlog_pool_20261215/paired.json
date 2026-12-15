@@ -1,0 +1,12 @@
+{
+  "base": "cf7d6ede43f7ce4bd4be3d1fb2788ab81361ea9c",
+  "namespace": "japan_backlog_pool_20261215",
+  "regions": {
+    "japan_0": {
+      "count": 301,
+      "elf": "1f763dda862cfc6a8e8125cd0d64ba0375224762aafaa02b55920b33fcaceca7",
+      "objects": "c2f86a149402fa985d6313aa6c9f2fe8f529ec709e87956123916a7d1c56b31e",
+      "report": "d7b54dd7b267db8be36fea1fb445ff626b1986d2ddd55df2dda8946014d0f6e9"
+    }
+  }
+}
