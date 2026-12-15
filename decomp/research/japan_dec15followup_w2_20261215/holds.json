@@ -1,0 +1,4 @@
+{
+  "JP 0x64C428": "Non-void C can fall through on allocation failure; caller coverage needs review.",
+  "func_801DD7B0_64BCA0": "Active span is not fully delimited by stock function blocks"
+}

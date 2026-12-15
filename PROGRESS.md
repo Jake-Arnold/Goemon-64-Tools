@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 15 December 2026: late Follow-up Wave 2 promotion
+
+japan_0: 14 functions / 6,944 original bytes. Independent exact ROM, relocation and identity checks passed.
+Recorded an IDO 5.3 division source-shape finding with a two-run control.
+Unverified and scoped-review candidates stay excluded. Hosted CI and
+verified source publication remain separate checks.
+
+
 ## 15 December 2026: late Follow-up Wave 1 promotion
 
 japan_0: 31 functions / 10,500 original bytes. Independent exact ROM, relocation and identity checks passed.
