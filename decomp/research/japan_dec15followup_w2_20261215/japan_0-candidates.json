@@ -1,0 +1,3395 @@
+[
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/colabwave125_031_000.s",
+    "active_owner_object_sha256": "96944701d0457125146ae9faf605f01faa2d08e50a18d468a511d3ab11050e20",
+    "active_owner_offset": 0,
+    "active_owner_status": "Pinned active split owner, linked identity, exact raw bytes and named relocations verified at #407; re-resolve latest split before integration.",
+    "asm": true,
+    "code_sha256": "3027ea5148859e423be7f14dc3eeb13a424e06750739eac5e8264828f3231d08",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_8003E6C0_3F2C0",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_8003E330_3EF30",
+    "intake_origin": "USA source adapted separately to Japan-0",
+    "key": "japan_0:3EF30",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "3027ea5148859e423be7f14dc3eeb13a424e06750739eac5e8264828f3231d08",
+    "name": "func_8003E330_3EF30",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_801CD000_1CDC00"
+      ],
+      [
+        8,
+        6,
+        "D_801CD000_1CDC00"
+      ],
+      [
+        60,
+        4,
+        "func_80034794_35394"
+      ],
+      [
+        68,
+        5,
+        "D_801CCE84_1CDA84"
+      ],
+      [
+        72,
+        6,
+        "D_801CCE84_1CDA84"
+      ],
+      [
+        84,
+        5,
+        "D_8016D430_16E030"
+      ],
+      [
+        100,
+        6,
+        "D_8016D430_16E030"
+      ],
+      [
+        112,
+        5,
+        "D_801CCF38_1CDB38"
+      ],
+      [
+        116,
+        5,
+        "D_801CCF24_1CDB24"
+      ],
+      [
+        120,
+        5,
+        "D_801CCF4C_1CDB4C"
+      ],
+      [
+        124,
+        6,
+        "D_801CCF4C_1CDB4C"
+      ],
+      [
+        128,
+        6,
+        "D_801CCF24_1CDB24"
+      ],
+      [
+        132,
+        6,
+        "D_801CCF38_1CDB38"
+      ],
+      [
+        196,
+        4,
+        "func_8003DAB8_3E6B8"
+      ],
+      [
+        208,
+        4,
+        "func_8003E7A4_3F3A4"
+      ],
+      [
+        252,
+        5,
+        "D_801CCF38_1CDB38"
+      ],
+      [
+        260,
+        6,
+        "D_801CCF38_1CDB38"
+      ],
+      [
+        280,
+        4,
+        "func_8003E658_3F258"
+      ],
+      [
+        300,
+        5,
+        "D_801CCF10_1CDB10"
+      ],
+      [
+        336,
+        6,
+        "D_801CCF10_1CDB10"
+      ]
+    ],
+    "negative_changed_word_offset": 296,
+    "negative_first_byte": 299,
+    "negative_linked_sha256": "91c0476ebfa3acbbf0f6d1f26d84a9e78ca5a463d1023f0cd8d53cf00be5837b",
+    "negative_raw_sha256": "b97455cc20d8b13a8d063f52b61b29638c23bb768da6b24cf5e54376795ba73d",
+    "negative_reason": "One changed literal token: 2 to 3",
+    "negative_rejected": true,
+    "negative_sha256": "a6322f2ed18fd83415ff308d4fab7ee812a43a6aed0494cab7d6195567f6b93f",
+    "negative_source": "sources/func_8003E330_3EF30/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 348,
+    "owner": "main_3D810.s",
+    "owner_min": 251920,
+    "owner_offset": 5920,
+    "owner_start": 251920,
+    "primary": true,
+    "quirk": "Physical line grouping, COMPILER_QUIRKS.md; splitting cursor initializers or command pairs changes emitted instructions.",
+    "raw_sha256": "8dead1abe26ec38e4c541a1b1e3f8b97fc0b05186308a0c1980ec638fed403f4",
+    "region": "japan_0",
+    "relocation_count": 20,
+    "rom_offset": 257840,
+    "section": ".text",
+    "source": "sources/func_8003E330_3EF30/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "c73bb7dfba0c7fbb430589ba11a4a718954ad79589fca2c661c5228de057995f",
+    "split_reloc_delta": 4,
+    "split_word_mismatch": 2,
+    "stock_asm_sha256": "321d4560b28f56d5d3afe2cd30336ef5f86bd51c68ef415a4143b4165aa232fa",
+    "stock_tu_sha256": "800c8c410fc4cab448d275a47ca19e666b4911f86b4007981d92ec5e494a99d7",
+    "usa_counterpart": {
+      "bij": true,
+      "canonical": false,
+      "diff": [],
+      "name": "func_8003E6C0_3F2C0",
+      "owner": "3DBA0.s",
+      "raw_sha256": "8dead1abe26ec38e4c541a1b1e3f8b97fc0b05186308a0c1980ec638fed403f4",
+      "region": "usa",
+      "relocs": [
+        [
+          4,
+          5,
+          "D_801C78D0_1C84D0"
+        ],
+        [
+          8,
+          6,
+          "D_801C78D0_1C84D0"
+        ],
+        [
+          60,
+          4,
+          "func_80034B24_35724"
+        ],
+        [
+          68,
+          5,
+          "D_801C7754_1C8354"
+        ],
+        [
+          72,
+          6,
+          "D_801C7754_1C8354"
+        ],
+        [
+          84,
+          5,
+          "D_80167C48_168848"
+        ],
+        [
+          100,
+          6,
+          "D_80167C48_168848"
+        ],
+        [
+          112,
+          5,
+          "D_801C7808_1C8408"
+        ],
+        [
+          116,
+          5,
+          "D_801C77F4_1C83F4"
+        ],
+        [
+          120,
+          5,
+          "D_801C781C_1C841C"
+        ],
+        [
+          124,
+          6,
+          "D_801C781C_1C841C"
+        ],
+        [
+          128,
+          6,
+          "D_801C77F4_1C83F4"
+        ],
+        [
+          132,
+          6,
+          "D_801C7808_1C8408"
+        ],
+        [
+          196,
+          4,
+          "func_8003DE48_3EA48"
+        ],
+        [
+          208,
+          4,
+          "func_8003EB34_3F734"
+        ],
+        [
+          252,
+          5,
+          "D_801C7808_1C8408"
+        ],
+        [
+          260,
+          6,
+          "D_801C7808_1C8408"
+        ],
+        [
+          280,
+          4,
+          "func_8003E9E8_3F5E8"
+        ],
+        [
+          300,
+          5,
+          "D_801C77E0_1C83E0"
+        ],
+        [
+          336,
+          6,
+          "D_801C77E0_1C83E0"
+        ]
+      ],
+      "syms": {
+        "D_80167C48_168848": "D_8016D430_16E030",
+        "D_801C7754_1C8354": "D_801CCE84_1CDA84",
+        "D_801C77E0_1C83E0": "D_801CCF10_1CDB10",
+        "D_801C77F4_1C83F4": "D_801CCF24_1CDB24",
+        "D_801C7808_1C8408": "D_801CCF38_1CDB38",
+        "D_801C781C_1C841C": "D_801CCF4C_1CDB4C",
+        "D_801C78D0_1C84D0": "D_801CD000_1CDC00",
+        "func_80034B24_35724": "func_80034794_35394",
+        "func_8003DE48_3EA48": "func_8003DAB8_3E6B8",
+        "func_8003E9E8_3F5E8": "func_8003E658_3F258",
+        "func_8003EB34_3F734": "func_8003E7A4_3F3A4"
+      },
+      "vma": 2147739328
+    },
+    "vma": 2147738416
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/colabwave125_057_000.s",
+    "active_owner_object_sha256": "d97730b556860161f62fb1ea7e505dd8d53d62cfce671ea280a342c352c0271f",
+    "active_owner_offset": 0,
+    "active_owner_status": "Pinned active split owner, linked identity, exact raw bytes and named relocations verified at #407; re-resolve latest split before integration.",
+    "asm": true,
+    "code_sha256": "b2de87736fe18e2c99ac7014e6033ce25604c67d6d99cf9e558efe783a235419",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_8003EBAC_3F7AC",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_8003E81C_3F41C",
+    "intake_origin": "USA source adapted separately to Japan-0",
+    "key": "japan_0:3F41C",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "b2de87736fe18e2c99ac7014e6033ce25604c67d6d99cf9e558efe783a235419",
+    "name": "func_8003E81C_3F41C",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "g_display_list_head_ptr"
+      ],
+      [
+        4,
+        6,
+        "g_display_list_head_ptr"
+      ],
+      [
+        12,
+        5,
+        "D_8007D220_7DE20"
+      ],
+      [
+        16,
+        6,
+        "D_8007D220_7DE20"
+      ],
+      [
+        44,
+        5,
+        "D_8007BC28_7C828"
+      ],
+      [
+        48,
+        6,
+        "D_8007BC28_7C828"
+      ],
+      [
+        340,
+        5,
+        "D_8007D290_7DE90"
+      ],
+      [
+        356,
+        6,
+        "D_8007D290_7DE90"
+      ]
+    ],
+    "negative_changed_word_offset": 400,
+    "negative_first_byte": 403,
+    "negative_linked_sha256": "77f3854910fa303e8edb7f1dddbcbc2e22bcd4d44aa6e11a0b85b1baf1fe9ee9",
+    "negative_raw_sha256": "a16d8ea52f0aea1411b310564199e039732c1160b85e63e98a1233c2c4e8463d",
+    "negative_reason": "One changed literal token: 0x10000400 to 0x10000401",
+    "negative_rejected": true,
+    "negative_sha256": "4e2c8089c60f077968026ca70f650d1b9baadb14ad959a622fe61a5ea0d254ad",
+    "negative_source": "sources/func_8003E81C_3F41C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 432,
+    "owner": "main_3D810.s",
+    "owner_min": 251920,
+    "owner_offset": 7180,
+    "owner_start": 251920,
+    "primary": true,
+    "quirk": "Physical line grouping, COMPILER_QUIRKS.md; splitting cursor initializers or command pairs changes emitted instructions.",
+    "raw_sha256": "24fd7885d521bc97fe98f6aa56d1f34c94653cb2ac50f3ad584a57d1decb3c6e",
+    "region": "japan_0",
+    "relocation_count": 8,
+    "rom_offset": 259100,
+    "section": ".text",
+    "source": "sources/func_8003E81C_3F41C/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "c53b03748c3c7bcdd30af4768bffaf40ac6ea2c4a8a9fd82ba1d32561d6081e6",
+    "split_reloc_delta": 4,
+    "split_word_mismatch": 14,
+    "stock_asm_sha256": "321d4560b28f56d5d3afe2cd30336ef5f86bd51c68ef415a4143b4165aa232fa",
+    "stock_tu_sha256": "800c8c410fc4cab448d275a47ca19e666b4911f86b4007981d92ec5e494a99d7",
+    "usa_counterpart": {
+      "canonical": true,
+      "name": "func_8003EBAC_3F7AC",
+      "note": "USA display emitter adjusts y by -2; this adjustment is absent in Japan. Final two loads shift one word; earlier relocation sites are identical.",
+      "original_bytes": 436,
+      "owner": "3DBA0.s",
+      "raw_sha256": "f5b2374355f7636f6a9ddf52e82bf428eb4d0e1e3c55b151810b1a06fda58869",
+      "region": "usa",
+      "relocs": [
+        [
+          0,
+          5,
+          "D_8015C5CC_15D1CC"
+        ],
+        [
+          4,
+          6,
+          "D_8015C5CC_15D1CC"
+        ],
+        [
+          12,
+          5,
+          "D_800777F0_783F0"
+        ],
+        [
+          16,
+          6,
+          "D_800777F0_783F0"
+        ],
+        [
+          44,
+          5,
+          "D_80076148_76D48"
+        ],
+        [
+          48,
+          6,
+          "D_80076148_76D48"
+        ],
+        [
+          344,
+          5,
+          "D_80077860_78460"
+        ],
+        [
+          360,
+          6,
+          "D_80077860_78460"
+        ]
+      ],
+      "syms": {
+        "D_80076148_76D48": "D_8007BC28_7C828",
+        "D_800777F0_783F0": "D_8007D220_7DE20",
+        "D_80077860_78460": "D_8007D290_7DE90",
+        "D_8015C5CC_15D1CC": "g_display_list_head_ptr"
+      },
+      "vma": 2147740588
+    },
+    "vma": 2147739676
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/japan_backlog_pool_20261215_125_000.s",
+    "active_owner_object_sha256": "0cc70c79196d575c6308f10b8c8e9739b549a588d37e6fc0d6922dcd35d28b39",
+    "active_owner_offset": 0,
+    "active_owner_status": "verified under #407; re-resolve before promotion",
+    "asm": true,
+    "code_sha256": "eadcbc70491126ef49fd94c5ecd88664baccac812923c7bbcdb83a3f450f45c2",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_8021664C_5D1B1C",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_8021B3BC_5D694C",
+    "intake_origin": "Stock m2c baseline and manual reconstruction",
+    "key": "japan_0:5D694C",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "eadcbc70491126ef49fd94c5ecd88664baccac812923c7bbcdb83a3f450f45c2",
+    "name": "func_8021B3BC_5D694C",
+    "named_text_relocs": [
+      [
+        36,
+        5,
+        "D_8023B678_5F6C08"
+      ],
+      [
+        40,
+        6,
+        "D_8023B678_5F6C08"
+      ],
+      [
+        256,
+        4,
+        "func_80013D54_14954"
+      ],
+      [
+        280,
+        4,
+        "func_8021B3B0_5D6940"
+      ],
+      [
+        288,
+        4,
+        "func_800136A4_142A4"
+      ],
+      [
+        300,
+        5,
+        "D_8023B674_5F6C04"
+      ],
+      [
+        312,
+        6,
+        "D_8023B674_5F6C04"
+      ],
+      [
+        328,
+        4,
+        "func_80013D54_14954"
+      ],
+      [
+        352,
+        4,
+        "func_8021B3B0_5D6940"
+      ],
+      [
+        360,
+        4,
+        "func_800136A4_142A4"
+      ],
+      [
+        404,
+        4,
+        "func_80013DA8_149A8"
+      ],
+      [
+        428,
+        4,
+        "func_8001B13C_1BD3C"
+      ]
+    ],
+    "negative_changed_word_offset": 376,
+    "negative_first_byte": 379,
+    "negative_linked_sha256": "b16971c23a48074af5be2cbedb0ec8d2ef7155d4e1ff14d6870a4c6ac7d4f569",
+    "negative_raw_sha256": "6f66d54ece17083d6e12bd8365fa72bf62a30320d0ebac59553b7e203803733f",
+    "negative_reason": "One changed token: 0x152 to 0x151",
+    "negative_rejected": true,
+    "negative_sha256": "f1913393e1fd159aa2f9e9d8e7aacf576e981a2a75423f062b144d7f32d4650d",
+    "negative_source": "sources/func_8021B3BC_5D694C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 492,
+    "owner": "5D6940.s",
+    "owner_min": 6121792,
+    "owner_offset": 12,
+    "owner_start": 6121792,
+    "primary": true,
+    "raw_sha256": "ccd97b200314535f1582c9f7f0851e90abe3d24cfbce03c1b43db94ecfd7909e",
+    "region": "japan_0",
+    "relocation_count": 12,
+    "rom_offset": 6121804,
+    "section": ".text",
+    "source": "sources/func_8021B3BC_5D694C/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "428a1f5152a1230b55298a3ec17c60e21ea2154ccc2458797760aaf05aa9d104",
+    "stock_asm_sha256": "59030010ec1a56cc0f4bef2789a5453f9098b07bfa2018cdff833fa50722c435",
+    "stock_tu_sha256": "298586fb8d4e6345fc61c6f90cb4297b26d5ec328570aedb038c221979641c56",
+    "usa_counterpart": {
+      "bijection": true,
+      "code_sha256": "ae1cbf865a1e4c5e877805ef4bf99248a1a68026cfdfb6317a3ab0a64f69e69d",
+      "credit": 0,
+      "hash": "ccd97b200314535f1582c9f7f0851e90abe3d24cfbce03c1b43db94ecfd7909e",
+      "map": {
+        "D_80236984_5F1E54": "D_8023B674_5F6C04",
+        "D_80236988_5F1E58": "D_8023B678_5F6C08",
+        "func_80013B14_14714": "func_800136A4_142A4",
+        "func_800141C4_14DC4": "func_80013D54_14954",
+        "func_80014218_14E18": "func_80013DA8_149A8",
+        "func_8001B5AC_1C1AC": "func_8001B13C_1BD3C",
+        "func_80216640_5D1B10": "func_8021B3B0_5D6940",
+        "func_8021664C_5D1B1C": "func_8021B3BC_5D694C"
+      },
+      "name": "func_8021664C_5D1B1C",
+      "named_text_relocs": [
+        [
+          36,
+          5,
+          "D_80236988_5F1E58"
+        ],
+        [
+          40,
+          6,
+          "D_80236988_5F1E58"
+        ],
+        [
+          256,
+          4,
+          "func_800141C4_14DC4"
+        ],
+        [
+          280,
+          4,
+          "func_80216640_5D1B10"
+        ],
+        [
+          288,
+          4,
+          "func_80013B14_14714"
+        ],
+        [
+          300,
+          5,
+          "D_80236984_5F1E54"
+        ],
+        [
+          312,
+          6,
+          "D_80236984_5F1E54"
+        ],
+        [
+          328,
+          4,
+          "func_800141C4_14DC4"
+        ],
+        [
+          352,
+          4,
+          "func_80216640_5D1B10"
+        ],
+        [
+          360,
+          4,
+          "func_80013B14_14714"
+        ],
+        [
+          404,
+          4,
+          "func_80014218_14E18"
+        ],
+        [
+          428,
+          4,
+          "func_8001B5AC_1C1AC"
+        ]
+      ],
+      "original_bytes": 492,
+      "owner": "5C8770.s",
+      "published": false,
+      "raw_deltas": [],
+      "raw_exact": true,
+      "region": "usa",
+      "rom_offset": 6101788,
+      "splat_sha256": "92bb4af0323ea8b6990d9e16122849d59cedeb74d4dec816a53dd6bcd4414728",
+      "stock_object_sha256": "032c72f733771652390bc0fcf1f53256dc5666f9534a124d482f0b08e39785d4",
+      "vma": 2149672524
+    },
+    "vma": 2149692348
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/japan_backlog_pool_20261215_125_000.s",
+    "active_owner_object_sha256": "0cc70c79196d575c6308f10b8c8e9739b549a588d37e6fc0d6922dcd35d28b39",
+    "active_owner_offset": 492,
+    "active_owner_status": "verified under #407; re-resolve before promotion",
+    "asm": true,
+    "code_sha256": "67cb5c0f7c6709d7c3a459070a642d766aec9e0e0b753f75f57b11ede5704343",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_80216838_5D1D08",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_8021B5A8_5D6B38",
+    "intake_origin": "Stock m2c baseline and manual reconstruction",
+    "key": "japan_0:5D6B38",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "67cb5c0f7c6709d7c3a459070a642d766aec9e0e0b753f75f57b11ede5704343",
+    "name": "func_8021B5A8_5D6B38",
+    "named_text_relocs": [
+      [
+        44,
+        4,
+        "func_80035B5C_3675C"
+      ],
+      [
+        76,
+        5,
+        "D_8023B678_5F6C08"
+      ],
+      [
+        84,
+        6,
+        "D_8023B678_5F6C08"
+      ],
+      [
+        304,
+        4,
+        "func_80013D54_14954"
+      ],
+      [
+        328,
+        4,
+        "func_8021B3B0_5D6940"
+      ],
+      [
+        336,
+        4,
+        "func_800136A4_142A4"
+      ],
+      [
+        348,
+        5,
+        "D_8023B674_5F6C04"
+      ],
+      [
+        360,
+        6,
+        "D_8023B674_5F6C04"
+      ],
+      [
+        376,
+        4,
+        "func_80013D54_14954"
+      ],
+      [
+        400,
+        4,
+        "func_8021B3B0_5D6940"
+      ],
+      [
+        408,
+        4,
+        "func_800136A4_142A4"
+      ],
+      [
+        536,
+        4,
+        "func_80013DA8_149A8"
+      ],
+      [
+        560,
+        4,
+        "func_8001B13C_1BD3C"
+      ]
+    ],
+    "negative_changed_word_offset": 228,
+    "negative_first_byte": 231,
+    "negative_linked_sha256": "10bc9aa00a7f61338d251bb33570f3efd31a4b6f65f3de8ba9b19e3273c9783a",
+    "negative_raw_sha256": "1c3cc9e7228776e95aa9b8c2b5cb5604f74fe03f0271a2368ced64d65a7e1b27",
+    "negative_reason": "One changed token: 0x7C to 0x7D",
+    "negative_rejected": true,
+    "negative_sha256": "9178b2e432023a1fcb8027b36f95258947a7fa84f0594db2fc2c5f89105acc16",
+    "negative_source": "sources/func_8021B5A8_5D6B38/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 640,
+    "owner": "5D6940.s",
+    "owner_min": 6121792,
+    "owner_offset": 504,
+    "owner_start": 6121792,
+    "primary": true,
+    "raw_sha256": "cad5b0d50ebbf903fbddd06313101ae2b401136ee60cdf388bf8aea6e8a3d4e5",
+    "region": "japan_0",
+    "relocation_count": 13,
+    "rom_offset": 6122296,
+    "section": ".text",
+    "source": "sources/func_8021B5A8_5D6B38/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "ce4b5776efd1c4f91ce1c70f95187ee23aa9fa0c6c19ef25b884241939a4704f",
+    "stock_asm_sha256": "59030010ec1a56cc0f4bef2789a5453f9098b07bfa2018cdff833fa50722c435",
+    "stock_tu_sha256": "298586fb8d4e6345fc61c6f90cb4297b26d5ec328570aedb038c221979641c56",
+    "usa_counterpart": {
+      "bijection": true,
+      "code_sha256": "408476bc679d7d707ebc4ceb95cdb4b622647e2a138bbfe6bbd8d8b8383f2e59",
+      "credit": 0,
+      "hash": "cad5b0d50ebbf903fbddd06313101ae2b401136ee60cdf388bf8aea6e8a3d4e5",
+      "map": {
+        "D_80236984_5F1E54": "D_8023B674_5F6C04",
+        "D_80236988_5F1E58": "D_8023B678_5F6C08",
+        "func_80013B14_14714": "func_800136A4_142A4",
+        "func_800141C4_14DC4": "func_80013D54_14954",
+        "func_80014218_14E18": "func_80013DA8_149A8",
+        "func_8001B5AC_1C1AC": "func_8001B13C_1BD3C",
+        "func_80035EEC_36AEC": "func_80035B5C_3675C",
+        "func_80216640_5D1B10": "func_8021B3B0_5D6940",
+        "func_80216838_5D1D08": "func_8021B5A8_5D6B38"
+      },
+      "name": "func_80216838_5D1D08",
+      "named_text_relocs": [
+        [
+          44,
+          4,
+          "func_80035EEC_36AEC"
+        ],
+        [
+          76,
+          5,
+          "D_80236988_5F1E58"
+        ],
+        [
+          84,
+          6,
+          "D_80236988_5F1E58"
+        ],
+        [
+          304,
+          4,
+          "func_800141C4_14DC4"
+        ],
+        [
+          328,
+          4,
+          "func_80216640_5D1B10"
+        ],
+        [
+          336,
+          4,
+          "func_80013B14_14714"
+        ],
+        [
+          348,
+          5,
+          "D_80236984_5F1E54"
+        ],
+        [
+          360,
+          6,
+          "D_80236984_5F1E54"
+        ],
+        [
+          376,
+          4,
+          "func_800141C4_14DC4"
+        ],
+        [
+          400,
+          4,
+          "func_80216640_5D1B10"
+        ],
+        [
+          408,
+          4,
+          "func_80013B14_14714"
+        ],
+        [
+          536,
+          4,
+          "func_80014218_14E18"
+        ],
+        [
+          560,
+          4,
+          "func_8001B5AC_1C1AC"
+        ]
+      ],
+      "original_bytes": 640,
+      "owner": "5C8770.s",
+      "published": false,
+      "raw_deltas": [],
+      "raw_exact": true,
+      "region": "usa",
+      "rom_offset": 6102280,
+      "splat_sha256": "92bb4af0323ea8b6990d9e16122849d59cedeb74d4dec816a53dd6bcd4414728",
+      "stock_object_sha256": "032c72f733771652390bc0fcf1f53256dc5666f9534a124d482f0b08e39785d4",
+      "vma": 2149673016
+    },
+    "vma": 2149692840
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/sweep511_20261213_057_001.s",
+    "active_owner_object_sha256": "e95d361d09071a19eac63cce6174432f9f5769405ca2803c89d0b09d14fbf480",
+    "active_owner_offset": 0,
+    "active_owner_status": "verified under #407; re-resolve before promotion",
+    "asm": true,
+    "code_sha256": "eed95a356a7a7d5cc16effa7b40e13c235a221891ccaf32a5b823c3fa05c06c7",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_80218350_5D3820",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_8021D0C0_5D8650",
+    "intake_origin": "Retargeted published regional counterpart",
+    "key": "japan_0:5D8650",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "eed95a356a7a7d5cc16effa7b40e13c235a221891ccaf32a5b823c3fa05c06c7",
+    "name": "func_8021D0C0_5D8650",
+    "named_text_relocs": [
+      [
+        388,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        392,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        448,
+        5,
+        "D_80162420_163020"
+      ],
+      [
+        452,
+        6,
+        "D_80162420_163020"
+      ],
+      [
+        468,
+        4,
+        "func_8021D2B8_5D8848"
+      ]
+    ],
+    "negative_changed_word_offset": 372,
+    "negative_first_byte": 375,
+    "negative_linked_sha256": "64e1f36bd3fb4abe982c849b79eda04282cfa92949b37af83e187748ee5ecdbf",
+    "negative_raw_sha256": "06f33327ff0b5d2da90367816a467f481a90b7409492ffa5facba6e9b168416d",
+    "negative_reason": "One changed token: 0x3C to 0x3D",
+    "negative_rejected": true,
+    "negative_sha256": "2dde4909a336719676bb2b1bd221384a971ee5fb8d21f81a4868d26eaede14e5",
+    "negative_source": "sources/func_8021D0C0_5D8650/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 504,
+    "owner": "5D6940.s",
+    "owner_min": 6121792,
+    "owner_offset": 7440,
+    "owner_start": 6121792,
+    "primary": true,
+    "raw_sha256": "b75c3daf18f6faa075ba2911fc5cb0c96385d363a0efcb7e81dcdeb8f8db7c09",
+    "region": "japan_0",
+    "relocation_count": 5,
+    "rom_offset": 6129232,
+    "section": ".text",
+    "source": "sources/func_8021D0C0_5D8650/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "dd348e8cca43fb0407bb8f314efd8edccc2493a57b83df205e98eb96d0d4301e",
+    "stock_asm_sha256": "59030010ec1a56cc0f4bef2789a5453f9098b07bfa2018cdff833fa50722c435",
+    "stock_tu_sha256": "298586fb8d4e6345fc61c6f90cb4297b26d5ec328570aedb038c221979641c56",
+    "usa_counterpart": {
+      "bijection": true,
+      "code_sha256": "26795a33d59d57451fc6ad55d8a4e52ca8d45b15304f3443bdf78fec773d70ee",
+      "credit": 0,
+      "hash": "b75c3daf18f6faa075ba2911fc5cb0c96385d363a0efcb7e81dcdeb8f8db7c09",
+      "map": {
+        "D_8015CC30_15D830": "D_80162420_163020",
+        "func_8003521C_35E1C": "func_80034E8C_35A8C",
+        "func_80218350_5D3820": "func_8021D0C0_5D8650",
+        "func_80218548_5D3A18": "func_8021D2B8_5D8848"
+      },
+      "name": "func_80218350_5D3820",
+      "named_text_relocs": [
+        [
+          388,
+          5,
+          "func_8003521C_35E1C"
+        ],
+        [
+          392,
+          6,
+          "func_8003521C_35E1C"
+        ],
+        [
+          448,
+          5,
+          "D_8015CC30_15D830"
+        ],
+        [
+          452,
+          6,
+          "D_8015CC30_15D830"
+        ],
+        [
+          468,
+          4,
+          "func_80218548_5D3A18"
+        ]
+      ],
+      "original_bytes": 504,
+      "owner": "5C8770.s",
+      "published": true,
+      "raw_deltas": [],
+      "raw_exact": true,
+      "region": "usa",
+      "rom_offset": 6109216,
+      "source_adapted": true,
+      "source_intake": "decomp/research/usa_backlog_pool_20261215/sources/func_80218350_5D3820/candidate.c",
+      "source_sha256": "27196d6cff9a6febdba4fc66f7b067894dcf6cb5d2fb5989745e5e04f19b546e",
+      "splat_sha256": "92bb4af0323ea8b6990d9e16122849d59cedeb74d4dec816a53dd6bcd4414728",
+      "stock_object_sha256": "032c72f733771652390bc0fcf1f53256dc5666f9534a124d482f0b08e39785d4",
+      "vma": 2149679952
+    },
+    "vma": 2149699776
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/sweep511_20261213_057_001.s",
+    "active_owner_object_sha256": "e95d361d09071a19eac63cce6174432f9f5769405ca2803c89d0b09d14fbf480",
+    "active_owner_offset": 504,
+    "active_owner_status": "verified under #407; re-resolve before promotion",
+    "asm": true,
+    "code_sha256": "3dac1b0884adc0b61f667d48ec71c8325878d30049d9ec5f11bf432fe363c97c",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_80218548_5D3A18",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_8021D2B8_5D8848",
+    "intake_origin": "Retargeted published regional counterpart",
+    "key": "japan_0:5D8848",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "3dac1b0884adc0b61f667d48ec71c8325878d30049d9ec5f11bf432fe363c97c",
+    "name": "func_8021D2B8_5D8848",
+    "named_text_relocs": [
+      [
+        60,
+        4,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        80,
+        5,
+        "func_802190AC_5D463C"
+      ],
+      [
+        84,
+        6,
+        "func_802190AC_5D463C"
+      ],
+      [
+        88,
+        4,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        104,
+        4,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        124,
+        5,
+        "func_80218F44_5D44D4"
+      ],
+      [
+        128,
+        6,
+        "func_80218F44_5D44D4"
+      ],
+      [
+        132,
+        4,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        212,
+        4,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        232,
+        5,
+        "func_80218F44_5D44D4"
+      ],
+      [
+        236,
+        6,
+        "func_80218F44_5D44D4"
+      ],
+      [
+        240,
+        4,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        256,
+        4,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        276,
+        5,
+        "func_802190AC_5D463C"
+      ],
+      [
+        280,
+        6,
+        "func_802190AC_5D463C"
+      ],
+      [
+        284,
+        4,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        300,
+        4,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        320,
+        5,
+        "func_80218F44_5D44D4"
+      ],
+      [
+        324,
+        6,
+        "func_80218F44_5D44D4"
+      ],
+      [
+        328,
+        4,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        396,
+        4,
+        "func_80038808_39408"
+      ],
+      [
+        404,
+        5,
+        "func_80217F14_5D34A4"
+      ],
+      [
+        408,
+        6,
+        "func_80217F14_5D34A4"
+      ],
+      [
+        416,
+        4,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        472,
+        5,
+        "func_8021817C_5D370C"
+      ],
+      [
+        476,
+        6,
+        "func_8021817C_5D370C"
+      ],
+      [
+        480,
+        4,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        560,
+        5,
+        "func_80218354_5D38E4"
+      ],
+      [
+        572,
+        4,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        576,
+        6,
+        "func_80218354_5D38E4"
+      ],
+      [
+        588,
+        4,
+        "func_8021CC8C_5D821C"
+      ],
+      [
+        612,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        616,
+        6,
+        "func_80034E8C_35A8C"
+      ]
+    ],
+    "negative_changed_word_offset": 68,
+    "negative_first_byte": 71,
+    "negative_linked_sha256": "04aadb5e84a25c9117fa78d9ecbb2be11fedb0a283b896c153488d5e07bbb6cf",
+    "negative_raw_sha256": "3cf88d2fbf2715f434ee52f6308195f9095053331c275ba13dd3f75fbe17812e",
+    "negative_reason": "One changed token: 0x2BD to 0x2BC",
+    "negative_rejected": true,
+    "negative_sha256": "053b031f738cbe855dac1d1643d4bed14e66e2403576489f25151f711cb2b801",
+    "negative_source": "sources/func_8021D2B8_5D8848/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 700,
+    "owner": "5D6940.s",
+    "owner_min": 6121792,
+    "owner_offset": 7944,
+    "owner_start": 6121792,
+    "primary": true,
+    "raw_sha256": "569fe1444779b7787a69f0f05750050bed2af5d33d902f9a8fbeb2c4b62f1e29",
+    "region": "japan_0",
+    "relocation_count": 33,
+    "rom_offset": 6129736,
+    "section": ".text",
+    "source": "sources/func_8021D2B8_5D8848/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "729cec2ff4a2d207b27d8fedb82dca934a9bbb8260e2f928577c8e418708c1fc",
+    "stock_asm_sha256": "59030010ec1a56cc0f4bef2789a5453f9098b07bfa2018cdff833fa50722c435",
+    "stock_tu_sha256": "298586fb8d4e6345fc61c6f90cb4297b26d5ec328570aedb038c221979641c56",
+    "usa_counterpart": {
+      "bijection": true,
+      "code_sha256": "67b9e20fec9c06983f4a41e503c4beb8e49c3be76be1783ea98fb2bfcdc0e969",
+      "credit": 0,
+      "hash": "569fe1444779b7787a69f0f05750050bed2af5d33d902f9a8fbeb2c4b62f1e29",
+      "map": {
+        "func_8003521C_35E1C": "func_80034E8C_35A8C",
+        "func_80038B98_39798": "func_80038808_39408",
+        "func_802130C8_5CE598": "func_80217F14_5D34A4",
+        "func_8021332C_5CE7FC": "func_8021817C_5D370C",
+        "func_80213504_5CE9D4": "func_80218354_5D38E4",
+        "func_802141AC_5CF67C": "func_80218F44_5D44D4",
+        "func_80214314_5CF7E4": "func_802190AC_5D463C",
+        "func_802171A8_5D2678": "func_8021BF18_5D74A8",
+        "func_80217F1C_5D33EC": "func_8021CC8C_5D821C",
+        "func_80218548_5D3A18": "func_8021D2B8_5D8848",
+        "func_802192B4_5D4784": "func_8021E024_5D95B4"
+      },
+      "name": "func_80218548_5D3A18",
+      "named_text_relocs": [
+        [
+          60,
+          4,
+          "func_802192B4_5D4784"
+        ],
+        [
+          80,
+          5,
+          "func_80214314_5CF7E4"
+        ],
+        [
+          84,
+          6,
+          "func_80214314_5CF7E4"
+        ],
+        [
+          88,
+          4,
+          "func_802171A8_5D2678"
+        ],
+        [
+          104,
+          4,
+          "func_802192B4_5D4784"
+        ],
+        [
+          124,
+          5,
+          "func_802141AC_5CF67C"
+        ],
+        [
+          128,
+          6,
+          "func_802141AC_5CF67C"
+        ],
+        [
+          132,
+          4,
+          "func_802171A8_5D2678"
+        ],
+        [
+          212,
+          4,
+          "func_802192B4_5D4784"
+        ],
+        [
+          232,
+          5,
+          "func_802141AC_5CF67C"
+        ],
+        [
+          236,
+          6,
+          "func_802141AC_5CF67C"
+        ],
+        [
+          240,
+          4,
+          "func_802171A8_5D2678"
+        ],
+        [
+          256,
+          4,
+          "func_802192B4_5D4784"
+        ],
+        [
+          276,
+          5,
+          "func_80214314_5CF7E4"
+        ],
+        [
+          280,
+          6,
+          "func_80214314_5CF7E4"
+        ],
+        [
+          284,
+          4,
+          "func_802171A8_5D2678"
+        ],
+        [
+          300,
+          4,
+          "func_802192B4_5D4784"
+        ],
+        [
+          320,
+          5,
+          "func_802141AC_5CF67C"
+        ],
+        [
+          324,
+          6,
+          "func_802141AC_5CF67C"
+        ],
+        [
+          328,
+          4,
+          "func_802171A8_5D2678"
+        ],
+        [
+          396,
+          4,
+          "func_80038B98_39798"
+        ],
+        [
+          404,
+          5,
+          "func_802130C8_5CE598"
+        ],
+        [
+          408,
+          6,
+          "func_802130C8_5CE598"
+        ],
+        [
+          416,
+          4,
+          "func_802171A8_5D2678"
+        ],
+        [
+          472,
+          5,
+          "func_8021332C_5CE7FC"
+        ],
+        [
+          476,
+          6,
+          "func_8021332C_5CE7FC"
+        ],
+        [
+          480,
+          4,
+          "func_802171A8_5D2678"
+        ],
+        [
+          560,
+          5,
+          "func_80213504_5CE9D4"
+        ],
+        [
+          572,
+          4,
+          "func_8003521C_35E1C"
+        ],
+        [
+          576,
+          6,
+          "func_80213504_5CE9D4"
+        ],
+        [
+          588,
+          4,
+          "func_80217F1C_5D33EC"
+        ],
+        [
+          612,
+          5,
+          "func_8003521C_35E1C"
+        ],
+        [
+          616,
+          6,
+          "func_8003521C_35E1C"
+        ]
+      ],
+      "original_bytes": 700,
+      "owner": "5C8770.s",
+      "published": true,
+      "raw_deltas": [],
+      "raw_exact": true,
+      "region": "usa",
+      "rom_offset": 6109720,
+      "source_adapted": true,
+      "source_intake": "decomp/research/usa_backlog_pool_20261215/sources/func_80218548_5D3A18/candidate.c",
+      "source_sha256": "663628774da4038105fadcc5aecfb0082b9c97e08b4ed7cf97e78f7628d417df",
+      "splat_sha256": "92bb4af0323ea8b6990d9e16122849d59cedeb74d4dec816a53dd6bcd4414728",
+      "stock_object_sha256": "032c72f733771652390bc0fcf1f53256dc5666f9534a124d482f0b08e39785d4",
+      "vma": 2149680456
+    },
+    "vma": 2149700280
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_132_tail.s",
+    "active_owner_object_sha256": "8cfe1367dbb3cf8973b1949bee12cfe5677ae086e9dad55cf82651f9bdabdc6d",
+    "active_owner_offset": 0,
+    "active_owner_status": "verified under #407; re-resolve before promotion",
+    "asm": true,
+    "code_sha256": "cde2997449f5bd96fd6442a3732d7256816aed016e8e3ee6a28fd405882bc20e",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801D2980_6417D0",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_801D80B0_6465A0",
+    "intake_origin": "Stock m2c baseline and manual reconstruction",
+    "key": "japan_0:6465A0",
+    "ledger_entry": "IDO 5.3 source-line boundary changes MIPS instruction scheduling",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "line_note": "Keep loop setup physically together; splitting produced a swapped lui/addiu at +0xA4/+0xAC.",
+    "linked_sha256": "cde2997449f5bd96fd6442a3732d7256816aed016e8e3ee6a28fd405882bc20e",
+    "name": "func_801D80B0_6465A0",
+    "named_text_relocs": [
+      [
+        160,
+        5,
+        "D_801EE2F0_65C7E0"
+      ],
+      [
+        164,
+        6,
+        "D_801EE2F0_65C7E0"
+      ],
+      [
+        172,
+        5,
+        "D_801F4744_662C34"
+      ],
+      [
+        188,
+        6,
+        "D_801F4744_662C34"
+      ],
+      [
+        252,
+        4,
+        "func_800354C4_360C4"
+      ],
+      [
+        320,
+        4,
+        "func_801D13C4_63F8B4"
+      ],
+      [
+        356,
+        4,
+        "func_801D2D64_641254"
+      ]
+    ],
+    "negative_changed_word_offset": 120,
+    "negative_first_byte": 123,
+    "negative_linked_sha256": "7f8468704901263f8daf57ee72391b26b9555016e0194e357a1fb55801923bcb",
+    "negative_raw_sha256": "ecc0876f968620038d5a3cce930c0d3288178780217e912d7d925750e66f5771",
+    "negative_reason": "One changed token: 0x68 to 0x6C",
+    "negative_rejected": true,
+    "negative_sha256": "470af895ab20a9079e18b69085fc472aaf3a3e403c318b7237613f5ce895d55e",
+    "negative_source": "sources/func_801D80B0_6465A0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 528,
+    "owner": "645D80.s",
+    "owner_min": 6577536,
+    "owner_offset": 2080,
+    "owner_start": 6577536,
+    "primary": true,
+    "raw_sha256": "4da1b9987704eecffbe112732688f0a93cfb745eec67bfa19668c28a3391970b",
+    "region": "japan_0",
+    "relocation_count": 7,
+    "rom_offset": 6579616,
+    "section": ".text",
+    "source": "sources/func_801D80B0_6465A0/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "b19a308d681830f9eecb16b9b408e340eeb9a13b1e4b223a446569041f31334f",
+    "stock_asm_sha256": "4902deed012370c621da52db879fc21d55392f41471fd12525e67831e0297492",
+    "stock_tu_sha256": "54e5da12f2f92c081d1137717e5a6dcee27ed70b6f59acd455b27ee31d89d43b",
+    "usa_counterpart": {
+      "bijection": true,
+      "code_sha256": "fa7d73e2d5211845895c090225d49818a28c54dd20446051da4cedc189fd7142",
+      "credit": 0,
+      "hash": "4da1b9987704eecffbe112732688f0a93cfb745eec67bfa19668c28a3391970b",
+      "map": {
+        "D_801E8BC0_657A10": "D_801EE2F0_65C7E0",
+        "D_801EF014_65DE64": "D_801F4744_662C34",
+        "func_80035854_36454": "func_800354C4_360C4",
+        "func_801CBC94_63AAE4": "func_801D13C4_63F8B4",
+        "func_801CD634_63C484": "func_801D2D64_641254",
+        "func_801D2980_6417D0": "func_801D80B0_6465A0"
+      },
+      "name": "func_801D2980_6417D0",
+      "named_text_relocs": [
+        [
+          160,
+          5,
+          "D_801E8BC0_657A10"
+        ],
+        [
+          164,
+          6,
+          "D_801E8BC0_657A10"
+        ],
+        [
+          172,
+          5,
+          "D_801EF014_65DE64"
+        ],
+        [
+          188,
+          6,
+          "D_801EF014_65DE64"
+        ],
+        [
+          252,
+          4,
+          "func_80035854_36454"
+        ],
+        [
+          320,
+          4,
+          "func_801CBC94_63AAE4"
+        ],
+        [
+          356,
+          4,
+          "func_801CD634_63C484"
+        ]
+      ],
+      "original_bytes": 528,
+      "owner": "63A2B0.s",
+      "published": false,
+      "raw_deltas": [],
+      "raw_exact": true,
+      "region": "usa",
+      "rom_offset": 6559696,
+      "splat_sha256": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d",
+      "stock_object_sha256": "3e586d45f06b584a7da9ac33dddcd7aced700ac6c1205fc5fa1db1ea00599914",
+      "vma": 2149394816
+    },
+    "vma": 2149417136
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_013_tail.s",
+    "active_owner_object_sha256": "b34da1d3aaf227f1d2b1694b67ce126640d2dc3190c5d70da0c690851a12167c",
+    "active_owner_offset": 0,
+    "active_owner_status": "verified under #407; re-resolve before promotion",
+    "asm": true,
+    "code_sha256": "83f548638805108a3b3424872f1a7c50bfd7e7aa537a4740292bfaa435fcbf5f",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801E31C8_652018",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_801E88F8_656DE8",
+    "intake_origin": "Stock m2c baseline and manual reconstruction",
+    "key": "japan_0:656DE8",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "83f548638805108a3b3424872f1a7c50bfd7e7aa537a4740292bfaa435fcbf5f",
+    "name": "func_801E88F8_656DE8",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_801F4BA8_663098"
+      ],
+      [
+        20,
+        6,
+        "D_801F4BA8_663098"
+      ]
+    ],
+    "negative_changed_word_offset": 216,
+    "negative_first_byte": 219,
+    "negative_linked_sha256": "ed07d08a3333e7abf1fcef944de6df56822473afdf6208014788a746d3e3c625",
+    "negative_raw_sha256": "4fd98e16e841a77d2bc33d7103a7a07f8782ef015d0fb0d8d54535b0aa709330",
+    "negative_reason": "One changed token: 0xFFEF to 0xFFEE",
+    "negative_rejected": true,
+    "negative_sha256": "aeef63532c97193d14d1af481acd0a925c92835794bbcc095ca56d91f4f1add7",
+    "negative_source": "sources/func_801E88F8_656DE8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 236,
+    "owner": "656AF0.s",
+    "owner_min": 6646512,
+    "owner_offset": 760,
+    "owner_start": 6646512,
+    "primary": true,
+    "raw_sha256": "275b9e2e3ad81bddf4430a257afeab0e0f81b3904be5da3582a5c0448962626e",
+    "region": "japan_0",
+    "relocation_count": 2,
+    "rom_offset": 6647272,
+    "section": ".text",
+    "source": "sources/func_801E88F8_656DE8/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "8186f44feface3a1dc08ef5cb308d5c9faeb46a49c3ce5816468513f728a8889",
+    "stock_asm_sha256": "aaa7d37c2e63c02dc4b2ac0f16f76c97eea8b9f96ae920ab6093a6eeac349c8a",
+    "stock_tu_sha256": "7ba5684268f0e2d083e6efaae3783ef36fc692f363ad8b44886eea7429b0d84e",
+    "usa_counterpart": {
+      "bijection": true,
+      "code_sha256": "30f7f685bb2f198f27ceee3896c45f94b6d08a153240dd9c36a101695b15078a",
+      "credit": 0,
+      "hash": "275b9e2e3ad81bddf4430a257afeab0e0f81b3904be5da3582a5c0448962626e",
+      "map": {
+        "D_801EF478_65E2C8": "D_801F4BA8_663098",
+        "func_801E31C8_652018": "func_801E88F8_656DE8"
+      },
+      "name": "func_801E31C8_652018",
+      "named_text_relocs": [
+        [
+          16,
+          5,
+          "D_801EF478_65E2C8"
+        ],
+        [
+          20,
+          6,
+          "D_801EF478_65E2C8"
+        ]
+      ],
+      "original_bytes": 236,
+      "owner": "63A2B0.s",
+      "published": false,
+      "raw_deltas": [],
+      "raw_exact": true,
+      "region": "usa",
+      "rom_offset": 6627352,
+      "splat_sha256": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d",
+      "stock_object_sha256": "3e586d45f06b584a7da9ac33dddcd7aced700ac6c1205fc5fa1db1ea00599914",
+      "vma": 2149462472
+    },
+    "vma": 2149484792
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/exb007_004_tail.s",
+    "active_owner_object_sha256": "8a1bd798ca1efc374b4fca926ee5fdaf4a9c0c68f5b10ecac2884ec6319df307",
+    "active_owner_offset": 0,
+    "active_owner_status": "Original bytes, size and named relocation list matched through pinned parent; recheck live owner before promotion.",
+    "asm": true,
+    "code_sha256": "4e111c476a94a421f9daf378d1f07326d8250bfec8c6adc2534bd4fe95b84686",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_08002644_6B1A54",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_08002630_6B6530",
+    "intake_origin": "Japan stock instruction reconstruction, private isolated C",
+    "key": "japan_0:6B6530",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "4e111c476a94a421f9daf378d1f07326d8250bfec8c6adc2534bd4fe95b84686",
+    "name": "func_08002630_6B6530",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "D_80201514_5BD4E4"
+      ],
+      [
+        12,
+        6,
+        "D_80201514_5BD4E4"
+      ],
+      [
+        56,
+        5,
+        "func_800124C8_130C8"
+      ],
+      [
+        60,
+        6,
+        "func_800124C8_130C8"
+      ],
+      [
+        168,
+        5,
+        "_nsqrtf"
+      ],
+      [
+        180,
+        6,
+        "_nsqrtf"
+      ],
+      [
+        200,
+        5,
+        "func_80012030_12C30"
+      ],
+      [
+        204,
+        6,
+        "func_80012030_12C30"
+      ],
+      [
+        268,
+        4,
+        "func_080025F8_6B64F8"
+      ],
+      [
+        404,
+        5,
+        "func_800120A8_12CA8"
+      ],
+      [
+        412,
+        6,
+        "func_800120A8_12CA8"
+      ]
+    ],
+    "negative_changed_word_offset": 408,
+    "negative_first_byte": 411,
+    "negative_linked_sha256": "7365c13f87903b6abd9b8e998a8e7b8d39d93dbe96e5c90264d13aef761fc427",
+    "negative_raw_sha256": "78e1a23f210182b843e24d5f78b6db95b8f1a8bcda6397d6f4078c1ec065bfca",
+    "negative_reason": "Change final Y-offset field.",
+    "negative_rejected": true,
+    "negative_sha256": "7767ff342a7534c91b540369d2fa4984655c15a1f7b780823f6a5c4847a8769a",
+    "negative_source": "sources/func_08002630_6B6530/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 464,
+    "owner": "6B3F00.s",
+    "owner_min": 7028480,
+    "owner_offset": 9776,
+    "owner_start": 7028480,
+    "primary": true,
+    "raw_sha256": "c4ad2e8ac91103163257246ea75253dbd1ff85b723f1804fd221e2979f03b78b",
+    "region": "japan_0",
+    "relocation_count": 11,
+    "rom_offset": 7038256,
+    "section": ".text",
+    "source": "sources/func_08002630_6B6530/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "733bab3680672a84e787280b6c9ef5f1ae053fb99d5d83d3d8a346181c90b74c",
+    "stock_asm_sha256": "04b5378557ad87881aabbcd8c9dff03b7e648604aaf03a158581b5676c09e946",
+    "stock_tu_sha256": "7608ed3d9201b0c5bf2c7a7b4dd9cee30acfcfd6043c2cd9f32ca0348c280501",
+    "usa_counterpart": {
+      "code_sha256": "ac7a2dc156d0975f4c042777d9f23e7e56df2701880456901a613460ef29ba62",
+      "credit": 0,
+      "name": "func_08002644_6B1A54",
+      "named_text_relocs": [
+        [
+          8,
+          5,
+          "D_801FC604_5B8514"
+        ],
+        [
+          12,
+          6,
+          "D_801FC604_5B8514"
+        ],
+        [
+          56,
+          5,
+          "func_80012938_13538"
+        ],
+        [
+          60,
+          6,
+          "func_80012938_13538"
+        ],
+        [
+          168,
+          5,
+          "_nsqrtf"
+        ],
+        [
+          180,
+          6,
+          "_nsqrtf"
+        ],
+        [
+          200,
+          5,
+          "func_800124A0_130A0"
+        ],
+        [
+          204,
+          6,
+          "func_800124A0_130A0"
+        ],
+        [
+          268,
+          4,
+          "func_0800260C_6B1A1C"
+        ],
+        [
+          404,
+          5,
+          "func_80012518_13118"
+        ],
+        [
+          412,
+          6,
+          "func_80012518_13118"
+        ]
+      ],
+      "ordered_usa_to_japan_symbols": {
+        "D_801FC604_5B8514": "D_80201514_5BD4E4",
+        "_nsqrtf": "_nsqrtf",
+        "func_0800260C_6B1A1C": "func_080025F8_6B64F8",
+        "func_08002644_6B1A54": "func_08002630_6B6530",
+        "func_800124A0_130A0": "func_80012030_12C30",
+        "func_80012518_13118": "func_800120A8_12CA8",
+        "func_80012938_13538": "func_800124C8_130C8"
+      },
+      "original_bytes": 464,
+      "owner": "file_27.s",
+      "raw_exact": true,
+      "raw_sha256": "c4ad2e8ac91103163257246ea75253dbd1ff85b723f1804fd221e2979f03b78b",
+      "relocation_bijection": true,
+      "rom_offset": 7019092,
+      "source_status": "USA stock ASM, no credit",
+      "splat_sha256": "3907f397591367b107c48f4b3209cf02ac5395a87f734b126a191d441b11a6e0",
+      "stock_object_sha256": "62ec56b848ff4911b6be21adb44ab434d2ee58a4ac9cc1e98510e24623288328",
+      "vma": 134227524
+    },
+    "vma": 134227504
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/pendingjp33_002_000.s",
+    "active_owner_object_sha256": "00dfd01020624f006e9b38f249ba4ab03ae4640adbd36fddae973654c8aa8b35",
+    "active_owner_offset": 0,
+    "active_owner_status": "Original bytes, size and named relocation list matched through pinned parent; recheck live owner before promotion.",
+    "asm": true,
+    "code_sha256": "2c17d16222a41c6629b6e6cb8afcf692ab35f309cea4def20093444a190ac8b6",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_0800284C_6B1C5C",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_08002838_6B6738",
+    "intake_origin": "Japan stock instruction reconstruction, private isolated C",
+    "key": "japan_0:6B6738",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "2c17d16222a41c6629b6e6cb8afcf692ab35f309cea4def20093444a190ac8b6",
+    "name": "func_08002838_6B6738",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "func_80012030_12C30"
+      ],
+      [
+        20,
+        6,
+        "func_80012030_12C30"
+      ],
+      [
+        44,
+        5,
+        "func_800121B8_12DB8"
+      ],
+      [
+        48,
+        6,
+        "func_800121B8_12DB8"
+      ],
+      [
+        152,
+        5,
+        "func_800120A8_12CA8"
+      ],
+      [
+        156,
+        6,
+        "func_800120A8_12CA8"
+      ],
+      [
+        220,
+        5,
+        "func_80023B00_24700"
+      ],
+      [
+        224,
+        6,
+        "func_80023B00_24700"
+      ],
+      [
+        236,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        240,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        244,
+        5,
+        "func_80035124_35D24"
+      ],
+      [
+        252,
+        6,
+        "func_80035124_35D24"
+      ]
+    ],
+    "negative_changed_word_offset": 36,
+    "negative_first_byte": 39,
+    "negative_linked_sha256": "c68370a61e9fd8a6a52aac16c70d25579459741f8f0d80b04e67b43899884c2c",
+    "negative_raw_sha256": "1cf6b03fa8c5902db48269d2c2885d13411ed74beb5c50337d6efb5706dc0216",
+    "negative_reason": "Change first camera angle 60 to 61.",
+    "negative_rejected": true,
+    "negative_sha256": "04bd82f125e84e09caa349e81457199871e1416fd7f087379f1410ae5bd5e0a2",
+    "negative_source": "sources/func_08002838_6B6738/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 272,
+    "owner": "6B3F00.s",
+    "owner_min": 7028480,
+    "owner_offset": 10296,
+    "owner_start": 7028480,
+    "primary": true,
+    "raw_sha256": "ce49b42aff2732c8a812354db5d8ed1ce6924f00690fba5e3b357ea1d69e45ad",
+    "region": "japan_0",
+    "relocation_count": 12,
+    "rom_offset": 7038776,
+    "section": ".text",
+    "source": "sources/func_08002838_6B6738/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "f359ea7cc8d56eb325d355145948f0600df5e117142abed29bba85877ab09c7f",
+    "stock_asm_sha256": "04b5378557ad87881aabbcd8c9dff03b7e648604aaf03a158581b5676c09e946",
+    "stock_tu_sha256": "7608ed3d9201b0c5bf2c7a7b4dd9cee30acfcfd6043c2cd9f32ca0348c280501",
+    "usa_counterpart": {
+      "code_sha256": "b42c1c9706b3a7b01796274ded59b70b686ed7f0440b6e8efbe9dcbcd17c8069",
+      "credit": 0,
+      "name": "func_0800284C_6B1C5C",
+      "named_text_relocs": [
+        [
+          16,
+          5,
+          "func_800124A0_130A0"
+        ],
+        [
+          20,
+          6,
+          "func_800124A0_130A0"
+        ],
+        [
+          44,
+          5,
+          "func_80012628_13228"
+        ],
+        [
+          48,
+          6,
+          "func_80012628_13228"
+        ],
+        [
+          152,
+          5,
+          "func_80012518_13118"
+        ],
+        [
+          156,
+          6,
+          "func_80012518_13118"
+        ],
+        [
+          220,
+          5,
+          "func_80023E40_24A40"
+        ],
+        [
+          224,
+          6,
+          "func_80023E40_24A40"
+        ],
+        [
+          236,
+          5,
+          "func_8003521C_35E1C"
+        ],
+        [
+          240,
+          6,
+          "func_8003521C_35E1C"
+        ],
+        [
+          244,
+          5,
+          "func_800354B4_360B4"
+        ],
+        [
+          252,
+          6,
+          "func_800354B4_360B4"
+        ]
+      ],
+      "ordered_usa_to_japan_symbols": {
+        "func_0800284C_6B1C5C": "func_08002838_6B6738",
+        "func_800124A0_130A0": "func_80012030_12C30",
+        "func_80012518_13118": "func_800120A8_12CA8",
+        "func_80012628_13228": "func_800121B8_12DB8",
+        "func_80023E40_24A40": "func_80023B00_24700",
+        "func_8003521C_35E1C": "func_80034E8C_35A8C",
+        "func_800354B4_360B4": "func_80035124_35D24"
+      },
+      "original_bytes": 272,
+      "owner": "file_27.s",
+      "raw_exact": true,
+      "raw_sha256": "ce49b42aff2732c8a812354db5d8ed1ce6924f00690fba5e3b357ea1d69e45ad",
+      "relocation_bijection": true,
+      "rom_offset": 7019612,
+      "source_status": "USA stock ASM, no credit",
+      "splat_sha256": "3907f397591367b107c48f4b3209cf02ac5395a87f734b126a191d441b11a6e0",
+      "stock_object_sha256": "62ec56b848ff4911b6be21adb44ab434d2ee58a4ac9cc1e98510e24623288328",
+      "vma": 134228044
+    },
+    "vma": 134228024
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/jp1686_201_021.s",
+    "active_owner_object_sha256": "b49d5fe493732ed89551a3fec4699331e020732a2304ce83ab36177749a203aa",
+    "active_owner_offset": 172,
+    "active_owner_status": "Original bytes, size and named relocation list matched through pinned parent; recheck live owner before promotion.",
+    "asm": true,
+    "code_sha256": "d807b3fac66381f189b160701f355c8724700e5f287f7dd337c6d04122bd2444",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_08003108_6B2518",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_080030F4_6B6FF4",
+    "intake_origin": "Japan stock instruction reconstruction, private isolated C",
+    "key": "japan_0:6B6FF4",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "d807b3fac66381f189b160701f355c8724700e5f287f7dd337c6d04122bd2444",
+    "name": "func_080030F4_6B6FF4",
+    "named_text_relocs": [
+      [
+        44,
+        5,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        52,
+        6,
+        "func_8021BF18_5D74A8"
+      ],
+      [
+        56,
+        5,
+        "func_08003624_6B7524"
+      ],
+      [
+        128,
+        6,
+        "func_08003624_6B7524"
+      ],
+      [
+        184,
+        5,
+        "func_80013D54_14954"
+      ],
+      [
+        188,
+        6,
+        "func_80013D54_14954"
+      ],
+      [
+        192,
+        5,
+        "func_8021E024_5D95B4"
+      ],
+      [
+        196,
+        5,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        200,
+        5,
+        "func_80003DD0_49D0"
+      ],
+      [
+        204,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        208,
+        6,
+        "func_80003D40_4940"
+      ],
+      [
+        212,
+        6,
+        "func_80003DD0_49D0"
+      ],
+      [
+        216,
+        6,
+        "func_8021EB78_5DA108"
+      ],
+      [
+        220,
+        6,
+        "func_8021E024_5D95B4"
+      ]
+    ],
+    "negative_changed_word_offset": 256,
+    "negative_first_byte": 259,
+    "negative_linked_sha256": "81957f589496c709f585a90ab4a1ecd6fcc9c154049a1e37d56b221db3e2060d",
+    "negative_raw_sha256": "9e7bd15a86cfdd2fe516225b3ce100bc3db5595c02b860a7127ab3647b439e39",
+    "negative_reason": "Change random variation bound from ten to eleven.",
+    "negative_rejected": true,
+    "negative_sha256": "028a53e22f84fe3bea21d41c2d40eb5dc7b29301d87d010e7cc9393b9e1d524a",
+    "negative_source": "sources/func_080030F4_6B6FF4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 500,
+    "owner": "6B3F00.s",
+    "owner_min": 7028480,
+    "owner_offset": 12532,
+    "owner_start": 7028480,
+    "primary": true,
+    "raw_sha256": "3b462897fd66b8edcca018906253a2b4e3051cfa4ef590f62e9c8e9be5b9ad91",
+    "region": "japan_0",
+    "relocation_count": 14,
+    "rom_offset": 7041012,
+    "section": ".text",
+    "source": "sources/func_080030F4_6B6FF4/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "67e628681575e72110922b5269a881a41001877ac3c5179a6e29af81bf6849dc",
+    "stock_asm_sha256": "04b5378557ad87881aabbcd8c9dff03b7e648604aaf03a158581b5676c09e946",
+    "stock_tu_sha256": "7608ed3d9201b0c5bf2c7a7b4dd9cee30acfcfd6043c2cd9f32ca0348c280501",
+    "usa_counterpart": {
+      "code_sha256": "d2770bdf10025f8e95f29b9575053ef2920bf815d00ca0ac214d4e676c53e1dd",
+      "credit": 0,
+      "name": "func_08003108_6B2518",
+      "named_text_relocs": [
+        [
+          44,
+          5,
+          "func_802171A8_5D2678"
+        ],
+        [
+          52,
+          6,
+          "func_802171A8_5D2678"
+        ],
+        [
+          56,
+          5,
+          "func_08003638_6B2A48"
+        ],
+        [
+          128,
+          6,
+          "func_08003638_6B2A48"
+        ],
+        [
+          184,
+          5,
+          "func_800141C4_14DC4"
+        ],
+        [
+          188,
+          6,
+          "func_800141C4_14DC4"
+        ],
+        [
+          192,
+          5,
+          "func_802192B4_5D4784"
+        ],
+        [
+          196,
+          5,
+          "func_80219E08_5D52D8"
+        ],
+        [
+          200,
+          5,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          204,
+          5,
+          "func_80003E10_4A10"
+        ],
+        [
+          208,
+          6,
+          "func_80003E10_4A10"
+        ],
+        [
+          212,
+          6,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          216,
+          6,
+          "func_80219E08_5D52D8"
+        ],
+        [
+          220,
+          6,
+          "func_802192B4_5D4784"
+        ]
+      ],
+      "ordered_usa_to_japan_symbols": {
+        "func_08003108_6B2518": "func_080030F4_6B6FF4",
+        "func_08003638_6B2A48": "func_08003624_6B7524",
+        "func_80003E10_4A10": "func_80003D40_4940",
+        "func_80003EA0_4AA0": "func_80003DD0_49D0",
+        "func_800141C4_14DC4": "func_80013D54_14954",
+        "func_802171A8_5D2678": "func_8021BF18_5D74A8",
+        "func_802192B4_5D4784": "func_8021E024_5D95B4",
+        "func_80219E08_5D52D8": "func_8021EB78_5DA108"
+      },
+      "original_bytes": 500,
+      "owner": "file_27.s",
+      "raw_exact": true,
+      "raw_sha256": "3b462897fd66b8edcca018906253a2b4e3051cfa4ef590f62e9c8e9be5b9ad91",
+      "relocation_bijection": true,
+      "rom_offset": 7021848,
+      "source_status": "USA stock ASM, no credit",
+      "splat_sha256": "3907f397591367b107c48f4b3209cf02ac5395a87f734b126a191d441b11a6e0",
+      "stock_object_sha256": "62ec56b848ff4911b6be21adb44ab434d2ee58a4ac9cc1e98510e24623288328",
+      "vma": 134230280
+    },
+    "vma": 134230260
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/stock146_119_000.s",
+    "active_owner_object_sha256": "0e926b83bd4639c47c521bc94eab0450a758f9a14992fea02b2849b1d3b4e552",
+    "active_owner_offset": 0,
+    "active_owner_status": "Pinned active split owner, linked identity, exact raw bytes and named relocations verified at #407; re-resolve latest split before integration.",
+    "asm": true,
+    "code_sha256": "936ae1970a57adcb97091f51a6dde2507bdd801578090bb7f5aeb2f6cac48ce9",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_08004694_6C3DE4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_08004694_6C8854",
+    "intake_origin": "Japan stock function; m2c baseline and manual C reconstruction",
+    "key": "japan_0:6C8854",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "936ae1970a57adcb97091f51a6dde2507bdd801578090bb7f5aeb2f6cac48ce9",
+    "name": "func_08004694_6C8854",
+    "named_text_relocs": [
+      [
+        16,
+        5,
+        "D_08007C30_6CBDF0"
+      ],
+      [
+        24,
+        6,
+        "D_08007C30_6CBDF0"
+      ],
+      [
+        56,
+        5,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        76,
+        6,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        112,
+        5,
+        "func_8021DB3C_5D90CC"
+      ],
+      [
+        116,
+        6,
+        "func_8021DB3C_5D90CC"
+      ],
+      [
+        132,
+        5,
+        "D_08008A1C_6CCBDC"
+      ],
+      [
+        136,
+        6,
+        "D_08008A1C_6CCBDC"
+      ],
+      [
+        164,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        168,
+        6,
+        "func_80003D40_4940"
+      ],
+      [
+        196,
+        5,
+        "func_80003DD0_49D0"
+      ],
+      [
+        204,
+        6,
+        "func_80003DD0_49D0"
+      ],
+      [
+        256,
+        5,
+        "func_80003DD0_49D0"
+      ],
+      [
+        260,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        264,
+        6,
+        "func_80003D40_4940"
+      ],
+      [
+        272,
+        6,
+        "func_80003DD0_49D0"
+      ],
+      [
+        372,
+        5,
+        "func_80003DD0_49D0"
+      ],
+      [
+        376,
+        5,
+        "func_80003D40_4940"
+      ],
+      [
+        380,
+        6,
+        "func_80003D40_4940"
+      ],
+      [
+        388,
+        6,
+        "func_80003DD0_49D0"
+      ],
+      [
+        472,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        476,
+        6,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        480,
+        5,
+        "func_08004894_6C8A54"
+      ],
+      [
+        488,
+        6,
+        "func_08004894_6C8A54"
+      ]
+    ],
+    "negative_changed_word_offset": 400,
+    "negative_first_byte": 403,
+    "negative_linked_sha256": "a3029c94e9dc0bea4bffe75ff5dd67c352c04305835d885de032ee83160b5cc6",
+    "negative_raw_sha256": "96b8a2ddde503cda67ca95d24111b2393c0c55bef2b84206f6142eddccd9de84",
+    "negative_reason": "One changed literal token: 6.0 to 7.0",
+    "negative_rejected": true,
+    "negative_sha256": "56ef1f19b9f8b7cb9a9356732cfb6d918c6b54c09c87e72155d3a3d2389c0ba2",
+    "negative_source": "sources/func_08004694_6C8854/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 512,
+    "owner": "6C41C0.s",
+    "owner_offset": 18068,
+    "owner_start": 7094720,
+    "primary": true,
+    "raw_sha256": "0e6b958c2bd645ceca7a819c8563c0e8e3dd3601000749a0b2c2c3efe045446f",
+    "region": "japan_0",
+    "relocation_count": 24,
+    "rom_offset": 7112788,
+    "section": ".text",
+    "source": "sources/func_08004694_6C8854/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "a4938343e677f65e666f2b4611426b320f1ed5b80080fea1a2a30b614d854e09",
+    "stock_asm_sha256": "d8834577179b4abffa590836b92596936f557ab62a7c0107b2719eb39c5d6d10",
+    "stock_tu_sha256": "aca6fe169b9217509d56e2ee4792dc971f7e91e01fb0246102f7db8f1f44516e",
+    "usa_counterpart": {
+      "classification": "USA counterpart already canonical: same overlay VMA, same ordered relocation kinds and mapped symbols, 504 bytes instead of 512; Japan adds a second address-tag bit 0x10000000. Not a byte-identical copy.",
+      "code_sha256": "222a33c87e2c0819c21eebb4399c9c91259034408cfd32024a0c927cb05f23ec",
+      "credit": 0,
+      "linked_section": ".file_30",
+      "name": "func_08004694_6C3DE4",
+      "named_text_relocs": [
+        [
+          20,
+          5,
+          "D_08007C30_6C7380"
+        ],
+        [
+          24,
+          6,
+          "D_08007C30_6C7380"
+        ],
+        [
+          56,
+          5,
+          "func_8021664C_5D1B1C"
+        ],
+        [
+          72,
+          6,
+          "func_8021664C_5D1B1C"
+        ],
+        [
+          104,
+          5,
+          "func_80218DCC_5D429C"
+        ],
+        [
+          108,
+          6,
+          "func_80218DCC_5D429C"
+        ],
+        [
+          124,
+          5,
+          "D_08008A1C_6C816C"
+        ],
+        [
+          128,
+          6,
+          "D_08008A1C_6C816C"
+        ],
+        [
+          156,
+          5,
+          "func_80003E10_4A10"
+        ],
+        [
+          160,
+          6,
+          "func_80003E10_4A10"
+        ],
+        [
+          188,
+          5,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          196,
+          6,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          248,
+          5,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          252,
+          5,
+          "func_80003E10_4A10"
+        ],
+        [
+          256,
+          6,
+          "func_80003E10_4A10"
+        ],
+        [
+          264,
+          6,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          364,
+          5,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          368,
+          5,
+          "func_80003E10_4A10"
+        ],
+        [
+          372,
+          6,
+          "func_80003E10_4A10"
+        ],
+        [
+          380,
+          6,
+          "func_80003EA0_4AA0"
+        ],
+        [
+          464,
+          5,
+          "func_8003521C_35E1C"
+        ],
+        [
+          468,
+          6,
+          "func_8003521C_35E1C"
+        ],
+        [
+          472,
+          5,
+          "func_0800488C_6C3FDC"
+        ],
+        [
+          480,
+          6,
+          "func_0800488C_6C3FDC"
+        ]
+      ],
+      "ordered_usa_to_japan_symbols": {
+        "D_08007C30_6C7380": "D_08007C30_6CBDF0",
+        "D_08008A1C_6C816C": "D_08008A1C_6CCBDC",
+        "func_08004694_6C3DE4": "func_08004694_6C8854",
+        "func_0800488C_6C3FDC": "func_08004894_6C8A54",
+        "func_80003E10_4A10": "func_80003D40_4940",
+        "func_80003EA0_4AA0": "func_80003DD0_49D0",
+        "func_8003521C_35E1C": "func_80034E8C_35A8C",
+        "func_8021664C_5D1B1C": "func_8021B3BC_5D694C",
+        "func_80218DCC_5D429C": "func_8021DB3C_5D90CC"
+      },
+      "original_bytes": 504,
+      "owner": "file_30.s",
+      "raw_diff_offsets": [
+        16,
+        20,
+        36,
+        40,
+        44,
+        48,
+        52,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        144,
+        148,
+        152,
+        156,
+        160,
+        164,
+        168,
+        172,
+        176,
+        180,
+        184,
+        188,
+        192,
+        196,
+        200,
+        204,
+        208,
+        212,
+        216,
+        220,
+        224,
+        228,
+        232,
+        236,
+        240,
+        244,
+        248,
+        252,
+        256,
+        260,
+        264,
+        268,
+        272,
+        276,
+        280,
+        284,
+        288,
+        292,
+        296,
+        300,
+        304,
+        308,
+        312,
+        316,
+        320,
+        324,
+        328,
+        332,
+        336,
+        340,
+        344,
+        348,
+        352,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        400,
+        404,
+        408,
+        412,
+        416,
+        420,
+        424,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ],
+      "raw_exact": false,
+      "raw_sha256": "35ba3ac9d06479758c7fdd50d6bc2674404d312aab3c560c0530d3d5207a99b9",
+      "relocation_bijection": false,
+      "rom_offset": 7093732,
+      "source_adapted": false,
+      "source_status": "already canonical USA",
+      "splat_sha256": "438da2d954e86b651dc63e4373c5d39488c9073ef7eb09d30ff8819fbf2143ee",
+      "stock_object_sha256": "b02d4ac564266cca8075f74ded0398a9830c9297339f4775820a239d7d905d51",
+      "vma": 134235796
+    },
+    "vma": 134235796
+  },
+  {
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/cloud_sweep_20261213_109_000.s",
+    "active_owner_object_sha256": "ad66fa3f253ef5d4bc5977135264619344db4500d08698094a9f9349920d48e0",
+    "active_owner_offset": 0,
+    "active_owner_status": "Pinned active split owner, linked identity, exact raw bytes and named relocations verified at #407; re-resolve latest split before integration.",
+    "asm": true,
+    "code_sha256": "c2ff388a8987c6d5ebfffc93405ade73566e995b27bda10b8c62b7e8108a1c05",
+    "compiler_control": "controls/divisor-reproduction.json",
+    "compiler_quirk_outcome": "NEW_REPRODUCIBLE_QUIRK",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_08006C18_6C6368",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_08006C18_6CADD8",
+    "intake_origin": "Japan stock function; m2c baseline and manual C reconstruction",
+    "key": "japan_0:6CADD8",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "c2ff388a8987c6d5ebfffc93405ade73566e995b27bda10b8c62b7e8108a1c05",
+    "name": "func_08006C18_6CADD8",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_80161DCC_1629CC"
+      ],
+      [
+        4,
+        6,
+        "D_80161DCC_1629CC"
+      ],
+      [
+        152,
+        5,
+        "func_8021F254_5DA7E4"
+      ],
+      [
+        168,
+        6,
+        "func_8021F254_5DA7E4"
+      ],
+      [
+        212,
+        5,
+        "func_8022278C_5DDD1C"
+      ],
+      [
+        220,
+        6,
+        "func_8022278C_5DDD1C"
+      ],
+      [
+        728,
+        5,
+        "func_08006F48_6CB108"
+      ],
+      [
+        744,
+        6,
+        "func_08006F48_6CB108"
+      ],
+      [
+        772,
+        5,
+        "func_80034E8C_35A8C"
+      ],
+      [
+        776,
+        6,
+        "func_80034E8C_35A8C"
+      ]
+    ],
+    "negative_changed_word_offset": 620,
+    "negative_first_byte": 623,
+    "negative_linked_sha256": "7e199e72b6f7633dd73ec4035a7b8d7a6927c3b20b0ce8a9b80a5c4ce738d20a",
+    "negative_raw_sha256": "c277c613171bdec062e1809041b25095d001328454ac109cbb61d8cc419fb5c8",
+    "negative_reason": "One changed literal token: 18.0f to 19.0f",
+    "negative_rejected": true,
+    "negative_sha256": "c83bb7877e530b19bcf9e1a81573c9186dedd6d9255e492de0f2e529251ad962",
+    "negative_source": "sources/func_08006C18_6CADD8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 816,
+    "owner": "6C41C0.s",
+    "owner_offset": 27672,
+    "owner_start": 7094720,
+    "primary": true,
+    "raw_sha256": "cf007bf79c56c7b3d4a575899a2622252f8c0220412b9f74c2d9975940c4ea64",
+    "region": "japan_0",
+    "relocation_count": 10,
+    "rom_offset": 7122392,
+    "section": ".text",
+    "source": "sources/func_08006C18_6CADD8/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "f49c4070f6b632d92b79261cb4648e023704dcbb93d773f0800bcda10726fbc9",
+    "stock_asm_sha256": "d8834577179b4abffa590836b92596936f557ab62a7c0107b2719eb39c5d6d10",
+    "stock_tu_sha256": "aca6fe169b9217509d56e2ee4792dc971f7e91e01fb0246102f7db8f1f44516e",
+    "usa_counterpart": {
+      "classification": "Only regional LO16 addends differ",
+      "code_sha256": "a64ebed7028e64db883e75f197c026d67a5cf1e117ad782a1e19c009df083299",
+      "credit": 0,
+      "linked_section": ".file_30",
+      "name": "func_08006C18_6C6368",
+      "named_text_relocs": [
+        [
+          0,
+          5,
+          "D_8015C5E4"
+        ],
+        [
+          4,
+          6,
+          "D_8015C5E4"
+        ],
+        [
+          152,
+          5,
+          "func_8021A4E4_5D59B4"
+        ],
+        [
+          168,
+          6,
+          "func_8021A4E4_5D59B4"
+        ],
+        [
+          212,
+          5,
+          "func_8021DA1C_5D8EEC"
+        ],
+        [
+          220,
+          6,
+          "func_8021DA1C_5D8EEC"
+        ],
+        [
+          728,
+          5,
+          "func_08006F48_6C6698"
+        ],
+        [
+          744,
+          6,
+          "func_08006F48_6C6698"
+        ],
+        [
+          772,
+          5,
+          "func_8003521C_35E1C"
+        ],
+        [
+          776,
+          6,
+          "func_8003521C_35E1C"
+        ]
+      ],
+      "ordered_usa_to_japan_symbols": {
+        "D_8015C5E4": "D_80161DCC_1629CC",
+        "func_08006C18_6C6368": "func_08006C18_6CADD8",
+        "func_08006F48_6C6698": "func_08006F48_6CB108",
+        "func_8003521C_35E1C": "func_80034E8C_35A8C",
+        "func_8021A4E4_5D59B4": "func_8021F254_5DA7E4",
+        "func_8021DA1C_5D8EEC": "func_8022278C_5DDD1C"
+      },
+      "original_bytes": 816,
+      "owner": "file_30.s",
+      "raw_diff_offsets": [
+        4
+      ],
+      "raw_exact": false,
+      "raw_sha256": "04670c3fe8d5f0d456b20acfaca0aaa89bdd1f7acda9640005d28c84a115e136",
+      "relocation_bijection": true,
+      "rom_offset": 7103336,
+      "source_adapted": false,
+      "source_status": "USA stock ASM, no native credit here",
+      "splat_sha256": "438da2d954e86b651dc63e4373c5d39488c9073ef7eb09d30ff8819fbf2143ee",
+      "stock_object_sha256": "b02d4ac564266cca8075f74ded0398a9830c9297339f4775820a239d7d905d51",
+      "vma": 134245400
+    },
+    "vma": 134245400
+  },
+  {
+    "abi_notes": "8021EFDC returns display-list pointer at +0x80 via v0. 80029A88 passes 3rd arg a2 to 80029DE8 where it is consumed as f20. 80034B44 ignores inbound a0 and reloads active state.",
+    "abs_notype_review": [],
+    "active_owner": "asm/japan_0/sweep511_20261213_067_tail.s",
+    "active_owner_object_sha256": "90bc49dda75091e1b74a0afa2deb9860c592aadaf0f81ea4bedb5cdea2ceae68",
+    "active_owner_offset": 444,
+    "active_owner_status": "Pinned active split owner, linked identity, exact raw bytes and named relocations verified at #407; re-resolve latest split before integration.",
+    "asm": true,
+    "code_sha256": "7b7eda8c24fd1b31cde09cb01b2e19b0d93ca2fef4f9b00bb17721683e802bd3",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_080017A0_6E8AB0",
+    "declaration_test": "Using void instead of pointer as callback return changes six flag-read and mask words (v1 vs v0); stock returns pointer.",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/japan_dec15followup_w2_20261215/sources/func_0800179C_6ED1CC",
+    "intake_origin": "Japan stock function; m2c baseline, typed local callbacks and manual C reconstruction.",
+    "key": "japan_0:6ED1CC",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "linked_sha256": "7b7eda8c24fd1b31cde09cb01b2e19b0d93ca2fef4f9b00bb17721683e802bd3",
+    "name": "func_0800179C_6ED1CC",
+    "named_text_relocs": [
+      [
+        64,
+        5,
+        "func_8021EFDC_5DA56C"
+      ],
+      [
+        68,
+        6,
+        "func_8021EFDC_5DA56C"
+      ],
+      [
+        116,
+        5,
+        "D_08001DF8_6ED828"
+      ],
+      [
+        120,
+        6,
+        "D_08001DF8_6ED828"
+      ],
+      [
+        136,
+        5,
+        "D_08001E00_6ED830"
+      ],
+      [
+        140,
+        6,
+        "D_08001E00_6ED830"
+      ],
+      [
+        192,
+        5,
+        "D_08001E08_6ED838"
+      ],
+      [
+        204,
+        6,
+        "D_08001E08_6ED838"
+      ],
+      [
+        212,
+        5,
+        "D_08001E10_6ED840"
+      ],
+      [
+        216,
+        6,
+        "D_08001E10_6ED840"
+      ],
+      [
+        232,
+        5,
+        "D_08001E18_6ED848"
+      ],
+      [
+        252,
+        6,
+        "D_08001E18_6ED848"
+      ],
+      [
+        308,
+        5,
+        "D_08001E20_6ED850"
+      ],
+      [
+        336,
+        6,
+        "D_08001E20_6ED850"
+      ],
+      [
+        388,
+        5,
+        "func_80029A88_2A688"
+      ],
+      [
+        396,
+        6,
+        "func_80029A88_2A688"
+      ],
+      [
+        464,
+        5,
+        "func_80034B44_35744"
+      ],
+      [
+        468,
+        6,
+        "func_80034B44_35744"
+      ]
+    ],
+    "negative_changed_word_offset": 440,
+    "negative_first_byte": 442,
+    "negative_linked_sha256": "04f010ee72ff7e505d1bb8ddae5331239d924ade32062f0055f0516803a89416",
+    "negative_raw_sha256": "a49158770dd9ccd17a3ef6d97232be94f83f6364827b3acaff51147db394676d",
+    "negative_reason": "One changed literal token: 0x200 to 0x400",
+    "negative_rejected": true,
+    "negative_sha256": "f498b4f2672405b81d3d675e12098499de256be44d0fee83b4edbfbce62a6eb7",
+    "negative_source": "sources/func_0800179C_6ED1CC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 500,
+    "owner": "6EBA30.s",
+    "owner_min": 7256624,
+    "owner_offset": 6044,
+    "owner_start": 7256624,
+    "primary": true,
+    "raw_sha256": "34997220144378357b7cceb27a2fe0e06ff84713996baa9a5b5ccdcff32e2fd6",
+    "region": "japan_0",
+    "relocation_count": 18,
+    "rom_offset": 7262668,
+    "section": ".text",
+    "source": "sources/func_0800179C_6ED1CC/candidate.c",
+    "source_manifest": "japan_0-candidates.json",
+    "source_sha256": "87991488c9aa645d63e3dc6e6ff3595ad73706c4ae79700a5327b246692564aa",
+    "stock_asm_sha256": "a4a40e091669dc4a6816ad4752ed84798b44ac505e004f653b3ee6e3a83a0ba6",
+    "stock_tu_sha256": "afc1dbfab8ef836ecdd878bd4dd5ef96ccfc11edd9ffa70e247d8b0dbbf3630b",
+    "usa_counterpart": {
+      "bij": true,
+      "canonical": false,
+      "diff": [],
+      "name": "func_080017A0_6E8AB0",
+      "owner": "file_39.s",
+      "raw_sha256": "34997220144378357b7cceb27a2fe0e06ff84713996baa9a5b5ccdcff32e2fd6",
+      "region": "usa",
+      "relocs": [
+        [
+          64,
+          5,
+          "func_8021A26C_5D573C"
+        ],
+        [
+          68,
+          6,
+          "func_8021A26C_5D573C"
+        ],
+        [
+          116,
+          5,
+          "D_08001E08_6E9118"
+        ],
+        [
+          120,
+          6,
+          "D_08001E08_6E9118"
+        ],
+        [
+          136,
+          5,
+          "D_08001E10_6E9120"
+        ],
+        [
+          140,
+          6,
+          "D_08001E10_6E9120"
+        ],
+        [
+          192,
+          5,
+          "D_08001E18_6E9128"
+        ],
+        [
+          204,
+          6,
+          "D_08001E18_6E9128"
+        ],
+        [
+          212,
+          5,
+          "D_08001E20_6E9130"
+        ],
+        [
+          216,
+          6,
+          "D_08001E20_6E9130"
+        ],
+        [
+          232,
+          5,
+          "D_08001E28_6E9138"
+        ],
+        [
+          252,
+          6,
+          "D_08001E28_6E9138"
+        ],
+        [
+          308,
+          5,
+          "D_08001E30_6E9140"
+        ],
+        [
+          336,
+          6,
+          "D_08001E30_6E9140"
+        ],
+        [
+          388,
+          5,
+          "func_80029E08_2AA08"
+        ],
+        [
+          396,
+          6,
+          "func_80029E08_2AA08"
+        ],
+        [
+          464,
+          5,
+          "func_80034ED4_35AD4"
+        ],
+        [
+          468,
+          6,
+          "func_80034ED4_35AD4"
+        ]
+      ],
+      "syms": {
+        "D_08001E08_6E9118": "D_08001DF8_6ED828",
+        "D_08001E10_6E9120": "D_08001E00_6ED830",
+        "D_08001E18_6E9128": "D_08001E08_6ED838",
+        "D_08001E20_6E9130": "D_08001E10_6ED840",
+        "D_08001E28_6E9138": "D_08001E18_6ED848",
+        "D_08001E30_6E9140": "D_08001E20_6ED850",
+        "func_80029E08_2AA08": "func_80029A88_2A688",
+        "func_80034ED4_35AD4": "func_80034B44_35744",
+        "func_8021A26C_5D573C": "func_8021EFDC_5DA56C"
+      },
+      "vma": 134223776
+    },
+    "vma": 134223772
+  }
+]

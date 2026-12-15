@@ -1,0 +1,42 @@
+{
+  "japan_0": {
+    "active_sources": {
+      "asm/japan_0/cloud_sweep_20261213_013_tail.s": "7cdb73d32c2bde6d62e9998bab1c9628d9f1a38919738c583e8b6c3c7162be9b",
+      "asm/japan_0/cloud_sweep_20261213_109_000.s": "bcd818386d63881ea4422c7f664286878fe234efe5d2bf405daeb8cc3e1875b4",
+      "asm/japan_0/cloud_sweep_20261213_132_tail.s": "0ffefbe26c4839b75844a82b13371124a55cb8e4c9373e1e4f3caf8107d9ebac",
+      "asm/japan_0/colabwave125_031_000.s": "88b145c9765372c183731b28cbfc939f2fcd638dae0fb6fa6651e122b70fe7dc",
+      "asm/japan_0/colabwave125_057_000.s": "b7f0294ed2062c376daf23ca9febab1f342c34cada9725057372b1f161a84a81",
+      "asm/japan_0/exb007_004_tail.s": "7b643e6bf96390c07f37ea9b5b4e5fd3f6674dc343648882cbf77f6572aece56",
+      "asm/japan_0/japan_backlog_pool_20261215_125_000.s": "ba83b052e279e1adcf3847dcfc034dfc5c30091ba49944f8bb2a6efe1ca8fe6a",
+      "asm/japan_0/jp1686_201_021.s": "dc7b9c83fefb24a756d62616583806a1393fafccc6b2616acecf3efd98343530",
+      "asm/japan_0/pendingjp33_002_000.s": "dc4d736326589fadb775475b04a41b0d2975811c9445d2af285ad5f4fed8bd63",
+      "asm/japan_0/stock146_119_000.s": "dd545247c344def6838a9c48f650cb3f63fdddcf0e505387cc20ba1865d65f6a",
+      "asm/japan_0/sweep511_20261213_057_001.s": "f6d0881695d2e2b0f2142a3e1fbc98fb97000ee85cbd2ecc0e417fdd2e37c216",
+      "asm/japan_0/sweep511_20261213_067_tail.s": "668ca413ce5d0e38ecaf8e411b062f6a1710d88c0cdc103a9f114963acb76ce1"
+    },
+    "elf_sha256": "12a2bb1d96e18580e64e06b2511d39aa22d1e195d012cfd56286a0260dc59b87",
+    "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+    "ld_sha256": "01a58851dc4fabb8368576082c178fcb0f40ac4a076ef9774f54351c119bf2de",
+    "link_inputs": {
+      "mnsg.ld": "01a58851dc4fabb8368576082c178fcb0f40ac4a076ef9774f54351c119bf2de",
+      "undefined_funcs_auto.ld": "f6fbb2c24be262812a4a171cc406935629d35158ab573d0736c6176054d91658",
+      "undefined_syms_auto.ld": "13a09d5984096d9ca561f915239f5c15ad9c4430fa10272865fc05488a0943ac"
+    },
+    "manifest": "80c48cec90013b60b55bd1d9db5237663685f98b2bdcfb780f603d156e9880e4",
+    "named_relocations": 80636,
+    "named_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+    "objects": 8369,
+    "objects_sha256": "fb897c8dcfa39d5afbe83834b062fd63766bee05a5e47df77445726592e94c1c",
+    "pristine_sources": {
+      "5D6940.s": "59030010ec1a56cc0f4bef2789a5453f9098b07bfa2018cdff833fa50722c435",
+      "645D80.s": "4902deed012370c621da52db879fc21d55392f41471fd12525e67831e0297492",
+      "656AF0.s": "aaa7d37c2e63c02dc4b2ac0f16f76c97eea8b9f96ae920ab6093a6eeac349c8a",
+      "6B3F00.s": "04b5378557ad87881aabbcd8c9dff03b7e648604aaf03a158581b5676c09e946",
+      "6C41C0.s": "d8834577179b4abffa590836b92596936f557ab62a7c0107b2719eb39c5d6d10",
+      "6EBA30.s": "a4a40e091669dc4a6816ad4752ed84798b44ac505e004f653b3ee6e3a83a0ba6",
+      "main_3D810.s": "321d4560b28f56d5d3afe2cd30336ef5f86bd51c68ef415a4143b4165aa232fa"
+    },
+    "selectors": 8752,
+    "stock_elf": "8c2e1aacddba42641fe91dd36adf080383ce1f96287b6e768c4cf687c12c8c00"
+  }
+}

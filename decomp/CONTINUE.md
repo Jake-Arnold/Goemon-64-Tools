@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 15 December 2026: late Follow-up Wave 2 promotion
+
+japan_0: 14 functions / 6,944 original bytes. Independent exact ROM, relocation and identity checks passed.
+Unverified and scoped-review candidates stay excluded. Hosted CI and
+verified source publication remain separate checks.
+
+
 ## 15 December 2026: late Follow-up Wave 1 promotion
 
 japan_0: 31 functions / 10,500 original bytes. Independent exact ROM, relocation and identity checks passed.

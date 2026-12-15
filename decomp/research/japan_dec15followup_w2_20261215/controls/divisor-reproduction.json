@@ -1,0 +1,202 @@
+{
+  "compiler_quirk_outcome": "NEW_REPRODUCIBLE_QUIRK",
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "key": "japan_0:6CADD8",
+  "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+  "name": "func_08006C18_6CADD8",
+  "named_text_relocs": [
+    [
+      0,
+      5,
+      "D_80161DCC_1629CC"
+    ],
+    [
+      4,
+      6,
+      "D_80161DCC_1629CC"
+    ],
+    [
+      152,
+      5,
+      "func_8021F254_5DA7E4"
+    ],
+    [
+      168,
+      6,
+      "func_8021F254_5DA7E4"
+    ],
+    [
+      212,
+      5,
+      "func_8022278C_5DDD1C"
+    ],
+    [
+      220,
+      6,
+      "func_8022278C_5DDD1C"
+    ],
+    [
+      728,
+      5,
+      "func_08006F48_6CB108"
+    ],
+    [
+      744,
+      6,
+      "func_08006F48_6CB108"
+    ],
+    [
+      772,
+      5,
+      "func_80034E8C_35A8C"
+    ],
+    [
+      776,
+      6,
+      "func_80034E8C_35A8C"
+    ]
+  ],
+  "runs": [
+    {
+      "candidate": {
+        "mismatched_words": 0,
+        "named_relocs_equal": true,
+        "raw_sha256": "cf007bf79c56c7b3d4a575899a2622252f8c0220412b9f74c2d9975940c4ea64",
+        "raw_word_deltas": [],
+        "relocation_count": 10,
+        "size": 816,
+        "source": "sources/func_08006C18_6CADD8/candidate.c",
+        "source_sha256": "f49c4070f6b632d92b79261cb4648e023704dcbb93d773f0800bcda10726fbc9"
+      },
+      "divisor-inline": {
+        "mismatched_words": 6,
+        "named_relocs_equal": true,
+        "raw_sha256": "d00832a88a5d078908a44986c8e4016f54413236f8c6a78a3b15f319708e0932",
+        "raw_word_deltas": [
+          {
+            "baseline_word_sha256": "a8fabca348465d6eb782794efd70363ea0a8f2321d4842276a4e7abada294902",
+            "classification": "LUI f32 512 vs f32 1/512",
+            "offset": 364,
+            "variant_word_sha256": "f34cc56b98dd061f3c956e1baff419489102f76bc877d94d4d0322ff34c35689"
+          },
+          {
+            "baseline_word_sha256": "78b7541cf463e97a67b03c154a18718ae45a9f41daad9c7dcf7330e87c3a86e8",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 376,
+            "variant_word_sha256": "6541bb54f4707340dc2de9d0f7714176a0ed95a79b4efc0f3a3b673c8d351641"
+          },
+          {
+            "baseline_word_sha256": "a8fabca348465d6eb782794efd70363ea0a8f2321d4842276a4e7abada294902",
+            "classification": "LUI f32 512 vs f32 1/512",
+            "offset": 404,
+            "variant_word_sha256": "f34cc56b98dd061f3c956e1baff419489102f76bc877d94d4d0322ff34c35689"
+          },
+          {
+            "baseline_word_sha256": "64a9e896fe7ec24186821e2e248a3a111e9cc6a93e9b145e5d1bb45f6ce67c1b",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 436,
+            "variant_word_sha256": "670256eb8a2f396646030bf1ea0b7aafd1e27179d5c99511d102fc46da31f622"
+          },
+          {
+            "baseline_word_sha256": "a248170cda5b9f9a295824bfcc701662b2b53bfbd3e0db8cb4833eb956a20536",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 500,
+            "variant_word_sha256": "a06ba7443082b53c14170349840eb7b90e5d5cd2ffc61567ae7fa66d9f6f933f"
+          },
+          {
+            "baseline_word_sha256": "ffd70d7050d975e449f1f499d12062fa2e8dbbc21c0482be15b3164485e95af1",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 540,
+            "variant_word_sha256": "bf4b2439bd558d3b2050b49b58e1fca6c00af46977afbdd1cfcaa1aea64629f0"
+          }
+        ],
+        "relocation_count": 10,
+        "size": 816,
+        "source": "controls/divisor-inline.c",
+        "source_sha256": "80322eb587c094bd796b0b4b11b0c0e443ee039216dc9b2f9e5e8dd309e8df48"
+      }
+    },
+    {
+      "candidate": {
+        "mismatched_words": 0,
+        "named_relocs_equal": true,
+        "raw_sha256": "cf007bf79c56c7b3d4a575899a2622252f8c0220412b9f74c2d9975940c4ea64",
+        "raw_word_deltas": [],
+        "relocation_count": 10,
+        "size": 816,
+        "source": "sources/func_08006C18_6CADD8/candidate.c",
+        "source_sha256": "f49c4070f6b632d92b79261cb4648e023704dcbb93d773f0800bcda10726fbc9"
+      },
+      "divisor-inline": {
+        "mismatched_words": 6,
+        "named_relocs_equal": true,
+        "raw_sha256": "d00832a88a5d078908a44986c8e4016f54413236f8c6a78a3b15f319708e0932",
+        "raw_word_deltas": [
+          {
+            "baseline_word_sha256": "a8fabca348465d6eb782794efd70363ea0a8f2321d4842276a4e7abada294902",
+            "classification": "LUI f32 512 vs f32 1/512",
+            "offset": 364,
+            "variant_word_sha256": "f34cc56b98dd061f3c956e1baff419489102f76bc877d94d4d0322ff34c35689"
+          },
+          {
+            "baseline_word_sha256": "78b7541cf463e97a67b03c154a18718ae45a9f41daad9c7dcf7330e87c3a86e8",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 376,
+            "variant_word_sha256": "6541bb54f4707340dc2de9d0f7714176a0ed95a79b4efc0f3a3b673c8d351641"
+          },
+          {
+            "baseline_word_sha256": "a8fabca348465d6eb782794efd70363ea0a8f2321d4842276a4e7abada294902",
+            "classification": "LUI f32 512 vs f32 1/512",
+            "offset": 404,
+            "variant_word_sha256": "f34cc56b98dd061f3c956e1baff419489102f76bc877d94d4d0322ff34c35689"
+          },
+          {
+            "baseline_word_sha256": "64a9e896fe7ec24186821e2e248a3a111e9cc6a93e9b145e5d1bb45f6ce67c1b",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 436,
+            "variant_word_sha256": "670256eb8a2f396646030bf1ea0b7aafd1e27179d5c99511d102fc46da31f622"
+          },
+          {
+            "baseline_word_sha256": "a248170cda5b9f9a295824bfcc701662b2b53bfbd3e0db8cb4833eb956a20536",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 500,
+            "variant_word_sha256": "a06ba7443082b53c14170349840eb7b90e5d5cd2ffc61567ae7fa66d9f6f933f"
+          },
+          {
+            "baseline_word_sha256": "ffd70d7050d975e449f1f499d12062fa2e8dbbc21c0482be15b3164485e95af1",
+            "classification": "DIV.S vs MUL.S, same operands",
+            "offset": 540,
+            "variant_word_sha256": "bf4b2439bd558d3b2050b49b58e1fca6c00af46977afbdd1cfcaa1aea64629f0"
+          }
+        ],
+        "relocation_count": 10,
+        "size": 816,
+        "source": "controls/divisor-inline.c",
+        "source_sha256": "80322eb587c094bd796b0b4b11b0c0e443ee039216dc9b2f9e5e8dd309e8df48"
+      }
+    }
+  ]
+}
