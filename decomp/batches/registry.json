@@ -15876,6 +15876,46 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "japan_dec16solo_20261216",
+      "namespace": "japan_dec16solo_20261216",
+      "research_dir": "research/japan_dec16solo_20261216",
+      "base_commit": "18e7334607364e8400ff9d452e8f32845064ee7f",
+      "japan_0": {
+        "added": 8,
+        "bytes": 3740,
+        "manifest_sha256": "66511650e5f42c670f5d3bcd39c01d668c989658d618918fa0e2ef8d12bedab1",
+        "prior_elf_sha256": "e15440437b4ba5282b640f275fcc4d826db4fe89629fde1a25c7acba0f1b6b53",
+        "proof": "results/japan_0_japan_dec16solo_20261216_g2_20261213.json",
+        "inventory": "results/japan_0_japan_dec16solo_20261216_inventory_20261213.json",
+        "proof_sha256": "c1fa487c458c747c0155ce3d605f2d5553f7835fa05f4e322d57ecd498ad4ee5",
+        "elf_sha256": "eae5493193832a301745b4813201871072f11d316bf54e682e25c002a4b7961b",
+        "guarded_abs": [],
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
+    },
+    {
+      "id": "usa_dec16solo_20261216",
+      "namespace": "usa_dec16solo_20261216",
+      "research_dir": "research/usa_dec16solo_20261216",
+      "base_commit": "18e7334607364e8400ff9d452e8f32845064ee7f",
+      "usa": {
+        "added": 12,
+        "bytes": 5204,
+        "manifest_sha256": "79778d712ad4b24026958118fce0136d3b0b505d04bb3475b0c1bc52de229576",
+        "prior_elf_sha256": "210a5c8813b70b911b12ae862ad8fc28dcf2d1dea3d5a0c296fa024fe11c2e6e",
+        "proof": "results/usa_usa_dec16solo_20261216_g2_20261213.json",
+        "inventory": "results/usa_usa_dec16solo_20261216_inventory_20261213.json",
+        "proof_sha256": "629f3819b9a7900b32e6a273954490cdb24e525cb0269d675185836cc622d3e5",
+        "elf_sha256": "782067a69dfdb14eabdc3956323fd21323ca32d4ba7ca3a9b148639a06d80469",
+        "guarded_abs": [],
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {

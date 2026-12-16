@@ -1,0 +1,13 @@
+region	original ROM offset	bytes	function	owner	confirmed code structure	behavior confidence	other region
+usa	0x172E0	616	func_800166E0_172E0	172E0.s	Uses magnitudes and 513-entry angle-ratio lookup; handles axes and quadrants.	Confirmed source behavior; higher-level purpose not assumed	func_80016270_16E70
+usa	0x59FB44	208	func_801E3C34_59FB44	587370.s	Compares direction on a 1024-step circular scale, including the 0x400 boundary.	Confirmed source behavior; higher-level purpose not assumed	func_801E8EB0_5A4E80
+usa	0x5A14E4	332	func_801E55D4_5A14E4	587370.s	Transforms two triplets, updates velocity and position in call order.	Confirmed source behavior; higher-level purpose not assumed	func_801EA804_5A67D4
+usa	0x5A1C3C	408	func_801E5D2C_5A1C3C	587370.s	Threshold-gated displacement; clears movement on veto.	Confirmed source behavior; higher-level purpose not assumed	func_801EAF5C_5A6F2C
+usa	0x5D1D08	640	func_80216838_5D1D08	5C8770.s	Returns on allocation failure. Success populates an object via adjacent resource labels. Only failure case exercised on host; success path reviewed statically.	Confirmed source behavior; higher-level purpose not assumed	func_8021B5A8_5D6B38
+usa	0x5DA140	268	func_8021EC70_5DA140	5C8770.s	Snaps to a target triple at equality or strict twice-velocity crossing and clears velocity.	Confirmed source behavior; higher-level purpose not assumed	func_802239E0_5DEF70
+usa	0x5E181C	564	func_8022634C_5E181C	5C8770.s	Processes two bitfields, movement, turning and vertical state; returns effect mask.	Confirmed source behavior; higher-level purpose not assumed	func_8022B0BC_5E664C
+usa	0x640174	328	func_801D1324_640174	63A2B0.s	Adds six to 16-bit angle, transforms contiguous vector, integrates thousandths and subtracts 4000; state 5 below 16000.	Confirmed source behavior; higher-level purpose not assumed	func_801D6A54_644F44
+usa	0x6402BC	324	func_801D146C_6402BC	63A2B0.s	Adds six to 16-bit angle, transforms contiguous vector, integrates thousandths and subtracts 4000; state 6 at nonpositive value.	Confirmed source behavior; higher-level purpose not assumed	func_801D6B9C_64508C
+usa	0x64F848	636	func_801E09F8_64F848	63A2B0.s	Traverses linked nodes; gates four graphics-command pairs on float threshold 7.	Confirmed source behavior; higher-level purpose not assumed	func_801E6128_654618
+usa	0x651008	488	func_801E21B8_651008	63A2B0.s	Advances frame, rotates list and installs callback at terminal count.	Confirmed source behavior; higher-level purpose not assumed	func_801E78E8_655DD8
+usa	0x6513CC	392	func_801E257C_6513CC	63A2B0.s	Rotates list across 50-unit band, places new entry at offset 25.	Confirmed source behavior; higher-level purpose not assumed	func_801E7CAC_65619C

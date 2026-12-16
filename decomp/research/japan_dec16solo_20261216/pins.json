@@ -1,0 +1,34 @@
+{
+  "japan_0": {
+    "active_sources": {
+      "asm/japan_0/batch302_002_tail.s": "228d620d806e36e36d78597b9e7b1e0c451d9f27032792a65c5fa707bd726a97",
+      "asm/japan_0/combined_dec13_20261213_019_000.s": "5c9e1573659e1965da7c72e2f23ae5d2badcd60518aa6f75ede59fdc4b453550",
+      "asm/japan_0/exb007_022_tail.s": "171e45d00635fbdfce1be0478d15417900661bc365a37e872b9f15d7a3b54b3a",
+      "asm/japan_0/japan_backlog_pool_20261215_024_002.s": "1c87ab4ebfff46cc327386f94bc95de526d92d9125a4b5443dc7a5a2144b7187",
+      "asm/japan_0/japan_dec15night_w1_20261215_006_000.s": "d9f55bef400738035902e0b5a577e3fca1f5d7f34fc903f86b6c396d2bee6005",
+      "asm/japan_0/stock146_059_000.s": "bdf9b262228a8175a462d7981abca39b585484460171198c5c4e186297f445af",
+      "asm/japan_0/sweep511_20261213_008_000.s": "303399a3fe5b62145f35f494cd0db23e574ba5438f3580aa851c5c4fe4e3554f"
+    },
+    "elf_sha256": "e15440437b4ba5282b640f275fcc4d826db4fe89629fde1a25c7acba0f1b6b53",
+    "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+    "ld_sha256": "f62f22adcc62e2d7cf4681ca14fd3b78f7ea8b05e95eb0c02e947582770111ca",
+    "link_inputs": {
+      "mnsg.ld": "f62f22adcc62e2d7cf4681ca14fd3b78f7ea8b05e95eb0c02e947582770111ca",
+      "undefined_funcs_auto.ld": "f6fbb2c24be262812a4a171cc406935629d35158ab573d0736c6176054d91658",
+      "undefined_syms_auto.ld": "13a09d5984096d9ca561f915239f5c15ad9c4430fa10272865fc05488a0943ac"
+    },
+    "manifest": "66511650e5f42c670f5d3bcd39c01d668c989658d618918fa0e2ef8d12bedab1",
+    "named_relocations": 80636,
+    "named_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+    "objects": 8387,
+    "objects_sha256": "cb772b6dbbb8aae6eec05a0536e25d33fa6429f22d06c801165fd24d15bce4a6",
+    "pristine_sources": {
+      "59AF60.s": "bb1c9214770c38ca6d81ae450ba5c47b0bed353b86163fbe01cc103ec7015215",
+      "602FA0.s": "709f41fbf810c882690e417654e0ed1258dccf52733b174eaf311b0f8d04c54e",
+      "6143A0.s": "c3116041176ad1ca0a3350c81a7ae43bb529795368d90878c95eb7611c89938a",
+      "6E8750.s": "fba79b8a546212ca50b820a84a60057923e0a20454f504166a12d7d3553492b1"
+    },
+    "selectors": 8763,
+    "stock_elf": "8c2e1aacddba42641fe91dd36adf080383ce1f96287b6e768c4cf687c12c8c00"
+  }
+}

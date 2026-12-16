@@ -1,0 +1,10 @@
+{
+  "active_owner": "build/usa/asm/usa/172E0.s.o",
+  "normalized_elf_sha256": "210a5c8813b70b911b12ae862ad8fc28dcf2d1dea3d5a0c296fa024fe11c2e6e",
+  "normalized_ld_sha256": "4b2f32e30d6bce1aa893c11e5f54720ad78d1d071e1838f88089fb1a625432d4",
+  "predecessor_elf_sha256": "210a5c8813b70b911b12ae862ad8fc28dcf2d1dea3d5a0c296fa024fe11c2e6e",
+  "prior_ld_sha256": "838e375a1e5429e5d18a2f3b1b0c78a9ab4e484f8e9b89cba71be96cd8e4c6c8",
+  "selectors_removed": 1,
+  "source_unchanged": true,
+  "status": "PASS"
+}
