@@ -1,0 +1,17 @@
+{
+  "base_commit": "53f3ee61844847ca4efb8313fa769ea616f95f88",
+  "batch": "jp_sqrtf_20261216",
+  "independent_roots": 2,
+  "paired_full_verification_sha256": "75589b2bc8cd159972bd0544024b2e29c7c3eec8f231650ff8db7e315b12695d",
+  "parent_selected_objects_sha256": "2e3a36b00425c64b5e8d061153947bd81c1db36a67e73484c4ad1333e313dd7f",
+  "publication": false,
+  "region": "japan_0",
+  "report_sha256": "ead357a98fae303f500c61c83ab39bf1f055230313baff94bf09e4a1b3d38f30",
+  "successor": {
+    "ld_sha256": "4d7118da95c5243971c078d5b4dbb50bf88e1a5c1f6e48b544a5dad171c1db44",
+    "objects": 8419,
+    "objects_sha256": "60f04110f9a88e9b13e813e133b379bedbb18c231f7a2349b589ec6fdc6e886b",
+    "selectors": 8792
+  },
+  "successor_elf_sha256": "56175de1e30bea3044a150c07dd0dde6bc21a87e2f8a95bd7a707417f2b3cd63"
+}
