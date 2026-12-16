@@ -1,0 +1,2 @@
+region	rom_offset	original_bytes	function	owner	observed_behavior	confidence	counterpart
+usa	0xF0E4	332	func_8000E4E4_F0E4	build/usa/src/math_helpers.c.o	Replaces a triple with signed scaled components of its offset to another triple using component-wise square roots; no zero-length guard.	Confirmed local code behavior; gameplay role unknown	func_8000E2A4_EEA4

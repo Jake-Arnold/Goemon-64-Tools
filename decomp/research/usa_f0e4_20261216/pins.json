@@ -1,0 +1,25 @@
+{
+  "usa": {
+    "active_sources": {
+      "src/math_helpers.c": "b9d8cade56f72de9166a467a97f2a781a954f4060e21363e869a68d3b78774b8"
+    },
+    "elf_sha256": "dabe42226ef8d939d5a49ec0136bb9922b6b78440ab08115541b5b95ef1d8e2d",
+    "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+    "ld_sha256": "0432335691f911d49a4a8ba490c06aa230462fd3db2a4b208bffc8fc494429e1",
+    "link_inputs": {
+      "mnsg.ld": "0432335691f911d49a4a8ba490c06aa230462fd3db2a4b208bffc8fc494429e1",
+      "undefined_funcs_auto.ld": "2db9e05dd5bdf8abe770487922569cd205bb687d3f82b88717f9fdf0e77674ae",
+      "undefined_syms_auto.ld": "2ae771110ce86a3f52bd9d14bca4b2189711f8470e412bbaa72e00902bbdc732"
+    },
+    "manifest": "87624c8d2a45ed5a52beb387c923b8bd0bc0fd250bf6bb3b2a33f207bf53915b",
+    "named_relocations": 82106,
+    "named_sha256": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+    "objects": 7399,
+    "objects_sha256": "b3422e7e53a4e48e5ae0a5ce8892d4755d4decae4de011886104aa5b4e6befa5",
+    "pristine_sources": {
+      "E7F0.s": "ef3683e8173b4ebd3249ebcd17fa6ec19802b8cb64cdbd75d7f18557b0bf461b"
+    },
+    "selectors": 8105,
+    "stock_elf": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038"
+  }
+}

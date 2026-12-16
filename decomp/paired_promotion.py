@@ -23,9 +23,11 @@ from decomp.research.combined_held_diag_20261213 import scope as held_diag
 from decomp.research.combined_held_mixed_20261213 import scope as held_mixed
 
 from decomp.research.file43_usa_20261214 import scope as file43
+from decomp.research.usa_f0e4_20261216 import scope as f0e4
 
 PROFILES = {sweep511.NS: sweep511, cloud_sweep.NS: cloud_sweep, wave4.NS: wave4,
-            combined_dec13.NS: combined_dec13, held_diag.NS: held_diag, held_mixed.NS: held_mixed, file43.NS: file43}
+            combined_dec13.NS: combined_dec13, held_diag.NS: held_diag, held_mixed.NS: held_mixed, file43.NS: file43,
+            f0e4.NS: f0e4}
 PARENTS = (
     "manifest.json",
     "regions/japan_0.json",
@@ -151,8 +153,9 @@ def render(root, profile, reports):
     registry = reg.load_registry(root)
     entry = profile.entry()
     for r, proof in reports.items():
-        path = f"results/{r}_{profile.NS}_g2_20261213.json"
-        inventory = f"results/{r}_{profile.NS}_inventory_20261213.json"
+        date = "20261216" if profile is f0e4 else "20261213"
+        path = f"results/{r}_{profile.NS}_g2_{date}.json"
+        inventory = f"results/{r}_{profile.NS}_inventory_{date}.json"
         require(
             not (root / path).exists() and not (root / inventory).exists(), "occupied proof name"
         )
@@ -219,6 +222,9 @@ def activate(profile, work, reports):
             file_pin(co / f"build/{r}/mnsg.z64", d["expanded_sha256"])
             file_pin(slot / "evidence/retail.z64", d["retail_sha256"])
             file_pin(root / "COMPILER_QUIRKS.md", d["ledger_sha256"])
+            if profile is f0e4:
+                from decomp.research.usa_f0e4_20261216.adapter import verify_successor
+                verify_successor(co, d)
     import tempfile
 
     rehearsal = Path(tempfile.mkdtemp(prefix="projection-", dir=work)) / "decomp"

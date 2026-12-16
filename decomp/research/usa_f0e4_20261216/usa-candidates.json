@@ -1,0 +1,124 @@
+[
+  {
+    "abi_notes": "Return s32; o32 leading scale and x in f12/f14, y,z in a2/a3, three output pointers on stack. Three original calls to the stock, defined _nsqrtf; not an intrinsic. Active math_helpers ABI already declares _nsqrtf.",
+    "active_owner": "src/math_helpers.c",
+    "active_owner_object_sha256": "cf1ea3911f2f97955bc0867eddde1f93b9a0ae49fad52c3597cdc41d5a9c137d",
+    "active_owner_offset": 600,
+    "active_owner_text_bytes": 1024,
+    "active_siblings": [
+      {
+        "name": "func_8000E28C_EE8C",
+        "offset": 0,
+        "size": 72
+      },
+      {
+        "name": "func_8000E2D4_EED4",
+        "offset": 72,
+        "size": 200
+      },
+      {
+        "name": "func_8000E39C_EF9C",
+        "offset": 272,
+        "size": 328
+      },
+      {
+        "name": "func_8000E630_F230",
+        "offset": 932,
+        "size": 92
+      }
+    ],
+    "code_sha256": "b96bb9921bb3b7a5ea372af8aad697d80c168b743bb04fc87d71523c9cc5625c",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_8000E2A4_EEA4",
+    "counterpart_vma": 2147541668,
+    "donor": "japan_0:EEA4",
+    "donor_linked_sha256": "58114a4cfdf5729e4e282a2aae219e0d48231660dbdafe24666ee57e54b7092a",
+    "donor_negative_sha256": "92d7168204be8b13c158523cf3f4fa965c6841436bb7ae96d73e2c9ceedf7a0b",
+    "donor_receipt": "decomp/research/japan_backlog_pool_20261215/japan_0-candidates.json",
+    "donor_relocs": [
+      [
+        124,
+        4,
+        "_nsqrtf"
+      ],
+      [
+        196,
+        4,
+        "_nsqrtf"
+      ],
+      [
+        260,
+        4,
+        "_nsqrtf"
+      ]
+    ],
+    "donor_source_sha256": "5ce358cf968fcfa4d1a179079e488a469932d8f5c65921dad3d959770f9b0aa4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_f0e4_20261216/sources/func_8000E4E4_F0E4",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "name": "func_8000E4E4_F0E4",
+    "named_text_relocs": [
+      [
+        124,
+        4,
+        "_nsqrtf"
+      ],
+      [
+        196,
+        4,
+        "_nsqrtf"
+      ],
+      [
+        260,
+        4,
+        "_nsqrtf"
+      ]
+    ],
+    "negative_changed_word_offset": 320,
+    "negative_first_byte": 323,
+    "negative_linked_sha256": "2d6834f48961c28c76536f0adf532106805f6b96c9c13908abea47e8b0d3b7d6",
+    "negative_raw_sha256": "8b7d2b48e9d76dd90ca6e3706dbd4a93093f73c275829453c0b48753eed125fe",
+    "negative_reason": "Single-line mutation: return 1; => return 2;",
+    "negative_sha256": "50d1c00f4323cabb9b7ac6bbd699b7aaa3b9e09e9e8dc81c3c565dac535a0b31",
+    "negative_source": "sources/func_8000E4E4_F0E4/negative.c",
+    "negative_source_template_sha256": "6b57795b88a24e628a4dac3203503dd306841152204177d3d3a6fa1a6861d5e4",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 332,
+    "owner": "E7F0.s",
+    "raw_sha256": "9cf619f813083ff5fc3e021dfb0e2496fb499ebb5647250fa6431746a21858b9",
+    "region": "usa",
+    "relocation_count": 3,
+    "rom_offset": 61668,
+    "section": "mixed",
+    "source": "sources/func_8000E4E4_F0E4/candidate.c",
+    "source_sha256": "2a636ad084dfe7146554f489855d9b4b6386401684545e86f2fca223ff42daad",
+    "source_template_sha256": "1abdf734dc416aad2c289c7892a04240d5a7fffbec92c35b7e3ee3e800777816",
+    "stock_asm_sha256": "ef3683e8173b4ebd3249ebcd17fa6ec19802b8cb64cdbd75d7f18557b0bf461b",
+    "template_sha256": "b9d8cade56f72de9166a467a97f2a781a954f4060e21363e869a68d3b78774b8",
+    "vma": 2147542244
+  }
+]

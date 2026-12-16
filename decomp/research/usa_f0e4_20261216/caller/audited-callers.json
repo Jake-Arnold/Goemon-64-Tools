@@ -1,0 +1,292 @@
+{
+  "assembly_caller_count": 23,
+  "owner_count": 27,
+  "published_c_callers": {
+    "func_801E4068_60F448": {
+      "call_sites": 1,
+      "previous_prototype_matches": false,
+      "prototype": "f32, f32, s32, s32, u8 *, u8 *, u8 *",
+      "repaired_prototype_matches": true,
+      "repaired_source_sha256": "23ee81dd95c655bc4942380c8fbae86331937b7fd7d0732e059386aedc3b19bc",
+      "source": "src/usa_backlog_pool_20261215/func_801E4068_60F448.c",
+      "source_sha256": "548f2d7ea4119dbc7593f181212bec84569a515c189fbc92f026dbd251ada7f4"
+    },
+    "func_801ECF30_618310": {
+      "call_sites": 2,
+      "previous_prototype_matches": true,
+      "prototype": "f32, f32, f32, f32, f32 *, f32 *, f32 *",
+      "repaired_prototype_matches": true,
+      "repaired_source_sha256": "7a2b070b595c8d9db2389e499c152e4919b3d6ee55b2f3c6a0b2ba6d130c00af",
+      "source": "src/usa_dec15night_w1_20261215/func_801ECF30_618310.c",
+      "source_sha256": "7a2b070b595c8d9db2389e499c152e4919b3d6ee55b2f3c6a0b2ba6d130c00af"
+    },
+    "func_801FC460_627840": {
+      "call_sites": 1,
+      "previous_prototype_matches": true,
+      "prototype": "f32, f32, f32, f32, f32 *, f32 *, f32 *",
+      "repaired_prototype_matches": true,
+      "repaired_source_sha256": "84ec884720fd1b49dd2fca6f2b62ef57dae263392e57ae8a3d26aaa7cad16ec4",
+      "source": "src/neighbor200/func_801FC460_627840.c",
+      "source_sha256": "84ec884720fd1b49dd2fca6f2b62ef57dae263392e57ae8a3d26aaa7cad16ec4"
+    },
+    "func_801FDF50_629330": {
+      "call_sites": 1,
+      "previous_prototype_matches": true,
+      "prototype": "f32, f32, f32, f32, f32 *, f32 *, f32 *",
+      "repaired_prototype_matches": true,
+      "repaired_source_sha256": "8ae24c8c90fcadfb08564860633500852f346354ab3b093dbe057f5bc5e26055",
+      "source": "src/batch302/func_801FDF50_629330.c",
+      "source_sha256": "8ae24c8c90fcadfb08564860633500852f346354ab3b093dbe057f5bc5e26055"
+    }
+  },
+  "site_count": 35,
+  "sites": [
+    {
+      "kind": "jal",
+      "owner": "func_801D1424_5FC804",
+      "section": ".file_13",
+      "site": "0x801d14d4",
+      "vma": "0x801d1424"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801D5938_600D18",
+      "section": ".file_13",
+      "site": "0x801d5a3c",
+      "vma": "0x801d5938"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801D5938_600D18",
+      "section": ".file_13",
+      "site": "0x801d5b24",
+      "vma": "0x801d5938"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801D7438_602818",
+      "section": ".file_13",
+      "site": "0x801d74c4",
+      "vma": "0x801d7438"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801DBA08_606DE8",
+      "section": ".file_13",
+      "site": "0x801dba98",
+      "vma": "0x801dba08"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801DC068_607448",
+      "section": ".file_13",
+      "site": "0x801dc128",
+      "vma": "0x801dc068"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801DF060_60A440",
+      "section": ".file_13",
+      "site": "0x801df138",
+      "vma": "0x801df060"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E006C_60B44C",
+      "section": ".file_13",
+      "site": "0x801e00d8",
+      "vma": "0x801e006c"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E3614_60E9F4",
+      "section": ".file_13",
+      "site": "0x801e3670",
+      "vma": "0x801e3614"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E37E0_60EBC0",
+      "section": ".file_13",
+      "site": "0x801e3860",
+      "vma": "0x801e37e0"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E3D74_60F154",
+      "section": ".file_13",
+      "site": "0x801e3dd0",
+      "vma": "0x801e3d74"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E4068_60F448",
+      "section": ".file_13",
+      "site": "0x801e4108",
+      "vma": "0x801e4068"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E7CA8_613088",
+      "section": ".file_13",
+      "site": "0x801e7d74",
+      "vma": "0x801e7ca8"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E7CA8_613088",
+      "section": ".file_13",
+      "site": "0x801e7e50",
+      "vma": "0x801e7ca8"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801E9E68_615248",
+      "section": ".file_13",
+      "site": "0x801e9f24",
+      "vma": "0x801e9e68"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801EB03C_61641C",
+      "section": ".file_13",
+      "site": "0x801eb084",
+      "vma": "0x801eb03c"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801EB454_616834",
+      "section": ".file_13",
+      "site": "0x801eb4b0",
+      "vma": "0x801eb454"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801EB800_616BE0",
+      "section": ".file_13",
+      "site": "0x801eba00",
+      "vma": "0x801eb800"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801EB800_616BE0",
+      "section": ".file_13",
+      "site": "0x801eba60",
+      "vma": "0x801eb800"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801EB800_616BE0",
+      "section": ".file_13",
+      "site": "0x801ebac0",
+      "vma": "0x801eb800"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801EB800_616BE0",
+      "section": ".file_13",
+      "site": "0x801ebb20",
+      "vma": "0x801eb800"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801ECF30_618310",
+      "section": ".file_13",
+      "site": "0x801ed1bc",
+      "vma": "0x801ecf30"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801ECF30_618310",
+      "section": ".file_13",
+      "site": "0x801ed2d8",
+      "vma": "0x801ecf30"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801F0AD4_61BEB4",
+      "section": ".file_13",
+      "site": "0x801f0b68",
+      "vma": "0x801f0ad4"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801F6660_621A40",
+      "section": ".file_13",
+      "site": "0x801f671c",
+      "vma": "0x801f6660"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801F74E4_6228C4",
+      "section": ".file_13",
+      "site": "0x801f754c",
+      "vma": "0x801f74e4"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801F74E4_6228C4",
+      "section": ".file_13",
+      "site": "0x801f75dc",
+      "vma": "0x801f74e4"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801F74E4_6228C4",
+      "section": ".file_13",
+      "site": "0x801f766c",
+      "vma": "0x801f74e4"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801FC460_627840",
+      "section": ".file_13",
+      "site": "0x801fc4d8",
+      "vma": "0x801fc460"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801FC75C_627B3C",
+      "section": ".file_13",
+      "site": "0x801fc870",
+      "vma": "0x801fc75c"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801FDF50_629330",
+      "section": ".file_13",
+      "site": "0x801fdfc0",
+      "vma": "0x801fdf50"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_801FF528_62A908",
+      "section": ".file_13",
+      "site": "0x801ff5e4",
+      "vma": "0x801ff528"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_80204C5C_63003C",
+      "section": ".file_13",
+      "site": "0x80204e74",
+      "vma": "0x80204c5c"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_80206ED8_6322B8",
+      "section": ".file_13",
+      "site": "0x8020701c",
+      "vma": "0x80206ed8"
+    },
+    {
+      "kind": "jal",
+      "owner": "func_80207158_632538",
+      "section": ".file_13",
+      "site": "0x802071ec",
+      "vma": "0x80207158"
+    }
+  ],
+  "source_scope": "all active installed C caller sources and every original linked reference at #413",
+  "target": "func_8000E4E4_F0E4"
+}

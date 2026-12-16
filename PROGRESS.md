@@ -1,5 +1,16 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 16 December 2026: USA F0E4 mixed-owner verification
+
+Staged one USA match (332 original bytes). Independent exact expanded and
+retail ROMs preserve all function identities, named relocations and stable
+globals. The already-published 60F448 caller uses corrected float types;
+its raw and installed objects, all 300 linked code bytes and six relocations
+are unchanged. The caller adds no new C count. Historical proof and Japan
+source data are unchanged. [Profile and tests](decomp/research/usa_f0e4_20261216/README.md).
+Hosted exact-merge CI, archive publication and private successor backup
+remain separate gates.
+
 ## 16 December 2026: focused regional counterpart promotion
 
 usa: 4 functions / 1,184 original bytes, japan_0: 30 functions / 12,600 original bytes. Independent exact ROM, relocation and identity checks passed.
