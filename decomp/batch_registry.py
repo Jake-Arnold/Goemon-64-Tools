@@ -272,6 +272,12 @@ def validate_native_proof(
     fs = batch_rows(batch, region, root)
     from .research.jpwhole18_20261212 import adapter as jp18
     jp18.registration(batch, region, fs, proof, root)
+    if ("usa_f0e4_20261216" in (batch["id"], batch["namespace"])
+            or batch["research_dir"] == "research/usa_f0e4_20261216"
+            or any(f["name"] == "func_8000E4E4_F0E4" for f in fs)
+            or "f0e4_caller_source_revision" in proof):
+        from .research.usa_f0e4_20261216 import scope as f0e4
+        f0e4.validate(root, batch, region, fs, proof)
     if sweep511.NS in (batch["id"], batch["namespace"]) or batch["research_dir"] == "research/" + sweep511.NS:
         sweep511.validate(batch, region, fs, proof, root)
     if ("file43_usa_20261214" in (batch["id"], batch["namespace"])

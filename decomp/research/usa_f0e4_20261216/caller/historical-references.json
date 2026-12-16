@@ -1,0 +1,113 @@
+{
+  "affected_if_historical_in_place_rewrite": {
+    "decomp/batches/registry.json": {
+      "file_sha256": "1687dab4faf40812e048d8c0f787c72dbe944435358dbe8dc42f57bfd0a86142",
+      "references": {
+        "2d8f82c89406498bb1f96f6a7322751818a59644bce4c6e7da7bb95b85a4cbcc": [
+          "/batches/90/usa/proof_sha256"
+        ],
+        "a9f62f8b5c20bcc2df64cb8bff9b95bcccaa1ccd4c720e70a02d4ff4b6649813": [
+          "/batches/97/japan_0/manifest_sha256"
+        ],
+        "cab0c1a74a18ee3aa9ea3a1b4ee41cdc26a6e1665fbc949ae95c6dd6b2f32efd": [
+          "/batches/90/usa/manifest_sha256"
+        ],
+        "cd0933b8eba0672d5b013a683366d7c3b2a80186b31f11132227a82b7abac720": [
+          "/batches/97/japan_0/proof_sha256"
+        ]
+      }
+    },
+    "decomp/research/japan_dec15followup_w1_20261215/japan_0-candidates.json": {
+      "file_sha256": "a9f62f8b5c20bcc2df64cb8bff9b95bcccaa1ccd4c720e70a02d4ff4b6649813",
+      "references": {
+        "548f2d7ea4119dbc7593f181212bec84569a515c189fbc92f026dbd251ada7f4": [
+          "/13/usa_counterpart/source_sha256"
+        ]
+      }
+    },
+    "decomp/research/japan_dec15followup_w1_20261215/paired.json": {
+      "file_sha256": "162a243f215748211d1ba23257b6ce6b362fed2a9b7c1ab9286088d7740d95ac",
+      "references": {
+        "cd0933b8eba0672d5b013a683366d7c3b2a80186b31f11132227a82b7abac720": [
+          "/proof_sha256"
+        ]
+      }
+    },
+    "decomp/research/japan_dec15followup_w1_20261215/pins.json": {
+      "file_sha256": "2dbd3de93fce317509f041df00f7c32c77909c669f3c09c0b9f742a4ee7a431e",
+      "references": {
+        "a9f62f8b5c20bcc2df64cb8bff9b95bcccaa1ccd4c720e70a02d4ff4b6649813": [
+          "/japan_0/manifest"
+        ]
+      }
+    },
+    "decomp/research/japan_dec15followup_w1_20261215/scope.py": {
+      "file_sha256": "e00d2de8d2763e2fd11b3918b9cc811aef620fcc63c0e1a8f85c3aac26269156",
+      "references": {
+        "2dbd3de93fce317509f041df00f7c32c77909c669f3c09c0b9f742a4ee7a431e": [
+          "scope file_pin(HERE/pins.json) literal"
+        ]
+      }
+    },
+    "decomp/research/usa_backlog_pool_20261215/paired.json": {
+      "file_sha256": "1e706926303ed66175999322eed00fb20f157ee427fbb2a6063007dc85177086",
+      "references": {
+        "2d8f82c89406498bb1f96f6a7322751818a59644bce4c6e7da7bb95b85a4cbcc": [
+          "/regions/usa/report"
+        ]
+      }
+    },
+    "decomp/research/usa_backlog_pool_20261215/pins.json": {
+      "file_sha256": "84828f9f754405a4b241198b96c958dcbe5a085b8878d107643756c6a5967290",
+      "references": {
+        "cab0c1a74a18ee3aa9ea3a1b4ee41cdc26a6e1665fbc949ae95c6dd6b2f32efd": [
+          "/usa/manifest"
+        ]
+      }
+    },
+    "decomp/research/usa_backlog_pool_20261215/usa-candidates.json": {
+      "file_sha256": "cab0c1a74a18ee3aa9ea3a1b4ee41cdc26a6e1665fbc949ae95c6dd6b2f32efd",
+      "references": {
+        "548f2d7ea4119dbc7593f181212bec84569a515c189fbc92f026dbd251ada7f4": [
+          "/133/source_sha256"
+        ]
+      }
+    },
+    "decomp/results/combined.json": {
+      "file_sha256": "ff07a1eedde60e2bdcaabe771469a35cd5394a49f75025a9526fd644243c2f13",
+      "references": {
+        "548f2d7ea4119dbc7593f181212bec84569a515c189fbc92f026dbd251ada7f4": [
+          "/sources_sha256_lf/research~1usa_backlog_pool_20261215~1sources~1func_801E4068_60F448~1candidate.c",
+          "/usa_batch_registry/usa_backlog_pool_20261215/native/133/source_sha256"
+        ],
+        "cab0c1a74a18ee3aa9ea3a1b4ee41cdc26a6e1665fbc949ae95c6dd6b2f32efd": [
+          "/usa_batch_registry/usa_backlog_pool_20261215/source_manifest_sha256"
+        ]
+      }
+    },
+    "decomp/results/japan_0_japan_dec15followup_w1_20261215_g2_20261213.json": {
+      "file_sha256": "cd0933b8eba0672d5b013a683366d7c3b2a80186b31f11132227a82b7abac720",
+      "references": {
+        "a9f62f8b5c20bcc2df64cb8bff9b95bcccaa1ccd4c720e70a02d4ff4b6649813": [
+          "/source_manifest_sha256"
+        ]
+      }
+    },
+    "decomp/results/usa_usa_backlog_pool_20261215_g2_20261213.json": {
+      "file_sha256": "2d8f82c89406498bb1f96f6a7322751818a59644bce4c6e7da7bb95b85a4cbcc",
+      "references": {
+        "548f2d7ea4119dbc7593f181212bec84569a515c189fbc92f026dbd251ada7f4": [
+          "/native/133/source_sha256"
+        ],
+        "cab0c1a74a18ee3aa9ea3a1b4ee41cdc26a6e1665fbc949ae95c6dd6b2f32efd": [
+          "/source_manifest_sha256"
+        ]
+      }
+    }
+  },
+  "canonical_base": "e9ac86780582dcc7268c13f62231d4ee1363fefa",
+  "historical_source": "decomp/research/usa_backlog_pool_20261215/sources/func_801E4068_60F448/candidate.c",
+  "historical_source_sha256": "548f2d7ea4119dbc7593f181212bec84569a515c189fbc92f026dbd251ada7f4",
+  "replay_migration": "Add a reviewable F0E4-only source revision receipt. No historical source, manifest, registry proof record or Japan donor hash is changed.",
+  "sources_sha256_lf_semantics": "historical canonical input hashes used for proof replay, not an active source-revision map"
+}

@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 16 December 2026: USA F0E4 mixed-owner verification
+
+One USA function / 332 original bytes staged. Use the
+[F0E4 profile](research/usa_f0e4_20261216/README.md) only on the pinned #413
+predecessor. Keep both the revised 60F448 caller source and its unchanged
+object in the verified successor. Do not rewrite the historical 60F448
+replay or its Japan donor record. Hosted CI and publication remain separate.
+
 ## 16 December 2026: focused regional counterpart promotion
 
 usa: 4 functions / 1,184 original bytes, japan_0: 30 functions / 12,600 original bytes. Independent exact ROM, relocation and identity checks passed.
