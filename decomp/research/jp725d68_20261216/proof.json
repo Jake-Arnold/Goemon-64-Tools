@@ -1,0 +1,139 @@
+{
+  "base_sha": "e9ac86780582dcc7268c13f62231d4ee1363fefa",
+  "before_ASM_selector": "build/japan_0/asm/japan_0/neighbor26_008_tail.s.o",
+  "bytes": 628,
+  "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+  "diagnostic_scope": "Only active ASM owner, retained siblings, the C replacement and actual C consumer. Other external names resolved from prior addresses, not actual full definitions. 18 outside placeholder declaration types differ between narrow ASM and C links. No global parity credit.",
+  "host_fixture": {
+    "alignment_sanitizer_disabled": true,
+    "host_only": true,
+    "negative_wrong_predicate_exit": 33,
+    "o32_syntax_check": true,
+    "positive_paths": 16
+  },
+  "idocompiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "inline_symbol": {
+    "code_bytes_added": 0,
+    "consumer": "func_080027B4_7281E4",
+    "consumer_bytes": 300,
+    "consumer_linked_sha256": "543b0d464b2d0488e99004d3b1095c5759078da55b432600b3e7cf05a916edcb",
+    "consumer_relocations": 24,
+    "data_bytes_added": 0,
+    "elf_byte_patches": 0,
+    "name": "D_080004D4_725F04",
+    "offset_in_owner": 412,
+    "prior": "GLOBAL DEFAULT ABS FUNC",
+    "reference_sites": [
+      [
+        134227912,
+        5,
+        "D_080004D4_725F04"
+      ],
+      [
+        134227924,
+        6,
+        "D_080004D4_725F04"
+      ]
+    ],
+    "relocations_added": 0,
+    "size": 0,
+    "value": "0x80004d4",
+    "with_witness": "GLOBAL DEFAULT ABS FUNC",
+    "without_witness": "GLOBAL DEFAULT ABS OBJECT"
+  },
+  "jp413_elf_sha256": "17da6237fae1c804b634978a511062c35eff6ef8d94e7365a6ac53d99b8a7525",
+  "jp413_ld_sha256": "104fa3947bd5e0e59916b98d3d44bc16ca367ab87d054ef675286655034a81d7",
+  "linked_sha256": "cd667b585ca14ea268e1955e838684138bdac1ed218badc5a28606a3dc936153",
+  "name": "func_08000338_725D68",
+  "named_relocations": 44,
+  "native_exact": true,
+  "native_negative": {
+    "changed_word_offset": 424,
+    "exact_rejected": true,
+    "first_changed_byte": 427,
+    "linked_sha256": "b98a5535a7958284da41fd55b429276b7191b2f52054f3ed1a80abc475ae45b6"
+  },
+  "ordinary_total_budget": 3,
+  "original_expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+  "owner_bytes": 6312,
+  "owner_object_sha256": "171dc318a5d50af404d91177b37db9eef13aca3b9f26c2bf2c879e2fb16dad64",
+  "owner_source_sha256": "0e341f33bd4ba55ffa8e107298a9b0a8cf34776ad3096f5da17b3de9779fd3a5",
+  "per_symbol_order_equal": true,
+  "pins": {
+    "before.elf": "571b3e052652724409722a4cfd73ac7ef63378648182abe1f54a4c92600dfc2c",
+    "candidate.o": "2b88961d3b414af67f42f93fcc02de7ccd3a8a7405def2019f874710275fb5fc",
+    "changed.elf": "6e666241288a5d0af59de167ba2bbed48d6fa1ecd16af7295e0fde88f9b233a0",
+    "negative.o": "d3b2a92daf3ef220035a45bdd1984c16e289eb19219b07912bb3d0be99d197a6",
+    "original.o": "a142f8513eb62c295d7aa37a14381726b278a7bbf7b9bc1d1872db1aaa02bcf2",
+    "ref.o": "fd5ee3c0ef8c35d90c927dae6f2e0ba16346822e03519504effc76c9c26811f5",
+    "tail.o": "66682367a6b561871d8dee50ad84d839a6de087c3ab27c161da5e211b326e54c",
+    "tail.s": "ac7534a5dcc9baee4c8dd69c2a620c0771b02720a1e6e8ba49ba5e8eab7fcbc5",
+    "typed.elf": "862b1c31b7d602ece2920a1a059e45ac56f5ac550c1a31604e3bc5c143cf7d39",
+    "untyped.elf": "50754fb8f197400284f8cfe6297c10b81257b868f4820ab72483f7a4933a63c0",
+    "witness.o": "53cf1424fb3ade984061276e8ee3015d2667924831b8a2251edb96e0b9ca8fcf",
+    "witness.s": "03c8f8820d74a560dca677ffc492f05a0e5d245eeb9e3d86a328bcd63f8e702a",
+    "wrongtype.elf": "50754fb8f197400284f8cfe6297c10b81257b868f4820ab72483f7a4933a63c0",
+    "wrongvalue.elf": "862b1c31b7d602ece2920a1a059e45ac56f5ac550c1a31604e3bc5c143cf7d39"
+  },
+  "prior_lifetime_attempts": 2,
+  "pristine_source_sha256": "a6a1d1d922a72f93e67a4db886c2f923c406b9563102573ef059de9d958e27fa",
+  "raw_sha256": "8759f39da02617b1abc5f76396187a941095ca7b386edeadb3d452c9f00b62cf",
+  "raw_source_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+  "region": "japan_0",
+  "rejections": {
+    "already_selected": "duplicate, absent or preoccupied selector",
+    "badsize": "alias is not the expected zero-size absolute symbol",
+    "badtype": "alias is not the expected zero-size absolute symbol",
+    "badvalue": "alias is not the expected zero-size absolute symbol",
+    "duplicate_selector": "duplicate, absent or preoccupied selector",
+    "extra": "unexpected global",
+    "missing_selector": "duplicate, absent or preoccupied selector",
+    "missing_witness": "alias is not the expected zero-size absolute symbol",
+    "payload": "payload in witness",
+    "relocation": "relocations in witness",
+    "wrong_type_linked": "alias is not the expected zero-size absolute symbol"
+  },
+  "release_gate": "Pending exact full #413 Japan selector chain, paired G2 builds, original/full global and relocation checks, retail equality, successor restore test and CI; no publication or promotion.",
+  "resolved_HI_LO_pairs": 22,
+  "retained_ASM_bytes": 5684,
+  "retained_siblings": [
+    {
+      "name": "func_0800133C_726D6C",
+      "offset": 4100,
+      "size": 1900
+    },
+    {
+      "name": "func_080005AC_725FDC",
+      "offset": 628,
+      "size": 3472
+    },
+    {
+      "name": "func_08001AA8_7274D8",
+      "offset": 6000,
+      "size": 312
+    }
+  ],
+  "rom_start": "0x725D68",
+  "source_changes_to_positive": 0,
+  "sources": {
+    "candidate.c": "59b321dd2f82cdfc5e3887242c8faf5543035cdc84d4240cd9eb5a3907f5731b",
+    "negative.c": "cd5645e6fa2852996b198cdbaa9268241920dbe0276be7b63158a305a1c8a589"
+  },
+  "status": "SCOPED_MATCH_ONLY_NOT_G2",
+  "typed_vs_untyped_single_global_difference": true,
+  "unique_referents": 20,
+  "usa": {
+    "bijection_verified": true,
+    "bytes": 628,
+    "linked_sha256": "84f406a9431e45ca9fa7a61e2805a4454a9b7f5d27e3f24de57b4c093822a1cf",
+    "masked_sha256": "8759f39da02617b1abc5f76396187a941095ca7b386edeadb3d452c9f00b62cf",
+    "name": "func_08000338_721958",
+    "named_relocations": 44,
+    "published": true,
+    "source_sha256": "b03e9f14a32a27203960484f6abc4741cd9b075aa17b0c3270834db1d243f903"
+  },
+  "usa413_elf_sha256": "dabe42226ef8d939d5a49ec0136bb9922b6b78440ab08115541b5b95ef1d8e2d",
+  "vma": "0x8000338",
+  "wire_order_equal": false,
+  "wrong_value_rejected_before_ld_masked_address": true
+}

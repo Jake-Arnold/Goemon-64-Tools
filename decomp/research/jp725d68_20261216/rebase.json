@@ -1,0 +1,31 @@
+{
+  "Japan_source_archive_sections_unchanged": true,
+  "changed_files": 30,
+  "changes_only_shared_USA_dispatch_docs_and_usa_batch": true,
+  "diagnostics_remain_unaccepted": true,
+  "historical_object_hashes_unmatched": 2251,
+  "japan_archive_elf_sha256": "17da6237fae1c804b634978a511062c35eff6ef8d94e7365a6ac53d99b8a7525",
+  "japan_archive_named_relocation_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+  "japan_archive_relocations": 80636,
+  "japan_candidate_still_marked_assembly": true,
+  "japan_proof_or_inventory_paths_unchanged": 92,
+  "japan_registry_batches_unchanged": 77,
+  "prior_commit": "e9ac86780582dcc7268c13f62231d4ee1363fefa",
+  "prior_source_archive_sha256": "89249c4d18eb0f4314a6041746fc5695bc004a18c4a2b6837a4fa19c972e588c",
+  "published_commit": "3a583209ab152d9fca1f2e60f44ff37e6ae8067c",
+  "published_source_archive_sha256": "6f7c8c127c0b4c2ec9ff8ce647850fee8e3c428aed58b63acbb6bc86e2e5ede5",
+  "raw_gate_passed": false,
+  "source_file_paths_with_explicit_japan_scope_unchanged": 10526,
+  "status": "CURRENT_JAPAN_PARENT_REVALIDATED_NOT_ACCEPTANCE",
+  "usa_published_donor": {
+    "both_elf_sha256": [
+      "dabe42226ef8d939d5a49ec0136bb9922b6b78440ab08115541b5b95ef1d8e2d",
+      "a7150d2cb408cf924ce81f968631a1d4cc82fd86b63026abea5900cf8df19264"
+    ],
+    "byte_length": 628,
+    "code_sha256": "84f406a9431e45ca9fa7a61e2805a4454a9b7f5d27e3f24de57b4c093822a1cf",
+    "name": "func_08000338_721958",
+    "same_c_source_sha256": "b03e9f14a32a27203960484f6abc4741cd9b075aa17b0c3270834db1d243f903",
+    "typed_relocations_unchanged": 44
+  }
+}

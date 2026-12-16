@@ -94,6 +94,8 @@ def run_single_region_trial(
         from decomp.research.file43_usa_20261214 import scope
         return Trial(scope, region, checkout, pristine, manifest_path, work,
                      base_commit, expected_prior_elf, uv, jobs).prove()
+    if namespace == "jp725d68_20261216":
+        raise ValueError("JP725D68 requires the exact reviewed paired replay; see decomp/research/jp725d68_20261216/README.md")
     if namespace == "usa_f0e4_20261216":
         from decomp.research.usa_f0e4_20261216 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work,

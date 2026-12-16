@@ -1,0 +1,68 @@
+{
+  "archival_paths": 8415,
+  "base_commit": "e9ac86780582dcc7268c13f62231d4ee1363fefa",
+  "canonical_assets_changed": false,
+  "cold_archives_sha256": {
+    "base": "0bea1385de2d299e662c47944944629dc638b227179d121a8a83a988c13da035",
+    "guard_addendum": "dd0db59288a7ec2fc7c0d438d3646ec0612c7d9a52167c2a0361e2fe218ee320"
+  },
+  "cold_manifests_sha256": {
+    "base": "bf30926f51d8ad0409ae140319883f52275c943f7bac9876089e89c561189067",
+    "guard_addendum": "69d182ea1f18aad5db59457e0073774c9502d7ee1be1a3451324435f717b8821"
+  },
+  "exact_cold_output_receipt_sha256": "8bb9c7489f8533c9ebe82dc3b778276712d46f6240bb01a122abce9c295ad53b",
+  "future_candidate_gates_weakened": false,
+  "historical_catalog_replaced": false,
+  "historical_negative_controls": {
+    "one_missing_original_func_witness_rejected": true,
+    "verified_guard_omission_raw_offset": 95362796,
+    "wrong_undefined_object_size_rejected": true
+  },
+  "linker_selector_uses": 8788,
+  "output_lengths": {
+    "elf": 97483452,
+    "expanded": 33554432,
+    "retail": 16777216
+  },
+  "promotion_claimed": false,
+  "published_delta_archive_sha256": "da2fbcdfd42e40494a18ceb9ae162e6941e442531378f780c416cfaa7aceb90d",
+  "published_input_guards": {
+    "affected_objects": 31,
+    "archival_objects_recovered": 27,
+    "verified_fields": 49
+  },
+  "published_rom_and_elf_pins": {
+    "elf": "17da6237fae1c804b634978a511062c35eff6ef8d94e7365a6ac53d99b8a7525",
+    "expanded": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+    "retail": "a1d288fa352ef185e0499a63b64dfc937c460da15a10456f180ee71298277413"
+  },
+  "raw_archival_input_gate_passed": false,
+  "raw_archival_input_hashes_matching": 6164,
+  "raw_archival_input_hashes_unmatched": 2251,
+  "region": "japan_0",
+  "roots": [
+    "A",
+    "B"
+  ],
+  "same_exact_original_expanded_retail_and_published_elf": true,
+  "status": "PROPOSED_ONE_TIME_RECOVERY_NOT_APPROVED",
+  "unchanged_linker_scripts": {
+    "mnsg.ld": "104fa3947bd5e0e59916b98d3d44bc16ca367ab87d054ef675286655034a81d7",
+    "undefined_funcs_auto.ld": "f6fbb2c24be262812a4a171cc406935629d35158ab573d0736c6176054d91658",
+    "undefined_syms_auto.ld": "13a09d5984096d9ca561f915239f5c15ad9c4430fa10272865fc05488a0943ac"
+  },
+  "unmatched_tsv_sha256": "abcea3492db95396fdd6f8a723b358a1cdce222b5d822b586268d8d94c8ec1e4",
+  "witness": {
+    "description": "four original zero-size global ABS FUNC identities, no linked code/data/relocations",
+    "extra_link_input_not_a_historical_selector": true,
+    "linked_output_patches": 0,
+    "symbols": [
+      "D_08000690_705D30",
+      "D_08001000_6F5920",
+      "D_08001810_6DC0B0",
+      "D_08004690_709D30"
+    ],
+    "witness_object_sha256": "12e2ca4332ee054745a68702a0d53d27eed0d240fd5e2acb271507751290e06d",
+    "witness_source_sha256": "772f13ab2c5c90173470d17635c2df999019a95fbc8f215f7a06b3224ab6c82f"
+  }
+}

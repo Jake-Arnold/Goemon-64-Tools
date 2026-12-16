@@ -1,0 +1,12 @@
+{
+  "canonical_sources_sha": "3a583209ab152d9fca1f2e60f44ff37e6ae8067c",
+  "japan_named_relocation_head": {
+    "count": 80636,
+    "elf_sha256": "17da6237fae1c804b634978a511062c35eff6ef8d94e7365a6ac53d99b8a7525",
+    "sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+  },
+  "japan_published_functions": 6196,
+  "japan_registry_batches_verified": 77,
+  "japan_remaining_asm": 1180,
+  "status": "CURRENT_JAPAN_CANONICAL_NATIVE_RECEIPTS_REVALIDATED_NO_PROMOTION"
+}

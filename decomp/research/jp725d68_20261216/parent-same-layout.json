@@ -1,0 +1,18 @@
+{
+  "actual_normalized_parent": {
+    "ld_sha256": "104fa3947bd5e0e59916b98d3d44bc16ca367ab87d054ef675286655034a81d7",
+    "objects": 8415,
+    "objects_sha256": "7fe49a8248e02f0ea9aa7b57cebcf43cad756d640b670b98ae5360508c3034e7",
+    "selectors": 8788
+  },
+  "historical_B_variant_paths": [
+    "build/japan_0/src/jpdispatch192_20261210/jp-dispatch192.c.o",
+    "build/japan_0/src/jpdispatcher/func_80001FE0_2BE0.c.o",
+    "build/japan_0/src/warpphase2/func_80219E74_5D5404.c.o",
+    "build/japan_0/src/warpphase2/func_80219EF4_5D5484.c.o",
+    "build/japan_0/src/warpphase2/func_8021A554_5D5AE4.c.o"
+  ],
+  "old_archival_fingerprint": "e03d42d0b6b47fa63d86b1d17dd077e6b000bd396737b7a21932ee72826847f8",
+  "old_archival_gate_passed": false,
+  "recovered_inputs_variant": "A"
+}
