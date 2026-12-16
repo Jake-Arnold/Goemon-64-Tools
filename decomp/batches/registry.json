@@ -15997,6 +15997,26 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "usa_5dabac_20261216",
+      "namespace": "usa_5dabac_20261216",
+      "research_dir": "research/usa_5dabac_20261216",
+      "base_commit": "88f1e11416287fc563242ff89c267e342cf2e0ab",
+      "usa": {
+        "added": 1,
+        "bytes": 1128,
+        "manifest_sha256": "69e0a71dfed8bb42851f35967c21f4ccf2bd7c92c0b54db816f44e98630270a8",
+        "prior_elf_sha256": "a7150d2cb408cf924ce81f968631a1d4cc82fd86b63026abea5900cf8df19264",
+        "proof": "results/usa_usa_5dabac_20261216_g2_20261216.json",
+        "inventory": "results/usa_usa_5dabac_20261216_inventory_20261216.json",
+        "proof_sha256": "214c2ab01b4abea2b9afafaf51171bbedefbf2efad21fb60fe2dc591821f18f9",
+        "elf_sha256": "2ea6f102b573c9e7b67ec46a95a6328ed5be2ba4339b8f3705fc69c5df187528",
+        "guarded_abs": [],
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {

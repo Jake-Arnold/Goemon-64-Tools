@@ -1,0 +1,111 @@
+[
+  {
+    "control_first_changed_byte": 251,
+    "historical_batch": "usa_backlog_pool_20261215",
+    "historical_manifest_sha256": "cab0c1a74a18ee3aa9ea3a1b4ee41cdc26a6e1665fbc949ae95c6dd6b2f32efd",
+    "historical_negative_sha256": "6dfe56f3c03ac867db7b989672f8f979b46d57d43f894b52d2b447486565e907",
+    "historical_proof": "results/usa_usa_backlog_pool_20261215_g2_20261213.json",
+    "historical_raw_sha256": "e31da4144ae22b189fa5dbe9320c78682f3d9dd3a853f873cc3430f9f7b6d32c",
+    "historical_rom_offset": 6138496,
+    "historical_source_replay_unchanged": true,
+    "name": "func_8021F5B0_5DAA80",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_802387A0_5F3C70"
+      ],
+      [
+        32,
+        6,
+        "D_802387A0_5F3C70"
+      ],
+      [
+        108,
+        4,
+        "func_8021F6DC_5DABAC"
+      ],
+      [
+        192,
+        4,
+        "func_80033898_34498"
+      ],
+      [
+        212,
+        4,
+        "func_8021F6DC_5DABAC"
+      ],
+      [
+        236,
+        4,
+        "func_8001DB04_1E704"
+      ]
+    ],
+    "negative_kit": "callers/func_8021F5B0_5DAA80/negative.c",
+    "preserved_code_count": 300,
+    "revised_negative_sha256": "b3f3e2eaa0798bcaa3b4b85e12c385ebc24f77c8127248d997da45f13a8a330e",
+    "rewrite": "Replaces only operand types of live 5DABAC calls",
+    "sha256_prior": "46a96b7711d449a28651f29aee478e23776647f0971fe9e0050918223c0b2ad9",
+    "sha256_revised": "31f89aafa16b4cfd0ce5d7349f3018992e4c8d0357ac9c865e734b8380e4c3b1",
+    "source": "src/usa_backlog_pool_20261215/func_8021F5B0_5DAA80.c",
+    "source_kit": "callers/func_8021F5B0_5DAA80/candidate.c",
+    "trimmed_sha256": "e23004aae5ff1356a6c3cdcac123bb8d62bca6202bb21d90849872f8f9d73880"
+  },
+  {
+    "control_first_changed_byte": 230,
+    "historical_batch": "cloud_wave4_20261213",
+    "historical_manifest_sha256": "c2d8c6ff8ce5a5c6cd7e1ffdf34fc1356213e179257f840e1c9cc796cbe0b55b",
+    "historical_negative_sha256": "eea8172df8a242684c2a51996bd066320d68eb80588c03d41ac7a06146dcd94c",
+    "historical_proof": "results/usa_cloud_wave4_20261213_g2_20261213.json",
+    "historical_raw_sha256": "3ad7c55dbeb3994b104610866f0dc08644f654fa9308c15da3bd13a4bc96d523",
+    "historical_rom_offset": 6140276,
+    "historical_source_replay_unchanged": true,
+    "name": "func_8021FCA4_5DB174",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_802387B4_5F3C84"
+      ],
+      [
+        16,
+        6,
+        "D_802387B4_5F3C84"
+      ],
+      [
+        28,
+        5,
+        "D_802387C0_5F3C90"
+      ],
+      [
+        40,
+        6,
+        "D_802387C0_5F3C90"
+      ],
+      [
+        140,
+        4,
+        "func_80033898_34498"
+      ],
+      [
+        188,
+        4,
+        "func_8021F6DC_5DABAC"
+      ],
+      [
+        212,
+        4,
+        "func_8001DB04_1E704"
+      ]
+    ],
+    "negative_kit": "callers/func_8021FCA4_5DB174/negative.c",
+    "preserved_code_count": 264,
+    "revised_negative_sha256": "99ff22859c2ef21a02d1602393f48761dc15829d881db8b60727aee0901769dc",
+    "rewrite": "Replaces only operand types of live 5DABAC calls",
+    "sha256_prior": "f14abc939fd8a4450580d32f4b9567356b4b66b53ca90576e4a3188fc80672f4",
+    "sha256_revised": "99a91783b3148e5d6168780c584e007b09a85f319955b2d127c4d312bb471a90",
+    "source": "src/cloud_wave4_20261213/func_8021FCA4_5DB174.c",
+    "source_kit": "callers/func_8021FCA4_5DB174/candidate.c",
+    "trimmed_sha256": "67acdffd1e3cf2c5bce2da10a8adab4f0ba91fde0de2d415b39b752ef43d487b"
+  }
+]

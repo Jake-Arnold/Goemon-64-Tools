@@ -1,0 +1,171 @@
+[
+  {
+    "changed_metadata_byte": 95262828,
+    "code_and_relocations_unchanged": true,
+    "original_TYPE": "FUNC",
+    "restored_elf_type": "FUNC",
+    "sha256_after": "8fac7e1c05afd9bd86b0f9b8f2771af1e0c23c92ab744fb89d7513194dd5cd07",
+    "sha256_before": "c0e8e0d6f91136e91a4121544be2ac0447f3f42f422417faf82e1d20723a83ce",
+    "source_split_TYPE": "NOTYPE",
+    "symbol": "D_080019A0_71D420"
+  },
+  {
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95593564,
+    "post_sha256": "aa40644559623e87ed466842c9341cb313562f3f8151eb23d96133b99df869b9",
+    "pre_sha256": "8fac7e1c05afd9bd86b0f9b8f2771af1e0c23c92ab744fb89d7513194dd5cd07",
+    "symbol": "D_08001710_71D190"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95236284,
+    "original_identity": [
+      "08003690",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08003690_704790"
+    ],
+    "symbol": "D_08003690_704790"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95722636,
+    "original_identity": [
+      "08004690",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08004690_705790"
+    ],
+    "symbol": "D_08004690_705790"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95131116,
+    "original_identity": [
+      "08003b10",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08003B10_6D2BF0"
+    ],
+    "symbol": "D_08003B10_6D2BF0"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95711468,
+    "original_identity": [
+      "08003d10",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08003D10_6D2DF0"
+    ],
+    "symbol": "D_08003D10_6D2DF0"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95167644,
+    "original_identity": [
+      "08001810",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08001810_6D7760"
+    ],
+    "symbol": "D_08001810_6D7760"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95427356,
+    "original_identity": [
+      "08001b10",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08001B10_71D590"
+    ],
+    "symbol": "D_08001B10_71D590"
+  },
+  {
+    "before_type": "FUNC",
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "original_identity": [
+      "801e5274",
+      "0",
+      "NOTYPE",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "func_801E5274"
+    ],
+    "restored_type": "NOTYPE",
+    "st_info_bytes_changed": 1,
+    "symbol": "func_801E5274"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95402844,
+    "original_identity": [
+      "08000690",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08000690_701790"
+    ],
+    "symbol": "D_08000690_701790"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95343724,
+    "original_identity": [
+      "08001000",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08001000_6F1210"
+    ],
+    "symbol": "D_08001000_6F1210"
+  },
+  {
+    "code_and_relocations_unchanged": true,
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "metadata_byte_offset": 95376044,
+    "original_identity": [
+      "08000514",
+      "0",
+      "FUNC",
+      "GLOBAL",
+      "DEFAULT",
+      "ABS",
+      "D_08000514_721B34"
+    ],
+    "symbol": "D_08000514_721B34"
+  }
+]

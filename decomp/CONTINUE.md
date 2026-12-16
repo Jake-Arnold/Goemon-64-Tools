@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 16 December 2026: USA 5DABAC typed-caller promotion (local draft)
+
+Review the ordinary 1,128-byte [USA 5DABAC replay](research/usa_5dabac_20261216/README.md)
+against merged #415. Both callers are already counted and their raw installed
+objects are unchanged. Do not mistake the independently cold-restored
+successor or ROM-free checks for an actual published archive.
+
 ## 16 December 2026: Japan 725D68 and approved strict parent recovery (local draft)
 
 Staged 1 Japan-0 candidate / 628 original bytes against the Japan #413 parent

@@ -1,0 +1,18 @@
+{
+  "base": "88f1e11416287fc563242ff89c267e342cf2e0ab",
+  "caller_pins_sha256": "5dd401be0d7a770553b293b9aef2dbf614f199efd1d030737f2078841948a294",
+  "full_receipt_sha256": "c2db8d8693ef0d63c5c9f3e9434e1e9b0a21900931847fe0ecb837b637ad1f31",
+  "parent_objects_sha256": "10afd915f9c06c3f7449ee763bd7532ae49d3812c4ad125942a66cf973b0e781",
+  "previous_registry_sha256": "e3fea6e9d83278ddfa913867f866c18b98eba8b341f50ab8ee3c279523d2cbb4",
+  "prior_elf": "a7150d2cb408cf924ce81f968631a1d4cc82fd86b63026abea5900cf8df19264",
+  "proposed_complete_proof_sha256": "214c2ab01b4abea2b9afafaf51171bbedefbf2efad21fb60fe2dc591821f18f9",
+  "proposed_elf": "2ea6f102b573c9e7b67ec46a95a6328ed5be2ba4339b8f3705fc69c5df187528",
+  "source_manifest_sha256": "69e0a71dfed8bb42851f35967c21f4ccf2bd7c92c0b54db816f44e98630270a8",
+  "successor": {
+    "ld_sha256": "7af639ad294e201d40cac9c59e14f35013866c4aa5b45ebc695b4f1a2812b922",
+    "objects": 7399,
+    "objects_sha256": "e1a0fdd9fddef3c5b03a95b633049ec048501e7274a8cd4a08b0025e6c062fe7",
+    "selectors": 8105
+  },
+  "typed_relocation_sha256": "ac7dcf4c0489bcbe3ff089e54a4878fa18c26e2e5dcc2c3779ec5a00e109feee"
+}

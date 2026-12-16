@@ -1,0 +1,239 @@
+{
+  "compiler_ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "extra_table_bytes": 0,
+  "japan_offset": 6158812,
+  "japan_vma": 2149729356,
+  "named_relocations": [
+    [
+      48,
+      4,
+      "func_8001D394_1DF94"
+    ],
+    [
+      184,
+      4,
+      "func_8021ADD0_5D62A0"
+    ],
+    [
+      264,
+      4,
+      "func_8021ADD0_5D62A0"
+    ],
+    [
+      352,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      364,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      416,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      428,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      440,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      452,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      464,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      532,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      544,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      556,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      568,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      580,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      652,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      664,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      704,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      716,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      752,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      764,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      776,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      788,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      800,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      868,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      880,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      916,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      928,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      940,
+      4,
+      "func_80003E10_4A10"
+    ],
+    [
+      952,
+      4,
+      "func_80003EA0_4AA0"
+    ],
+    [
+      964,
+      4,
+      "func_80003EA0_4AA0"
+    ]
+  ],
+  "native": [
+    {
+      "first_linked_changed_byte": null,
+      "linked_sha256": "7f0899de81ab4e7fa9d80522d0bfe1415df49047de9de6d244d0da1e08baf790",
+      "linked_undefined": [],
+      "linked_word_diffs": [],
+      "native_word_diffs": [],
+      "object_sha256": "f221da74d2ef6098e303adf0dd3b16b8af78a27e595152c524e0a26034a65fc4",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "source": "candidate.c",
+      "source_sha256": "221a17cf42e30426d81a2b11ef7365cf6897be7423f1a3a5070b258dd379d38d",
+      "unreferenced_intrinsics": [
+        "sqrtf"
+      ]
+    },
+    {
+      "first_linked_changed_byte": 135,
+      "linked_sha256": "ed1753f9450a2ed8da6307d94dbe3a95c97ea33196e66f806704a7a8f062cfb7",
+      "linked_undefined": [],
+      "linked_word_diffs": [
+        132
+      ],
+      "native_word_diffs": [
+        132
+      ],
+      "object_sha256": "239eb48ff23a4e94c127dcd84cf415a75dcd5181206e7e9b0cf45d3372a610cb",
+      "outcome": "NO_NEW_COMPILER_FINDING",
+      "source": "negative.c",
+      "source_sha256": "5f17fd7b66a86f4c85ade09ff3c616e01686edce95524e0a8cba52151a156c9c",
+      "unreferenced_intrinsics": [
+        "sqrtf"
+      ]
+    }
+  ],
+  "normal_link_without_intrinsic_symbol_definition": true,
+  "opposite_callsite_count": 3,
+  "ordinary_flags": [
+    "-c",
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-Iinclude",
+    "-Ilibultra/include",
+    "-Ilibultra/include/PR",
+    "-Isrc",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "original_code_bytes": 1128,
+  "selected_owner": "build/usa/asm/usa/usa_backlog_pool_20261215_183_tail.s.o",
+  "selected_owner_sha256": "9e93f5675d521d6b6aafdb8dfacf36032ceaa4986da056c9d44eba90ebfbc22d",
+  "state": "SCOPED_PASS_NOT_PROMOTED",
+  "stock_text_sha256": "842071fbc67ce4e926753928847f4169e985d3a1b13ce5bd3ab9352d9d939eda",
+  "symbol_bijection": {
+    "func_80003D40_4940": "func_80003E10_4A10",
+    "func_80003DD0_49D0": "func_80003EA0_4AA0",
+    "func_8001CF24_1DB24": "func_8001D394_1DF94",
+    "func_8021FB40_5DB0D0": "func_8021ADD0_5D62A0",
+    "func_8022444C_5DF9DC": "func_8021F6DC_5DABAC"
+  },
+  "usa_callsite_count": 3,
+  "usa_commit": "3a583209ab152d9fca1f2e60f44ff37e6ae8067c",
+  "usa_offset": 6138796,
+  "usa_vma": 2149709532
+}
