@@ -1,0 +1,2 @@
+region	original ROM offset	bytes	function	owner	confirmed code structure	behavior confidence	other region
+usa	0x5E04D0	96	func_80225000_5E04D0	5C8770.s	Advances a replay input sample on countdown expiry, updates stored buttons, and returns only newly pressed bits.	Confirmed source behavior; higher-level purpose not assumed	func_80229D70_5E5300; Same raw instruction bytes and named relocation mapping

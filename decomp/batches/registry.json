@@ -15836,6 +15836,46 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "japan_dec16targeted_20261216",
+      "namespace": "japan_dec16targeted_20261216",
+      "research_dir": "research/japan_dec16targeted_20261216",
+      "base_commit": "9d21202efd18d1aab5689787c19d2b66ee925592",
+      "japan_0": {
+        "added": 6,
+        "bytes": 3024,
+        "manifest_sha256": "09e820f838019c9f8c9e57a4d732b505254928f3323495ee72838563c2d789b8",
+        "prior_elf_sha256": "55a0f74cc73990302b858d56746818c2aa078195f701464448890eeafd3066f2",
+        "proof": "results/japan_0_japan_dec16targeted_20261216_g2_20261213.json",
+        "inventory": "results/japan_0_japan_dec16targeted_20261216_inventory_20261213.json",
+        "proof_sha256": "0c002021805cc579ed074d410f44d530707f128de23aa76cdb3bc1ff2939eec0",
+        "elf_sha256": "e15440437b4ba5282b640f275fcc4d826db4fe89629fde1a25c7acba0f1b6b53",
+        "guarded_abs": [],
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
+    },
+    {
+      "id": "usa_dec16targeted_20261216",
+      "namespace": "usa_dec16targeted_20261216",
+      "research_dir": "research/usa_dec16targeted_20261216",
+      "base_commit": "9d21202efd18d1aab5689787c19d2b66ee925592",
+      "usa": {
+        "added": 1,
+        "bytes": 96,
+        "manifest_sha256": "4be00d3b0f18bd01b608cd3b0ab8d116940bdb2e7ebb05d372eab18f333c4fc8",
+        "prior_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+        "proof": "results/usa_usa_dec16targeted_20261216_g2_20261213.json",
+        "inventory": "results/usa_usa_dec16targeted_20261216_inventory_20261213.json",
+        "proof_sha256": "fe50bb517859b775d2ef6028cb26b64672ba031732d020a41346506297f14b97",
+        "elf_sha256": "210a5c8813b70b911b12ae862ad8fc28dcf2d1dea3d5a0c296fa024fe11c2e6e",
+        "guarded_abs": [],
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {
