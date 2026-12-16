@@ -2,6 +2,13 @@
 
 ## 16 December 2026: focused regional counterpart promotion
 
+usa: 4 functions / 1,184 original bytes, japan_0: 30 functions / 12,600 original bytes. Independent exact ROM, relocation and identity checks passed.
+Unverified and scoped-review candidates stay excluded. Hosted CI and
+verified source publication remain separate checks.
+
+
+## 16 December 2026: focused regional counterpart promotion
+
 japan_0: 8 functions / 3,740 original bytes, usa: 12 functions / 5,204 original bytes. Independent exact ROM, relocation and identity checks passed.
 Unverified and scoped-review candidates stay excluded. Hosted CI and
 verified source publication remain separate checks.
