@@ -1,0 +1,16 @@
+{
+  "active_objects": 7399,
+  "base_commit": "3a583209ab152d9fca1f2e60f44ff37e6ae8067c",
+  "before_elf": "a7150d2cb408cf924ce81f968631a1d4cc82fd86b63026abea5900cf8df19264",
+  "candidate_elf": "2ea6f102b573c9e7b67ec46a95a6328ed5be2ba4339b8f3705fc69c5df187528",
+  "candidate_site": "USA 0x5DABAC",
+  "function_bytes": 1128,
+  "independent_cold_replays": 2,
+  "independent_scope_replays": 2,
+  "ordinary_matching_checks": "PASS_PAIRED_NO_PROFILE_ACTIVATION",
+  "published": false,
+  "receipt_sha256": "c2db8d8693ef0d63c5c9f3e9434e1e9b0a21900931847fe0ecb837b637ad1f31",
+  "repo_registry_changed": false,
+  "scope_receipt_sha256": "beae5a4314c336079e282ea0fb7200219fbfd316cbb0b463317dd55a1bba0881",
+  "selectors": 8105
+}

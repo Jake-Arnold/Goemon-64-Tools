@@ -1,5 +1,16 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 16 December 2026: USA 5DABAC ordinary matching-C review (local draft)
+
+One USA function, 1,128 original code bytes, following published #415.
+Both independent native trials reproduced both original ROMs and all 82,106
+named and typed relocations. The ordinary linker drops IDO's unreferenced
+sqrtf declaration without a stub or new guard. Two existing C callers have
+a narrowly reviewed compatible prototype and rebuild byte-identical objects;
+their old sources and receipts are untouched. The verified private successor
+restored independently. See the 5DABAC research README and function-context
+table. No hosted CI, merge or publication is claimed here.
+
 ## 16 December 2026: Japan 725D68 and approved strict parent recovery (local draft)
 
 Staged 1 Japan-0 candidate / 628 original bytes against the Japan #413 parent

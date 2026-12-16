@@ -96,6 +96,8 @@ def run_single_region_trial(
                      base_commit, expected_prior_elf, uv, jobs).prove()
     if namespace == "jp725d68_20261216":
         raise ValueError("JP725D68 requires the exact reviewed paired replay; see decomp/research/jp725d68_20261216/README.md")
+    if namespace == "usa_5dabac_20261216":
+        raise ValueError("USA 5DABAC requires the exact reviewed two-root replay and caller source revisions; see decomp/research/usa_5dabac_20261216/README.md")
     if namespace == "usa_f0e4_20261216":
         from decomp.research.usa_f0e4_20261216 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work,

@@ -1,0 +1,217 @@
+[
+  {
+    "active_owner": "asm/usa/usa_backlog_pool_20261215_183_tail.s",
+    "active_owner_object_sha256": "9e93f5675d521d6b6aafdb8dfacf36032ceaa4986da056c9d44eba90ebfbc22d",
+    "active_owner_offset": 0,
+    "asm": true,
+    "code_sha256": "7f0899de81ab4e7fa9d80522d0bfe1415df49047de9de6d244d0da1e08baf790",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_8022444C_5DF9DC",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_5dabac_20261216/sources/func_8021F6DC_5DABAC",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "name": "func_8021F6DC_5DABAC",
+    "named_text_relocs": [
+      [
+        48,
+        4,
+        "func_8001D394_1DF94"
+      ],
+      [
+        184,
+        4,
+        "func_8021ADD0_5D62A0"
+      ],
+      [
+        264,
+        4,
+        "func_8021ADD0_5D62A0"
+      ],
+      [
+        352,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        364,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        416,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        428,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        440,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        452,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        464,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        532,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        544,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        556,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        568,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        580,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        652,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        664,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        704,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        716,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        752,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        764,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        776,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        788,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        800,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        868,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        880,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        916,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        928,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        940,
+        4,
+        "func_80003E10_4A10"
+      ],
+      [
+        952,
+        4,
+        "func_80003EA0_4AA0"
+      ],
+      [
+        964,
+        4,
+        "func_80003EA0_4AA0"
+      ]
+    ],
+    "negative_first_byte": 135,
+    "negative_reason": "One compiled control changes 0x100 to 0x104 without changing fixups.",
+    "negative_sha256": "e500528b57c3cab683bf474e90c040129ac454d1cd5d3816d74254749f9ce327",
+    "negative_source": "sources/func_8021F6DC_5DABAC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 1128,
+    "owner": "5C8770.s",
+    "owner_offset": 74812,
+    "owner_start": 6063984,
+    "primary": true,
+    "raw_sha256": "842071fbc67ce4e926753928847f4169e985d3a1b13ce5bd3ab9352d9d939eda",
+    "region": "usa",
+    "relocation_count": 31,
+    "rom_offset": 6138796,
+    "section": ".text",
+    "source": "sources/func_8021F6DC_5DABAC/candidate.c",
+    "source_sha256": "5b8c442532591eba235ba11474f3db16f5fe08b467bb35fac8362c26afa000cd",
+    "unreferenced_ido_intrinsics": [
+      "sqrtf"
+    ],
+    "vma": 2149709532
+  }
+]

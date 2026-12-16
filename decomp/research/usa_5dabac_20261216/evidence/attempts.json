@@ -1,0 +1,35 @@
+[
+  {
+    "bound": false,
+    "first_instruction_mismatch": null,
+    "first_promotion_condition_mismatch": "historical caller prototypes incompatible",
+    "outcome": "NO_NEW_COMPILER_FINDING",
+    "shape": "exact regional rebind",
+    "source_sha256": "221a17cf42e30426d81a2b11ef7365cf6897be7423f1a3a5070b258dd379d38d"
+  },
+  {
+    "bound": false,
+    "diagnostic_caller_raw_digests": {
+      "src/cloud_wave4_20261213/func_8021FCA4_5DB174.c": "16de0ac92461cbd9e94e85d0f36201e8260bbfb1ea5564eafc32c8200f6ee918",
+      "src/usa_backlog_pool_20261215/func_8021F5B0_5DAA80.c": "12e9b645fa3cfbc976ea28c79351175d5101979612433fdef501f34789b1a1cb"
+    },
+    "first_instruction_mismatch": null,
+    "first_promotion_condition_mismatch": "historical caller object debug payload",
+    "outcome": "NO_NEW_COMPILER_FINDING",
+    "pinned_caller_raw_digests": {
+      "src/cloud_wave4_20261213/func_8021FCA4_5DB174.c": "3ad7c55dbeb3994b104610866f0dc08644f654fa9308c15da3bd13a4bc96d523",
+      "src/usa_backlog_pool_20261215/func_8021F5B0_5DAA80.c": "e31da4144ae22b189fa5dbe9320c78682f3d9dd3a853f873cc3430f9f7b6d32c"
+    },
+    "shape": "named typed Vec3",
+    "source_sha256": "9fb3ba9b586ed971a0903b4b28c113f8687af2b1cbc399924c604240e78d1dcc"
+  },
+  {
+    "bound": true,
+    "byte_exact_caller_source_revisions": true,
+    "first_instruction_mismatch": null,
+    "first_promotion_condition_mismatch": null,
+    "outcome": "NO_NEW_COMPILER_FINDING",
+    "shape": "opaque pointer layout view",
+    "source_sha256": "5b8c442532591eba235ba11474f3db16f5fe08b467bb35fac8362c26afa000cd"
+  }
+]

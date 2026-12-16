@@ -1,0 +1,2 @@
+Region	ROM Offset	Original bytes	Function	Observed behavior	Confidence	Counterpart
+usa	0x5DABAC	1128	func_8021F6DC_5DABAC	Rotates three float coordinates around a supplied pivot and normalized axis using angle-indexed trigonometry; writes the three resulting components to the same vector.	Confirmed code behavior via published Japan counterpart and independent USA native comparison; gameplay purpose unknown.	japan_0:func_8022444C_5DF9DC (0x5DF9DC, already published)
