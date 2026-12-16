@@ -1,5 +1,22 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 16 December 2026: Japan-0 square-root pair on #416 (local verification)
+
+Staged 5E029C and 5E64A4 (428 + 424 original bytes). Each emits native
+`sqrt.s`; IDO 5.3 leaves an unused `sqrtf` declaration with no relocations
+in any section. The ordinary linker drops it. No compiler workaround, new
+ledger entry, historical edit or metadata exception was needed
+(`NO_NEW_COMPILER_FINDING` for both). Two clean roots reproduced both
+original images, all 7,376 function identities and all 80,636 named and
+typed relocations. Changing one C expression per function caused rejection
+at +111 and +91 respectively. Both cold restores reproduced the successor.
+The [evidence](decomp/research/jp_sqrtf_20261216/README.md) and
+[confidence table](decomp/research/jp_sqrtf_20261216/function-context.tsv)
+keep gameplay interpretations separate from verified code behavior.
+Four other matches (1,972 bytes) stay out pending compatible caller or
+address declarations. Require exact hosted merge checks and verification
+of the published source archive before reporting an official increase.
+
 ## 16 December 2026: USA 5DABAC ordinary matching-C review (local draft)
 
 One USA function, 1,128 original code bytes, following published #415.

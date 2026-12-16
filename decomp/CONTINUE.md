@@ -1,5 +1,19 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 16 December 2026: Japan-0 5E029C and 5E64A4 (local verification)
+
+[Replay the 852-byte pair](research/jp_sqrtf_20261216/README.md) against
+#416 and the exact #415 Japan selected inputs. The Japan registry projection
+is 6,199 native functions / 978,076 bytes / 1,177 assembly entries; USA and
+its canonical manifest, combined report and inventory are unchanged.
+The independently cold-restored Japan successor has 8,419 selected objects,
+8,792 selectors and ELF SHA-256
+`56175de1e30bea3044a150c07dd0dde6bc21a87e2f8a95bd7a707417f2b3cd63`.
+Keep the existing historical receipts immutable. Use the new checkpoint
+only after hosted regression and exact source publication are verified.
+Next review the 5DF150 and 5E00AC callers and the indirect declarations
+for 5DC2F0 and 5DC5A4 separately; their machine matches are not C credit.
+
 ## 16 December 2026: USA 5DABAC typed-caller promotion (local draft)
 
 Review the ordinary 1,128-byte [USA 5DABAC replay](research/usa_5dabac_20261216/README.md)
