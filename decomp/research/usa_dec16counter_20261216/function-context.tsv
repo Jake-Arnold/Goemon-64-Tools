@@ -1,0 +1,5 @@
+region	original ROM offset	bytes	function	owner	confirmed code structure	behavior confidence	other region
+usa	0x2640	444	func_80001A40_2640	2410.s	Checks IS64 and ring occupancy, merges nonzero input bytes into big-endian words and advances the wrapped write cursor.	Confirmed source behavior; higher-level purpose not assumed	func_800019E0_25E0
+usa	0x652018	236	func_801E31C8_652018	63A2B0.s	When enabled, subtracts an offset-adjusted position and converts the result to a byte step. Clears flag 0x10 and resets the step on overflow.	Confirmed source behavior; higher-level purpose not assumed	func_801E88F8_656DE8
+usa	0x66D7C0	40	func_8020E810_66D7C0	66C250.s	Tests the object pointer and traverses 15 slots; compiled body has no observable data write.	Confirmed source behavior; higher-level purpose not assumed	func_80213600_672470
+usa	0x6B1A54	464	func_08002644_6B1A54	file_27.s	Computes a midpoint, measures distance and feeds two vertically adjusted points to view callbacks. No coincident-point fallback is evident.	Confirmed source behavior; higher-level purpose not assumed	func_08002630_6B6530

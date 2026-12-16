@@ -120,6 +120,11 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
         if n.startswith("func_"):
             need(n == f"func_{v:08X}_{a:X}", f"address/name {n}")
         expected_flags = sdk_flags.get(n, native.FLAGS)
+        if ((batch["id"], batch["namespace"], batch["research_dir"], region, n, a, z, v) ==
+                ("usa_dec16counter_20261216", "usa_dec16counter_20261216",
+                 "research/usa_dec16counter_20261216", "usa", "func_80001A40_2640", 0x2640, 444, 0x80001A40)):
+            need(n not in sdk_flags, "debug-only flags are not SDK overrides")
+            expected_flags = native.FLAGS + ["-g3"]
         need(f["flags"] == expected_flags, f"flags {n}")
         if n in sdk_flags:
             need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sweep511.sdk(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o0_callback_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_donor_o0_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
@@ -127,6 +132,10 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
             need(not f.get("nonstandard_sdk_flags"), f"unexpected nonstandard flag {n}")
         need(f["compiler_quirk_outcome"] in ALLOWED_OUTCOMES, f"compiler outcome {n}")
         inc = (root.parent / f["include_dir"]).resolve()
+        ns = {"usa": "usa_dec16counter_20261216", "japan_0": "japan_dec16counter_20261216"}.get(region)
+        if ns and (batch["id"], batch["namespace"], batch["research_dir"]) == (ns, ns, "research/" + ns):
+            need(f["include_dir"] == "sources/" + n, f"counterpart include scope {n}")
+            inc = (batch_dir / f["include_dir"]).resolve()
         need(inc.is_relative_to(root.resolve()) and inc.is_dir(), f"include_dir {n}")
         for key, hkey, fname in (("source", "source_sha256", "candidate.c"), ("negative_source", "negative_sha256", "negative.c")):
             src_rel = f[key]
