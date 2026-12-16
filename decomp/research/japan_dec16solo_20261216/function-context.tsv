@@ -1,0 +1,9 @@
+region	original ROM offset	bytes	function	owner	confirmed code structure	behavior confidence	other region
+japan_0	0x59BFBC	176	func_801DFFEC_59BFBC	59AF60.s	Clears fields around a chain callback and stores the unsigned halfword result.	Confirmed source behavior; higher-level purpose not assumed	func_801DAB2C_596A3C
+japan_0	0x605204	904	func_801DA784_605204	602FA0.s	Moves two unsigned fields toward targets with ranges 14..224 and 16..224.	Confirmed source behavior; higher-level purpose not assumed	func_801D5064_600444
+japan_0	0x616BA4	780	func_801EC124_616BA4	6143A0.s	Countdown 8 produces a burst of nine; 2 triggers an event; callback gated by radius.	Confirmed source behavior; higher-level purpose not assumed	func_801E69F4_611DD4
+japan_0	0x61C7CC	412	func_801F1D4C_61C7CC	6143A0.s	Conditionally clamps a value to 0x260..0x3A0, updates timer and callback.	Confirmed source behavior; higher-level purpose not assumed	func_801EC61C_6179FC
+japan_0	0x61DEC4	388	func_801F3444_61DEC4	6143A0.s	Timer advances halfword to ceiling 0x100; performs final update unconditionally.	Confirmed source behavior; higher-level purpose not assumed	func_801EDD14_6190F4
+japan_0	0x61E8F0	452	func_801F3E70_61E8F0	6143A0.s	Converges two floats to zero and halfword to 0x1380; schedules callback.	Confirmed source behavior; higher-level purpose not assumed	func_801EE740_619B20
+japan_0	0x6E99E4	336	func_08001294_6E99E4	6E8750.s	Mode-dependent scale and colour command; lifetime 250; re-reads mode after call.	Confirmed source behavior; higher-level purpose not assumed	func_080012EC_6E52CC
+japan_0	0x6E9B34	292	func_080013E4_6E9B34	6E8750.s	Subtracts ten lifetime units, reduces three scales with zero floor on middle, deletes below eleven.	Confirmed source behavior; higher-level purpose not assumed	func_0800143C_6E541C

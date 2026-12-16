@@ -1,0 +1,2440 @@
+[
+  {
+    "abi_notes": "o32 f12/f14 inputs, f0 return at 697364 and 697388. _nsqrtf float; indexed f32 table, ldc1 thresholds and lwc1 special value. Preserve both magnitudes.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/172E0.s",
+    "active_owner_object_sha256": "4a04cd341dd4b45a8dc439a2b800d01479c56fed041bb396ca9672b52af24748",
+    "active_owner_offset": 0,
+    "active_owner_text_bytes": 624,
+    "active_selector_count": 2,
+    "active_siblings": [],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_800708C0_714C0": "D_8006ADE0_6B9E0",
+      "D_800810D0_81CD0": "D_8007B720_7C320",
+      "D_800810D8_81CD8": "D_8007B728_7C328",
+      "D_800810E0_81CE0": "D_8007B730_7C330",
+      "D_800810E8_81CE8": "D_8007B738_7C338",
+      "D_800810F0_81CF0": "D_8007B740_7C340",
+      "D_800810F8_81CF8": "D_8007B748_7C348",
+      "_nsqrtf": "_nsqrtf",
+      "func_80016270_16E70": "func_800166E0_172E0"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "e694bf2331340d86fbfa5b9fbcacb4d3a3ba7b77a9531b0e1c76e84e31e9734a",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_80016270_16E70",
+    "counterpart_vma": 2147574384,
+    "donor": "japan_0:16E70",
+    "donor_linked_sha256": "6e68c026fabd1f12151e240c655397721e38dae83729899e8dd86122084c6507",
+    "donor_owner": "build/japan_0/asm/japan_0/main_16E70.s.o",
+    "donor_owner_sha256": "98848d4f9a7abcf3002217e42c5b120835efdf7947425e66affb686da42f2b45",
+    "donor_relocs": [
+      [
+        92,
+        4,
+        "_nsqrtf"
+      ],
+      [
+        120,
+        5,
+        "D_800810D0_81CD0"
+      ],
+      [
+        148,
+        6,
+        "D_800810D0_81CD0"
+      ],
+      [
+        276,
+        5,
+        "D_800708C0_714C0"
+      ],
+      [
+        288,
+        6,
+        "D_800708C0_714C0"
+      ],
+      [
+        384,
+        5,
+        "D_800810D8_81CD8"
+      ],
+      [
+        388,
+        6,
+        "D_800810D8_81CD8"
+      ],
+      [
+        392,
+        5,
+        "D_800708C0_714C0"
+      ],
+      [
+        404,
+        6,
+        "D_800708C0_714C0"
+      ],
+      [
+        428,
+        5,
+        "D_800810E0_81CE0"
+      ],
+      [
+        440,
+        6,
+        "D_800810E0_81CE0"
+      ],
+      [
+        472,
+        5,
+        "D_800810E8_81CE8"
+      ],
+      [
+        484,
+        6,
+        "D_800810E8_81CE8"
+      ],
+      [
+        524,
+        5,
+        "D_800810F0_81CF0"
+      ],
+      [
+        536,
+        6,
+        "D_800810F0_81CF0"
+      ],
+      [
+        576,
+        5,
+        "D_800810F8_81CF8"
+      ],
+      [
+        588,
+        6,
+        "D_800810F8_81CF8"
+      ]
+    ],
+    "donor_source": "j2-source.zip!sources/func_80016270_16E70/candidate.c",
+    "donor_source_sha256": "32725ad0511d4798a1adf03f60b5bb1f09686700c0e4c6028f44da5474214fd0",
+    "donor_status": "isolated_exact",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_800166E0_172E0",
+    "intake_origin": "Lifetime variant 1 after prior M2C entry mismatch. Transfer newly isolated JP shape by site-kind/name bijection, retaining local ABI declarations.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2. Same LD owner listed twice, one emitted section; verify both selectors.",
+    "key": "usa:172E0",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 2,
+    "lifetime_variants": 1,
+    "linked_sha256": "e694bf2331340d86fbfa5b9fbcacb4d3a3ba7b77a9531b0e1c76e84e31e9734a",
+    "name": "func_800166E0_172E0",
+    "named_text_relocs": [
+      [
+        92,
+        4,
+        "_nsqrtf"
+      ],
+      [
+        120,
+        5,
+        "D_8007B720_7C320"
+      ],
+      [
+        148,
+        6,
+        "D_8007B720_7C320"
+      ],
+      [
+        276,
+        5,
+        "D_8006ADE0_6B9E0"
+      ],
+      [
+        288,
+        6,
+        "D_8006ADE0_6B9E0"
+      ],
+      [
+        384,
+        5,
+        "D_8007B728_7C328"
+      ],
+      [
+        388,
+        6,
+        "D_8007B728_7C328"
+      ],
+      [
+        392,
+        5,
+        "D_8006ADE0_6B9E0"
+      ],
+      [
+        404,
+        6,
+        "D_8006ADE0_6B9E0"
+      ],
+      [
+        428,
+        5,
+        "D_8007B730_7C330"
+      ],
+      [
+        440,
+        6,
+        "D_8007B730_7C330"
+      ],
+      [
+        472,
+        5,
+        "D_8007B738_7C338"
+      ],
+      [
+        484,
+        6,
+        "D_8007B738_7C338"
+      ],
+      [
+        524,
+        5,
+        "D_8007B740_7C340"
+      ],
+      [
+        536,
+        6,
+        "D_8007B740_7C340"
+      ],
+      [
+        576,
+        5,
+        "D_8007B748_7C348"
+      ],
+      [
+        588,
+        6,
+        "D_8007B748_7C348"
+      ]
+    ],
+    "negative_changed_word_offset": 268,
+    "negative_first_byte": 270,
+    "negative_linked_sha256": "936266beaed1ba812681280b702c86ecf1b46d8eff8ec0993893d900d04abc22",
+    "negative_raw_sha256": "80842f716e1ff4f00a6c46fce508e51edd67e6bb8171b3f5280c67e55631e71b",
+    "negative_reason": "One changed literal token: 512 to 511",
+    "negative_rejected": true,
+    "negative_sha256": "04332e86f8400a7a8f4a6b8bc111d4dc900291f48aeebb10f7f6b635900f4897",
+    "negative_source": "sources/func_800166E0_172E0/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 3,
+    "original_bytes": 616,
+    "owner": "172E0.s",
+    "owner_min": 94944,
+    "owner_offset": 0,
+    "owner_start": 94944,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 1,
+    "prior_events": [
+      {
+        "digest": "4b95a97b52e763c973642583c404cb659698e946382123d5ef599297845e2ecb",
+        "event": "sweeps/night-w1u1/night-w1u1-source.zip!attempts.json",
+        "extent": 616,
+        "label": "M2C translation of original USA assembly miss",
+        "mismatches": 149,
+        "possible_control": false,
+        "size": 628,
+        "word": 0
+      }
+    ],
+    "prior_to_sweep": 1,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "36d2b299c2f78293f2ed5762fa3b371419969ab08786bd1ed5459b3e951ed5f1",
+    "raw_sha256": "36d2b299c2f78293f2ed5762fa3b371419969ab08786bd1ed5459b3e951ed5f1",
+    "region": "usa",
+    "relocation_count": 17,
+    "relocs": 17,
+    "rom_offset": 94944,
+    "section": ".text",
+    "simple": true,
+    "sites": "36e15069b2d21825e319843247487f77d63c98e1866eaf4187e725aff2cfda4a",
+    "source": "sources/func_800166E0_172E0/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "e86d7fb0755cedc61ff7890b854af25554606890d869001ca4808a9536fac52f",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "4af6d0b8ac2162fcaf38139a53926d1b46078543881470bde000efd50bfd2d87",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "4a04cd341dd4b45a8dc439a2b800d01479c56fed041bb396ca9672b52af24748",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 616,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2147575520
+  },
+  {
+    "abi_notes": "Three u16 argument masks, v0 boolean. ASM branches at 59FB64 and 59FB6C both test the first angle only; duplicate sentinel comparison is intentional.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/neighbor350_042_tail.s",
+    "active_owner_object_sha256": "190ff03189a6e273646e91639b7afe1c6aa4341a484d451b605b40fab896ae73",
+    "active_owner_offset": 0,
+    "active_owner_text_bytes": 428,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_801E3D04_59FC14",
+        "offset": 208,
+        "size": 220
+      }
+    ],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "func_801E8EB0_5A4E80": "func_801E3C34_59FB44"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "e4c6f05bbe07abc0a3e9a35dd722d669b8ea732e5dadbc81f1f2dcd9c5fb2025",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801E8EB0_5A4E80",
+    "counterpart_vma": 2149486256,
+    "donor": "japan_0:5A4E80",
+    "donor_linked_sha256": "e4c6f05bbe07abc0a3e9a35dd722d669b8ea732e5dadbc81f1f2dcd9c5fb2025",
+    "donor_owner": "build/japan_0/src/japan_backlog_pool_20261215/func_801E8EB0_5A4E80.c.o",
+    "donor_owner_sha256": "af3c7ff685c5813ad98c36ec52fbfc02dc02f80e557bb662c29acf69b2b1cd3a",
+    "donor_relocs": [],
+    "donor_source": "src/japan_backlog_pool_20261215/func_801E8EB0_5A4E80.c",
+    "donor_source_sha256": "fba5da736586f4e5e3e6535f9e81962ba9e27e261c0932f515ab11c4db40a25d",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801E3C34_59FB44",
+    "intake_origin": "Previously screened only, not compiled. New specific published counterpart transplant.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:59FB44",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 1,
+    "lifetime_variants": 0,
+    "linked_sha256": "e4c6f05bbe07abc0a3e9a35dd722d669b8ea732e5dadbc81f1f2dcd9c5fb2025",
+    "name": "func_801E3C34_59FB44",
+    "named_text_relocs": [],
+    "negative_changed_word_offset": 128,
+    "negative_first_byte": 131,
+    "negative_linked_sha256": "3367cb8b8bd50aba12632b1f00ad3864a8a64c8149b654e16018cf7346fe7b07",
+    "negative_raw_sha256": "3367cb8b8bd50aba12632b1f00ad3864a8a64c8149b654e16018cf7346fe7b07",
+    "negative_reason": "Changed C at line 28: '0' to '1'",
+    "negative_rejected": true,
+    "negative_sha256": "b1a2526565f7a33384cff16ded1dce9ec8b3d0f2aeed9d1cd9e6808072e0eae5",
+    "negative_source": "sources/func_801E3C34_59FB44/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 208,
+    "owner": "587370.s",
+    "owner_min": 5796720,
+    "owner_offset": 100308,
+    "owner_start": 5796720,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 0,
+    "prior_events": [],
+    "prior_to_sweep": 0,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "e4c6f05bbe07abc0a3e9a35dd722d669b8ea732e5dadbc81f1f2dcd9c5fb2025",
+    "raw_sha256": "e4c6f05bbe07abc0a3e9a35dd722d669b8ea732e5dadbc81f1f2dcd9c5fb2025",
+    "region": "usa",
+    "relocation_count": 0,
+    "relocs": 0,
+    "rom_offset": 5897028,
+    "section": ".text",
+    "simple": true,
+    "sites": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source": "sources/func_801E3C34_59FB44/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "c1724ff9aa405b47388417c0485219bf8adf1c2f45f89a82b686e587a8ec535f",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e936f86295b8d8795369fd6db6a42da5b13184b9856058878066b9448e4a5f8b",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "c71b2fffb0903ae0783525a674b1837080946c8750e731213f91b069bca4d009",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 208,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149465140
+  },
+  {
+    "abi_notes": "o32 pointer and three float arguments in GPR slots; 34498 transforms two separate triplets via output pointers. Final 5A14B0 invoked with original pointer. 34498 consumes the low 16 bits of all three inputs; common prototype uses promoted first word.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/5A0FD0_wn49_02.s",
+    "active_owner_object_sha256": "c3fd05292643499c4a75773e0ca1ba0452a177682facf0fcd6de1d41c843bb8f",
+    "active_owner_offset": 0,
+    "active_owner_text_bytes": 332,
+    "active_selector_count": 1,
+    "active_siblings": [],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "func_8001D694_1E294": "func_8001DB04_1E704",
+      "func_80033510_34110": "func_80033898_34498",
+      "func_801EA7D0_5A67A0": "func_801E55A0_5A14B0",
+      "func_801EA804_5A67D4": "func_801E55D4_5A14E4"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "74e1227f43fab9490e1667cab3332ef0dcbb2f22fa2a0924fd96ff6f702f261c",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801EA804_5A67D4",
+    "counterpart_vma": 2149492740,
+    "donor": "japan_0:5A67D4",
+    "donor_linked_sha256": "f4d8314e3ec104e1b8963ec3a884b682f950890dc327fd144daa72f4cf5b1db6",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w3_20261215/func_801EA804_5A67D4.c.o",
+    "donor_owner_sha256": "f6ea82e2f1410769ed1073084b2767f9fc9c3ff5fd17bb69bbcf2ea4aaf7c02c",
+    "donor_relocs": [
+      [
+        128,
+        4,
+        "func_80033510_34110"
+      ],
+      [
+        216,
+        4,
+        "func_80033510_34110"
+      ],
+      [
+        296,
+        4,
+        "func_8001D694_1E294"
+      ],
+      [
+        304,
+        4,
+        "func_801EA7D0_5A67A0"
+      ]
+    ],
+    "donor_source": "src/japan_dec15followup_w3_20261215/func_801EA804_5A67D4.c",
+    "donor_source_sha256": "0d7833b290433f400b6baffbabdbf02902f022321d9d3b1a188212fe7dfdd863",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "hypothesis": "Unify 34498 prototype across four new USA callers. First argument passed by lhu in this caller; the callee masks a0 with 0xFFFF. Change only first prototype u16 -> s32; byte identity and named sites must be retained.",
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801E55D4_5A14E4",
+    "intake_origin": "Switch from prior attempt to subsequently published counterpart with exact raw instructions and relocation-site bijection.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:5A14E4",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 3,
+    "lifetime_variants": 2,
+    "linked_sha256": "74e1227f43fab9490e1667cab3332ef0dcbb2f22fa2a0924fd96ff6f702f261c",
+    "name": "func_801E55D4_5A14E4",
+    "named_text_relocs": [
+      [
+        128,
+        4,
+        "func_80033898_34498"
+      ],
+      [
+        216,
+        4,
+        "func_80033898_34498"
+      ],
+      [
+        296,
+        4,
+        "func_8001DB04_1E704"
+      ],
+      [
+        304,
+        4,
+        "func_801E55A0_5A14B0"
+      ]
+    ],
+    "negative_changed_word_offset": 36,
+    "negative_first_byte": 39,
+    "negative_linked_sha256": "bcecee50ea37e269aa42c53377a589b8a61cb051d0112e492e6e447bcbd25454",
+    "negative_raw_sha256": "81f28b6c153cb8705b11fcd435c4e7821fe72737e429fa985fbbf0f9b99bab5e",
+    "negative_reason": "One changed literal token: 12.0f to 13.0f",
+    "negative_rejected": true,
+    "negative_sha256": "8fe965ec75062a9baa8e9f69e82ddcde44a3de04ffa6a74a426d37c84a72375d",
+    "negative_source": "sources/func_801E55D4_5A14E4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 332,
+    "owner": "587370.s",
+    "owner_min": 5796720,
+    "owner_offset": 106868,
+    "owner_start": 5796720,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 2,
+    "prior_events": [
+      {
+        "digest": "2e9ac1ad971040da6e70344dd83eddd38a805cfadb4dadd9288746bd12e87deb",
+        "event": "sweeps/night-w1u2/night-w1u2-source.zip!attempts.json",
+        "extent": null,
+        "label": "m2c-first       NO_NEW_COMPILER_FINDING  COMPILE_FAILURE",
+        "mismatches": null,
+        "possible_control": false,
+        "size": null,
+        "word": null
+      }
+    ],
+    "prior_isolated_exact": {
+      "digest": "1e7cf78aba42bd7f630569f66e96b760c4085ceadb0a8a20dcae22517b881313",
+      "negative_sha256": "f235a3117ec701c119ec37d0cd943910dc9e53eec3671ee9ae655dff8c91c06d",
+      "reason": "Unify 34498 prototype across four new USA callers. First argument passed by lhu in this caller; the callee masks a0 with 0xFFFF. Change only first prototype u16 -> s32; byte identity and named sites must be retained.",
+      "source": "variants/func_801E55D4_5A14E4/candidate.c"
+    },
+    "prior_to_sweep": 1,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "28c47868e52066729f0eb61b177ee993f6d0be70c434249a4bca233147a684ab",
+    "raw_sha256": "28c47868e52066729f0eb61b177ee993f6d0be70c434249a4bca233147a684ab",
+    "region": "usa",
+    "relocation_count": 4,
+    "relocs": 4,
+    "rom_offset": 5903588,
+    "section": ".text",
+    "simple": true,
+    "sites": "12538ffcbd81f98da251c5ec89e28c45603025c37d019f042b57d52d73f77e8a",
+    "source": "sources/func_801E55D4_5A14E4/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "f21355a3c712a6f167d74dd8c41647974b9ce3b6f416d8f87cf1a813ed44b533",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e936f86295b8d8795369fd6db6a42da5b13184b9856058878066b9448e4a5f8b",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "c71b2fffb0903ae0783525a674b1837080946c8750e731213f91b069bca4d009",
+    "sweep_attempts": 2,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 332,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149471700
+  },
+  {
+    "abi_notes": "Two object pointers and int; 59FB44 takes three u16, mode 0x8100. 34498 takes a zero-extended first angle and two u16 and three f32 output pointers; 59FCF0 and 5A1DD4 return f0. 34498 consumes the low 16 bits of all three inputs; common prototype uses promoted first word.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/usa_wave1_9_20261215_003_000.s",
+    "active_owner_object_sha256": "198ee32ce9152fd1b1e80d459517acf4a9f3b219063727d79048caf1f92dd809",
+    "active_owner_offset": 448,
+    "active_owner_text_bytes": 856,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_801E5B6C_5A1A7C",
+        "offset": 0,
+        "size": 448
+      }
+    ],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "func_80033510_34110": "func_80033898_34498",
+      "func_801E8EB0_5A4E80": "func_801E3C34_59FB44",
+      "func_801E905C_5A502C": "func_801E3DE0_59FCF0",
+      "func_801EAF5C_5A6F2C": "func_801E5D2C_5A1C3C",
+      "func_801EB0F4_5A70C4": "func_801E5EC4_5A1DD4"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "26b745a09edaa0717a249562c3c056930f9431f2ece4bf961c43d39bd2388c8d",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801EAF5C_5A6F2C",
+    "counterpart_vma": 2149494620,
+    "donor": "japan_0:5A6F2C",
+    "donor_linked_sha256": "ab8c5f99c8617880bfa47238e5a4c5a1e7a38ab7d15241293011ba000f895290",
+    "donor_owner": "build/japan_0/src/japan_backlog_pool_20261215/func_801EAF5C_5A6F2C.c.o",
+    "donor_owner_sha256": "3fab65a9a27758daa65cd9c4bba280e4d3a964a3cb0a55617bc8bc62cb27139a",
+    "donor_relocs": [
+      [
+        40,
+        4,
+        "func_801E905C_5A502C"
+      ],
+      [
+        84,
+        4,
+        "func_801E8EB0_5A4E80"
+      ],
+      [
+        228,
+        4,
+        "func_801EB0F4_5A70C4"
+      ],
+      [
+        304,
+        4,
+        "func_80033510_34110"
+      ]
+    ],
+    "donor_source": "src/japan_backlog_pool_20261215/func_801EAF5C_5A6F2C.c",
+    "donor_source_sha256": "da043d2df01b6ca3b8d6de29a0e5d7f7ea945f848449739a34eb3f8da625a097",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "hypothesis": "Unify 34498 prototype across four new USA callers. First argument passed by lhu in this caller; the callee masks a0 with 0xFFFF. Change only first prototype u16 -> s32; byte identity and named sites must be retained.",
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801E5D2C_5A1C3C",
+    "intake_origin": "Previously screened only, not compiled. New specific published counterpart transplant.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:5A1C3C",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 2,
+    "lifetime_variants": 1,
+    "linked_sha256": "26b745a09edaa0717a249562c3c056930f9431f2ece4bf961c43d39bd2388c8d",
+    "name": "func_801E5D2C_5A1C3C",
+    "named_text_relocs": [
+      [
+        40,
+        4,
+        "func_801E3DE0_59FCF0"
+      ],
+      [
+        84,
+        4,
+        "func_801E3C34_59FB44"
+      ],
+      [
+        228,
+        4,
+        "func_801E5EC4_5A1DD4"
+      ],
+      [
+        304,
+        4,
+        "func_80033898_34498"
+      ]
+    ],
+    "negative_changed_word_offset": 76,
+    "negative_first_byte": 79,
+    "negative_linked_sha256": "6c4ceace4bd4590c83ba9e9e77e2292c940720bb11d45e59ff838b95d70ceb88",
+    "negative_raw_sha256": "e86817642b6139c7665daa9e1f5df8495a04f5cd4127642840183bb3f872bb29",
+    "negative_reason": "One changed code word with extent and relocation set unchanged: -     if ((func_801E8EB0_5A4E80(FIELD(FIELD(arg0, u8 **, 0x5C), u16 *, 8), FIELD(arg0, u16 *, 0x94), 0x8100) != 0) && (sp44 != 0.0f) && !(FIELD(arg1, s32 *, 0x68) & 0x20)) { +     if ((func_801E8EB0_5A4E80(FIELD(FIELD(arg0, u8 **, 0x5C), u16 *, 8), FIELD(arg0, u16 *, 0x94), 0x8101) != 0) && (sp44 != 0.0f) && !(FIELD(arg1, s32 *, 0x68) & 0x20)) {",
+    "negative_rejected": true,
+    "negative_sha256": "3a014e02dbb6214f6a343706cdcf6fa3b10ed2bd32846ca5f3a439972d83d4f2",
+    "negative_source": "sources/func_801E5D2C_5A1C3C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 408,
+    "owner": "587370.s",
+    "owner_min": 5796720,
+    "owner_offset": 108748,
+    "owner_start": 5796720,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 1,
+    "prior_events": [],
+    "prior_isolated_exact": {
+      "digest": "5363195885879ad6389305fa44cd9b74584395e29aa74cb3f48fcbc52b3694cd",
+      "negative_sha256": "6f84d57f8374bc0f68c7ebe9731eb6b57bebb516196d2321e28550deafdbb3b0",
+      "reason": "Unify 34498 prototype across four new USA callers. First argument passed by lhu in this caller; the callee masks a0 with 0xFFFF. Change only first prototype u16 -> s32; byte identity and named sites must be retained.",
+      "source": "variants/func_801E5D2C_5A1C3C/candidate.c"
+    },
+    "prior_to_sweep": 0,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "e8c21c842bc44fe5c0d9542603849953ce388a75e220ef4ec0fe13c5ccffbb7d",
+    "raw_sha256": "e8c21c842bc44fe5c0d9542603849953ce388a75e220ef4ec0fe13c5ccffbb7d",
+    "region": "usa",
+    "relocation_count": 4,
+    "relocs": 4,
+    "rom_offset": 5905468,
+    "section": ".text",
+    "simple": true,
+    "sites": "1aed05ff0b0e6c36cc1c5d8223100d5c8fb3c2e18ed5cd7737697f2ee439db43",
+    "source": "sources/func_801E5D2C_5A1C3C/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "ef872fe3958eb664bdbf16f1dea1021ad0d84befa4def9f138db295e88642718",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e936f86295b8d8795369fd6db6a42da5b13184b9856058878066b9448e4a5f8b",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "c71b2fffb0903ae0783525a674b1837080946c8750e731213f91b069bca4d009",
+    "sweep_attempts": 2,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 408,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149473580
+  },
+  {
+    "abi_notes": "Object pointer, selector index, float, int. Guest words index table via 5F1E58 minus 4 = 5F1E54 including zero; ELF symbol addresses differ by 4. Object pointer or zero returned.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/usa_backlog_pool_20261215_211_000.s",
+    "active_owner_object_sha256": "ae54d203c16d50a4ac735049480aab2207a2ff42918f90a3b2fc5653d7b0667c",
+    "active_owner_offset": 492,
+    "active_owner_text_bytes": 1132,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_8021664C_5D1B1C",
+        "offset": 0,
+        "size": 492
+      }
+    ],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_8023B674_5F6C04": "D_80236984_5F1E54",
+      "D_8023B678_5F6C08": "D_80236988_5F1E58",
+      "func_800136A4_142A4": "func_80013B14_14714",
+      "func_80013D54_14954": "func_800141C4_14DC4",
+      "func_80013DA8_149A8": "func_80014218_14E18",
+      "func_8001B13C_1BD3C": "func_8001B5AC_1C1AC",
+      "func_80035B5C_3675C": "func_80035EEC_36AEC",
+      "func_8021B3B0_5D6940": "func_80216640_5D1B10",
+      "func_8021B5A8_5D6B38": "func_80216838_5D1D08"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "408476bc679d7d707ebc4ceb95cdb4b622647e2a138bbfe6bbd8d8b8383f2e59",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_8021B5A8_5D6B38",
+    "counterpart_vma": 2149692840,
+    "donor": "japan_0:5D6B38",
+    "donor_linked_sha256": "67cb5c0f7c6709d7c3a459070a642d766aec9e0e0b753f75f57b11ede5704343",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w2_20261215/func_8021B5A8_5D6B38.c.o",
+    "donor_owner_sha256": "3eb01b63fe5503021025a6f5470cd84ac45bb394694e0f938f83212d9d47f936",
+    "donor_relocs": [
+      [
+        44,
+        4,
+        "func_80035B5C_3675C"
+      ],
+      [
+        76,
+        5,
+        "D_8023B678_5F6C08"
+      ],
+      [
+        84,
+        6,
+        "D_8023B678_5F6C08"
+      ],
+      [
+        304,
+        4,
+        "func_80013D54_14954"
+      ],
+      [
+        328,
+        4,
+        "func_8021B3B0_5D6940"
+      ],
+      [
+        336,
+        4,
+        "func_800136A4_142A4"
+      ],
+      [
+        348,
+        5,
+        "D_8023B674_5F6C04"
+      ],
+      [
+        360,
+        6,
+        "D_8023B674_5F6C04"
+      ],
+      [
+        376,
+        4,
+        "func_80013D54_14954"
+      ],
+      [
+        400,
+        4,
+        "func_8021B3B0_5D6940"
+      ],
+      [
+        408,
+        4,
+        "func_800136A4_142A4"
+      ],
+      [
+        536,
+        4,
+        "func_80013DA8_149A8"
+      ],
+      [
+        560,
+        4,
+        "func_8001B13C_1BD3C"
+      ]
+    ],
+    "donor_source": "src/japan_dec15followup_w2_20261215/func_8021B5A8_5D6B38.c",
+    "donor_source_sha256": "ce4b5776efd1c4f91ce1c70f95187ee23aa9fa0c6c19ef25b884241939a4704f",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_80216838_5D1D08",
+    "intake_origin": "Switch from prior attempt to subsequently published counterpart with exact raw instructions and relocation-site bijection.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:5D1D08",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 2,
+    "lifetime_variants": 1,
+    "linked_sha256": "408476bc679d7d707ebc4ceb95cdb4b622647e2a138bbfe6bbd8d8b8383f2e59",
+    "name": "func_80216838_5D1D08",
+    "named_text_relocs": [
+      [
+        44,
+        4,
+        "func_80035EEC_36AEC"
+      ],
+      [
+        76,
+        5,
+        "D_80236988_5F1E58"
+      ],
+      [
+        84,
+        6,
+        "D_80236988_5F1E58"
+      ],
+      [
+        304,
+        4,
+        "func_800141C4_14DC4"
+      ],
+      [
+        328,
+        4,
+        "func_80216640_5D1B10"
+      ],
+      [
+        336,
+        4,
+        "func_80013B14_14714"
+      ],
+      [
+        348,
+        5,
+        "D_80236984_5F1E54"
+      ],
+      [
+        360,
+        6,
+        "D_80236984_5F1E54"
+      ],
+      [
+        376,
+        4,
+        "func_800141C4_14DC4"
+      ],
+      [
+        400,
+        4,
+        "func_80216640_5D1B10"
+      ],
+      [
+        408,
+        4,
+        "func_80013B14_14714"
+      ],
+      [
+        536,
+        4,
+        "func_80014218_14E18"
+      ],
+      [
+        560,
+        4,
+        "func_8001B5AC_1C1AC"
+      ]
+    ],
+    "negative_changed_word_offset": 228,
+    "negative_first_byte": 231,
+    "negative_linked_sha256": "12bb454dac5c9e71fe0c1612daa1e75df344e77272bd5eea38098d1525539733",
+    "negative_raw_sha256": "1c3cc9e7228776e95aa9b8c2b5cb5604f74fe03f0271a2368ced64d65a7e1b27",
+    "negative_reason": "One changed token: 0x7C to 0x7D",
+    "negative_rejected": true,
+    "negative_sha256": "4ea3f28106a0d58ce82a2840037d66a91190a54a151ca7adc6e3c698921a058a",
+    "negative_source": "sources/func_80216838_5D1D08/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 3,
+    "original_bytes": 640,
+    "owner": "5C8770.s",
+    "owner_min": 6063984,
+    "owner_offset": 38296,
+    "owner_start": 6063984,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 1,
+    "prior_events": [
+      {
+        "digest": "dd1d6b6638dcc84d6ea5745d21b457bc72da9b8e14d4271decde7983a01e57be",
+        "event": "sweeps/night-w1u2/night-w1u2-source.zip!attempts.json",
+        "extent": null,
+        "label": "m2c-first       NO_NEW_COMPILER_FINDING  COMPILE_FAILURE",
+        "mismatches": null,
+        "possible_control": false,
+        "size": null,
+        "word": null
+      }
+    ],
+    "prior_to_sweep": 1,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "cad5b0d50ebbf903fbddd06313101ae2b401136ee60cdf388bf8aea6e8a3d4e5",
+    "raw_sha256": "cad5b0d50ebbf903fbddd06313101ae2b401136ee60cdf388bf8aea6e8a3d4e5",
+    "region": "usa",
+    "relocation_count": 13,
+    "relocs": 13,
+    "rom_offset": 6102280,
+    "section": ".text",
+    "simple": true,
+    "sites": "36c153d1de993967562f2b4cb51fe19861311be9c1a3087471d21222f067d946",
+    "source": "sources/func_80216838_5D1D08/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "f97a02f6fb19913b4974143e0943200fc0920acc03f3f929808d4a38f02ccfa0",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "92bb4af0323ea8b6990d9e16122849d59cedeb74d4dec816a53dd6bcd4414728",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "032c72f733771652390bc0fcf1f53256dc5666f9534a124d482f0b08e39785d4",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 640,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149673016
+  },
+  {
+    "abi_notes": "o32 pointer plus three float input words, v0 status. Crosses strictly within twice velocity on any axis or equals triple, then all velocity components zeroed.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/neighbor200_041_000.s",
+    "active_owner_object_sha256": "1f6c1cb2130d126123292e52538dfd76973971b39e51e02786df79705082424a",
+    "active_owner_offset": 0,
+    "active_owner_text_bytes": 268,
+    "active_selector_count": 1,
+    "active_siblings": [],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "func_802239E0_5DEF70": "func_8021EC70_5DA140"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "552b7fd5217b3dca97dbe732b7912ed8d225cdb62cd0a20f85a498cd1c4c0133",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_802239E0_5DEF70",
+    "counterpart_vma": 2149726688,
+    "donor": "japan_0:5DEF70",
+    "donor_linked_sha256": "552b7fd5217b3dca97dbe732b7912ed8d225cdb62cd0a20f85a498cd1c4c0133",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w3_20261215/func_802239E0_5DEF70.c.o",
+    "donor_owner_sha256": "be84fe1c77b3a07d149005c85db3227fc14e1a57f8345566ecb8b2bb146f62c9",
+    "donor_relocs": [],
+    "donor_source": "src/japan_dec15followup_w3_20261215/func_802239E0_5DEF70.c",
+    "donor_source_sha256": "12f2696c0c1cb8b9950330461bafcea1db8d0a2989e968f465124f3f06dfae8b",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_8021EC70_5DA140",
+    "intake_origin": "Switch from prior attempt to subsequently published counterpart with exact raw instructions and relocation-site bijection.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:5DA140",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 2,
+    "lifetime_variants": 1,
+    "linked_sha256": "552b7fd5217b3dca97dbe732b7912ed8d225cdb62cd0a20f85a498cd1c4c0133",
+    "name": "func_8021EC70_5DA140",
+    "named_text_relocs": [],
+    "negative_changed_word_offset": 176,
+    "negative_first_byte": 179,
+    "negative_linked_sha256": "7d42ebb0393707929a78c1233f1ef7e6ff82fee13f5d5b65bf2163583251de17",
+    "negative_raw_sha256": "7d42ebb0393707929a78c1233f1ef7e6ff82fee13f5d5b65bf2163583251de17",
+    "negative_reason": "One changed literal token: 1 to 2",
+    "negative_rejected": true,
+    "negative_sha256": "4b7eb423ca8bacb4b2ba35d3fe7155836eb53ba20e310ea8df9637dfd22ecda3",
+    "negative_source": "sources/func_8021EC70_5DA140/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 268,
+    "owner": "5C8770.s",
+    "owner_min": 6063984,
+    "owner_offset": 72144,
+    "owner_start": 6063984,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 1,
+    "prior_events": [
+      {
+        "digest": "dbb0ab2aefe87034c742cbeb7a71c52e21b3bf57c1a7d9a725a14b5ed80cc66a",
+        "event": "sweeps/night-w1u2/night-w1u2-source.zip!attempts.json",
+        "extent": null,
+        "label": "m2c-first       NO_NEW_COMPILER_FINDING  EXTENT",
+        "mismatches": null,
+        "possible_control": false,
+        "size": null,
+        "word": 12
+      }
+    ],
+    "prior_to_sweep": 1,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "552b7fd5217b3dca97dbe732b7912ed8d225cdb62cd0a20f85a498cd1c4c0133",
+    "raw_sha256": "552b7fd5217b3dca97dbe732b7912ed8d225cdb62cd0a20f85a498cd1c4c0133",
+    "region": "usa",
+    "relocation_count": 0,
+    "relocs": 0,
+    "rom_offset": 6136128,
+    "section": ".text",
+    "simple": true,
+    "sites": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source": "sources/func_8021EC70_5DA140/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "88c6b09994d90e91a8ad514a2c1c3d633ceeb7e34b0fa4454f053c6cf482a7e8",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "92bb4af0323ea8b6990d9e16122849d59cedeb74d4dec816a53dd6bcd4414728",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "032c72f733771652390bc0fcf1f53256dc5666f9534a124d482f0b08e39785d4",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 268,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149706864
+  },
+  {
+    "abi_notes": "o32 pointer plus two lhu halfwords at 5E069C and 5E06F8, mask in v0. 5D1B1C reads a2 as f32 via mtc1; 5D4BB4 has canonical void(u8*) and clears three fields.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/usa_backlog_pool_20261215_188_tail.s",
+    "active_owner_object_sha256": "ee22a9b758ccadf2edfd54b8cb765de34530ac9332501f7de90f2c4599c18dcb",
+    "active_owner_offset": 0,
+    "active_owner_text_bytes": 564,
+    "active_selector_count": 1,
+    "active_siblings": [],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_8023FD78_5FB308": "D_8023B068_5F6538",
+      "func_8021B3BC_5D694C": "func_8021664C_5D1B1C",
+      "func_8021E454_5D99E4": "func_802196E4_5D4BB4",
+      "func_8022B0BC_5E664C": "func_8022634C_5E181C"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "f5b68a7b9891486eed4c8fe82285682681a1dc6147e7f103a0291c065302ae7e",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_8022B0BC_5E664C",
+    "counterpart_vma": 2149757116,
+    "donor": "japan_0:5E664C",
+    "donor_linked_sha256": "2748a26b4514520e858cff26c279c7d1af9cbf40af1c1d4e531967b1eed383db",
+    "donor_owner": "build/japan_0/asm/japan_0/sweep511_20261213_064_000.s.o",
+    "donor_owner_sha256": "897afcd16b113cee4952108f9c2219d08ed50e8af3912f0ce0545be7e3b69e23",
+    "donor_relocs": [
+      [
+        108,
+        4,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        172,
+        4,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        232,
+        4,
+        "func_8021B3BC_5D694C"
+      ],
+      [
+        240,
+        4,
+        "func_8021E454_5D99E4"
+      ],
+      [
+        360,
+        5,
+        "D_8023FD78_5FB308"
+      ],
+      [
+        364,
+        6,
+        "D_8023FD78_5FB308"
+      ]
+    ],
+    "donor_source": "j1-source.zip!sources/func_8022B0BC_5E664C/candidate.c",
+    "donor_source_sha256": "d1a79eea5a12de0c03525cc1f83115b10ae75f57bab8b0440a3c5a43f1ce4f53",
+    "donor_status": "isolated_exact",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_8022634C_5E181C",
+    "intake_origin": "Lifetime variant 1 after prior M2C entry mismatch. Transfer newly isolated JP shape by site-kind/name bijection, retaining local ABI declarations.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:5E181C",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 2,
+    "lifetime_variants": 1,
+    "linked_sha256": "f5b68a7b9891486eed4c8fe82285682681a1dc6147e7f103a0291c065302ae7e",
+    "name": "func_8022634C_5E181C",
+    "named_text_relocs": [
+      [
+        108,
+        4,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        172,
+        4,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        232,
+        4,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        240,
+        4,
+        "func_802196E4_5D4BB4"
+      ],
+      [
+        360,
+        5,
+        "D_8023B068_5F6538"
+      ],
+      [
+        364,
+        6,
+        "D_8023B068_5F6538"
+      ]
+    ],
+    "negative_changed_word_offset": 300,
+    "negative_first_byte": 303,
+    "negative_linked_sha256": "5833d54056076e43aed60d87a622204b2ac6f56af07196ce78634d27356c8322",
+    "negative_raw_sha256": "e82583a80ed6ec65ce0af45b519ff684c0bb7315e401a2b5fe7c19dafd07e55a",
+    "negative_reason": "One changed literal token: 8 to 9",
+    "negative_rejected": true,
+    "negative_sha256": "4563f4731b66aa241bbfdd9697e851502d7c19447fadaebca3a19b903a512ae9",
+    "negative_source": "sources/func_8022634C_5E181C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 3,
+    "original_bytes": 564,
+    "owner": "5C8770.s",
+    "owner_min": 6063984,
+    "owner_offset": 102572,
+    "owner_start": 6063984,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 1,
+    "prior_events": [
+      {
+        "digest": "94cdcb95123fbcc1d5de982ca42aac8c3e016cd2254ab7a9d224c177430117f0",
+        "event": "sweeps/night-w1u2/night-w1u2-source.zip!attempts.json",
+        "extent": null,
+        "label": "m2c-first       NO_NEW_COMPILER_FINDING  EXTENT",
+        "mismatches": null,
+        "possible_control": false,
+        "size": null,
+        "word": 0
+      }
+    ],
+    "prior_to_sweep": 1,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "6b962c64291565d9f5d727ff45f114cb24f64dc8a7f6257b109cc455692d7c13",
+    "raw_sha256": "6b962c64291565d9f5d727ff45f114cb24f64dc8a7f6257b109cc455692d7c13",
+    "region": "usa",
+    "relocation_count": 6,
+    "relocs": 6,
+    "rom_offset": 6166556,
+    "section": ".text",
+    "simple": true,
+    "sites": "ec1220c1fc0520350b979a72a54ac244cc877b8dcec8e07aa9ee87bd6281674d",
+    "source": "sources/func_8022634C_5E181C/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "ea8ca80b3d6e2b603ad8061af93bc91887bafa0a45fc1ce70889c449503e74b0",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "92bb4af0323ea8b6990d9e16122849d59cedeb74d4dec816a53dd6bcd4414728",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "032c72f733771652390bc0fcf1f53256dc5666f9534a124d482f0b08e39785d4",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 564,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149737292
+  },
+  {
+    "abi_notes": "Object and position pointers, f64 thresholds 65DDF0/65DDF8. One contiguous f32 triplet to 34498, 1DF94 and 1E704. No accidental reliance on adjacent independent locals. Group adjacent 6402BC under one owner.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/sweep511_20261213_028_tail.s",
+    "active_owner_object_sha256": "268e965b5c7a7fd03711058b4081b65cb6213af79e08913a1439ebefd403d158",
+    "active_owner_offset": 0,
+    "active_owner_text_bytes": 652,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_801D146C_6402BC",
+        "offset": 328,
+        "size": 324
+      }
+    ],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_801F46D0_662BC0": "D_801EEFA0_65DDF0",
+      "D_801F46D8_662BC8": "D_801EEFA8_65DDF8",
+      "func_8001CF24_1DB24": "func_8001D394_1DF94",
+      "func_8001D694_1E294": "func_8001DB04_1E704",
+      "func_80033510_34110": "func_80033898_34498",
+      "func_801D1A80_63FF70": "func_801CC350_63B1A0",
+      "func_801D2594_640A84": "func_801CCE64_63BCB4",
+      "func_801D6A54_644F44": "func_801D1324_640174"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "fa764fb915a1b35869283a97125e3571cabcbbf693f7cec562431d39a17343d7",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801D6A54_644F44",
+    "counterpart_vma": 2149411412,
+    "donor": "japan_0:644F44",
+    "donor_linked_sha256": "e2c7477291dcd345ee08c8216512d63bb2ab4975bb93f69145c29d073e5cb309",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w1_20261215/func_801D6A54_644F44.c.o",
+    "donor_owner_sha256": "eae30ce9566222f8459bc5b3e86a55df1323f9d9b11d603c9b00e4efc8bd225c",
+    "donor_relocs": [
+      [
+        24,
+        4,
+        "func_801D2594_640A84"
+      ],
+      [
+        36,
+        5,
+        "D_801F46D0_662BC0"
+      ],
+      [
+        40,
+        6,
+        "D_801F46D0_662BC0"
+      ],
+      [
+        48,
+        5,
+        "D_801F46D8_662BC8"
+      ],
+      [
+        92,
+        6,
+        "D_801F46D8_662BC8"
+      ],
+      [
+        176,
+        4,
+        "func_80033510_34110"
+      ],
+      [
+        184,
+        4,
+        "func_8001CF24_1DB24"
+      ],
+      [
+        212,
+        4,
+        "func_8001D694_1E294"
+      ],
+      [
+        300,
+        4,
+        "func_801D1A80_63FF70"
+      ]
+    ],
+    "donor_source": "src/japan_dec15followup_w1_20261215/func_801D6A54_644F44.c",
+    "donor_source_sha256": "e2021057fce3d4b42eb25583173ffa0594bc09cdd75937702689cac734f03963",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "hypothesis": "First 640174 trial +58 lw a0/v0; narrowing the local alone regressed at +44 (addiu t9 vs addiu t0) and shortened extent by 4. Return to full-width masked local; vary only declaration of first 34498 argument against trial 3. Callee masks a0 at entry. Same o32 width and value for restricted 0..65535.",
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801D1324_640174",
+    "intake_origin": "Night-w2u1 two attempts including compile failures. Other references were reciprocal peer screens and/or dispatch table data. Hypothesis: new matched Japanese source applies after exact relocation-site translation to this USA owner.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:640174",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 5,
+    "lifetime_variants": 4,
+    "linked_sha256": "fa764fb915a1b35869283a97125e3571cabcbbf693f7cec562431d39a17343d7",
+    "local_nonmatches": [
+      {
+        "first_difference": {
+          "first_mismatch": 88,
+          "first_reloc_delta": null,
+          "generated_size": 328,
+          "mismatched_words": 9,
+          "relocation_changes": 0
+        },
+        "reason": "First 640174 difference +0x58: raw lw a0 vs lw v0, same lw and offset with changed a0 allocation. Use existing 16-bit width for local masked angle to avoid secondary call-site narrowing.",
+        "sha256": "3c2e48dc76a62ad46846344edd38199c1a0207eacd0f9f2fd376d49a891f97dd",
+        "source": "variants/func_801D1324_640174/trial-3.c"
+      },
+      {
+        "first_difference": {
+          "first_mismatch": 68,
+          "first_reloc_delta": [
+            [
+              176,
+              4,
+              "func_80033898_34498"
+            ],
+            [
+              172,
+              4,
+              "func_80033898_34498"
+            ]
+          ],
+          "generated_size": 324,
+          "mismatched_words": 50,
+          "relocation_changes": 4
+        },
+        "reason": "First 640174 trial +58 lw a0/v0; narrowing the local alone regressed at +44 (addiu t9 vs addiu t0) and shortened extent by 4. Return to full-width masked local; vary only declaration of first 34498 argument against trial 3. Callee masks a0 at entry. Same o32 width and value for restricted 0..65535.",
+        "sha256": "775e16c721dfb6888d87d8699b2ac3fa40e17adfe51d878b1ee9fcd33ff5fb8e",
+        "source": "variants/func_801D1324_640174/trial-4.c"
+      }
+    ],
+    "name": "func_801D1324_640174",
+    "named_text_relocs": [
+      [
+        24,
+        4,
+        "func_801CCE64_63BCB4"
+      ],
+      [
+        36,
+        5,
+        "D_801EEFA0_65DDF0"
+      ],
+      [
+        40,
+        6,
+        "D_801EEFA0_65DDF0"
+      ],
+      [
+        48,
+        5,
+        "D_801EEFA8_65DDF8"
+      ],
+      [
+        92,
+        6,
+        "D_801EEFA8_65DDF8"
+      ],
+      [
+        176,
+        4,
+        "func_80033898_34498"
+      ],
+      [
+        184,
+        4,
+        "func_8001D394_1DF94"
+      ],
+      [
+        212,
+        4,
+        "func_8001DB04_1E704"
+      ],
+      [
+        300,
+        4,
+        "func_801CC350_63B1A0"
+      ]
+    ],
+    "negative_changed_word_offset": 28,
+    "negative_first_byte": 31,
+    "negative_linked_sha256": "d72eb6cb1527418eb5454b870d23f4a35ad440a2c9d3dc7bb5fb57ff318946d9",
+    "negative_raw_sha256": "f80d9700dc50c0df15d185aa78fe8888a7746530bc6cf73f90558d86134d484a",
+    "negative_reason": "Line 41, constant 0x45 changed to 0x41",
+    "negative_rejected": true,
+    "negative_sha256": "ff00e22d76a7fb1b89835490c5c251172f266ce22f678cced63ff3e1bff71015",
+    "negative_source": "sources/func_801D1324_640174/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 328,
+    "owner": "63A2B0.s",
+    "owner_min": 6529712,
+    "owner_offset": 24260,
+    "owner_start": 6529712,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 4,
+    "prior_events": [
+      {
+        "digest": "5c62d0aeee2dd2d720511bc594b9374bc2b51f1d05e753da0fb38e0c9e0f1362",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior NO_MATCH",
+        "possible_control": false,
+        "score_vector": [
+          31.902,
+          67,
+          8
+        ]
+      },
+      {
+        "digest": "f1df3bdd5fa5e46c8a536d385b355f382d926b8fc2a0e6cede857baf0c7b6576",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior NO_MATCH",
+        "possible_control": false,
+        "score_vector": [
+          31.902,
+          67,
+          8
+        ]
+      }
+    ],
+    "prior_to_sweep": 2,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "0577743ddb86f7e3d74ecafc0ef89a63b1941f697195b3e33d96d1306848609a",
+    "raw_sha256": "0577743ddb86f7e3d74ecafc0ef89a63b1941f697195b3e33d96d1306848609a",
+    "region": "usa",
+    "relocation_count": 9,
+    "relocs": 9,
+    "rom_offset": 6553972,
+    "section": ".text",
+    "simple": true,
+    "sites": "57a9aab37b5e35a09b241aef64703af264d8168a4b029d82305349520536dfdf",
+    "source": "sources/func_801D1324_640174/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "56c2b4d301fd08cac6fcc6493ead28248b699dc604d9fe8d868024a20b11635a",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "3e586d45f06b584a7da9ac33dddcd7aced700ac6c1205fc5fa1db1ea00599914",
+    "sweep_attempts": 3,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 328,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149389092
+  },
+  {
+    "abi_notes": "Object and position pointers, f64 thresholds 65DE00/65DE08; different decrement and state threshold from 640174. One contiguous f32 triplet to 34498, 1DF94 and 1E704; grouped owner.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/sweep511_20261213_028_tail.s",
+    "active_owner_object_sha256": "268e965b5c7a7fd03711058b4081b65cb6213af79e08913a1439ebefd403d158",
+    "active_owner_offset": 328,
+    "active_owner_text_bytes": 652,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_801D1324_640174",
+        "offset": 0,
+        "size": 328
+      }
+    ],
+    "adjusted_before_first_compile": "First 640174 trial +58 lw a0/v0; narrowing the local alone regressed at +44 (addiu t9 vs addiu t0) and shortened extent by 4. Return to full-width masked local; vary only declaration of first 34498 argument against trial 3. Callee masks a0 at entry. Same o32 width and value for restricted 0..65535.",
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_801F46E0_662BD0": "D_801EEFB0_65DE00",
+      "D_801F46E8_662BD8": "D_801EEFB8_65DE08",
+      "func_8001CF24_1DB24": "func_8001D394_1DF94",
+      "func_8001D694_1E294": "func_8001DB04_1E704",
+      "func_80033510_34110": "func_80033898_34498",
+      "func_801D1A80_63FF70": "func_801CC350_63B1A0",
+      "func_801D2594_640A84": "func_801CCE64_63BCB4",
+      "func_801D6B9C_64508C": "func_801D146C_6402BC"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "b7c6efc522373dca9edd8feb0f226d58950bde0502b5b0d0f05cb1886ef72955",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801D6B9C_64508C",
+    "counterpart_vma": 2149411740,
+    "donor": "japan_0:64508C",
+    "donor_linked_sha256": "4829eea45e02e3ba95c366151e67de2061a52f407188d33eb5c9b43347487476",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w1_20261215/func_801D6B9C_64508C.c.o",
+    "donor_owner_sha256": "69d49c27e4ffdbb8209c1f4cf2b8f18ea340726c5dee2426f7b3b7fb34c52a57",
+    "donor_relocs": [
+      [
+        24,
+        4,
+        "func_801D2594_640A84"
+      ],
+      [
+        36,
+        5,
+        "D_801F46E0_662BD0"
+      ],
+      [
+        40,
+        6,
+        "D_801F46E0_662BD0"
+      ],
+      [
+        48,
+        5,
+        "D_801F46E8_662BD8"
+      ],
+      [
+        92,
+        6,
+        "D_801F46E8_662BD8"
+      ],
+      [
+        176,
+        4,
+        "func_80033510_34110"
+      ],
+      [
+        184,
+        4,
+        "func_8001CF24_1DB24"
+      ],
+      [
+        212,
+        4,
+        "func_8001D694_1E294"
+      ],
+      [
+        296,
+        4,
+        "func_801D1A80_63FF70"
+      ]
+    ],
+    "donor_source": "src/japan_dec15followup_w1_20261215/func_801D6B9C_64508C.c",
+    "donor_source_sha256": "a3e9bed21a5a45779847a18e605b50052990378c8147d7600c02620ad5ae8d46",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "hypothesis": "First 640174 trial +58 lw a0/v0; narrowing the local alone regressed at +44 (addiu t9 vs addiu t0) and shortened extent by 4. Return to full-width masked local; vary only declaration of first 34498 argument against trial 3. Callee masks a0 at entry. Same o32 width and value for restricted 0..65535.",
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801D146C_6402BC",
+    "intake_origin": "Night-w2u1 two attempts including compile failures. Other references were reciprocal peer screens and/or dispatch table data. Hypothesis: new matched Japanese source applies after exact relocation-site translation to this USA owner.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:6402BC",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 3,
+    "lifetime_variants": 2,
+    "linked_sha256": "b7c6efc522373dca9edd8feb0f226d58950bde0502b5b0d0f05cb1886ef72955",
+    "name": "func_801D146C_6402BC",
+    "named_text_relocs": [
+      [
+        24,
+        4,
+        "func_801CCE64_63BCB4"
+      ],
+      [
+        36,
+        5,
+        "D_801EEFB0_65DE00"
+      ],
+      [
+        40,
+        6,
+        "D_801EEFB0_65DE00"
+      ],
+      [
+        48,
+        5,
+        "D_801EEFB8_65DE08"
+      ],
+      [
+        92,
+        6,
+        "D_801EEFB8_65DE08"
+      ],
+      [
+        176,
+        4,
+        "func_80033898_34498"
+      ],
+      [
+        184,
+        4,
+        "func_8001D394_1DF94"
+      ],
+      [
+        212,
+        4,
+        "func_8001DB04_1E704"
+      ],
+      [
+        296,
+        4,
+        "func_801CC350_63B1A0"
+      ]
+    ],
+    "negative_changed_word_offset": 28,
+    "negative_first_byte": 31,
+    "negative_linked_sha256": "4e4a1d4d33fc52bdb5838b479df375f813c0872a47073a54c7ec88bbceabb026",
+    "negative_raw_sha256": "e0d895a3bcbc2c7767623c66fb3511ac87272211f2ffd2bd024b9c279bca0162",
+    "negative_reason": "Line 41, constant 0x45 changed to 0x41",
+    "negative_rejected": true,
+    "negative_sha256": "74da81fffde70d2f660e162d36d2067b77dc772a93b53a24e99423934f34ef34",
+    "negative_source": "sources/func_801D146C_6402BC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 324,
+    "owner": "63A2B0.s",
+    "owner_min": 6529712,
+    "owner_offset": 24588,
+    "owner_start": 6529712,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 2,
+    "prior_events": [
+      {
+        "digest": "4ae7c8ca865ea1c152cf5d840f0d4e62fd333cee14c10adba338e9d01513437c",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior NO_MATCH",
+        "possible_control": false,
+        "score_vector": [
+          31.677,
+          64,
+          8
+        ]
+      },
+      {
+        "digest": "b97e01b1c4ce567cb2f59eb73b78881d6d46d89a7258f48ad9f5d3e439997f88",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior NO_MATCH",
+        "possible_control": false,
+        "score_vector": [
+          31.677,
+          64,
+          8
+        ]
+      }
+    ],
+    "prior_to_sweep": 2,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "41eb5ee297ceae2ff89ca382d26af841f5a93137ff41aed7194630ff699b9933",
+    "raw_sha256": "41eb5ee297ceae2ff89ca382d26af841f5a93137ff41aed7194630ff699b9933",
+    "region": "usa",
+    "relocation_count": 9,
+    "relocs": 9,
+    "rom_offset": 6554300,
+    "section": ".text",
+    "simple": true,
+    "sites": "8ae9aaf1dc3f689d1f645d7eaec41105a631c0f151fbc366918bd9f8f0cb2853",
+    "source": "sources/func_801D146C_6402BC/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "6ea886d001a797505784ab511ce033ee90bf0d7b1c261d9a23c14f6df3056014",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "3e586d45f06b584a7da9ac33dddcd7aced700ac6c1205fc5fa1db1ea00599914",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 324,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149389420
+  },
+  {
+    "abi_notes": "Data table 65CDA0 points to this callback in two slots and includes two null slots; node in a1. Original 65D628 is 120 B of Gfx, shifted colors are unsigned with explicit wrap. 32-bit guest pointers only.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/sweep511_20261213_073_000.s",
+    "active_owner_object_sha256": "daf05912633248f6d63e4f78000d171e3e0d66069194bbee15fab36072b9f344",
+    "active_owner_offset": 0,
+    "active_owner_text_bytes": 1204,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_801E0C74_64FAC4",
+        "offset": 636,
+        "size": 568
+      }
+    ],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_801F3F08_6623F8": "D_801EE7D8_65D628",
+      "func_801E6128_654618": "func_801E09F8_64F848"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "ffec4b70bb02be48135095c2f1ad0619e8efd8693e2170f9855940008549b343",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801E6128_654618",
+    "counterpart_vma": 2149474600,
+    "donor": "japan_0:654618",
+    "donor_linked_sha256": "0706674b4699a58663c152fdf661eb799be1faaa6b30f8907d69674c48b45a82",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w3_20261215/func_801E6128_654618.c.o",
+    "donor_owner_sha256": "cb118c49a813e09cff6dbb14aab2fd129d393b9fe6fff6f53c63182e12677521",
+    "donor_relocs": [
+      [
+        20,
+        5,
+        "D_801F3F08_6623F8"
+      ],
+      [
+        40,
+        6,
+        "D_801F3F08_6623F8"
+      ]
+    ],
+    "donor_source": "src/japan_dec15followup_w3_20261215/func_801E6128_654618.c",
+    "donor_source_sha256": "145264a9bcdfee8a477d99bd299877d639668fb9de869cf71240b4b645d0c142",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801E09F8_64F848",
+    "intake_origin": "Night-w2u1 two attempts including compile failures. Other references were reciprocal peer screens and/or dispatch table data. Hypothesis: new matched Japanese source applies after exact relocation-site translation to this USA owner.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:64F848",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 3,
+    "lifetime_variants": 2,
+    "linked_sha256": "ffec4b70bb02be48135095c2f1ad0619e8efd8693e2170f9855940008549b343",
+    "name": "func_801E09F8_64F848",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_801EE7D8_65D628"
+      ],
+      [
+        40,
+        6,
+        "D_801EE7D8_65D628"
+      ]
+    ],
+    "negative_changed_word_offset": 52,
+    "negative_first_byte": 54,
+    "negative_linked_sha256": "f86d28e55e99adcbf1b707a6a7db70638dc67599232503b51b91ce1f02e460ff",
+    "negative_raw_sha256": "d33c7386ab73a753487074c05c204f0e5859f2d0dba5224051b3329b316bf059",
+    "negative_reason": "One changed literal token: 0xFA000000 to 0xF9000000",
+    "negative_rejected": true,
+    "negative_sha256": "81c55ef849089fb02d52fa8e228bf8ac217cc49b64fca6db70bce152be4ba2d1",
+    "negative_source": "sources/func_801E09F8_64F848/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 3,
+    "original_bytes": 636,
+    "owner": "63A2B0.s",
+    "owner_min": 6529712,
+    "owner_offset": 87448,
+    "owner_start": 6529712,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 2,
+    "prior_events": [
+      {
+        "digest": "99621863d433933542dc990785846e3cc5e21828de9e80d6642fa598274bc18b",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior compile failure",
+        "possible_control": false,
+        "score_vector": null
+      },
+      {
+        "digest": "69ed92cf1e3a2335b318bc1b77c24b030c0c7308c2e22857a5f2ba7e78f0da49",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior NO_MATCH",
+        "possible_control": false,
+        "score_vector": [
+          54.605,
+          157,
+          4
+        ]
+      }
+    ],
+    "prior_to_sweep": 2,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "bf6e2a68423ffd4c15888440af9c2739c80443639ac41c2ae72678b667b6863d",
+    "raw_sha256": "bf6e2a68423ffd4c15888440af9c2739c80443639ac41c2ae72678b667b6863d",
+    "region": "usa",
+    "relocation_count": 2,
+    "relocs": 2,
+    "rom_offset": 6617160,
+    "section": ".text",
+    "simple": true,
+    "sites": "40fd95b4160785a378c0ed08f13a6f0b717b3009d114b71491508354a9a22502",
+    "source": "sources/func_801E09F8_64F848/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "d6bba2f20f5b6b3d58661846148c0785f4eecea7f5d76eeef74ea0c61695763a",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "3e586d45f06b584a7da9ac33dddcd7aced700ac6c1205fc5fa1db1ea00599914",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 636,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149452280
+  },
+  {
+    "abi_notes": "Object, node pointer arguments. Live 6511F0 callback accepts self and a word; 35E1C stores its address at +12. Original 65E270 double; queue must have a successor.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/sweep511_20261213_094_tail.s",
+    "active_owner_object_sha256": "9d9da494e00359b4e546634af9b7cb90ec27343349d5530c577a60b2dc30890e",
+    "active_owner_offset": 1880,
+    "active_owner_text_bytes": 2368,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_801E1A60_6508B0",
+        "offset": 0,
+        "size": 612
+      },
+      {
+        "name": "func_801E1CD0_650B20",
+        "offset": 624,
+        "size": 672
+      },
+      {
+        "name": "func_801E1F70_650DC0",
+        "offset": 1296,
+        "size": 584
+      }
+    ],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_801F4B50_663040": "D_801EF420_65E270",
+      "func_80034E8C_35A8C": "func_8003521C_35E1C",
+      "func_801E78E8_655DD8": "func_801E21B8_651008",
+      "func_801E7AD0_655FC0": "func_801E23A0_6511F0"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "a7d2b2233e96a6809ba02bde11a5addb488e0abff7892a3085647397507d583b",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801E78E8_655DD8",
+    "counterpart_vma": 2149480680,
+    "donor": "japan_0:655DD8",
+    "donor_linked_sha256": "b5a5d5c73ad94349a259a732f47b3014d11e355e75ab2d3c4d8379cd06089fac",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w3_20261215/func_801E78E8_655DD8.c.o",
+    "donor_owner_sha256": "6fb86260c23bd34f8f9381d9dfffa1bc20e32a931ab928898ddd9b619529c8a4",
+    "donor_relocs": [
+      [
+        92,
+        5,
+        "D_801F4B50_663040"
+      ],
+      [
+        96,
+        6,
+        "D_801F4B50_663040"
+      ],
+      [
+        304,
+        5,
+        "func_801E7AD0_655FC0"
+      ],
+      [
+        328,
+        6,
+        "func_801E7AD0_655FC0"
+      ],
+      [
+        340,
+        4,
+        "func_80034E8C_35A8C"
+      ]
+    ],
+    "donor_source": "src/japan_dec15followup_w3_20261215/func_801E78E8_655DD8.c",
+    "donor_source_sha256": "17d7d70d66e2e597743db2b39131fb89cabf4b49ba39c6f2b470fa2e14f33536",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801E21B8_651008",
+    "intake_origin": "Night-w2u1 two attempts including compile failures. Other references were reciprocal peer screens and/or dispatch table data. Hypothesis: new matched Japanese source applies after exact relocation-site translation to this USA owner.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:651008",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 3,
+    "lifetime_variants": 2,
+    "linked_sha256": "a7d2b2233e96a6809ba02bde11a5addb488e0abff7892a3085647397507d583b",
+    "name": "func_801E21B8_651008",
+    "named_text_relocs": [
+      [
+        92,
+        5,
+        "D_801EF420_65E270"
+      ],
+      [
+        96,
+        6,
+        "D_801EF420_65E270"
+      ],
+      [
+        304,
+        5,
+        "func_801E23A0_6511F0"
+      ],
+      [
+        328,
+        6,
+        "func_801E23A0_6511F0"
+      ],
+      [
+        340,
+        4,
+        "func_8003521C_35E1C"
+      ]
+    ],
+    "negative_changed_word_offset": 44,
+    "negative_first_byte": 47,
+    "negative_linked_sha256": "b951fbabe5380c6f66eeefb988c143ab80049a2b34a96f8f7a8d132727a032bc",
+    "negative_raw_sha256": "6fb10ba20ba7048a6879714c2e35bd5216ed24359bcdbf700a2367114e239d68",
+    "negative_reason": "One changed literal token: 0x5DC0 to 0x5DC1",
+    "negative_rejected": true,
+    "negative_sha256": "8f63949951f581f87e9d2ba33485605f8b434f5d154d54642120ab8326f037b5",
+    "negative_source": "sources/func_801E21B8_651008/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 488,
+    "owner": "63A2B0.s",
+    "owner_min": 6529712,
+    "owner_offset": 93528,
+    "owner_start": 6529712,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 2,
+    "prior_events": [
+      {
+        "digest": "62891ee6628303961bf73c183a683dc01fdaabd1f8452c131d756306a6f6459d",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior compile failure",
+        "possible_control": false,
+        "score_vector": null
+      },
+      {
+        "digest": "83ec193e93b73216399207a8c048a99600559a9e36faf2143a1645313e0983ab",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior compile failure",
+        "possible_control": false,
+        "score_vector": null
+      }
+    ],
+    "prior_to_sweep": 2,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "a098e8dccb7b7540f03d795ff19da1d917fb96cca1976f8d08fbbd09d444c0a0",
+    "raw_sha256": "a098e8dccb7b7540f03d795ff19da1d917fb96cca1976f8d08fbbd09d444c0a0",
+    "region": "usa",
+    "relocation_count": 5,
+    "relocs": 5,
+    "rom_offset": 6623240,
+    "section": ".text",
+    "simple": true,
+    "sites": "99f638a9305cd4723f7c0ae184a526f20727fa258b72cad7100a01af77b0bfc5",
+    "source": "sources/func_801E21B8_651008/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "343311f604c18fa748d5416881a7a2bc6a0bcc0839c350aa63036ce760207e61",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "3e586d45f06b584a7da9ac33dddcd7aced700ac6c1205fc5fa1db1ea00599914",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 488,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149458360
+  },
+  {
+    "abi_notes": "o32 Context pointers 0x18,0x1C,0xEC, s32 elapsed 0x5C, u8 count 0x60; node f32 position +0x10. 65E288 double. Nonempty successor required as in original.",
+    "abs_notype_review": [],
+    "abs_object_sizes": {},
+    "active_owner": "asm/usa/usa_wave1_9_20261215_000_000.s",
+    "active_owner_object_sha256": "f1620a5d1f02e717f2bd9cf761d36607335319d5b66d9ac35540e90d69dc5bb3",
+    "active_owner_offset": 372,
+    "active_owner_text_bytes": 1228,
+    "active_selector_count": 1,
+    "active_siblings": [
+      {
+        "name": "func_801E2410_651260",
+        "offset": 8,
+        "size": 364
+      },
+      {
+        "name": "func_801E2710_651560",
+        "offset": 776,
+        "size": 452
+      }
+    ],
+    "asm": true,
+    "baseline": "9d21202efd18d1aab5689787c19d2b66ee925592",
+    "bijective_names": {
+      "D_801F4B68_663058": "D_801EF438_65E288",
+      "func_801E7CAC_65619C": "func_801E257C_6513CC"
+    },
+    "branch": "stable/decomp",
+    "code_sha256": "fbdd435a62cb67936afcc27f03416c24ae5a963e21bccd0dd6478e6c48059958",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "counterpart": "func_801E7CAC_65619C",
+    "counterpart_vma": 2149481644,
+    "donor": "japan_0:65619C",
+    "donor_linked_sha256": "f973e7efab884e559229b3f8150ed2141bc2a9d3d39ec4effdbeee79db2fbe79",
+    "donor_owner": "build/japan_0/src/japan_dec15followup_w3_20261215/func_801E7CAC_65619C.c.o",
+    "donor_owner_sha256": "859a140a31c08b87e4a7b8a8cbff4168bef264ab7fa9a82f30135db7fdf26eab",
+    "donor_relocs": [
+      [
+        72,
+        5,
+        "D_801F4B68_663058"
+      ],
+      [
+        76,
+        6,
+        "D_801F4B68_663058"
+      ]
+    ],
+    "donor_source": "src/japan_dec15followup_w3_20261215/func_801E7CAC_65619C.c",
+    "donor_source_sha256": "4693e84a1694c1996c869596093171608f562b187e0bb2987feb737f145a4fe8",
+    "donor_status": "published",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "function_typed_as_object_review": [],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa_dec16solo_20261216/sources/func_801E257C_6513CC",
+    "intake_origin": "Night-w2u1 two attempts including compile failures. Other references were reciprocal peer screens and/or dispatch table data. Hypothesis: new matched Japanese source applies after exact relocation-site translation to this USA owner.",
+    "integration_note": "Keep active owner group together. Recheck all siblings, aliases, symbol metadata, padding and data owners on integration; not G2.",
+    "key": "usa:6513CC",
+    "lane": "dec16-solo",
+    "ld_sha256": "265556cb0b2c984a9c0d445275e97e264526dd0a3c91f0f06927a7c5a6bb9985",
+    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "lifetime_attempts": 3,
+    "lifetime_variants": 2,
+    "linked_sha256": "fbdd435a62cb67936afcc27f03416c24ae5a963e21bccd0dd6478e6c48059958",
+    "name": "func_801E257C_6513CC",
+    "named_text_relocs": [
+      [
+        72,
+        5,
+        "D_801EF438_65E288"
+      ],
+      [
+        76,
+        6,
+        "D_801EF438_65E288"
+      ]
+    ],
+    "negative_changed_word_offset": 32,
+    "negative_first_byte": 35,
+    "negative_linked_sha256": "af554259c415ff91550adc04c8b0ec1d8e22d2f64581a70467899ea6260ad9f0",
+    "negative_raw_sha256": "4bf8818ad6de84776668e8a5cf425882767235bced9c2f48893b37536b6dd585",
+    "negative_reason": "Change alternate step 24,000 to 24,001.",
+    "negative_rejected": true,
+    "negative_sha256": "9502a348304e5652da64528bfe58f7439203035a9dde03fc6affc33a8e90811e",
+    "negative_source": "sources/func_801E257C_6513CC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "object_typed_as_function_review": [],
+    "ordinary_total_budget": 6,
+    "original_bytes": 392,
+    "owner": "63A2B0.s",
+    "owner_min": 6529712,
+    "owner_offset": 94492,
+    "owner_start": 6529712,
+    "predecessor_elf_sha256": "4081b3ef022bdddb4e7d1f0ef0fb8430c08b0fd47157bfb1229e4aa8b7c114f7",
+    "primary": true,
+    "prior_attempts": 2,
+    "prior_events": [
+      {
+        "digest": "41d13f2ae697be648ef6cd23b1a1fbe236219e9069611921718d93913d6f9d60",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior NO_MATCH",
+        "possible_control": false,
+        "score_vector": [
+          17.085,
+          100,
+          4
+        ]
+      },
+      {
+        "digest": "44b34cee8bfe61274b640c63e2239cf1cb456f59e414231af2757924a56a5514",
+        "event": "sweeps/night-w2u1/night-w2u1-source.zip!attempts.json",
+        "label": "prior compile failure",
+        "possible_control": false,
+        "score_vector": null
+      }
+    ],
+    "prior_to_sweep": 2,
+    "quirk_ledger_entry_ids": [],
+    "raw_hash": "64cb3e872f1e1b938a89b58237e8478142f2504cf19145ea6b31891c0a9c77af",
+    "raw_sha256": "64cb3e872f1e1b938a89b58237e8478142f2504cf19145ea6b31891c0a9c77af",
+    "region": "usa",
+    "relocation_count": 2,
+    "relocs": 2,
+    "rom_offset": 6624204,
+    "section": ".text",
+    "simple": true,
+    "sites": "b31e38c0edc259fc293eb2bdd5c5d095782cfee529513c94876d431c027fb571",
+    "source": "sources/func_801E257C_6513CC/candidate.c",
+    "source_available": true,
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "82437fd08342fb80ce61886f00f346d7fa010ef94b3d42f2cf96ebb2d1ac1a45",
+    "status": "RESEARCH_ONLY",
+    "stock_asm_sha256": "e2ee04d607cfdc10fb9ca95e6f1c4249f2c51748ba29de89608faf4c8a822c9d",
+    "stock_elf_sha256": "83eda0f1df831d997f9e505c92a8a7fdb55728d3ad28b30d224f5e1ae975a038",
+    "stock_tu_sha256": "3e586d45f06b584a7da9ac33dddcd7aced700ac6c1205fc5fa1db1ea00599914",
+    "sweep_attempts": 1,
+    "trial_comparison": {
+      "first_mismatch": null,
+      "first_reloc_delta": null,
+      "generated_size": 392,
+      "mismatched_words": 0,
+      "relocation_changes": 0
+    },
+    "unreferenced_undefined_review": [],
+    "vma": 2149459324
+  }
+]
