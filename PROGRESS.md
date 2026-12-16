@@ -1,5 +1,19 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 16 December 2026: Japan 725D68 and approved strict parent recovery (local draft)
+
+Staged 1 Japan-0 candidate / 628 original bytes against the Japan #413 parent
+unchanged in #414. Both independent pinned native builds reproduced the
+original expanded and retail ROMs and all 80,636 named and typed relocations;
+the two metadata/C negatives behaved as expected. The exact parent rebuild
+left the historical raw gate false (6,164 matching SHA-256 values and 2,251
+remaining differences). Its four-symbol zero-storage witness is explicitly
+selected in the new ordinary successor. Independent cold restores used the
+new 8,418-object selected-input archive with the ordinary linker. The prior
+archive and prior receipts remain immutable. No change to USA or to the
+publication result is claimed by this draft. See
+`decomp/research/jp725d68_20261216/README.md` for evidence and constraints.
+
 ## 16 December 2026: USA F0E4 mixed-owner verification
 
 Staged one USA match (332 original bytes). Independent exact expanded and

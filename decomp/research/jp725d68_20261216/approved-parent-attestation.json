@@ -1,0 +1,59 @@
+{
+  "all_candidate_gates_retained": true,
+  "cold_exact_outputs_receipt_sha256": "8bb9c7489f8533c9ebe82dc3b778276712d46f6240bb01a122abce9c295ad53b",
+  "cold_manifest_sha256": [
+    "bf30926f51d8ad0409ae140319883f52275c943f7bac9876089e89c561189067",
+    "69d182ea1f18aad5db59457e0073774c9502d7ee1be1a3451324435f717b8821"
+  ],
+  "controls": [
+    {
+      "missing_guard_elf_sha256": "5127b120893295663e57dd62e154816b1d52d6e4de20077109a011a80badd2e1",
+      "missing_historical_func_caught_raw_offset": 95471116,
+      "missing_historical_func_elf_sha256": "08e19cd725346840a518ecb59f4c48b07f453e8b624cc5b3e0bd6a37ac38871c",
+      "no_guest_byte_changes_in_either_metadata_control": true,
+      "omitted_guard_caught_raw_offset": 95362796,
+      "root": "A",
+      "wrong_size_rejected_without_write": true
+    },
+    {
+      "missing_guard_elf_sha256": "5127b120893295663e57dd62e154816b1d52d6e4de20077109a011a80badd2e1",
+      "missing_historical_func_caught_raw_offset": 95471116,
+      "missing_historical_func_elf_sha256": "08e19cd725346840a518ecb59f4c48b07f453e8b624cc5b3e0bd6a37ac38871c",
+      "no_guest_byte_changes_in_either_metadata_control": true,
+      "omitted_guard_caught_raw_offset": 95362796,
+      "root": "B",
+      "wrong_size_rejected_without_write": true
+    }
+  ],
+  "exact_parent_elf": "17da6237fae1c804b634978a511062c35eff6ef8d94e7365a6ac53d99b8a7525",
+  "extra_witness_guest_payload_bytes": 0,
+  "extra_witness_in_old_catalog": false,
+  "extra_witness_sha256": "12e2ca4332ee054745a68702a0d53d27eed0d240fd5e2acb271507751290e06d",
+  "historical_manifest_replaced": false,
+  "historical_raw_archive_exact": 6164,
+  "historical_raw_archive_gate_passed": false,
+  "historical_raw_archive_unmatched": 2251,
+  "historical_unmatched_list_sha256": "abcea3492db95396fdd6f8a723b358a1cdce222b5d822b586268d8d94c8ec1e4",
+  "live_source_commit": "3a583209ab152d9fca1f2e60f44ff37e6ae8067c",
+  "normalize_other_parents_permitted": false,
+  "official_historical_objects_sha256": "e03d42d0b6b47fa63d86b1d17dd077e6b000bd396737b7a21932ee72826847f8",
+  "preflight_documents_sha256": {
+    "decomp/COMPILER_QUIRKS.md": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "decomp/batches/registry.json": "7bd4e5e3eecff7347154aaf7301ae96969a8db60a265835d7ed9f6567b5b4f58",
+    "decomp/manifest.json": "bf8ad077bdb9dbdce06b9ef9373f3ca2b14caf138e4e71951f4ff4535e7e35ab",
+    "decomp/regions/japan_0.json": "ff6e71a3adb3fe0ce2b3aaf056b203a7bd100ab971315014e9907400fa78b774",
+    "decomp/results/combined.json": "1d10a75b9cad52d7669a840b192d916351d2a8a0783914aa62f826403961448a",
+    "decomp/results/inventory.json": "ded7813ffe7896bfad82aa328be7bbeafeafab6c795490fa8bd623a3e8031e18"
+  },
+  "private_pack_sha256": [
+    "0bea1385de2d299e662c47944944629dc638b227179d121a8a83a988c13da035",
+    "dd0db59288a7ec2fc7c0d438d3646ec0612c7d9a52167c2a0361e2fe218ee320"
+  ],
+  "scope": "ONE_TIME_JAPAN_413_EXACT_PARENT_ON_414",
+  "status": "APPROVED_EXACT_RECOVERED_PARENT_USED_ONCE",
+  "unchanged_linker_scripts": {
+    "mnsg.ld": "104fa3947bd5e0e59916b98d3d44bc16ca367ab87d054ef675286655034a81d7",
+    "undefined_funcs_auto.ld": "f6fbb2c24be262812a4a171cc406935629d35158ab573d0736c6176054d91658",
+    "undefined_syms_auto.ld": "13a09d5984096d9ca561f915239f5c15ad9c4430fa10272865fc05488a0943ac"
+  }
+}

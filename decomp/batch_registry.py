@@ -272,6 +272,9 @@ def validate_native_proof(
     fs = batch_rows(batch, region, root)
     from .research.jpwhole18_20261212 import adapter as jp18
     jp18.registration(batch, region, fs, proof, root)
+    from .research.jp725d68_20261216 import scope as jp725d68
+    if jp725d68.has_claim(batch, fs, proof):
+        jp725d68.validate(root, batch, region, fs, proof)
     if ("usa_f0e4_20261216" in (batch["id"], batch["namespace"])
             or batch["research_dir"] == "research/usa_f0e4_20261216"
             or any(f["name"] == "func_8000E4E4_F0E4" for f in fs)
