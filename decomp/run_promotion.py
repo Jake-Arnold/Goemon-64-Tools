@@ -178,6 +178,15 @@ def run_single_region_trial(
         from decomp.research.japan_dec15followup_w3_20261215 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work,
                            base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "japan_dec16targeted_20261216":
+        from decomp.research.japan_dec16targeted_20261216 import adapter
+        return adapter.run(region, checkout, pristine, manifest_path, work,
+                           base_commit, expected_prior_elf, uv, jobs)
+    if namespace == "usa_dec16targeted_20261216":
+        from decomp.paired_replay import Trial
+        from decomp.research.usa_dec16targeted_20261216 import scope
+        return Trial(scope, region, checkout, pristine, manifest_path, work,
+                     base_commit, expected_prior_elf, uv, jobs).prove()
     if namespace == "jptilehelper_20261215":
         from decomp.research.jptilehelper_20261215 import adapter
         return adapter.run(region, checkout, pristine, manifest_path, work,
