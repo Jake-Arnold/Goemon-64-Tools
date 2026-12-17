@@ -1,0 +1,68 @@
+{
+  "base_commit": "ff2bbf12444b04dbdca98ef6654aaddc619a1036",
+  "caller_source_revision": {
+    "linked_relocs": [
+      [
+        48,
+        4,
+        "func_80223BC0_5DF150"
+      ]
+    ],
+    "name": "func_80223E7C_5DF40C",
+    "new_count": 0,
+    "object_sha256": "6f55a482a54636e25fdca4192c251a4534dd0119c00104f4691f3b71cd938778",
+    "old_sha256": "5b241b7430da1a50fc0087ad9785de20e706db3677ba619108f0245fb47dab30",
+    "typed_sha256": "8e5374cc7aa52feff249940110859f5aef24367f4d6a68632486d09131537410"
+  },
+  "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+  "full": {
+    "all_other_globals_identical": true,
+    "allocated_sections": 1117,
+    "elf_sha256": "472ec2bec55ebf41594536c2e12397f6eb2708b2b9c0e6f4629668c1f82c1fdb",
+    "global_weak_marker_loss": [
+      "func_80223BC0_5DF150.NON_MATCHING"
+    ],
+    "inventory": {
+      "baseline_zero_sized_function_labels_ignored": 0,
+      "candidate_zero_sized_function_labels_ignored": 0,
+      "current_unmarked_entries": 6200,
+      "extra_positive_alias_entries": 0,
+      "function_entry_identity_sha256": "9eaf3e7abf903df6256cdfe306330e99daf3f827c5ae828ebcb0ac549811f43e",
+      "identified_function_entries": 7376,
+      "newly_matching_c": 1,
+      "remaining_assembly_entries": 1176,
+      "size_annotation_differences": [],
+      "upstream_unmarked_entries": 6199
+    },
+    "named_relocations": 80636,
+    "named_relocations_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+    "positive_functions": 7376,
+    "programs": 1110,
+    "sqrtf_absent": true,
+    "stable_globals": 26393,
+    "stable_globals_sha256": "469c6b20895e7c86045486a7baa1592b78d6a2ad662086e1ffe3d11a9ab6e56a",
+    "typed_relocation_sha256": "af69674c7ead16f14c2409a9b00ec81fff5eb69a0b08efca557f8e68051af17a",
+    "typed_relocations": 80636,
+    "unresolved_symbols": []
+  },
+  "negative": {
+    "elf_sha256": "340b97d7beaeea47f7fff108e6d0939e0859c31fe11b706de38ec9eb75e89257",
+    "first_byte": 115,
+    "text_offsets": [
+      115
+    ]
+  },
+  "new_functions": 1,
+  "original_bytes": 700,
+  "predecessor": "56175de1e30bea3044a150c07dd0dde6bc21a87e2f8a95bd7a707417f2b3cd63",
+  "retail_sha256": "a1d288fa352ef185e0499a63b64dfc937c460da15a10456f180ee71298277413",
+  "source_backup": "383de0caf94d02dc37de2a35b625b1097198eb6129031c310d98dc66bd2f5e7c",
+  "status": "LOCAL_STRICT_PAIR_NOT_CANONICALLY_ADMITTED",
+  "successor": {
+    "ld_sha256": "64055ff6e0bfe2f4611e42dd70cc2033d8fcae64af54c6f3dddaf30d1b23aeca",
+    "objects": 8419,
+    "objects_sha256": "642d949b0ae5f424a631ec98bad42919d144bc1ac40b8fa5f503557e6e063cc7",
+    "selectors": 8792
+  },
+  "target": "func_80223BC0_5DF150"
+}

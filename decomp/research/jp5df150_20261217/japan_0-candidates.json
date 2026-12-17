@@ -1,0 +1,121 @@
+[
+  {
+    "code_sha256": "f79a39d02c92c0ce9e8084bf2a99f605b763b76c267063f72317e649ffaf8e03",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_8021EE50_5DA320",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/jp5df150_20261217/sources/func_80223BC0_5DF150",
+    "name": "func_80223BC0_5DF150",
+    "named_text_relocs": [
+      [
+        136,
+        4,
+        "func_80003D40_4940"
+      ],
+      [
+        148,
+        4,
+        "func_80003DD0_49D0"
+      ],
+      [
+        188,
+        4,
+        "func_80003D40_4940"
+      ],
+      [
+        200,
+        4,
+        "func_80003DD0_49D0"
+      ],
+      [
+        212,
+        4,
+        "func_80003DD0_49D0"
+      ],
+      [
+        224,
+        4,
+        "func_80003DD0_49D0"
+      ],
+      [
+        236,
+        4,
+        "func_80003D40_4940"
+      ],
+      [
+        304,
+        4,
+        "func_80003DD0_49D0"
+      ],
+      [
+        316,
+        4,
+        "func_80003D40_4940"
+      ],
+      [
+        328,
+        4,
+        "func_80003DD0_49D0"
+      ],
+      [
+        340,
+        4,
+        "func_80003D40_4940"
+      ],
+      [
+        352,
+        4,
+        "func_80003D40_4940"
+      ],
+      [
+        456,
+        4,
+        "func_8021FB40_5DB0D0"
+      ],
+      [
+        492,
+        4,
+        "func_8021FB40_5DB0D0"
+      ],
+      [
+        616,
+        4,
+        "func_8021FB40_5DB0D0"
+      ]
+    ],
+    "negative_sha256": "ceb146593252ba201d8115e854345f7058a652bded2e6700a6035a5ecf075872",
+    "negative_source": "sources/func_80223BC0_5DF150/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 700,
+    "owner": "build/japan_0/asm/japan_0/asw1kc_048_tail.s.o",
+    "region": "japan_0",
+    "relocation_count": 15,
+    "rom_offset": 6156624,
+    "source": "sources/func_80223BC0_5DF150/candidate.c",
+    "source_sha256": "e3d3b2e0eb4c3e0f21f2cfb56a1a3204626cab0b961937885e0eaa297121e3cd",
+    "vma": 2149727168
+  }
+]

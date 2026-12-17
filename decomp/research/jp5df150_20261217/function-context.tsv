@@ -1,0 +1,2 @@
+region	address	bytes	confidence	observed
+japan_0	5DF150	700	confirmed code behavior; gameplay role inferred	Transforms a target-point delta into local coordinates using current orientation. Updates two wrapped 10-bit angle fields: immediate correction in one mode or a supplied step in the other. Likely points an object toward a target; specific gameplay role is not confirmed. USA counterpart 5DA320.
