@@ -1,0 +1,61 @@
+[
+  {
+    "code_sha256": "4b6cbdeb19e4814a5a0c7f1bedc4c8446f0bd4c677365af60ec3b927394d8579",
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+    "counterpart": "func_800081AC_8DAC",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/jp8c5c_20261217/sources/func_8000805C_8C5C",
+    "name": "func_8000805C_8C5C",
+    "named_text_relocs": [
+      [
+        52,
+        5,
+        "D_8005B930_5C530"
+      ],
+      [
+        112,
+        6,
+        "D_8005B930_5C530"
+      ],
+      [
+        148,
+        4,
+        "func_80007870_8470"
+      ]
+    ],
+    "negative_sha256": "c72ce624eebb4270bc50e103bed90923e25c52b72a38ea21f73558ae730666a8",
+    "negative_source": "sources/func_8000805C_8C5C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 172,
+    "owner": "build/japan_0/asm/japan_0/stock146_047_000.s.o",
+    "region": "japan_0",
+    "relocation_count": 3,
+    "rom_offset": 35932,
+    "source": "sources/func_8000805C_8C5C/candidate.c",
+    "source_sha256": "92a869a507ea22e1a3fc432545b0ee97ce28b2da27a21fca832dc726d7007f97",
+    "vma": 2147516508
+  }
+]

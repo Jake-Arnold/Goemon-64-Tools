@@ -1,0 +1,13 @@
+{
+  "archive_sha256": "87c0e1e97b84f6e7ba03306750ba0bd3b66315041f3c11dc879ca90d8f92d6f1",
+  "elf": "62a624048067b09de37f5bb8b5ac46d89523a709a95df9781c81e135dc1e1095",
+  "encrypted": true,
+  "expanded": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+  "files": 8439,
+  "pair_sha256": "ddeec1565a83ef3e11b0221b09af714407af1b1cc731dba826837fcb5a1a0238",
+  "private_mirror_ciphertext_sha256": "053239f27e43bad0ce3d4834ee319d421eba52dfd8246d5a12335745fd5f004b",
+  "retail": "a1d288fa352ef185e0499a63b64dfc937c460da15a10456f180ee71298277413",
+  "selected": 8419,
+  "source": "92a869a507ea22e1a3fc432545b0ee97ce28b2da27a21fca832dc726d7007f97",
+  "standalone": true
+}

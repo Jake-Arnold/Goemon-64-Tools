@@ -1,5 +1,7 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+17 Dec 2026: Japan-0 8C5C is verified locally against #418; keep #418 as the published baseline until merge and archive verification. USA hold batches are unchanged.
+
 17 Dec 2026: Japan-0 5DF150 candidate has paired original-ROM and scoped caller-source proof; build inputs restored twice. Keep #417 as the published baseline until hosted CI, merge and verified publication. The other three sqrt.s holds are unchanged.
 
 ## 16 December 2026: Japan-0 5E029C and 5E64A4 (local verification)

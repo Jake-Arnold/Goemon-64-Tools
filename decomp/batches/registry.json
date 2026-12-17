@@ -16059,6 +16059,27 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "jp8c5c_20261217",
+      "namespace": "jp8c5c_20261217",
+      "base_commit": "de32ea34cf62c1d361132b725a940db4562151a0",
+      "research_dir": "research/jp8c5c_20261217",
+      "japan_0": {
+        "added": 1,
+        "bytes": 172,
+        "manifest_sha256": "5b0f3ec1b25e792d390992407ec8482027c4c0ed9999a8a98615ae7a4d71eb8c",
+        "prior_elf_sha256": "472ec2bec55ebf41594536c2e12397f6eb2708b2b9c0e6f4629668c1f82c1fdb",
+        "elf_sha256": "62a624048067b09de37f5bb8b5ac46d89523a709a95df9781c81e135dc1e1095",
+        "proof": "results/japan_0_jp8c5c_20261217_g2_20261217.json",
+        "inventory": "results/japan_0_jp8c5c_20261217_inventory_20261217.json",
+        "proof_sha256": "6d769b2c5f56e8a0b55b80f4fd46f7f75747cd12d26188b60575f4cf23f3e1ec",
+        "guarded_abs": [],
+        "backup_restore_receipt_sha256": "340577bc289a341c2eb96680adfd7a8da74491787bb8b41cb1c606c0779248d1",
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
     }
   ],
   "frozen_usa_before_registry": {

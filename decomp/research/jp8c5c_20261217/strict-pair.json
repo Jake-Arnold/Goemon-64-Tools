@@ -1,0 +1,51 @@
+{
+  "archive": "541329683f77164727772af969cbbf6a2d35976c22b44ab9a822fbcd4ca89cf5",
+  "expanded": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+  "full": {
+    "all_other_globals_identical": true,
+    "allocated_sections": 1117,
+    "elf_sha256": "62a624048067b09de37f5bb8b5ac46d89523a709a95df9781c81e135dc1e1095",
+    "global_weak_marker_loss": [
+      "func_8000805C_8C5C.NON_MATCHING"
+    ],
+    "inventory": {
+      "baseline_zero_sized_function_labels_ignored": 0,
+      "candidate_zero_sized_function_labels_ignored": 0,
+      "current_unmarked_entries": 6201,
+      "extra_positive_alias_entries": 0,
+      "function_entry_identity_sha256": "9eaf3e7abf903df6256cdfe306330e99daf3f827c5ae828ebcb0ac549811f43e",
+      "identified_function_entries": 7376,
+      "newly_matching_c": 1,
+      "remaining_assembly_entries": 1175,
+      "size_annotation_differences": [],
+      "upstream_unmarked_entries": 6200
+    },
+    "named_relocations": 80636,
+    "named_relocations_sha256": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766",
+    "positive_functions": 7376,
+    "programs": 1110,
+    "sqrtf_absent": true,
+    "stable_globals": 26393,
+    "stable_globals_sha256": "469c6b20895e7c86045486a7baa1592b78d6a2ad662086e1ffe3d11a9ab6e56a",
+    "typed_relocation_sha256": "af69674c7ead16f14c2409a9b00ec81fff5eb69a0b08efca557f8e68051af17a",
+    "typed_relocations": 80636,
+    "unresolved_symbols": []
+  },
+  "negative": {
+    "differences": [
+      11
+    ],
+    "elf": "dd8fc96fbfeef40d91a67ae86542ed7e33a0689775e0e31c04ccad6b3200f3c8",
+    "expanded": "b6397874969cbb385b251d3154482986e6a3b328057753e917ba94e7f93e1b97",
+    "retail": "595fa0dc7894f96966f0d8e611cd4698fcca576c9e4c24f791c91ab912ea6227"
+  },
+  "parent": "472ec2bec55ebf41594536c2e12397f6eb2708b2b9c0e6f4629668c1f82c1fdb",
+  "retail": "a1d288fa352ef185e0499a63b64dfc937c460da15a10456f180ee71298277413",
+  "scope": "func_8000805C_8C5C",
+  "successor": {
+    "ld_sha256": "3fff735ffd378a029807da25cbb2ee4c64e07fddbd7454c23f87320e8998875a",
+    "objects": 8419,
+    "objects_sha256": "1916ce5ba4101ad27f6ba2c36b0693c0e4c18eb6425b61144241a9139258f936",
+    "selectors": 8792
+  }
+}
