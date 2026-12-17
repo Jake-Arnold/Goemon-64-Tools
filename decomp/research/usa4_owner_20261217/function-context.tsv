@@ -1,0 +1,5 @@
+Function	Bytes	Confirmed behavior	Inferred role	Japan counterpart (published)
+6716A8	628	Submits 11 fixed-offset records to 112F0 relative to caller-provided x/y; selects dimensions, data words and source offsets.	Likely composed frame/panel artwork; game mode and screen unverified.	676388
+67191C	472	Submits 8 fixed-offset records to 112F0 relative to caller-provided x/y; selects dimensions, data words and source offsets.	Likely composed frame/panel artwork; game mode and screen unverified.	6765FC
+671AF4	688	Submits 12 fixed-offset records to 112F0 relative to caller-provided x/y; selects dimensions, data words and source offsets.	Likely composed frame/panel artwork; game mode and screen unverified.	6767D4
+671DA4	568	Submits 10 fixed-offset records to 112F0 relative to caller-provided x/y; selects dimensions, data words and source offsets.	Likely composed frame/panel artwork; game mode and screen unverified.	676A84

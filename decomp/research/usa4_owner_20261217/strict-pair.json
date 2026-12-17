@@ -1,0 +1,172 @@
+{
+  "c_ids_after": 6025,
+  "c_ids_before": 6021,
+  "compiled_source": "e61130eba9aa1711b9302cd278c7fbe63eb340cfe67aa1e612c73f967280f2d7",
+  "controls": {
+    "6716A8": {
+      "expanded_sha256": "efffdc88b63a0c2bf783148959bf7f2f2bb3ac664303c5d0f03ca9e6d98a877a",
+      "first_owner_diff": 59,
+      "link": {
+        "annotated_elf_sha256": "a32078291e15b9ccd5b1d0573888abcaba1ea1231f6908117508cb30397df502",
+        "inherited_count": 12,
+        "unannotated_elf_sha256": "c0e7d34024cee6d13affb59fd6db29963744b27b48fe3c84f193345601d7f2c1"
+      }
+    },
+    "67191C": {
+      "expanded_sha256": "9b3670bef11cb745064682361a0dd9c3a8eea679fc703675a4131155826476ab",
+      "first_owner_diff": 659,
+      "link": {
+        "annotated_elf_sha256": "8d3dab85108c4ce9fd087e50cb4a66f2fe73591f298ed79e44cd81558d58aff8",
+        "inherited_count": 12,
+        "unannotated_elf_sha256": "be2c4de2ab6ed89439a90cd329395bd5a4d0ed17b2357c0a0e3497eaf27ca846"
+      }
+    },
+    "671AF4": {
+      "expanded_sha256": "c40d56b77fd014e805740415628f3b3a6d9baaf28ce88e83e7b413ffdf0ef4db",
+      "first_owner_diff": 1131,
+      "link": {
+        "annotated_elf_sha256": "8838db704c63ef062ebc9427bde4354ad9c9c34e2e4c24ff316eed1a1adbbd1c",
+        "inherited_count": 12,
+        "unannotated_elf_sha256": "57b068031de8846057ca5e5271975570042ed9eef13bae303db4e31bd3adcaf9"
+      }
+    },
+    "671DA4": {
+      "expanded_sha256": "29e5253fc0f02b93dd4b02253dd45023d2163b85bca75e4f05add721ad2f7b86",
+      "first_owner_diff": 1871,
+      "link": {
+        "annotated_elf_sha256": "f1bee0d255597f2598758b0bcd1fe05d621e919bf8291ad590ae73e5f5480812",
+        "inherited_count": 12,
+        "unannotated_elf_sha256": "39602fc1c5e4de35dbe7f6bdc8271a1391831d395337345521050f7a028b3bb6"
+      }
+    }
+  },
+  "elf": "1c21231a4b19c2f9aa98643fd39806dfe7a6ba858b5b816a29cedb779bfd1d0e",
+  "expanded": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+  "input_archive": "68124848d330f593ee3dffc51a5898d93858eaecffa144ac283e55c716486a36",
+  "input_manifest": "12a26aad8e86d45a86a4668b6c09d20b6ebfbbcabd630eb93ea512c7c5c21b77",
+  "link": {
+    "annotated_elf_sha256": "1c21231a4b19c2f9aa98643fd39806dfe7a6ba858b5b816a29cedb779bfd1d0e",
+    "inherited_count": 12,
+    "unannotated_elf_sha256": "8bba9a350a9ec29bb9798fe6f5d29b4821f323fde057823a1eeea134905974b6"
+  },
+  "markers": [
+    "func_802126F8_6716A8",
+    "func_8021296C_67191C",
+    "func_80212B44_671AF4",
+    "func_80212DF4_671DA4"
+  ],
+  "named": 82106,
+  "named_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+  "object": {
+    "compiler_section_bytes": 2368,
+    "original_text_bytes": 2356,
+    "trimmed_object_sha256": "fd304e865dcad263aaf056feaf08fa238bfbde937fd38e2832612027a637954f",
+    "zero_padding_removed": 12
+  },
+  "objects": "e1a0fdd9fddef3c5b03a95b633049ec048501e7274a8cd4a08b0025e6c062fe7",
+  "original": "2ea6f102b573c9e7b67ec46a95a6328ed5be2ba4339b8f3705fc69c5df187528",
+  "parent": {
+    "annotated_elf_sha256": "2ea6f102b573c9e7b67ec46a95a6328ed5be2ba4339b8f3705fc69c5df187528",
+    "inherited_count": 12,
+    "unannotated_elf_sha256": "c0e8e0d6f91136e91a4121544be2ac0447f3f42f422417faf82e1d20723a83ce"
+  },
+  "retail": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80",
+  "source_kit": "d0069518128f100c6fb3801877c95cd6465edd5133d2184925cbf8b979702b36",
+  "strict_prelink_native251_normalizations": {
+    "6716A8": {
+      "after": "a3bb60e51e9c5dc7e4212c5eb0a0d031c2f315e9f1b54bf667f5721815b34205",
+      "before": "61bef2661384dccac0449d630b83613e1e348ac92e61e08d5a349c6a99dcd3bd",
+      "byte_positions": [
+        128,
+        144,
+        160,
+        176,
+        208,
+        224,
+        272,
+        288
+      ],
+      "data_sites": 70,
+      "exact_code_bytes": 2356,
+      "first_control_difference": 59,
+      "relocations": 111,
+      "source": "d30864716f709b0b5d9ed62de9bc3738c9984c2bfa2fbb3fca42a02b636bdd6a"
+    },
+    "67191C": {
+      "after": "2e060acdafe54e8a4912aac54c5a366b0703e96aee01d808e751fb6e649fb494",
+      "before": "7ba8f041a82f29c7247b6f6b53b160b5895c68a061384648b992d99644d1f86f",
+      "byte_positions": [
+        128,
+        144,
+        160,
+        176,
+        208,
+        224,
+        272,
+        288
+      ],
+      "data_sites": 70,
+      "exact_code_bytes": 2356,
+      "first_control_difference": 659,
+      "relocations": 111,
+      "source": "1dec685e522a6fcc4811a73dd59c5f3d1ce8c296587132fc301fa467a21277e8"
+    },
+    "671AF4": {
+      "after": "71fb2a323fd2151658c32ef509014c73ad16388a23ab05b5251b553f91c0109a",
+      "before": "7f9137426d2179db3041302f3eb067ecd6a1938a696b7cbed484c2d7fdb5e811",
+      "byte_positions": [
+        128,
+        144,
+        160,
+        176,
+        208,
+        224,
+        272,
+        288
+      ],
+      "data_sites": 70,
+      "exact_code_bytes": 2356,
+      "first_control_difference": 1131,
+      "relocations": 111,
+      "source": "6dfc1a16f2595b2da898b02d8e243ee8efe04a8596495c453ab7f10b33d52b6b"
+    },
+    "671DA4": {
+      "after": "4515b053d22ec19fe347b3910dae2de7b465eac79118365608a1f4b8cd90fe6b",
+      "before": "059911c0fe1315370c77a66adbc99896a85a4b9e4214d0d64bc648df1c93895b",
+      "byte_positions": [
+        128,
+        144,
+        160,
+        176,
+        208,
+        224,
+        272,
+        288
+      ],
+      "data_sites": 70,
+      "exact_code_bytes": 2356,
+      "first_control_difference": 1871,
+      "relocations": 111,
+      "source": "0ac58e5961b5b4d097aabc9689a90b4811ca05ba8c8d4bcc8794920d00c30d5a"
+    },
+    "candidate": {
+      "after": "928678d5c3d30b67ce49cb8e5dfe85b4b336ff732c7b0efebcaeb023dd4e6cf9",
+      "before": "fd304e865dcad263aaf056feaf08fa238bfbde937fd38e2832612027a637954f",
+      "byte_positions": [
+        128,
+        144,
+        160,
+        176,
+        208,
+        224,
+        272,
+        288
+      ],
+      "data_sites": 70,
+      "exact_code_bytes": 2356,
+      "first_control_difference": null,
+      "relocations": 111,
+      "source": "e61130eba9aa1711b9302cd278c7fbe63eb340cfe67aa1e612c73f967280f2d7"
+    }
+  }
+}

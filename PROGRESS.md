@@ -1,5 +1,7 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+17 Dec 2026: USA quartet adds four verified native C matches (2,356 bytes), bringing USA to 6,012 matched functions. Japan is unchanged. Hosted CI and publication pending.
+
 17 Dec 2026: Japan-0 8C5C adds one verified 172-byte native C match, bringing Japan-0 to 6,201 matched functions (978,948 bytes). USA is unchanged. Independent original-ROM and private successor restore checks passed; hosted CI and publication pending.
 
 17 Dec 2026 local candidate: Japan-0 5DF150, 700 original bytes. Scoped source-only 5DF40C caller revision changes no installed bytes and adds no ownership. Two strict private full-ROM trials and two cold successor restores passed; hosted CI and publication pending.

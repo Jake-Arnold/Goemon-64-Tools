@@ -1,0 +1,21 @@
+{
+  "archive_sha256": "8d31bd9bb1a32d27ff071e9b9c121736093bf6c7d81ed2a3f9644224751f2321",
+  "ciphertext_sha256": "53966285acb4662b21befa74c653c2feeaad414e6659cec06bd019b7fa29c652",
+  "decrypted_selector_archive_sha256": "8d31bd9bb1a32d27ff071e9b9c121736093bf6c7d81ed2a3f9644224751f2321",
+  "elf": "1c21231a4b19c2f9aa98643fd39806dfe7a6ba858b5b816a29cedb779bfd1d0e",
+  "encrypted_owner_only": true,
+  "expanded": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+  "files": 14799,
+  "fresh_restore_receipt_sha256": "c8972c7b96fc1386bec071aa59f6b4a182de436ebdee111a21403ce7d7f4493a",
+  "original_stock_annotation_reference_only": true,
+  "pair_sha256": "f788d9802920cbcfdf1990bd05cdbc9ddecff1688c94fbfdb343ece13b31bb4d",
+  "raw_rom_or_linked_elf_in_archive": false,
+  "retail": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80",
+  "standalone": true,
+  "successor": {
+    "ld_sha256": "8c2b4a62e3b195423578e2aaf17e9b3bb7ca8aa72eb52ffbb34289520e3bbee9",
+    "objects": 7399,
+    "objects_sha256": "d56bfdf7e957e8f6cdb9272abd5ece34a72b73709cb091b61e1304b1d03e004d",
+    "selectors": 8105
+  }
+}
