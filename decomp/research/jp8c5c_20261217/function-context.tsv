@@ -1,0 +1,2 @@
+Region	Function	Bytes	Confirmed behaviour	Inferred role	Confidence	Counterpart
+Japan-0	func_8000805C_8C5C	172	Code FE clears 16 halfwords; FF is a no-op; otherwise splits the code into nibbles and selects a banked entry passed to 8470.	Likely dispatches an indexed 16-halfword data block; its higher-level use is not established here.	Confirmed code behaviour; gameplay role inferred	USA 8DAC (published)
