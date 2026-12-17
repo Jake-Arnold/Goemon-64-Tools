@@ -1,0 +1,3 @@
+# USA shared owner: four native C matches
+
+2,356 bytes in four adjacent functions from one exactly covered owner. Two independent whole-ROM trials matched both original USA images and rejected four independently compiled negatives each. Historical inherited annotations are unchanged. The target-specific eight-symbol correction is restricted to undefined symbol type bytes in the pre-link relocatable input using the existing native251 routine and exact static pins; no candidate-specific post-link ELF edits. All selected inputs round-tripped in a fresh restore. The Japan counterparts were already canonical. Run the scoped shared-owner replay, not the generic one-function-per-object compile path. See function-context.tsv for confirmed behavior versus inference.

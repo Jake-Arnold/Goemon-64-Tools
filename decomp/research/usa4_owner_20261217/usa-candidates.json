@@ -1,0 +1,733 @@
+[
+  {
+    "code_sha256": "864ee4e04b5b5b432c08fc14733c0f71cc34b1d2f2534b2be60e1b4637ec4c05",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "func_80217518_676388",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa4_owner_20261217/owner",
+    "name": "func_802126F8_6716A8",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_80217F3C_676EEC"
+      ],
+      [
+        8,
+        6,
+        "D_80217F3C_676EEC"
+      ],
+      [
+        60,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        68,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        72,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        112,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        120,
+        5,
+        "D_80217F3C_676EEC"
+      ],
+      [
+        124,
+        6,
+        "D_80217F3C_676EEC"
+      ],
+      [
+        168,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        176,
+        5,
+        "D_80217F48_676EF8"
+      ],
+      [
+        180,
+        6,
+        "D_80217F48_676EF8"
+      ],
+      [
+        224,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        232,
+        5,
+        "D_80217F48_676EF8"
+      ],
+      [
+        236,
+        6,
+        "D_80217F48_676EF8"
+      ],
+      [
+        276,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        284,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        288,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        332,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        340,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        344,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        388,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        396,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        400,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        436,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        444,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        448,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        484,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        492,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        496,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        540,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        548,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        552,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        596,
+        4,
+        "func_800106F0_112F0"
+      ]
+    ],
+    "negative_sha256": "d30864716f709b0b5d9ed62de9bc3738c9984c2bfa2fbb3fca42a02b636bdd6a",
+    "negative_source": "controls/6716A8/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 628,
+    "owner": "build/usa/asm/usa/cloud_sweep_20261213_089_000.s.o",
+    "region": "usa",
+    "relocation_count": 33,
+    "rom_offset": 6756008,
+    "source": "owner/candidate.c",
+    "source_sha256": "e61130eba9aa1711b9302cd278c7fbe63eb340cfe67aa1e612c73f967280f2d7",
+    "vma": 2149656312
+  },
+  {
+    "code_sha256": "fb2d8ad85589f70033822efe88cc1e39a87a9d045c87706bd71ea7e3a85213c8",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "func_8021778C_6765FC",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa4_owner_20261217/owner",
+    "name": "func_8021296C_67191C",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        8,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        64,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        72,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        76,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        120,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        128,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        132,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        172,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        180,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        184,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        220,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        228,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        232,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        280,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        288,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        292,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        336,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        344,
+        5,
+        "D_80217F30_676EE0"
+      ],
+      [
+        348,
+        6,
+        "D_80217F30_676EE0"
+      ],
+      [
+        388,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        396,
+        5,
+        "D_80217F20_676ED0"
+      ],
+      [
+        400,
+        6,
+        "D_80217F20_676ED0"
+      ],
+      [
+        440,
+        4,
+        "func_800106F0_112F0"
+      ]
+    ],
+    "negative_sha256": "1dec685e522a6fcc4811a73dd59c5f3d1ce8c296587132fc301fa467a21277e8",
+    "negative_source": "controls/67191C/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 472,
+    "owner": "build/usa/asm/usa/cloud_sweep_20261213_089_000.s.o",
+    "region": "usa",
+    "relocation_count": 24,
+    "rom_offset": 6756636,
+    "source": "owner/candidate.c",
+    "source_sha256": "e61130eba9aa1711b9302cd278c7fbe63eb340cfe67aa1e612c73f967280f2d7",
+    "vma": 2149656940
+  },
+  {
+    "code_sha256": "665f1f8b73204d62d785b105bbacb5a92b25eab53442b7ba44e8c238faab9b26",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "func_80217964_6767D4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa4_owner_20261217/owner",
+    "name": "func_80212B44_671AF4",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        8,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        64,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        72,
+        5,
+        "D_80217F48_676EF8"
+      ],
+      [
+        76,
+        6,
+        "D_80217F48_676EF8"
+      ],
+      [
+        120,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        128,
+        5,
+        "D_80217F48_676EF8"
+      ],
+      [
+        132,
+        6,
+        "D_80217F48_676EF8"
+      ],
+      [
+        176,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        184,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        188,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        232,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        240,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        244,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        284,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        292,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        296,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        332,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        340,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        344,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        392,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        400,
+        5,
+        "D_80217F48_676EF8"
+      ],
+      [
+        404,
+        6,
+        "D_80217F48_676EF8"
+      ],
+      [
+        444,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        452,
+        5,
+        "D_80217F48_676EF8"
+      ],
+      [
+        456,
+        6,
+        "D_80217F48_676EF8"
+      ],
+      [
+        492,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        500,
+        5,
+        "D_80217F44_676EF4"
+      ],
+      [
+        504,
+        6,
+        "D_80217F44_676EF4"
+      ],
+      [
+        548,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        556,
+        5,
+        "D_80217F30_676EE0"
+      ],
+      [
+        560,
+        6,
+        "D_80217F30_676EE0"
+      ],
+      [
+        600,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        608,
+        5,
+        "D_80217F20_676ED0"
+      ],
+      [
+        612,
+        6,
+        "D_80217F20_676ED0"
+      ],
+      [
+        656,
+        4,
+        "func_800106F0_112F0"
+      ]
+    ],
+    "negative_sha256": "6dfc1a16f2595b2da898b02d8e243ee8efe04a8596495c453ab7f10b33d52b6b",
+    "negative_source": "controls/671AF4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 688,
+    "owner": "build/usa/asm/usa/cloud_sweep_20261213_089_000.s.o",
+    "region": "usa",
+    "relocation_count": 36,
+    "rom_offset": 6757108,
+    "source": "owner/candidate.c",
+    "source_sha256": "e61130eba9aa1711b9302cd278c7fbe63eb340cfe67aa1e612c73f967280f2d7",
+    "vma": 2149657412
+  },
+  {
+    "code_sha256": "a36a503411d4d370917986e687696080318c22c10cd46218449e4ff80135d78f",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "func_80217C14_676A84",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/usa4_owner_20261217/owner",
+    "name": "func_80212DF4_671DA4",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "D_80217F34_676EE4"
+      ],
+      [
+        12,
+        6,
+        "D_80217F34_676EE4"
+      ],
+      [
+        84,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        92,
+        5,
+        "D_80217F38_676EE8"
+      ],
+      [
+        96,
+        6,
+        "D_80217F38_676EE8"
+      ],
+      [
+        132,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        176,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        228,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        280,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        332,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        384,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        432,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        440,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        444,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        484,
+        4,
+        "func_800106F0_112F0"
+      ],
+      [
+        492,
+        5,
+        "D_80217F40_676EF0"
+      ],
+      [
+        496,
+        6,
+        "D_80217F40_676EF0"
+      ],
+      [
+        532,
+        4,
+        "func_800106F0_112F0"
+      ]
+    ],
+    "negative_sha256": "0ac58e5961b5b4d097aabc9689a90b4811ca05ba8c8d4bcc8794920d00c30d5a",
+    "negative_source": "controls/671DA4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 568,
+    "owner": "build/usa/asm/usa/cloud_sweep_20261213_089_000.s.o",
+    "region": "usa",
+    "relocation_count": 18,
+    "rom_offset": 6757796,
+    "source": "owner/candidate.c",
+    "source_sha256": "e61130eba9aa1711b9302cd278c7fbe63eb340cfe67aa1e612c73f967280f2d7",
+    "vma": 2149658100
+  }
+]
