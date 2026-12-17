@@ -275,6 +275,9 @@ def validate_native_proof(
     from .research.jp725d68_20261216 import scope as jp725d68
     if jp725d68.has_claim(batch, fs, proof):
         jp725d68.validate(root, batch, region, fs, proof)
+    from .research.jp5df150_20261217 import scope as jp5df150
+    if jp5df150.claimed(batch, fs, proof):
+        jp5df150.check(root, batch, region, fs, proof)
     from .research.usa_5dabac_20261216 import scope as us5dabac
     if us5dabac.has_claim(batch, fs, proof):
         us5dabac.validate(root, batch, region, fs, proof)

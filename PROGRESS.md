@@ -1,5 +1,7 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+17 Dec 2026 local candidate: Japan-0 5DF150, 700 original bytes. Scoped source-only 5DF40C caller revision changes no installed bytes and adds no ownership. Two strict private full-ROM trials and two cold successor restores passed; hosted CI and publication pending.
+
 ## 16 December 2026: Japan-0 square-root pair on #416 (local verification)
 
 Staged 5E029C and 5E64A4 (428 + 424 original bytes). Each emits native
