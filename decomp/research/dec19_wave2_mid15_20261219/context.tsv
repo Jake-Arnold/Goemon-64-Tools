@@ -1,0 +1,16 @@
+ROM offset	Bytes	Observed behavior	Gameplay context
+5AB9DC	232	Initializes object data, picks a table entry using the selector byte, and supplies three table coordinates.	Specific entity unknown
+5AC5BC	332	Scales a table-based three-dimensional offset, transforms it, and adds it to the object's position.	Specific entity unknown
+5B5264	284	Shifts two groups of five 16-bit state values and calls the next updater.	Specific state unknown
+5D0228	456	Builds and checks a save-data buffer by comparing its readback and returning the status.	Save-data path
+5DCD64	208	Runs a three-stage state sequence with a countdown and sets completion fields after a condition check.	Specific sequence unknown
+601098	224	Derives a vector from two horizontal components and an angle, using a vertical fallback before passing it to the orientation helpers.	Orientation helper; specific entity unknown
+605188	216	Computes a relative transform from two angles, initializes two counters, installs its follow-up callback, and triggers event 0x121.	Specific entity unknown
+606DE8	300	Initializes an object from a state-indexed position/parameter row and installs its follow-up callback.	Specific entity unknown
+6080D8	300	Updates three timers while a related object remains active and toggles follow-up behavior and event IDs.	Specific entity unknown
+609050	244	Chooses one of two reference objects, updates relative position and state, and installs its follow-up callback.	Specific entity unknown
+60ADC8	424	Computes an angle-based three-dimensional offset with variation, then dispatches one of two helper variants.	Specific effect unknown
+60E9F4	460	Transforms coordinates with mode-dependent horizontal and vertical clamps.	Specific transform consumer unknown
+60F154	516	Transforms coordinates with mode-dependent vertical clamps while increasing a horizontal offset over successive calls.	Specific transform consumer unknown
+615E58	468	Creates a child object, sets its render flags and counters, and applies a rotated offset to its position.	Specific entity unknown
+616260	260	Creates a related child and initializes its link to the parent, lifetime counter and render flags.	Specific entity unknown

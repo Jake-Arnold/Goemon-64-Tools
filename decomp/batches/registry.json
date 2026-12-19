@@ -16349,6 +16349,150 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "dec19_wave2_next_six_20261219",
+      "namespace": "dec19_wave2_next_six_20261219",
+      "research_dir": "research/dec19_wave2_next_six_20261219",
+      "base_commit": "9927e57387f1b2fdafc06f550f537c619669465c",
+      "usa": {
+        "added": 3,
+        "bytes": 1408,
+        "manifest_sha256": "dd14cbdd203698ed0a5451f90432b1ad990b6ec99d1aa001270e1c414a1c91b6",
+        "prior_elf_sha256": "4859ab86f2a5bf62c81956e6cc90432c09fe57225900a4036c32922b07314022",
+        "elf_sha256": "bdb95cc8ef93e8b4ad046dc1ee98236ac848fceecdd0d5db77bb72ade9c96060",
+        "proof": "results/usa_dec19_wave2_next_six_20261219_g2.json",
+        "inventory": "results/usa_dec19_wave2_next_six_20261219_inventory.json",
+        "guarded_abs": [
+          [
+            "build/usa/src/dec19_wave2_followup/func_802223B0_5DD880.c.o",
+            "D_8005B1A0"
+          ]
+        ],
+        "proof_sha256": "2ee29d2f14aa37f2c52429e7b70382cddec3bdce5c8289c62fd42533abcabdf6",
+        "cold_receipt_sha256": "080735158f051de906d98e86157ecb961847ff850f42b4ca9cda65cdefa54acb",
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      },
+      "japan_0": {
+        "added": 3,
+        "bytes": 748,
+        "manifest_sha256": "34e6359be065ab464066eaafa38ef1078cbe1209dc8fd505aed4bc4bc11d5523",
+        "prior_elf_sha256": "706b0f7bd0c51186a068e96d5008b7b8b86143f08db5c4fea1b7e58837c115f8",
+        "elf_sha256": "f857d8a8b341a3783ca1c6916ad981352d8d3f5df07cff9aa8c3bd280d5bdf65",
+        "proof": "results/japan_0_dec19_wave2_next_six_20261219_g2.json",
+        "inventory": "results/japan_0_dec19_wave2_next_six_20261219_inventory.json",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/dec19_jp_wave2_next/func_801DD9B0_608430.c.o",
+            "D_3B07C"
+          ],
+          [
+            "build/japan_0/src/dec19_jp_wave2_next/func_801F2D08_61D788.c.o",
+            "D_3ADE4"
+          ]
+        ],
+        "proof_sha256": "1b49e893830dc806bf5468066bea1e4ccfe29d8e286547b2cef0d5894f936c3e",
+        "cold_receipt_sha256": "8f5954af4f52da4c804d4197be1d7639bf138e00713c276a55e53e563ca8e0c4",
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
+    },
+    {
+      "id": "dec19_wave2_mid15_20261219",
+      "namespace": "dec19_wave2_mid15_20261219",
+      "research_dir": "research/dec19_wave2_mid15_20261219",
+      "base_commit": "9927e57387f1b2fdafc06f550f537c619669465c",
+      "usa": {
+        "added": 15,
+        "bytes": 4924,
+        "manifest_sha256": "a80983e1879c4e05a33956c942eb2fc59abef735c782080d42b7aa0e80ebe69d",
+        "prior_elf_sha256": "bdb95cc8ef93e8b4ad046dc1ee98236ac848fceecdd0d5db77bb72ade9c96060",
+        "elf_sha256": "e2ba7c47d2190b8ec64a2b61d85354adfe6b2b0632135fc2a628864a3735bd92",
+        "proof": "results/usa_dec19_wave2_mid15_20261219_g2.json",
+        "inventory": "results/usa_dec19_wave2_mid15_20261219_inventory.json",
+        "guarded_abs": [
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801EAA78_615E58.c.o",
+            "D_800F3B0"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801EAE80_616260.c.o",
+            "D_800F3B0"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801EFACC_5AB9DC.c.o",
+            "D_8020D220_5C9130"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F06AC_5AC5BC.c.o",
+            "D_8020D220_5C9130"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFEC"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFEE"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFF0"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFF2"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFF4"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFF6"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFF8"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFFA"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFFC"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_801F9354_5B5264.c.o",
+            "D_3AFFE"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_80214D58_5D0228.c.o",
+            "D_3B040"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_80214D58_5D0228.c.o",
+            "D_8015CC18_15D818"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_80221894_5DCD64.c.o",
+            "D_801C7798_1C8398"
+          ],
+          [
+            "build/usa/src/dec19_usa_mid_wave2_next/func_80221894_5DCD64.c.o",
+            "D_801C77D8_1C83D8"
+          ]
+        ],
+        "proof_sha256": "181e86bd2b3e46ef524bfbf4ef5e7f63aa81fb87f88351cebb4531ef98de3089",
+        "cold_receipt_sha256": "66e34ffd59c4e953e03d3e96b44c737025401d157937c1c5afd1a6a950a94bbe",
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {

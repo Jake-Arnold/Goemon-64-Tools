@@ -1,0 +1,7 @@
+region	rom_offset	size	description	confidence	counterpart
+japan_0	63FF70	184	Samples a surface/height, clamps the height difference and writes a quantized angle to an object field.	Confirmed operations; inferred surface/height meaning; gameplay role unknown.	USA donor (named in plan.json)
+japan_0	608430	328	Recognizes a timed sequence of input-bit transitions, then sets a completion flag.	Confirmed bit sequence/timers; gameplay role unknown.	USA 603670; already canonical.
+japan_0	61D788	236	Runs a timed state step; resets a countdown, or queues callbacks and sets a state flag when its branch conditions pass.	Confirmed branches, countdown and callback references; gameplay role unknown.	USA donor (named in plan.json)
+usa	5DD880	408	Transforms a three-component vector using two angles; a global flag chooses transform order.	Confirmed input/output operations; gameplay role unknown.	Japan 5E26B0 canonical.
+usa	6B2518	500	Spawns up to eight objects at evenly spaced angles around a supplied point; stops on allocation failure.	Confirmed loop and allocation behavior; gameplay role unknown.	Japan donor canonical.
+usa	6E8AB0	500	Decrements a timer, clamps values below ten, and selects scale adjustments from flags.	Confirmed arithmetic and branches; gameplay role unknown.	Japan donor canonical.
