@@ -9,6 +9,7 @@
   "base_commit": "560d5c56f1912c1af51c488476a22322a8283a83",
   "source_manifest_sha256": "30dced5efd8cef45dd70ddd3bbd0829dbb72ae5a5a6d103db4152ecfeea3cdb5",
   "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
   "prior_elf_sha256": "524d0e7e13d1ad6ff11c66de9ef487f5bad0c4fa2e73608f9f5660ee87ec2143",
   "candidate_elf_sha256": "706b0f7bd0c51186a068e96d5008b7b8b86143f08db5c4fea1b7e58837c115f8",
   "expanded_sha1": "6f8745fecc3a5e7d4918c7a73353eb0726116ded",
