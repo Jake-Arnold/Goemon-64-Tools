@@ -1,0 +1,39 @@
+[
+  {
+    "name": "func_801E0D24_60B7A4",
+    "region": "japan_0",
+    "rom_offset": 6338468,
+    "vma": 2149453092,
+    "original_bytes": 188,
+    "source": "japan_0/func_801E0D24_60B7A4/candidate.c",
+    "negative_source": "japan_0/func_801E0D24_60B7A4/negative.c",
+    "include_dir": "decomp/research/dec19_wave2_first_20261219/japan_0/func_801E0D24_60B7A4",
+    "source_sha256": "b478318369565feb2a5a588642b2c9a7362bf168e7f89ba5fe2f99487635f5df",
+    "negative_sha256": "6d730de14861718f9a3acb14accef34182251f75a85986449284cda0aca4f6bf",
+    "code_sha256": "ad9b759aa87cdb83a4035b552d55e00e7de8ee0dcb465ede18b780b7d7dfee6c",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING"
+  }
+]

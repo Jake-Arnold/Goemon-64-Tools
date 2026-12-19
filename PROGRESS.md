@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 19 December 2026: initial four from the second sweep
+
+Three USA and one Japan-0 standalone owners add 1,420 original code bytes.
+Two independent full links per region and fresh private Drive readbacks
+reproduced the original expanded and retail ROMs. Changed-C controls were
+rejected at their original sites; named relocations and linked globals were
+preserved. See [the four functions and observed behavior](decomp/research/dec19_wave2_first_20261219/README.md).
+The rest of the sweep is not included. Hosted CI and publication are separate gates.
+
 ## 19 December 2026: regional queue of 39 exact functions
 
 38 USA and one Japan-0 functions add 14,756 original instruction bytes. The regional File 22 pose helper interpolates translation, rotation and scale, builds a matrix, and submits display-list commands. The 300-byte existing callers retain their instructions and 44 named references after ABI declaration corrections. The specific animated entity remains unknown. See [per-function evidence and confidence](decomp/research/dec19_regional39_20261219/context-confidence.tsv).
