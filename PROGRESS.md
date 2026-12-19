@@ -1,3 +1,8 @@
+## 19 December 2026 — Goemon review proof bridge
+
+- Add an isolated GitHub Actions transport so verified Goemon review commits can carry a small proof delta through the GitHub connector. The owner pins a same-repository draft PR head; the job reconstructs only the checked projection using an ephemeral repository token and a head lease. No Toolkit runtime change, stable writes, or automatic merges.
+- Eight local tests and a byte-exact round trip of a 16 MB projection passed (19,226-byte packet). Hosted permissions and draft-to-ready CI handoff still require a live rehearsal. Keep the existing Decomp ROM-free and merge checks. See [the bridge runbook](.github/goemon-bridge/README.md).
+
 ## 6 December 2026 — v0.11.91 experimental native batch replay
 
 - Source-only toolkit candidate from authenticated `stable/toolkit@16356a1f98769a055fbd0a2dfa9d6c9ca9e0a6ea`, workflow archive 15926787487. CLI supports native v1.9 state/ROM identity guard, load-completion callback, initial read-only assertions, one fresh process/config per attempt, 600 core-frame samples, 256 cases, single-input sweeps, exact/all/any assertions, private per-case reports, bounded process timeout and provenance hashes. No new RAM fields or writes; existing GUI unchanged. No parallel/headless claims. Upstream 2.6.0 code confirms interrupt-driven asynchronous loads; no paused reload or unrecorded warm-up frame.
