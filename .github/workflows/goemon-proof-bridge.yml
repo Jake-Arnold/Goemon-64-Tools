@@ -2,6 +2,11 @@ name: Goemon proof hydration
 on:
   issue_comment:
     types: [created]
+  pull_request:
+    branches: [stable/toolkit]
+    paths:
+      - '.github/goemon-bridge/**'
+      - '.github/workflows/goemon-proof-bridge.yml'
 
 permissions: {}
 concurrency:
@@ -9,8 +14,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  verify:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Test bridge without write credentials
+        run: python3 -m unittest discover -s .github/goemon-bridge -v
   hydrate:
     if: >-
+      github.event_name == 'issue_comment' &&
       github.repository == 'Jake-Arnold/Goemon-64-Tools' &&
       github.ref == 'refs/heads/stable/toolkit' &&
       github.event.issue.pull_request &&
