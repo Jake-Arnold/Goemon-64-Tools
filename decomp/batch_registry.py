@@ -270,6 +270,9 @@ def validate_native_proof(
 ) -> dict:
     cfg = batch[region]
     fs = batch_rows(batch, region, root)
+    from .research.dec19_regional39_20261219 import scope as dec19
+    if dec19.claims(batch, fs, proof):
+        dec19.check(root, batch, region, fs, proof)
     from .research.jpwhole18_20261212 import adapter as jp18
     jp18.registration(batch, region, fs, proof, root)
     from .research.jp725d68_20261216 import scope as jp725d68
@@ -677,6 +680,10 @@ def audit_usa(root: Path, m: dict, p: dict, i: dict) -> dict:
 def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: Path, uv: str = "uv", jobs: int = 4) -> dict:
     need(__debug__, "assertions required")
     from .run_promotion import run_single_region_trial
+
+    if "dec19_regional39_20261219" in (batch["id"], batch["namespace"]):
+        from .research.dec19_regional39_20261219 import adapter
+        return adapter.run(batch, region, co, pristine, work, uv, jobs)
 
     bdir = ROOT / batch["research_dir"]
     manifest = bdir / f"{region}-candidates.json"

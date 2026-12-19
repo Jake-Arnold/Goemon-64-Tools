@@ -1,5 +1,12 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 19 December 2026: regional queue of 39 exact functions
+
+38 USA and one Japan-0 functions add 14,756 original instruction bytes. The regional File 22 pose helper interpolates translation, rotation and scale, builds a matrix, and submits display-list commands. The 300-byte existing callers retain their instructions and 44 named references after ABI declaration corrections. The specific animated entity remains unknown. See [per-function evidence and confidence](research/dec19_regional39_20261219/context-confidence.tsv).
+
+Two independent full builds per region and a fresh owner-only restore preserved both original ROM forms, complete allocated section and function identities, and the unchanged named/typed relocation graphs. The exact source archives and full ROM-free CI remain the publication gates. Keep the preceding recovery sets for rollback.
+
+
 17 Dec 2026: USA quartet strictly verified against the unchanged USA component of #419. Use the scoped shared-owner proof and pre-link guard; do not treat ordinary per-function compile as an exact owner replay.
 
 17 Dec 2026: Japan-0 8C5C is verified locally against #418; keep #418 as the published baseline until merge and archive verification. USA hold batches are unchanged.
