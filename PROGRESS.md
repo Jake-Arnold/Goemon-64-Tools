@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 19 December 2026: follow-up batch of 21 native functions
+
+Two consecutive private successor stages add 18 USA and 3 Japan-0 functions
+(7,080 original bytes total). The first has six across both regions; the second
+adds 15 USA-mid functions on the validated first USA successor. Independent
+native repeats and Drive readback relinks matched both original ROM forms and
+the complete typed relocation graphs. See the [first six](decomp/research/dec19_wave2_next_six_20261219/README.md)
+and [USA mid fifteen](decomp/research/dec19_wave2_mid15_20261219/README.md).
+Hosted merge CI remains a separate gate.
+
 ## 19 December 2026: initial four from the second sweep
 
 Three USA and one Japan-0 standalone owners add 1,420 original code bytes.
