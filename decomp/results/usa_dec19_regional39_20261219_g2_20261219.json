@@ -7082,5 +7082,6 @@
   },
   "independent_roots": 2,
   "full_typed_relocation_graph_exact": true,
-  "cold_archive_sha256": "99323e7dcfc0dc715a478efb732974ade52ddc210876f11cf0f687d2e82c6bf8"
+  "cold_archive_sha256": "99323e7dcfc0dc715a478efb732974ade52ddc210876f11cf0f687d2e82c6bf8",
+  "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0"
 }

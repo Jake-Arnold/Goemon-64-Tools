@@ -16148,7 +16148,7 @@
         "elf_sha256": "a4411c6fab217e18234a9a5b2fac8f2083ad66bd36e579cf4526529096a877d6",
         "proof": "results/usa_dec19_regional39_20261219_g2_20261219.json",
         "inventory": "results/usa_dec19_regional39_20261219_inventory_20261219.json",
-        "proof_sha256": "ce2705109eaba850e5d4a81fe9a688c3760be42fdc397c10afb10f71a76bb0cf",
+        "proof_sha256": "14971add2b9f772e43359cf14e38e2854946ac79f5b605fa31764baa16a81111",
         "guarded_abs": [
           [
             "build/usa/src/posepair_20261219/func_801CB9CC_69E5EC.c.o",
@@ -16308,7 +16308,7 @@
         "elf_sha256": "524d0e7e13d1ad6ff11c66de9ef487f5bad0c4fa2e73608f9f5660ee87ec2143",
         "proof": "results/japan_0_dec19_regional39_20261219_g2_20261219.json",
         "inventory": "results/japan_0_dec19_regional39_20261219_inventory_20261219.json",
-        "proof_sha256": "618b014e7156e606a1c9e6f4460737ea8ba9abb3328ab55921aa14109d0156a0",
+        "proof_sha256": "2eb1b23ff80bf8116541ee576e9ec961a9be64645b2f0d516d4d2a8b175a29af",
         "guarded_abs": [],
         "cold_receipt_sha256": "9475913a488301c48eea8088c34b6026891847456bcb5ab3f4b4de728a2291b1",
         "relocs_before": 80636,

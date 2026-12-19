@@ -5,6 +5,7 @@
 38 USA and one Japan-0 functions add 14,756 original instruction bytes. The regional File 22 pose helper interpolates translation, rotation and scale, builds a matrix, and submits display-list commands. The 300-byte existing callers retain their instructions and 44 named references after ABI declaration corrections. The specific animated entity remains unknown. See [per-function evidence and confidence](decomp/research/dec19_regional39_20261219/context-confidence.tsv).
 
 Two independent full builds per region and a fresh owner-only restore preserved both original ROM forms, complete allocated section and function identities, and the unchanged named/typed relocation graphs. The exact source archives and full ROM-free CI remain the publication gates. Keep the preceding recovery sets for rollback.
+The proof receipts pin the exact compiler-quirk ledger read by both regional builds.
 
 
 17 Dec 2026: USA quartet adds four verified native C matches (2,356 bytes), bringing USA to 6,012 matched functions. Japan is unchanged. Hosted CI and publication pending.
