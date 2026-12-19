@@ -1,0 +1,15 @@
+{
+  "region": "usa",
+  "archive_sha256": "8d4018dfb093f7cfa6b1e028b80d6e489ac6da9669145ae126434986bfdf8ef1",
+  "independent_root": true,
+  "selected_objects": 7433,
+  "successor": {
+    "ld_sha256": "35240560a49c62e0879947bde5f5871c9532580ce06e7db61e7d8e8073b7399b",
+    "objects": 7433,
+    "objects_sha256": "bfae88a0afb3f46c0de134a2f871de8202fe03293d653ef5ef524896ceee8f26",
+    "selectors": 8139
+  },
+  "linked_elf_sha256": "4859ab86f2a5bf62c81956e6cc90432c09fe57225900a4036c32922b07314022",
+  "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+  "retail_sha256": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80"
+}

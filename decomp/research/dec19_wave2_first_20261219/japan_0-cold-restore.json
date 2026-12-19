@@ -1,0 +1,15 @@
+{
+  "region": "japan_0",
+  "archive_sha256": "641066168e9f7acb239f46a949931372cf92add89e72db834ee4b542aca9dd0d",
+  "independent_root": true,
+  "selected_objects": 8420,
+  "successor": {
+    "ld_sha256": "bc2a2af44e197d62aae1ae66cb709555e0beca750a04f889eb95283fe959a464",
+    "objects": 8420,
+    "objects_sha256": "21f81af23e4a548c9f663c2b237a0fe94825c4cc4fd33ea5bc71eb5cde22c045",
+    "selectors": 8793
+  },
+  "linked_elf_sha256": "706b0f7bd0c51186a068e96d5008b7b8b86143f08db5c4fea1b7e58837c115f8",
+  "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+  "retail_sha256": "a1d288fa352ef185e0499a63b64dfc937c460da15a10456f180ee71298277413"
+}

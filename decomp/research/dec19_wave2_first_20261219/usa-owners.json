@@ -1,0 +1,17 @@
+{
+  "func_0800284C_6B1C5C": {
+    "owner": "build/usa/asm/usa/pendingusa69_006_000.s.o",
+    "owner_sha256": "3cdb1e703e579b266bc80b1591e85b7701f709475965c28dacd9f88341a53e0a",
+    "ordered": true
+  },
+  "func_0800284C_6CAA5C": {
+    "owner": "build/usa/asm/usa/combined_dec13_20261213_124_tail.s.o",
+    "owner_sha256": "5b1bec38ef9e0117c8a08068ef8dcde05850bdf54e78ddc69c19fe488bba08fc",
+    "ordered": true
+  },
+  "func_08001058_6DAF28": {
+    "owner": "build/usa/asm/usa/usa_backlog_pool_20261215_147_tail.s.o",
+    "owner_sha256": "cddc9c81c99bc8fdf43b1fc09d2abf41ecafe15633313768ed04de83a8b9b6fa",
+    "ordered": true
+  }
+}

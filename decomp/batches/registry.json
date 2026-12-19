@@ -16315,6 +16315,40 @@
         "relocs_after": 80636,
         "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
       }
+    },
+    {
+      "id": "dec19_wave2_first_20261219",
+      "namespace": "dec19_wave2_first_20261219",
+      "research_dir": "research/dec19_wave2_first_20261219",
+      "base_commit": "560d5c56f1912c1af51c488476a22322a8283a83",
+      "usa": {
+        "added": 3,
+        "bytes": 1232,
+        "manifest_sha256": "94c1f2165243275f30eb449394bdfea19737ce982e81513157d2a3fe9f9149dd",
+        "prior_elf_sha256": "a4411c6fab217e18234a9a5b2fac8f2083ad66bd36e579cf4526529096a877d6",
+        "elf_sha256": "4859ab86f2a5bf62c81956e6cc90432c09fe57225900a4036c32922b07314022",
+        "proof": "results/usa_dec19_wave2_first_20261219_g2.json",
+        "inventory": "results/usa_dec19_wave2_first_20261219_inventory.json",
+        "proof_sha256": "8a9ee0801d4cfc82ef279a307f6bf03c820e2768cee3f7b9b9ea785ef52dfcf0",
+        "cold_receipt_sha256": "572365dac3ca0f19bad444419ace82386a87f8a24ab7495c1e235587732790d9",
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 188,
+        "manifest_sha256": "30dced5efd8cef45dd70ddd3bbd0829dbb72ae5a5a6d103db4152ecfeea3cdb5",
+        "prior_elf_sha256": "524d0e7e13d1ad6ff11c66de9ef487f5bad0c4fa2e73608f9f5660ee87ec2143",
+        "elf_sha256": "706b0f7bd0c51186a068e96d5008b7b8b86143f08db5c4fea1b7e58837c115f8",
+        "proof": "results/japan_0_dec19_wave2_first_20261219_g2.json",
+        "inventory": "results/japan_0_dec19_wave2_first_20261219_inventory.json",
+        "proof_sha256": "219f4ff9d3a910e881975fcd001cd0692f2cba0ef2513aa86305bf6e8ede5efb",
+        "cold_receipt_sha256": "b39c12f6814d99844b0e5be2e9f0acf5b9a0820021952b1e71874e1b4f89963d",
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      }
     }
   ],
   "frozen_usa_before_registry": {
