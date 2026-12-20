@@ -782,3 +782,37 @@ its placement, the separate 44-byte function and the last table's unowned
 OBJECT to NOTYPE restoration for D_80167C70. No instruction, data byte or
 relocation is changed by that type correction. See
 [the source, controls and measurements](research/ending16792_20261219/README.md).
+
+### File 19 cleanup loops (20 December 2026)
+
+`EXISTING_QUIRK_REPRODUCED` for IDO 5.3 source-line scheduling and
+zero-sized ABS references. See [the controlled sources, flags, hashes
+and instructions](research/file19_699b30_20261220/README.md).
+In Japan-0 `699B30` and USA `695040`, six loops replace a slot with the
+return value of a callback. Putting each assignment on its own line
+moves the pointer step ahead of the back edge and the store into the
+delay slot. The first differences are Japan +0x4ec and USA +0x4e4.
+The first store uses offset 36 from the advanced pointer in place of
+40 from the old one. The pool, calls and all but 12 words still agree.
+Keep each of those six for loops and its body on one physical line.
+An independent [small loop](research/file19_699b30_20261220/loop.c)
+also gets the original order with an explicit step or post-test loop.
+
+An early exit alone left Japan eight bytes short. Typing the counter at
++0x3add5 as a byte member recovered four. Passing the arithmetic directly
+to a byte parameter recovered four more. Only then did the view-pointer
+declaration order isolate the six remaining scheduling differences.
+Five zero-sized ABS asset references per region require the existing
+guarded symbol-type restoration. A changed timer threshold still fails
+at +0x50 with identical relocations. These observations apply to this
+pair and its small reproducer.
+
+A second checkout also reproduced sensitivity to .mdebug provenance.
+With the usual -O2 -mips2 flags, merely changing the absolute input
+filename changed the Japan-0 object digest for both the exact source
+and the timer control. Every other section agreed. IDO stores its source
+argument even in this build. Compile the same standalone bytes using
+a stable relative input path in an independent working directory. Two
+different directories then yielded identical full objects for both
+regions. See [the path controls](research/file19_699b30_20261220/path_controls.json).
+The compiler output retains its original debug information.

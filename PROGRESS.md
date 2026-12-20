@@ -1,5 +1,35 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 20 December 2026 — File 19 scene controllers
+
+The [paired callbacks and native replay](decomp/research/file19_699b30_20261220/README.md)
+add 18,696 original bytes on #428. Japan-0 `func_80212430_699B30`
+contributes 9,352 bytes and USA `func_8020D640_695040` contributes 9,344.
+This gives 6,212 Japan C functions (1,007,828 bytes, 1,164 ASM) and 6,077
+USA C functions (964,016 bytes, 1,286 ASM). Both 760-byte neighbours
+remain assembly. The merged File 18 sources and objects are preserved.
+
+`EXISTING_QUIRK_REPRODUCED` applies to six single-line cleanup loops.
+Early exits left Japan eight bytes short. The byte counter, argument
+conversion and declaration order isolated 12 scheduling differences.
+The multiline control still fails and a timer edit fails at +0x50.
+A second checkout exposed the absolute input filename in .mdebug.
+The proof now compiles identical source at a stable relative path.
+All six native objects per region agree across independent directories.
+
+The first PR run rejected an outdated compiler ledger digest. The new
+receipts bind the full ledger read before compilation. The existing
+Japan history checks remain intact. Both regional replays use the
+selected #428 objects. The independent reference verifies a net gain of
+38 named relocation records per region. The native checks cover both
+ROM forms, ELF identities, strict inventories and repeat candidate links.
+The host sanitizer driver exercises the actual C with stub callbacks.
+Names and original unit boundaries remain inferred. No in-game test.
+
+Check promotion integrity, the regional registry and the focused tests
+including JP18. Require the current hosted regression before merge and
+verify the new stable source archive after merge.
+
 ## 20 December 2026: paired File 18 ending controllers (staged)
 
 USA 6893AC and Japan-0 68DE9C add 16,792 original instruction bytes each.

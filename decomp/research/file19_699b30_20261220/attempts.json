@@ -1,0 +1,496 @@
+[
+  {
+    "task_id": "file19_699b30_20261220_japan_0",
+    "branch": "stable/decomp",
+    "base_sha": "08e34dadaecf0e32464132b7b930e68cf80f12c0",
+    "region": "japan_0",
+    "function": "func_80212430_699B30",
+    "original_rom_offset": "0x699B30",
+    "original_vma": "0x80212430",
+    "original_bytes": 9352,
+    "source_sha256": "8a1f15483d05ae98b551e054799ce10bca349b8779487283ffba8a524301a376",
+    "toolchain": "IDO 5.3 76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "ledger_sha256": "466a3ddc3aed0500c9f9e8c7ecd8eeac69608026df54eca5f258d3d8264891ad",
+    "semantic_tests": {
+      "status": "PASS",
+      "cases": 1,
+      "scope": "One ASan/UBSan scenario driver for this region with multiple assertions"
+    },
+    "isolated_proof": "PASS",
+    "whole_unit_proof": "PASS",
+    "complete_rom_proof": "PASS",
+    "inventory_proof": "PASS",
+    "status": "PASSED_G2",
+    "mismatch": {
+      "first_rom_offset": null,
+      "original_instruction": null,
+      "candidate_instruction": null,
+      "root_cause_hypothesis": null
+    },
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "quirk_ledger_entry_ids": [
+      "File 19 cleanup loops (20 December 2026)"
+    ],
+    "native_tested_source_sha256": [
+      "2575199487c706ee478cc670787b005a6130ee7a2192c36d9c678f3263493907",
+      "f27d815db6322328558dd4cac0f3edc9d1d04ab8a13052e1bf76f77214a51252",
+      "d9dbd77f6d5e3abe26545b6f74c1e8f1e7b4669c6a9a571580b30386f195c7cf",
+      "1a1040332aecb554bce159355d505bea1bae06d048a39e44b5d51b2d1d930aa6",
+      "e24d2333929b77ffd5e63668a242f54c9fce19dec98bd30f3fce1d32fc2695c4",
+      "8a1f15483d05ae98b551e054799ce10bca349b8779487283ffba8a524301a376",
+      "53a598db959e7e91b636d76fd6de1df6c620b67794a73618f67eb62a6dbfc64d"
+    ],
+    "native_compiler_exact_flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "native_reproduction_commands": [
+      "python3 -m decomp.research.file19_699b30_20261220.controls \"$NEW_CONTROLS\"",
+      "python3 -m decomp.research.file19_699b30_20261220.proof --region japan_0 --upstream \"$UPSTREAM\" --parent \"$PARENT\" --out \"$NEW_OUT\" --expanded \"$EXPANDED\" --retail \"$RETAIL\" --manifest \"$ROMMY_MANIFEST\" --binutils \"$MIPS_BIN\" --python \"$GOEMON_PYTHON\"",
+      "python3 -m decomp.research.file19_699b30_20261220.host"
+    ],
+    "native_negative_results": [
+      {
+        "variant": "order",
+        "source_sha256": "e24d2333929b77ffd5e63668a242f54c9fce19dec98bd30f3fce1d32fc2695c4",
+        "first_mismatch": 1260,
+        "differing_words": 12
+      },
+      {
+        "variant": "negative.c",
+        "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+        "source_sha256": "53a598db959e7e91b636d76fd6de1df6c620b67794a73618f67eb62a6dbfc64d",
+        "first_mismatch": 80,
+        "first_rom_byte": 6921091,
+        "original_instruction": "slti with threshold 3",
+        "candidate_instruction": "slti with threshold 4",
+        "differing_words": 1,
+        "expanded_rom": "REJECTED"
+      }
+    ],
+    "probes": [
+      {
+        "source_sha256": "2575199487c706ee478cc670787b005a6130ee7a2192c36d9c678f3263493907",
+        "object_sha256": "28991b1536c50a447a2c3313835c0b76888277132eb5c50d609f687994fbe08a",
+        "linked_sha256": "ee241969a283599adfb6a93b5d3d81ca95742db35611689a535e08ff127b2d24",
+        "pool_sha256": "21049fb042aa687a1ff116d3ae7629afb752fcb63168a8020a748a90ef61d15f",
+        "size": 9424,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 284,
+        "jumps": 12,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80219D38_6A1438"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": 48,
+        "variant": "base",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+        "first_instruction_difference": [
+          "branch displacement",
+          "beqz to +0x22bc",
+          "beqz to +0x22f8"
+        ]
+      },
+      {
+        "source_sha256": "f27d815db6322328558dd4cac0f3edc9d1d04ab8a13052e1bf76f77214a51252",
+        "object_sha256": "cae1bec7e7221abd922907c9e49cc889ee273a95e07ce84c84d321dfd476df01",
+        "linked_sha256": "250ffc9033d67f807da6d497153af2a33de43c62d3f818bdce2210d87ea67b92",
+        "pool_sha256": "99d5ca348c966b641772c549ceb50c30d19c74f4ef698834b3b5e00bdd1f0b89",
+        "size": 9344,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 1338,
+        "jumps": 43,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80219D38_6A1438"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": 48,
+        "variant": "guards",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+        "first_instruction_difference": [
+          "branch displacement",
+          "beqz to +0x22bc",
+          "beqz to +0x22b4"
+        ]
+      },
+      {
+        "source_sha256": "d9dbd77f6d5e3abe26545b6f74c1e8f1e7b4669c6a9a571580b30386f195c7cf",
+        "object_sha256": "60d8a54b28dacf96ffcd9649931c63cbca978da0c744fc5c757306965e5af7c9",
+        "linked_sha256": "b57212998fb2cc70bdfb096e793b62d0f3c59a4709a31f3ffc3310fa0a2aefe2",
+        "pool_sha256": "99d5ca348c966b641772c549ceb50c30d19c74f4ef698834b3b5e00bdd1f0b89",
+        "size": 9348,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 1337,
+        "jumps": 43,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80219D38_6A1438"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": 48,
+        "variant": "byte",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+        "first_instruction_difference": [
+          "branch displacement",
+          "beqz to +0x22bc",
+          "beqz to +0x22b8"
+        ]
+      },
+      {
+        "source_sha256": "1a1040332aecb554bce159355d505bea1bae06d048a39e44b5d51b2d1d930aa6",
+        "object_sha256": "e896a8c210c90912db651ee302f4cac6a30c1d4cd2f087e2f7f7b4e2b73ff487",
+        "linked_sha256": "c0e36a9c1acbaea83b16e8b426762139db906735199b356a6cb44d70859db7db",
+        "pool_sha256": "6c2b250cf51bdaeb2b7abf90caf3939462535e1d6038178e54f6c2c50cfbdff5",
+        "size": 9352,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 2280,
+        "jumps": 56,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80219D38_6A1438"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": 1096,
+        "variant": "implicit",
+        "compiler_quirk_outcome": "NO_NEW_COMPILER_FINDING",
+        "first_instruction_difference": [
+          "stack slot",
+          "a1 = sp + 0x84",
+          "a1 = sp + 0x88"
+        ]
+      },
+      {
+        "source_sha256": "e24d2333929b77ffd5e63668a242f54c9fce19dec98bd30f3fce1d32fc2695c4",
+        "object_sha256": "8fc26adeeb794cb5b09a004250993217860288e935aaf63b5028076fd224e77a",
+        "linked_sha256": "ee0e95600fbee52e49d91830b8669198077d413f96cc7354cea8b0cef14163ce",
+        "pool_sha256": "6c2b250cf51bdaeb2b7abf90caf3939462535e1d6038178e54f6c2c50cfbdff5",
+        "size": 9352,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 2326,
+        "jumps": 56,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80219D38_6A1438"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": 1260,
+        "variant": "order",
+        "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+        "first_instruction_difference": [
+          "scheduling",
+          "store result at s0+40",
+          "advance s0 by 4"
+        ]
+      },
+      {
+        "source_sha256": "8a1f15483d05ae98b551e054799ce10bca349b8779487283ffba8a524301a376",
+        "object_sha256": "4493b8c6aaca6d6547a600148b07f8897d49f7f152607e82189420652d4703e9",
+        "linked_sha256": "baca44cbebf94c2326e36bef77a9f1d979929780c1dd06443c4f44f328615676",
+        "pool_sha256": "6c2b250cf51bdaeb2b7abf90caf3939462535e1d6038178e54f6c2c50cfbdff5",
+        "size": 9352,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 2338,
+        "jumps": 56,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80219D38_6A1438"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": null,
+        "variant": "donor",
+        "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+        "first_instruction_difference": null
+      }
+    ],
+    "independent_native_builds": 2,
+    "diagnostic_listing": null,
+    "published_commit": null,
+    "probe_base_sha": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+    "probe_ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "source_archive": 17369301219,
+    "independent_root_objects": {
+      "candidate.o": "da3b6c102d12e701d2480a16a6270cc5851f1b376134d1e00e0b1ba3fc35d109",
+      "negative.o": "8186a19e3fced458298135b803b6da1ac71c45c3e3347de987584b4d5bc2d0af",
+      "named.o": "451094f7dcbd3958b9d4d0d3f3037a5ba84dcc5bf44510e40b569f04345d1e95",
+      "shadow.o": "60197e4d16587707d02e67da1a2d4f1d35eaea7420c88a336b36035916c3e590",
+      "data.o": "7a7f0bc4a3203a7ce63696238380cf43488e4f4629ac1a19fb96f73d0660c810",
+      "prefix.o": "ea4ec2b1910c631a3b5150caea16bbcc3c8fb0a0c44f0a6f25667387c0305b4e"
+    }
+  },
+  {
+    "task_id": "file19_699b30_20261220_usa",
+    "branch": "stable/decomp",
+    "base_sha": "08e34dadaecf0e32464132b7b930e68cf80f12c0",
+    "region": "usa",
+    "function": "func_8020D640_695040",
+    "original_rom_offset": "0x695040",
+    "original_vma": "0x8020D640",
+    "original_bytes": 9344,
+    "source_sha256": "c458177726779101dd5725417b6140c3a7230fe1a7a5a5a31184f223c3a8f4d4",
+    "toolchain": "IDO 5.3 76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+    "ledger_sha256": "466a3ddc3aed0500c9f9e8c7ecd8eeac69608026df54eca5f258d3d8264891ad",
+    "semantic_tests": {
+      "status": "PASS",
+      "cases": 1,
+      "scope": "One ASan/UBSan scenario driver for this region with multiple assertions"
+    },
+    "isolated_proof": "PASS",
+    "whole_unit_proof": "PASS",
+    "complete_rom_proof": "PASS",
+    "inventory_proof": "PASS",
+    "status": "PASSED_G2",
+    "mismatch": {
+      "first_rom_offset": null,
+      "original_instruction": null,
+      "candidate_instruction": null,
+      "root_cause_hypothesis": null
+    },
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "quirk_ledger_entry_ids": [
+      "File 19 cleanup loops (20 December 2026)"
+    ],
+    "native_tested_source_sha256": [
+      "6274d6119dc4a3cc433d76497d17f330d5a2b248776370fed10b9fef7cccc98f",
+      "c458177726779101dd5725417b6140c3a7230fe1a7a5a5a31184f223c3a8f4d4",
+      "7cc42fc35eaf249589c6f43617ddbd561374b388a23bcd680ef853b45f9bc162"
+    ],
+    "native_compiler_exact_flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "native_reproduction_commands": [
+      "python3 -m decomp.research.file19_699b30_20261220.controls \"$NEW_CONTROLS\"",
+      "python3 -m decomp.research.file19_699b30_20261220.proof --region usa --upstream \"$UPSTREAM\" --parent \"$PARENT\" --out \"$NEW_OUT\" --expanded \"$EXPANDED\" --retail \"$RETAIL\" --manifest \"$ROMMY_MANIFEST\" --binutils \"$MIPS_BIN\" --python \"$GOEMON_PYTHON\"",
+      "python3 -m decomp.research.file19_699b30_20261220.host"
+    ],
+    "native_negative_results": [
+      {
+        "variant": "base",
+        "source_sha256": "6274d6119dc4a3cc433d76497d17f330d5a2b248776370fed10b9fef7cccc98f",
+        "first_mismatch": 1252,
+        "differing_words": 12
+      },
+      {
+        "variant": "negative.c",
+        "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+        "source_sha256": "7cc42fc35eaf249589c6f43617ddbd561374b388a23bcd680ef853b45f9bc162",
+        "first_mismatch": 80,
+        "first_rom_byte": 6901907,
+        "original_instruction": "slti with threshold 3",
+        "candidate_instruction": "slti with threshold 4",
+        "differing_words": 1,
+        "expanded_rom": "REJECTED"
+      }
+    ],
+    "probes": [
+      {
+        "source_sha256": "6274d6119dc4a3cc433d76497d17f330d5a2b248776370fed10b9fef7cccc98f",
+        "object_sha256": "e682dab86a618017ffe7e0959b71aaaf930891d4b072571a030fe584515cd9a6",
+        "linked_sha256": "61bc418f88bdef7b56ac124507d3dfef4dc534db1aed833bd6d3233bfc84858f",
+        "pool_sha256": "2f967cb8689ff00ace89bba3cd496493310fab4e1c7cb2cc20ce323b1f49e81f",
+        "size": 9344,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 2324,
+        "jumps": 56,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80214F48_69C948"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": 1252,
+        "variant": "base",
+        "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+        "first_instruction_difference": [
+          "scheduling",
+          "store result at s0+40",
+          "advance s0 by 4"
+        ]
+      },
+      {
+        "source_sha256": "c458177726779101dd5725417b6140c3a7230fe1a7a5a5a31184f223c3a8f4d4",
+        "object_sha256": "472fd1089ae579613c2b707497049f3a192fbf4a0ced0918617a71b79f4d02ca",
+        "linked_sha256": "0f527528766abd507012c42fed875f55c5cc67b129e57d9ab0d73007ecb4418c",
+        "pool_sha256": "2f967cb8689ff00ace89bba3cd496493310fab4e1c7cb2cc20ce323b1f49e81f",
+        "size": 9344,
+        "frame": 144,
+        "calls": 351,
+        "call_order": true,
+        "same_words": 2336,
+        "jumps": 56,
+        "raw_relocs": [
+          443,
+          425,
+          56
+        ],
+        "first_raw_reloc": [
+          [
+            56,
+            5,
+            "jtbl_80214F48_69C948"
+          ],
+          [
+            56,
+            5,
+            ".rodata"
+          ]
+        ],
+        "first_diff": null,
+        "variant": "compact",
+        "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+        "first_instruction_difference": null
+      }
+    ],
+    "independent_native_builds": 2,
+    "diagnostic_listing": "base with -S for source-line inspection",
+    "published_commit": null,
+    "probe_base_sha": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+    "probe_ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "source_archive": 17369301219,
+    "independent_root_objects": {
+      "candidate.o": "d8377307d4403aad761fa8eee5a1c0c19c2cf950eac4a18e2b622018dbb19f69",
+      "negative.o": "938b6d21b7bed022b90a6b963df81bf4a9c23db93c2dc7431dd2602f06e7e2e2",
+      "named.o": "611e2037f91fbe2213b1a654e2461caa4296b0fb68585e59efdd21fd4792b360",
+      "shadow.o": "1daf493cb64cf511afa58795a07c893b3971af40bcfdbceb2275464ec6c9af7a",
+      "data.o": "9eea4e6fc2bd4437e23308ecc09add68efbfb1889c1ea9816e6bc232da7237ad",
+      "prefix.o": "fc449f1897ec4678df4d11309019ca3d2b289e0701dd8172704e785a1d39660d"
+    }
+  }
+]

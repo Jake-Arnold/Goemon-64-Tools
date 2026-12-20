@@ -1,0 +1,31 @@
+{
+  "scope": {
+    "name": "func_8020D640_695040",
+    "region": "usa",
+    "rom": 6901824,
+    "vma": 2149635648,
+    "size": 9344,
+    "pool": 6932808,
+    "pool_vma": 2149666632,
+    "src": 6900896,
+    "data": 6930432,
+    "old_text": "build/usa/asm/usa/neighbor26_013_000.s.o",
+    "code_sha256": "0f527528766abd507012c42fed875f55c5cc67b129e57d9ab0d73007ecb4418c",
+    "pool_sha256": "2f967cb8689ff00ace89bba3cd496493310fab4e1c7cb2cc20ce323b1f49e81f"
+  },
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+  "linked_sha256": "0f527528766abd507012c42fed875f55c5cc67b129e57d9ab0d73007ecb4418c",
+  "pool_sha256": "2f967cb8689ff00ace89bba3cd496493310fab4e1c7cb2cc20ce323b1f49e81f",
+  "frame": 144,
+  "size": 9344,
+  "calls": 351,
+  "jumps": 56,
+  "same_words": 2336,
+  "split_loop_control": {
+    "variant": "base",
+    "source_sha256": "6274d6119dc4a3cc433d76497d17f330d5a2b248776370fed10b9fef7cccc98f",
+    "first_mismatch": 1252,
+    "differing_words": 12
+  }
+}

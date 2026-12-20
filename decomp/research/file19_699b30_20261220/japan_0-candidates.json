@@ -1,0 +1,39 @@
+[
+  {
+    "name": "func_80212430_699B30",
+    "region": "japan_0",
+    "rom_offset": 6921008,
+    "vma": 2149655600,
+    "original_bytes": 9352,
+    "source": "japan_0/candidate.c",
+    "negative_source": "japan_0/negative.c",
+    "include_dir": "decomp/research/file19_699b30_20261220/japan_0",
+    "source_sha256": "8a1f15483d05ae98b551e054799ce10bca349b8779487283ffba8a524301a376",
+    "negative_sha256": "53a598db959e7e91b636d76fd6de1df6c620b67794a73618f67eb62a6dbfc64d",
+    "code_sha256": "baca44cbebf94c2326e36bef77a9f1d979929780c1dd06443c4f44f328615676",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED"
+  }
+]
