@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 20 December 2026: paired File 18 controller matches
+
+USA `681CAC` and Japan-0 `68679C` add 8,412 original bytes each.
+Two independent complete native builds per region matched the original
+expanded and retail images. The symbolic assembly references and native
+C agree on the complete named graph; changed C affects only the selected
+function and fails equality. See [File 18 verification](research/file18_8412_20261220/README.md).
+Projected totals are 6,078 USA / 972,428 bytes and 6,213 Japan-0 / 1,016,240 bytes.
+
 ## 20 December 2026 — File 19 scene controllers
 
 The [paired callbacks and native replay](research/file19_699b30_20261220/README.md)

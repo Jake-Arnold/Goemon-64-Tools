@@ -125,6 +125,10 @@ def batch_rows(batch: dict, region: str, root: Path = ROOT, rom: bytes | None = 
                  "research/usa_dec16counter_20261216", "usa", "func_80001A40_2640", 0x2640, 444, 0x80001A40)):
             need(n not in sdk_flags, "debug-only flags are not SDK overrides")
             expected_flags = native.FLAGS + ["-g3"]
+        if batch["id"] == batch["namespace"] == "file18_8412_20261220":
+            from .research.file18_8412_20261220 import adapter as file18
+            need(n == file18.TARGETS[region][0] and n not in sdk_flags, "file18 flags scope")
+            expected_flags = file18.FLAGS
         need(f["flags"] == expected_flags, f"flags {n}")
         if n in sdk_flags:
             need((f["flags"] in ALLOWED_NONSTANDARD_FLAGS or sdk_flags_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o3_audio_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sweep511.sdk(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_o0_callback_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS) or sdk_donor_o0_allowed(batch["id"], batch["namespace"], region, f, native.FLAGS)) and f.get("nonstandard_sdk_flags") is True, f"sdk flags {n}")
@@ -389,6 +393,11 @@ def validate_native_proof(
         from .research.usa_file13_switch3_20261210 import adapter
         adapter.check_proof(region, fs, batch, proof)
     from .research.file19_699b30_20261220 import adapter as file19
+    from .research.file18_8412_20261220 import adapter as file18
+    file18_dual = file18.claims(batch, fs, proof)
+    if file18_dual:
+        previous = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
+        file18.check(root, batch, region, fs, proof, previous)
     file19_dual = file19.claims(batch, fs, proof)
     if file19_dual:
         previous = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
@@ -538,7 +547,7 @@ def validate_native_proof(
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
     for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
-    if not (file19_dual or ending_dual or cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276 or jp_transition):
+    if not (file18_dual or file19_dual or ending_dual or cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276 or jp_transition):
         need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
         for k in ("relocations_added", "relocations_removed"):
             need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
@@ -695,6 +704,10 @@ def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: P
     from .run_promotion import run_single_region_trial
 
     from .research.file19_699b30_20261220 import adapter as file19
+    from .research.file18_8412_20261220 import adapter as file18
+    if file18.NS in (batch["id"], batch["namespace"]):
+        return file18.run(batch, region, co, pristine, work, uv, jobs)
+
     if file19.NS in (batch["id"], batch["namespace"]):
         return file19.run(batch, region, co, pristine, work, uv, jobs)
 

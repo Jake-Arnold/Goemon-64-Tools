@@ -16661,6 +16661,54 @@
         "relocs_after": 80705,
         "relocation_sha": "6a455cdcc9b7c30d9869cf26c71487d710225a8b6f472b316221c87fe3d09370"
       }
+    },
+    {
+      "id": "file18_8412_20261220",
+      "namespace": "file18_8412_20261220",
+      "research_dir": "research/file18_8412_20261220",
+      "base_commit": "6f060d15abb0333b311ed07aa58ee383dc47ddf5",
+      "usa": {
+        "added": 1,
+        "bytes": 8412,
+        "manifest_sha256": "bf2132c1ec7624c8b8c5d8ba79b8268052e5eee58c68a28c61a275d7cd5370d9",
+        "prior_elf_sha256": "a87681aa89d17e2279b031ef21b14e6e61160301b1d81a873ebe8437cf406efc",
+        "elf_sha256": "4b534962211bc7c86c90617894512410f873b718fb1f1bc4c7279f2ec7e7d75e",
+        "relocs_before": 82175,
+        "relocs_after": 82196,
+        "relocation_sha": "03f1345c5ea83b4acf43971a129b7eba7155529c9954e2233beda0cddf0f9e3b",
+        "guarded_abs": [
+          [
+            "build/usa/src/file18_8412/func_802182CC_681CAC.c.o",
+            "D_3ADF4"
+          ],
+          [
+            "build/usa/src/file18_8412/func_802182CC_681CAC.c.o",
+            "D_800C7ABC"
+          ]
+        ],
+        "proof": "results/usa_file18_8412_20261220_g2.json",
+        "inventory": "results/usa_file18_8412_20261220_inventory.json",
+        "proof_sha256": "7b237582ae0b60355bea9fbed6be080f9be3aa23b3721662aec8d4c3e7717c77"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 8412,
+        "manifest_sha256": "b5f5e861a65ec8a80f68c46c1020a234f9d8d2491ca267a33261143327300db6",
+        "prior_elf_sha256": "7016e3677557dee8266e73ebd10f2f904ec5cd494a801015be7bf6a0076aab94",
+        "elf_sha256": "3c5dbb2e2fb1e09c3227ef70ad674d609af0ecb9fc43da31cd5e04422268f7d5",
+        "relocs_before": 80705,
+        "relocs_after": 80726,
+        "relocation_sha": "ed5792e5b664ee38f7856f5a915a26d395e4bb7e2fbfc2ea4c4646e6bcba9ca7",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/file18_8412/func_8021D0AC_68679C.c.o",
+            "D_3ADF4"
+          ]
+        ],
+        "proof": "results/japan_0_file18_8412_20261220_g2.json",
+        "inventory": "results/japan_0_file18_8412_20261220_inventory.json",
+        "proof_sha256": "b0908002eeb7f8a582d12812b9d42ed07ccb7708e21fa28a64f1a2f328b97645"
+      }
     }
   ],
   "frozen_usa_before_registry": {
