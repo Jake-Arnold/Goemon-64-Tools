@@ -16546,6 +16546,45 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "ending16792_20261219",
+      "namespace": "ending16792_20261219",
+      "research_dir": "research/ending16792_20261219",
+      "base_commit": "33cb5da2aae7f97d1b479dd726f6eecd4e35cf56",
+      "usa": {
+        "added": 1,
+        "bytes": 16792,
+        "manifest_sha256": "e67ef5319a47352952d6c3765e3d02214c049b9ab452dee0c5bbbf7c9c304c63",
+        "prior_elf_sha256": "3021f891bc817f1bb64ca2cf0d1ff46d1657064911da5b2f3d5dba6973302669",
+        "elf_sha256": "a54a2ec9abfdf5d7d5c7328b827377ba13b8d924175105f2c59f0d6d6be80863",
+        "guarded_abs": [
+          [
+            "build/usa/src/ending16792/func_8021F9CC_6893AC.c.o",
+            "D_80167C70"
+          ]
+        ],
+        "proof": "results/usa_ending16792_20261219_g2.json",
+        "inventory": "results/usa_ending16792_20261219_inventory.json",
+        "proof_sha256": "e605d0fe57c36199435df7f893e076575684cc669523c5c8343936c78c45d50f",
+        "relocs_before": 82106,
+        "relocs_after": 82137,
+        "relocation_sha": "dbcb4d8cf6d2f304e66e7941232eca05ab2b2ab58643e804818560bd952fd0b8"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 16792,
+        "manifest_sha256": "3ef8b7559a8d4b6c3d6ece004a04e2012508d15e7e88426e1543454544e3843c",
+        "prior_elf_sha256": "957cbedefda687e98e81f46cb7920827e8e018a101061a48cd599f775c907051",
+        "elf_sha256": "b0f30e380f10c19db07c4e21497ae1ab292b34dd3fcda34c2271a26e0b354474",
+        "guarded_abs": [],
+        "proof": "results/japan_0_ending16792_20261219_g2.json",
+        "inventory": "results/japan_0_ending16792_20261219_inventory.json",
+        "proof_sha256": "c8195b9aa8cc73cbb013a41b8e3d5809982dd3c0932db6c838d04ec962a179f1",
+        "relocs_before": 80636,
+        "relocs_after": 80667,
+        "relocation_sha": "d011c5757b6583266eaba5312df435b6464bfbebccb662fadb4a912af798b246"
+      }
     }
   ],
   "frozen_usa_before_registry": {

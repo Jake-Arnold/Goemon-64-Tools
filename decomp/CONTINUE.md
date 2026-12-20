@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 20 December 2026: paired File 18 ending controllers (staged)
+
+USA 6893AC and Japan-0 68DE9C add 16,792 original instruction bytes each.
+Two independent native replays per region on the #427 predecessor reproduced
+the original retail and expanded ROMs. The complete typed relocation graph
+agrees with a separately assembled reference and a changed-pointer negative
+is rejected. See the [scoped replay](research/ending16792_20261219/proof.py).
+Projected totals: 6,076 USA and 6,211 Japan-0. Hosted review and publication
+are separate gates.
+
 ## 20 December 2026: Wave 4 (staged)
 
 [Eight original-C candidates](research/dec20_wave4_20261220/README.md) cover
