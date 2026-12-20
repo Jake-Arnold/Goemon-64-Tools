@@ -1,5 +1,21 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 20 December 2026 — File 19 on #425
+
+The [paired callbacks and native replay](research/file19_699b30_20261220/README.md)
+cover Japan-0 `699B30` and USA `695040`. The registry successor has
+6,207 Japan C functions (989,640 bytes, 1,169 ASM) and 6,072 USA C
+functions (945,252 bytes, 1,291 ASM). Use the live registry and selected
+objects for further work. A change of predecessor requires a new check
+of both regional identities, the native links, graph and inventory.
+
+Keep the six one-line release loops intact. The pool belongs to the new
+C owner. The adjacent 760-byte functions stay in assembly. Both original
+ROM forms, independent reference and repeat candidate builds, timer
+negative, typed relocations, strict inventories and host tests passed.
+Use the required hosted regression and verify the post-merge archive.
+The separate 16,792-byte File 18 work remains outside this batch.
+
 ## 19 December 2026: regional queue of 39 exact functions
 
 38 USA and one Japan-0 functions add 14,756 original instruction bytes. The regional File 22 pose helper interpolates translation, rotation and scale, builds a matrix, and submits display-list commands. The 300-byte existing callers retain their instructions and 44 named references after ABI declaration corrections. The specific animated entity remains unknown. See [per-function evidence and confidence](research/dec19_regional39_20261219/context-confidence.tsv).

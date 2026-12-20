@@ -1,5 +1,31 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 20 December 2026 — File 19 scene callbacks
+
+The next large unclaimed File 19 pair after the File 18 handoff adds
+18,696 original bytes on #425. Japan-0 `func_80212430_699B30` adds 9,352,
+USA `func_8020D640_695040` adds 9,344. Both match under IDO 5.3. The
+[replay and receipts](decomp/research/file19_699b30_20261220/README.md)
+explain the inferred fields, regional Y positions and retained assembly
+siblings. No other controller or toolkit change is included.
+
+`EXISTING_QUIRK_REPRODUCED` applies to six line-sensitive loops.
+Early exits left Japan eight bytes short. The byte counter, argument
+conversion and declaration order isolated 12 mismatched instructions.
+One-line loop bodies solved both regions. The timer control fails at
++0x50 even with identical relocations. Independent original references
+verify the pool and exactly 38 additional graph records per region.
+
+Repeated native builds agree on the complete candidate ELF, expanded and
+retail originals. All function identities, globals, allocated sections,
+strict inventories and replay installations passed. Local checks passed
+for the host sanitizer drivers, the File 19, registry and integrity
+unittests, `decomp.promotion_integrity --validate` and `decomp.batch_registry`.
+USA reaches 6,072 C functions / 945,252 bytes. Japan-0 reaches 6,207 /
+989,640. Scene names and original unit boundaries remain inferred.
+No in-game verification. Require current hosted regression and branch
+checks before merge, then verify the merged source archive.
+
 ## 19 December 2026: follow-up batch of 21 native functions
 
 Two consecutive private successor stages add 18 USA and 3 Japan-0 functions

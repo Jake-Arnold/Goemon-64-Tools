@@ -16493,6 +16493,82 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "file19_699b30_20261220",
+      "namespace": "file19_699b30_20261220",
+      "research_dir": "research/file19_699b30_20261220",
+      "base_commit": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+      "usa": {
+        "added": 1,
+        "bytes": 9344,
+        "manifest_sha256": "79b356948390996c5454a0b41b144e1024da850b6c431aea6da3a0ff39c38386",
+        "prior_elf_sha256": "e2ba7c47d2190b8ec64a2b61d85354adfe6b2b0632135fc2a628864a3735bd92",
+        "elf_sha256": "75d9a0debf50da9c9e6aefc4c5ca5da90a07d360e62095b719bc77e4b71f018f",
+        "guarded_abs": [
+          [
+            "build/usa/src/file19_699b30/func_8020D640_695040.c.o",
+            "D_800A1B0"
+          ],
+          [
+            "build/usa/src/file19_699b30/func_8020D640_695040.c.o",
+            "D_800E310"
+          ],
+          [
+            "build/usa/src/file19_699b30/func_8020D640_695040.c.o",
+            "D_800E808"
+          ],
+          [
+            "build/usa/src/file19_699b30/func_8020D640_695040.c.o",
+            "D_800EEA0"
+          ],
+          [
+            "build/usa/src/file19_699b30/func_8020D640_695040.c.o",
+            "D_8012EA0"
+          ]
+        ],
+        "proof": "results/usa_file19_699b30_20261220_g2.json",
+        "inventory": "results/usa_file19_699b30_20261220_inventory.json",
+        "proof_sha256": "f404d0ab61ab6f996918f35c183b68046b3a67fb55647e8ecc893bb0598a06b9",
+        "relocs_before": 82106,
+        "relocs_after": 82144,
+        "relocation_sha": "b68b8ea8ff68f2c6381a36dc053eb7b54ea4d0c2c72746bce92faf3dd49f027f"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 9352,
+        "manifest_sha256": "7431c07a85405c30ba55dd46e16ede0b46bd9227fc25de3bc7519a16a88b0af3",
+        "prior_elf_sha256": "f857d8a8b341a3783ca1c6916ad981352d8d3f5df07cff9aa8c3bd280d5bdf65",
+        "elf_sha256": "df8d804ffa1ea2f9d4a167b4e76d7cfd94e9c4b842897cec10558c833b042410",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/file19_699b30/func_80212430_699B30.c.o",
+            "D_800A1B0"
+          ],
+          [
+            "build/japan_0/src/file19_699b30/func_80212430_699B30.c.o",
+            "D_800E310"
+          ],
+          [
+            "build/japan_0/src/file19_699b30/func_80212430_699B30.c.o",
+            "D_800E808"
+          ],
+          [
+            "build/japan_0/src/file19_699b30/func_80212430_699B30.c.o",
+            "D_800EEA0"
+          ],
+          [
+            "build/japan_0/src/file19_699b30/func_80212430_699B30.c.o",
+            "D_8012EA0"
+          ]
+        ],
+        "proof": "results/japan_0_file19_699b30_20261220_g2.json",
+        "inventory": "results/japan_0_file19_699b30_20261220_inventory.json",
+        "proof_sha256": "9f0abc0abf15260427e1920a5daf8302333f07806b957036276f0bc413f1e603",
+        "relocs_before": 80636,
+        "relocs_after": 80674,
+        "relocation_sha": "e20b01f8f8352d5e3f20542ff2e9a220eae2f070763bf95216d38665857859df"
+      }
     }
   ],
   "frozen_usa_before_registry": {

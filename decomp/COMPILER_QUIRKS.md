@@ -763,3 +763,27 @@ are recorded alongside the sweep.
 ## 13 December 2026 — Japan-0 71C318 signed remainder
 
 NEW_REPRODUCIBLE_QUIRK: Under the pinned IDO 5.3 profile, the incremented unsigned 16-bit value in Japan-0 71C318 (VMA 0x08000F58) is tested for zero remainder. The negative-four divisor matches 372 bytes and 22 named references. Changing only the divisor to positive four gives a 348-byte mask path, with the first different word at +0xA0. This comparison is distinct from the compiled behaviour-changing control. The sign did not change code for the different 6F5950 remainder test; do not treat it as a general equivalent-source rule.
+
+### File 19 cleanup loops (20 December 2026)
+
+`EXISTING_QUIRK_REPRODUCED` for IDO 5.3 source-line scheduling and
+zero-sized ABS references. See [the controlled sources, flags, hashes
+and instructions](research/file19_699b30_20261220/README.md).
+In Japan-0 `699B30` and USA `695040`, six loops replace a slot with the
+return value of a callback. Putting each assignment on its own line
+moves the pointer step ahead of the back edge and the store into the
+delay slot. The first differences are Japan +0x4ec and USA +0x4e4.
+The first store uses offset 36 from the advanced pointer in place of
+40 from the old one. The pool, calls and all but 12 words still agree.
+Keep each of those six for loops and its body on one physical line.
+An independent [small loop](research/file19_699b30_20261220/loop.c)
+also gets the original order with an explicit step or post-test loop.
+
+An early exit alone left Japan eight bytes short. Typing the counter at
++0x3add5 as a byte member recovered four. Passing the arithmetic directly
+to a byte parameter recovered four more. Only then did the view-pointer
+declaration order isolate the six remaining scheduling differences.
+Five zero-sized ABS asset references per region require the existing
+guarded symbol-type restoration. A changed timer threshold still fails
+at +0x50 with identical relocations. These observations apply to this
+pair and its small reproducer.

@@ -1,0 +1,42 @@
+{
+  "name": "func_8020D640_695040",
+  "region": "usa",
+  "rom": 6901824,
+  "vma": 2149635648,
+  "size": 9344,
+  "pool_vma": 2149666632,
+  "src": 6900896,
+  "data": 6930432,
+  "old_text": "build/usa/asm/usa/neighbor26_013_000.s.o",
+  "code_sha256": "0f527528766abd507012c42fed875f55c5cc67b129e57d9ab0d73007ecb4418c",
+  "pool_sha256": "2f967cb8689ff00ace89bba3cd496493310fab4e1c7cb2cc20ce323b1f49e81f",
+  "old_data": "build/usa/asm/usa/data/69C000.data.s.o",
+  "text_asm": "asm/usa/694CA0.s",
+  "data_asm": "asm/usa/data/69C000.data.s",
+  "neighbor": "func_8020D348_694D48",
+  "text_asm_sha256": "224bcb7e327adae0fc62e1268b7b8d7ff4825523b62fc36d89e604e645aadb67",
+  "data_asm_sha256": "e8e2d3b5af3574ebe0f5be7fe072792dfc4a1a0c38a00542d6f18a146841bdc2",
+  "old_text_sha256": "75322469f1fc36753325424f9c2a184e0c8e6c05f8471215ed2181f5ba38ecc2",
+  "old_data_sha256": "75f150d0b6fb55d9b024867c4aba1f23bd0cf86ba3d7820cf91bd5de0562d509",
+  "abs": [
+    "D_800A1B0",
+    "D_800E310",
+    "D_800E808",
+    "D_800EEA0",
+    "D_8012EA0"
+  ],
+  "parent": {
+    "successor": {
+      "selectors": 8153,
+      "objects": 7447,
+      "ld_sha256": "b42e41519c6bdf5dfe897b618764544063bccfd5cd4198f21662f7a656ada1e9",
+      "objects_sha256": "daee81743a299ce59456e0da9e028192b147a7c4ebbc571d61b280ace406cfee"
+    },
+    "linked_elf_sha256": "e2ba7c47d2190b8ec64a2b61d85354adfe6b2b0632135fc2a628864a3735bd92",
+    "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+    "retail_sha256": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80"
+  },
+  "pool_rom": 6932808,
+  "candidate_sha256": "c458177726779101dd5725417b6140c3a7230fe1a7a5a5a31184f223c3a8f4d4",
+  "negative_sha256": "7cc42fc35eaf249589c6f43617ddbd561374b388a23bcd680ef853b45f9bc162"
+}

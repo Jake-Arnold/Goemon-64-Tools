@@ -1,0 +1,31 @@
+{
+  "scope": {
+    "name": "func_80212430_699B30",
+    "region": "japan_0",
+    "rom": 6921008,
+    "vma": 2149655600,
+    "size": 9352,
+    "pool": 6951992,
+    "pool_vma": 2149686584,
+    "src": 6920080,
+    "data": 6949616,
+    "old_text": "build/japan_0/asm/japan_0/neighbor26_004_000.s.o",
+    "code_sha256": "baca44cbebf94c2326e36bef77a9f1d979929780c1dd06443c4f44f328615676",
+    "pool_sha256": "6c2b250cf51bdaeb2b7abf90caf3939462535e1d6038178e54f6c2c50cfbdff5"
+  },
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+  "linked_sha256": "baca44cbebf94c2326e36bef77a9f1d979929780c1dd06443c4f44f328615676",
+  "pool_sha256": "6c2b250cf51bdaeb2b7abf90caf3939462535e1d6038178e54f6c2c50cfbdff5",
+  "frame": 144,
+  "size": 9352,
+  "calls": 351,
+  "jumps": 56,
+  "same_words": 2338,
+  "split_loop_control": {
+    "variant": "order",
+    "source_sha256": "e24d2333929b77ffd5e63668a242f54c9fce19dec98bd30f3fce1d32fc2695c4",
+    "first_mismatch": 1260,
+    "differing_words": 12
+  }
+}
