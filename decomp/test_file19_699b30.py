@@ -104,3 +104,23 @@ class File19Tests(unittest.TestCase):
             self.assertEqual(task["probes"][-1]["source_sha256"], task["source_sha256"])
             self.assertEqual(task["probes"][-1]["same_words"] * 4, task["original_bytes"])
             self.assertEqual(task["probes"][-2]["same_words"] * 4 + 48, task["original_bytes"])
+
+    def test_relative_debug_sources(self):
+        directory = reg.ROOT / adapter.DIRECTORY
+        records = reg.read(directory / "path_controls.json")
+        self.assertEqual(len(records), 4)
+        for region, (name, _, _) in adapter.TARGETS.items():
+            proof = self.sample(region)[4]["file19_reference"]["derived"]
+            for stem, ext in (("candidate", ".c"), ("negative", ".negative.c")):
+                row, = [x for x in records if x["region"] == region and x["kind"] == stem]
+                self.assertEqual(row["relative_input"], f"src/file19_699b30/{name}{ext}")
+                self.assertEqual(row["source_sha256"], proof[stem]["source_sha256"])
+                obj = row["relative_input_object_sha256"]
+                self.assertEqual(obj, row["independent_directory_object_sha256"])
+                self.assertNotEqual(obj, row["absolute_input_object_sha256"])
+                self.assertEqual(row["only_section_changed"], ".mdebug")
+                self.assertEqual(row["sections"][".rodata"], proof[".rodata"]["sha256"])
+                if stem == "candidate":
+                    self.assertEqual(row["sections"][".text"], proof[".text"]["sha256"])
+                    restored = proof["guarded_abs_restorations"][-1]
+                    self.assertEqual(obj, restored["original_provenance_object_sha256"])

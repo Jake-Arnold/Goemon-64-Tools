@@ -11,7 +11,7 @@ NS = "file19_699b30_20261220"
 DIRECTORY = "research/" + NS
 # Includes the source and proof file digests, previous and resulting ELF
 # identities, exact relocation heads, the ABS guards and both inventories.
-BATCH_SHA256 = "5081fadc4d9c57ef587f0022ecadb8e3e5a143370e0c0dafd43ac183101821b8"
+BATCH_SHA256 = "8f6b4378d77352ff2f64799536608b68ab41dec65f8b5f7adc758a0095fa67a6"
 TARGETS = {
     "usa": ("func_8020D640_695040", 0x695040, 0x8020D640),
     "japan_0": ("func_80212430_699B30", 0x699B30, 0x80212430),

@@ -1,0 +1,32 @@
+{
+  "func_80205C38_6306B8": {
+    "first_sha256": "b1da27896fa4041f8152f98e55bbb52936af33f3b24e30360bcc7a9eeba827cb",
+    "repeat_sha256": "b4865197578e93ba821126cce2b3ecfc469ef63f8e1ffa5038ae8fa2f8d6c3e6",
+    "only_difference": "one workspace byte in unallocated .mdebug source filename"
+  },
+  "func_80207CC8_632748": {
+    "first_sha256": "52eb6b941888243a38c7d7495aceab054f6e210bcd5c84b9ef0e1105bfd5c278",
+    "repeat_sha256": "fc0d1695a8e3f64832d3a2066c6f3dc481b86ec84aaa9b1c6d5d5ee1ec551543",
+    "only_difference": "one workspace byte in unallocated .mdebug source filename"
+  },
+  "func_8020B6F8_636178": {
+    "first_sha256": "18937cf008e5183cacfb76116877430f50a2746d7e0d05386b29e7c2afcb252f",
+    "repeat_sha256": "972aad964f575205fb187624982ceecfb7adaf6ddfcba90f5877eaab150497f5",
+    "only_difference": "one workspace byte in unallocated .mdebug source filename"
+  },
+  "func_8020BCE8_636768": {
+    "first_sha256": "8f93bdf3d369a547e37dba25b5a13abf37aef18c663fd088612820c339581633",
+    "repeat_sha256": "623f3848ddbcb235d4da34be750f6e9aab2f7e92740b9de21b9417cc9dd0d096",
+    "only_difference": "one workspace byte in unallocated .mdebug source filename"
+  },
+  "func_80205DB4_630834": {
+    "first_sha256": "b298bae1591137bfe9bdb9d3544e3c652dffc7e0b7946cfb335aed38dbf94eed",
+    "repeat_sha256": "5a3c7d9677336023f63798d57b29f3961c30c493086e02817d3c7a15af74fa73",
+    "only_difference": "one workspace byte in unallocated .mdebug source filename"
+  },
+  "func_8020BECC_63694C": {
+    "first_sha256": "9ba5c6945b5a32237f8aa8bfcb8c722b5410ba34e652fecc4f3c40e291075738",
+    "repeat_sha256": "7c888653140a057bfb3ec1c869e5ae78b79c6f29b6e261b67af8efc87546d64d",
+    "only_difference": "one workspace byte in unallocated .mdebug source filename"
+  }
+}

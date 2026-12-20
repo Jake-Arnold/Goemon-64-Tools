@@ -16495,16 +16495,108 @@
       }
     },
     {
+      "id": "dec20_wave4_20261220",
+      "namespace": "dec20_wave4_20261220",
+      "research_dir": "research/dec20_wave4_20261220",
+      "base_commit": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+      "japan_0": {
+        "added": 4,
+        "bytes": 1396,
+        "manifest_sha256": "3ab583625e354abf7c4330eff4213b690b860222aac154d096e8c35a031b456f",
+        "prior_elf_sha256": "f857d8a8b341a3783ca1c6916ad981352d8d3f5df07cff9aa8c3bd280d5bdf65",
+        "elf_sha256": "957cbedefda687e98e81f46cb7920827e8e018a101061a48cd599f775c907051",
+        "proof": "results/japan_0_dec20_wave4_20261220_g2.json",
+        "inventory": "results/japan_0_dec20_wave4_20261220_inventory.json",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/dec19_jp_file13_w4/func_8020BCE8_636768.c.o",
+            "D_801AB00"
+          ]
+        ],
+        "proof_sha256": "3ec8070d1e55ea79582b21288dee13cb1fd05f9307d0dced9e1692039b5f0aac",
+        "cold_receipt_sha256": "48b3df14964e7265d822a2b83547729445dd0b44d2031b2e80795b8891f854d8",
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      },
+      "usa": {
+        "added": 4,
+        "bytes": 1972,
+        "manifest_sha256": "b9350a1b33ae51fa532408eef7f457b5b736ff9b1bf8085f249c3007e5abab32",
+        "prior_elf_sha256": "e2ba7c47d2190b8ec64a2b61d85354adfe6b2b0632135fc2a628864a3735bd92",
+        "elf_sha256": "3021f891bc817f1bb64ca2cf0d1ff46d1657064911da5b2f3d5dba6973302669",
+        "proof": "results/usa_dec20_wave4_20261220_g2.json",
+        "proof_sha256": "bcb5bbf1ba6832b67637e3bdd48c4314cf700c83a6506ac425d3aa467ea4239a",
+        "guarded_abs": [
+          [
+            "build/usa/src/w4_usa_switch/func_801E0944_59C854.c.o",
+            "D_800C7A72_C8672"
+          ],
+          [
+            "build/usa/src/w4_usa_switch/func_801E0944_59C854.c.o",
+            "D_8020D262_5C9172"
+          ],
+          [
+            "build/usa/src/w4_usa_switch/func_801E0944_59C854.c.o",
+            "D_8020D260_5C9170"
+          ]
+        ],
+        "cold_receipt_sha256": "526d437a6eeecf1c458e776be8cdbaeddeea581b36c6a0742153fce40ab11c7e",
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
+    },
+    {
+      "id": "ending16792_20261219",
+      "namespace": "ending16792_20261219",
+      "research_dir": "research/ending16792_20261219",
+      "base_commit": "33cb5da2aae7f97d1b479dd726f6eecd4e35cf56",
+      "usa": {
+        "added": 1,
+        "bytes": 16792,
+        "manifest_sha256": "e67ef5319a47352952d6c3765e3d02214c049b9ab452dee0c5bbbf7c9c304c63",
+        "prior_elf_sha256": "3021f891bc817f1bb64ca2cf0d1ff46d1657064911da5b2f3d5dba6973302669",
+        "elf_sha256": "a54a2ec9abfdf5d7d5c7328b827377ba13b8d924175105f2c59f0d6d6be80863",
+        "guarded_abs": [
+          [
+            "build/usa/src/ending16792/func_8021F9CC_6893AC.c.o",
+            "D_80167C70"
+          ]
+        ],
+        "proof": "results/usa_ending16792_20261219_g2.json",
+        "inventory": "results/usa_ending16792_20261219_inventory.json",
+        "proof_sha256": "e605d0fe57c36199435df7f893e076575684cc669523c5c8343936c78c45d50f",
+        "relocs_before": 82106,
+        "relocs_after": 82137,
+        "relocation_sha": "dbcb4d8cf6d2f304e66e7941232eca05ab2b2ab58643e804818560bd952fd0b8"
+      },
+      "japan_0": {
+        "added": 1,
+        "bytes": 16792,
+        "manifest_sha256": "3ef8b7559a8d4b6c3d6ece004a04e2012508d15e7e88426e1543454544e3843c",
+        "prior_elf_sha256": "957cbedefda687e98e81f46cb7920827e8e018a101061a48cd599f775c907051",
+        "elf_sha256": "b0f30e380f10c19db07c4e21497ae1ab292b34dd3fcda34c2271a26e0b354474",
+        "guarded_abs": [],
+        "proof": "results/japan_0_ending16792_20261219_g2.json",
+        "inventory": "results/japan_0_ending16792_20261219_inventory.json",
+        "proof_sha256": "c8195b9aa8cc73cbb013a41b8e3d5809982dd3c0932db6c838d04ec962a179f1",
+        "relocs_before": 80636,
+        "relocs_after": 80667,
+        "relocation_sha": "d011c5757b6583266eaba5312df435b6464bfbebccb662fadb4a912af798b246"
+      }
+    },
+    {
       "id": "file19_699b30_20261220",
       "namespace": "file19_699b30_20261220",
       "research_dir": "research/file19_699b30_20261220",
-      "base_commit": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+      "base_commit": "08e34dadaecf0e32464132b7b930e68cf80f12c0",
       "usa": {
         "added": 1,
         "bytes": 9344,
         "manifest_sha256": "79b356948390996c5454a0b41b144e1024da850b6c431aea6da3a0ff39c38386",
-        "prior_elf_sha256": "e2ba7c47d2190b8ec64a2b61d85354adfe6b2b0632135fc2a628864a3735bd92",
-        "elf_sha256": "75d9a0debf50da9c9e6aefc4c5ca5da90a07d360e62095b719bc77e4b71f018f",
+        "prior_elf_sha256": "a54a2ec9abfdf5d7d5c7328b827377ba13b8d924175105f2c59f0d6d6be80863",
+        "elf_sha256": "a87681aa89d17e2279b031ef21b14e6e61160301b1d81a873ebe8437cf406efc",
         "guarded_abs": [
           [
             "build/usa/src/file19_699b30/func_8020D640_695040.c.o",
@@ -16529,17 +16621,17 @@
         ],
         "proof": "results/usa_file19_699b30_20261220_g2.json",
         "inventory": "results/usa_file19_699b30_20261220_inventory.json",
-        "proof_sha256": "f404d0ab61ab6f996918f35c183b68046b3a67fb55647e8ecc893bb0598a06b9",
-        "relocs_before": 82106,
-        "relocs_after": 82144,
-        "relocation_sha": "b68b8ea8ff68f2c6381a36dc053eb7b54ea4d0c2c72746bce92faf3dd49f027f"
+        "proof_sha256": "312b2844454eaa700ad59f2479ad4b68307da812fce7d368f200a36ec2ca3adb",
+        "relocs_before": 82137,
+        "relocs_after": 82175,
+        "relocation_sha": "babb4cc405374819cf093b3ef4f136de673cc038c6aa629781f4cc8f970a7de5"
       },
       "japan_0": {
         "added": 1,
         "bytes": 9352,
         "manifest_sha256": "7431c07a85405c30ba55dd46e16ede0b46bd9227fc25de3bc7519a16a88b0af3",
-        "prior_elf_sha256": "f857d8a8b341a3783ca1c6916ad981352d8d3f5df07cff9aa8c3bd280d5bdf65",
-        "elf_sha256": "df8d804ffa1ea2f9d4a167b4e76d7cfd94e9c4b842897cec10558c833b042410",
+        "prior_elf_sha256": "b0f30e380f10c19db07c4e21497ae1ab292b34dd3fcda34c2271a26e0b354474",
+        "elf_sha256": "7016e3677557dee8266e73ebd10f2f904ec5cd494a801015be7bf6a0076aab94",
         "guarded_abs": [
           [
             "build/japan_0/src/file19_699b30/func_80212430_699B30.c.o",
@@ -16564,10 +16656,10 @@
         ],
         "proof": "results/japan_0_file19_699b30_20261220_g2.json",
         "inventory": "results/japan_0_file19_699b30_20261220_inventory.json",
-        "proof_sha256": "9f0abc0abf15260427e1920a5daf8302333f07806b957036276f0bc413f1e603",
-        "relocs_before": 80636,
-        "relocs_after": 80674,
-        "relocation_sha": "e20b01f8f8352d5e3f20542ff2e9a220eae2f070763bf95216d38665857859df"
+        "proof_sha256": "5a58d1f798eadece52b22aa24e55a9ba7a5c55359e5b52a2aa0dba9082767976",
+        "relocs_before": 80667,
+        "relocs_after": 80705,
+        "relocation_sha": "6a455cdcc9b7c30d9869cf26c71487d710225a8b6f472b316221c87fe3d09370"
       }
     }
   ],

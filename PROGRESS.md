@@ -1,30 +1,48 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
-## 20 December 2026 — File 19 scene callbacks
+## 20 December 2026 — File 19 scene controllers
 
-The next large unclaimed File 19 pair after the File 18 handoff adds
-18,696 original bytes on #425. Japan-0 `func_80212430_699B30` adds 9,352,
-USA `func_8020D640_695040` adds 9,344. Both match under IDO 5.3. The
-[replay and receipts](decomp/research/file19_699b30_20261220/README.md)
-explain the inferred fields, regional Y positions and retained assembly
-siblings. No other controller or toolkit change is included.
+The [paired callbacks and native replay](decomp/research/file19_699b30_20261220/README.md)
+add 18,696 original bytes on #428. Japan-0 `func_80212430_699B30`
+contributes 9,352 bytes and USA `func_8020D640_695040` contributes 9,344.
+This gives 6,212 Japan C functions (1,007,828 bytes, 1,164 ASM) and 6,077
+USA C functions (964,016 bytes, 1,286 ASM). Both 760-byte neighbours
+remain assembly. The merged File 18 sources and objects are preserved.
 
-`EXISTING_QUIRK_REPRODUCED` applies to six line-sensitive loops.
+`EXISTING_QUIRK_REPRODUCED` applies to six single-line cleanup loops.
 Early exits left Japan eight bytes short. The byte counter, argument
-conversion and declaration order isolated 12 mismatched instructions.
-One-line loop bodies solved both regions. The timer control fails at
-+0x50 even with identical relocations. Independent original references
-verify the pool and exactly 38 additional graph records per region.
+conversion and declaration order isolated 12 scheduling differences.
+The multiline control still fails and a timer edit fails at +0x50.
+A second checkout exposed the absolute input filename in .mdebug.
+The proof now compiles identical source at a stable relative path.
+All six native objects per region agree across independent directories.
 
-Repeated native builds agree on the complete candidate ELF, expanded and
-retail originals. All function identities, globals, allocated sections,
-strict inventories and replay installations passed. Local checks passed
-for the host sanitizer drivers, the File 19, registry and integrity
-unittests, `decomp.promotion_integrity --validate` and `decomp.batch_registry`.
-USA reaches 6,072 C functions / 945,252 bytes. Japan-0 reaches 6,207 /
-989,640. Scene names and original unit boundaries remain inferred.
-No in-game verification. Require current hosted regression and branch
-checks before merge, then verify the merged source archive.
+The first PR run rejected an outdated compiler ledger digest. The new
+receipts bind the full ledger read before compilation. The existing
+Japan history checks remain intact. Both regional replays use the
+selected #428 objects. The independent reference verifies a net gain of
+38 named relocation records per region. The native checks cover both
+ROM forms, ELF identities, strict inventories and repeat candidate links.
+The host sanitizer driver exercises the actual C with stub callbacks.
+Names and original unit boundaries remain inferred. No in-game test.
+
+Check promotion integrity, the regional registry and the focused tests
+including JP18. Require the current hosted regression before merge and
+verify the new stable source archive after merge.
+
+## 20 December 2026: paired File 18 ending controllers (staged)
+
+USA 6893AC and Japan-0 68DE9C add 16,792 original instruction bytes each.
+Two independent native replays per region on the #427 predecessor reproduced
+the original retail and expanded ROMs. The complete typed relocation graph
+agrees with a separately assembled reference and a changed-pointer negative
+is rejected. See the [scoped replay](decomp/research/ending16792_20261219/proof.py).
+Projected totals: 6,076 USA and 6,211 Japan-0. Hosted review and publication
+are separate gates.
+
+## 20 December 2026: staged Wave 4 regional batch
+
+Four USA and four Japan-0 candidates cover 3,368 original instruction bytes. Both retail and expanded ROMs matched in the verified links; named and typed references were preserved. Independent USA source replays covered the three ordinary functions, unchanged callers, and the File 11 switch with a code-only and a table-only control. The locally projected totals are 6,075 USA and 6,210 Japan-0. Standard registry replay rebuilt both retail ROMs and detected all four Japan and five USA code/table controls plus the Japan binding-only fault. Hosted CI and publication are still separate gates.
 
 ## 19 December 2026: follow-up batch of 21 native functions
 

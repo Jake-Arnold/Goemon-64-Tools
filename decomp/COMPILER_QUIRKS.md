@@ -764,6 +764,25 @@ are recorded alongside the sweep.
 
 NEW_REPRODUCIBLE_QUIRK: Under the pinned IDO 5.3 profile, the incremented unsigned 16-bit value in Japan-0 71C318 (VMA 0x08000F58) is tested for zero remainder. The negative-four divisor matches 372 bytes and 22 named references. Changing only the divisor to positive four gives a 348-byte mask path, with the first different word at +0xA0. This comparison is distinct from the compiled behaviour-changing control. The sign did not change code for the different 6F5950 remainder test; do not treat it as a general equivalent-source rule.
 
+## 2026-12-20 · File 18 ending controller, 16,792 bytes per region
+
+**EXISTING_QUIRK_REPRODUCED.** IDO 5.3 at the stock O2 limit warns that
+the procedure exceeds the optimisation threshold. Keep the ordinary flags.
+Express the halfword increment on the concrete system pointer, keep the
+counted six-slot cleanup and preserve the state-22 shift before multiplication.
+In the US state 9 control, splitting the three local initialisers over three
+source lines changes four words, first at +0x14BC. Keeping them on one line
+yields 4,198 matching words. The Japan-0 port then matches with its own
+symbols and timings. This observation is specific to this source and compiler.
+
+For each region, compare the 236-byte pool with an independently assembled
+reference. The existing File 18 split also owns the opening pool. Preserve
+its placement, the separate 44-byte function and the last table's unowned
+256-byte tail. The US compilation also reproduces the guarded undefined
+OBJECT to NOTYPE restoration for D_80167C70. No instruction, data byte or
+relocation is changed by that type correction. See
+[the source, controls and measurements](research/ending16792_20261219/README.md).
+
 ### File 19 cleanup loops (20 December 2026)
 
 `EXISTING_QUIRK_REPRODUCED` for IDO 5.3 source-line scheduling and
@@ -787,3 +806,13 @@ Five zero-sized ABS asset references per region require the existing
 guarded symbol-type restoration. A changed timer threshold still fails
 at +0x50 with identical relocations. These observations apply to this
 pair and its small reproducer.
+
+A second checkout also reproduced sensitivity to .mdebug provenance.
+With the usual -O2 -mips2 flags, merely changing the absolute input
+filename changed the Japan-0 object digest for both the exact source
+and the timer control. Every other section agreed. IDO stores its source
+argument even in this build. Compile the same standalone bytes using
+a stable relative input path in an independent working directory. Two
+different directories then yielded identical full objects for both
+regions. See [the path controls](research/file19_699b30_20261220/path_controls.json).
+The compiler output retains its original debug information.

@@ -1,4 +1,4 @@
-"""Rebuild the File 19 controllers against the pinned #425 selected objects."""
+"""Rebuild the File 19 controllers against the pinned #428 selected objects."""
 from pathlib import Path
 from collections import Counter
 import argparse
@@ -187,8 +187,23 @@ def prepare(args):
         assert digest(f)==k[stem+'_sha256']
         ledger = Path(probe.__file__).with_name('COMPILER_QUIRKS.md').read_bytes()
         assert b'File 18 cutscene cutover' in ledger
+        # IDO includes the input spelling in .mdebug even without -g.
+        # Compile the exact standalone bytes under the same relative name
+        # from every checkout. Never patch the debug section or its hashes.
         flags = FLAGS
-        run([*command('cc'),*flags,'-o',out/(stem+'.o'),f],up,out/(stem+'.log'))
+        suffix = '.c' if stem == 'candidate' else '.negative.c'
+        src = Path('src/file19_699b30') / (k['name'] + suffix)
+        source = f.read_bytes()
+        assert b'#include' not in source and sha(source) == k[stem+'_sha256']
+        (out / src).parent.mkdir(parents=True, exist_ok=True)
+        with (out / src).open('xb') as writer:
+            writer.write(source)
+        obj = stem + '.o'
+        run([*command('cc'), *flags, '-o', obj, src], out, out / (stem+'.log'))
+        assert digest(out / src) == digest(f)
+        with (out / obj).open('rb') as stream:
+            debug = ELFFile(stream).get_section_by_name('.mdebug').data()
+            assert str(src).encode() in debug.split(b'\0')
         return dict(source_sha256=digest(f), ledger_sha256=sha(ledger), flags=flags,
                     compiler_quirk_outcome='EXISTING_QUIRK_REPRODUCED')
     def load(name):
@@ -266,7 +281,7 @@ def prepare(args):
 
 
 def link(args,kind):
-    """Use unchanged #425 selected objects except the two split owners."""
+    """Use unchanged #428 selected objects except the two split owners."""
     r, parent, out = args.region, args.parent, args.out
     k = json.loads((HERE/r/'scope.json').read_text())
     dest=out/kind
@@ -323,7 +338,7 @@ def link(args,kind):
         print(r,kind,'retail ROM exact',digest(dest/'retail.z64'),flush=True)
 
 # The 12 inherited zero-length ABS annotations in the current USA lineage.
-# Confirm every label from upstream and #425. Only st_info can differ here.
+# Confirm every label from upstream and #428. Only st_info can differ here.
 USA_LABELS = {
     'D_08003B10_6D2BF0':32, 'D_08001810_6D7760':35, 'D_08003690_704790':46,
     'D_080019A0_71D420':59, 'D_08001000_6F1210':42, 'D_08000514_721B34':62,

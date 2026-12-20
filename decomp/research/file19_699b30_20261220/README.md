@@ -1,15 +1,15 @@
 # File 19 scene controller
 
 Both regional callbacks match under IDO 5.3. The baseline is
-`stable/decomp` at `e38000cf82c43843ba73a6f5fda02649ea7dd19f` (#425),
-verified against source artifact 17320388256. Neither body was C on that
+`stable/decomp` at `08e34dadaecf0e32464132b7b930e68cf80f12c0` (#428),
+verified against source artifact 17369301219. Neither body was C on that
 base. The two regional target intervals exclude their 760-byte predecessors
 and the pools. No File 18 changes are part of this batch.
 
 | Region | Original callback | Original bytes | Call sites | Relocations before → after |
 | --- | --- | ---: | ---: | ---: |
-| Japan-0 | [func_80212430_699B30](japan_0/candidate.c) | 9,352 | 351 | 80,636 → 80,674 |
-| USA | [func_8020D640_695040](usa/candidate.c) | 9,344 | 351 | 82,106 → 82,144 |
+| Japan-0 | [func_80212430_699B30](japan_0/candidate.c) | 9,352 | 351 | 80,667 → 80,705 |
+| USA | [func_8020D640_695040](usa/candidate.c) | 9,344 | 351 | 82,137 → 82,175 |
 
 ## Behaviour and confidence
 
@@ -102,6 +102,25 @@ The [Japan proof](../../results/japan_0_file19_699b30_20261220_g2.json)
 and [USA proof](../../results/usa_file19_699b30_20261220_g2.json)
 pin the input manifests, ELF identities, complete graph hashes and deltas.
 
+## Reproducing the objects in another checkout
+
+The first Japan-0 checkout replay on #425 exposed a difference in .mdebug.
+Changing the absolute source argument changed the debug filename in both
+the candidate and timer control. All other sections agreed. The proof now
+copies the standalone C into a fresh working directory and gives IDO a
+fixed relative source argument. It checks the exact filename in the
+unmodified debug section. The compiler flags are unchanged.
+
+[Path controls](path_controls.json) record both builds of each final
+object and the earlier absolute-path failures. The second relative build
+used a separate copy of the sources and a different output root. Each
+region reproduced all six objects, including the retained assembly
+fragments and both independent references. The final native receipts use
+fresh relative-input builds on the merged #428 predecessor. The
+historical controls and their original base are retained in attempts.json. Historical probe object hashes depend on
+the original diagnostic pathname. Use source, instruction, pool and
+relocation evidence for those probes.
+
 ## Replay
 
 Run from the repository root. The host driver uses the actual C with
@@ -121,7 +140,7 @@ For native replay use Python 3.11+ with pyelftools, assertions enabled,
 the repository-pinned MIPS binutils and mips-linux-gnu-readelf on PATH.
 Use a private Splat checkout of upstream
 `7e2029c5c7beca705e7ded2c8fa85a5a21d1c3ee`, its IDO 5.3, and the regional
-#425 selected objects, linker scripts and ELF pinned by scope.json.
+#428 selected objects, linker scripts and ELF pinned by scope.json.
 Supply the original expanded and retail images and verified codec manifest.
 GOEMON_PYTHON names the codec interpreter (tested with Python 3.10,
 lzkn64 0.2.0 and PyYAML 6.0.3). Use a fresh independent output directory
@@ -139,6 +158,6 @@ python3 -m decomp.research.file19_699b30_20261220.proof \
 To replay a source probe or loop.c, read decomp/COMPILER_QUIRKS.md,
 then from the upstream checkout run its tools/ido-5.3/cc with the exact
 ordered flags in attempts.json or loop.json, followed by `-o "$OBJ" "$SRC"`.
-Use absolute paths. Compare the first instruction and relocation before
+For the diagnostic probes use absolute paths. Compare the first instruction and relocation before
 changing any variable. The compiler inputs, images, original assembly,
 objects and executable files remain private.

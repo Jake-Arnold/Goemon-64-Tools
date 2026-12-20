@@ -27,12 +27,12 @@
   ],
   "parent": {
     "successor": {
-      "selectors": 8796,
-      "objects": 8423,
-      "ld_sha256": "9082551d16727dfdb1b88c53b24fc60b8eec56565d11e3dd27e616e99bede878",
-      "objects_sha256": "a4bddd6e7cdd2b6b2ae2f208ca39f6d25b8f2c28ae7196bb4acc2eec5a694222"
+      "ld_sha256": "c891aaaf890519e51f5c842372018bcea467e343b22520fd43117468dbf700ad",
+      "objects": 8426,
+      "objects_sha256": "2882bb773d074261ba7f748fc30f66b85abcc72f56176ddcc68d7b1bd3d259a1",
+      "selectors": 8801
     },
-    "linked_elf_sha256": "f857d8a8b341a3783ca1c6916ad981352d8d3f5df07cff9aa8c3bd280d5bdf65",
+    "linked_elf_sha256": "b0f30e380f10c19db07c4e21497ae1ab292b34dd3fcda34c2271a26e0b354474",
     "expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
     "retail_sha256": "a1d288fa352ef185e0499a63b64dfc937c460da15a10456f180ee71298277413"
   },

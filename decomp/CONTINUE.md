@@ -1,20 +1,54 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
-## 20 December 2026 — File 19 on #425
+## 20 December 2026 — File 19 scene controllers
 
 The [paired callbacks and native replay](research/file19_699b30_20261220/README.md)
-cover Japan-0 `699B30` and USA `695040`. The registry successor has
-6,207 Japan C functions (989,640 bytes, 1,169 ASM) and 6,072 USA C
-functions (945,252 bytes, 1,291 ASM). Use the live registry and selected
-objects for further work. A change of predecessor requires a new check
-of both regional identities, the native links, graph and inventory.
+add 18,696 original bytes on #428. Japan-0 `func_80212430_699B30`
+contributes 9,352 bytes and USA `func_8020D640_695040` contributes 9,344.
+This gives 6,212 Japan C functions (1,007,828 bytes, 1,164 ASM) and 6,077
+USA C functions (964,016 bytes, 1,286 ASM). Both 760-byte neighbours
+remain assembly. The merged File 18 sources and objects are preserved.
 
-Keep the six one-line release loops intact. The pool belongs to the new
-C owner. The adjacent 760-byte functions stay in assembly. Both original
-ROM forms, independent reference and repeat candidate builds, timer
-negative, typed relocations, strict inventories and host tests passed.
-Use the required hosted regression and verify the post-merge archive.
-The separate 16,792-byte File 18 work remains outside this batch.
+`EXISTING_QUIRK_REPRODUCED` applies to six single-line cleanup loops.
+Early exits left Japan eight bytes short. The byte counter, argument
+conversion and declaration order isolated 12 scheduling differences.
+The multiline control still fails and a timer edit fails at +0x50.
+A second checkout exposed the absolute input filename in .mdebug.
+The proof now compiles identical source at a stable relative path.
+All six native objects per region agree across independent directories.
+
+The first PR run rejected an outdated compiler ledger digest. The new
+receipts bind the full ledger read before compilation. The existing
+Japan history checks remain intact. Both regional replays use the
+selected #428 objects. The independent reference verifies a net gain of
+38 named relocation records per region. The native checks cover both
+ROM forms, ELF identities, strict inventories and repeat candidate links.
+The host sanitizer driver exercises the actual C with stub callbacks.
+Names and original unit boundaries remain inferred. No in-game test.
+
+Check promotion integrity, the regional registry and the focused tests
+including JP18. Require the current hosted regression before merge and
+verify the new stable source archive after merge.
+
+## 20 December 2026: paired File 18 ending controllers (staged)
+
+USA 6893AC and Japan-0 68DE9C add 16,792 original instruction bytes each.
+Two independent native replays per region on the #427 predecessor reproduced
+the original retail and expanded ROMs. The complete typed relocation graph
+agrees with a separately assembled reference and a changed-pointer negative
+is rejected. See the [scoped replay](research/ending16792_20261219/proof.py).
+Projected totals: 6,076 USA and 6,211 Japan-0. Hosted review and publication
+are separate gates.
+
+## 20 December 2026: Wave 4 (staged)
+
+[Eight original-C candidates](research/dec20_wave4_20261220/README.md) cover
+3,368 original instruction bytes: four USA (1,972 bytes) and four Japan-0
+(1,396 bytes). Native replay requires the USA File 11 switch/table witnesses
+and the Japan File 13 binding, not generic one-function replay. Six retained
+callers are already counted. Keep the clean #425 predecessor and separate
+private candidate checkpoints; never replace the live baseline before the
+exact reviewed transaction passes hosted CI and the merged archive is verified.
 
 ## 19 December 2026: regional queue of 39 exact functions
 

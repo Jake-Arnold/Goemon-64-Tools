@@ -2,7 +2,7 @@
   {
     "task_id": "file19_699b30_20261220_japan_0",
     "branch": "stable/decomp",
-    "base_sha": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+    "base_sha": "08e34dadaecf0e32464132b7b930e68cf80f12c0",
     "region": "japan_0",
     "function": "func_80212430_699B30",
     "original_rom_offset": "0x699B30",
@@ -10,7 +10,7 @@
     "original_bytes": 9352,
     "source_sha256": "8a1f15483d05ae98b551e054799ce10bca349b8779487283ffba8a524301a376",
     "toolchain": "IDO 5.3 76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
-    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "ledger_sha256": "466a3ddc3aed0500c9f9e8c7ecd8eeac69608026df54eca5f258d3d8264891ad",
     "semantic_tests": {
       "status": "PASS",
       "cases": 1,
@@ -309,12 +309,23 @@
     ],
     "independent_native_builds": 2,
     "diagnostic_listing": null,
-    "published_commit": null
+    "published_commit": null,
+    "probe_base_sha": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+    "probe_ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "source_archive": 17369301219,
+    "independent_root_objects": {
+      "candidate.o": "da3b6c102d12e701d2480a16a6270cc5851f1b376134d1e00e0b1ba3fc35d109",
+      "negative.o": "8186a19e3fced458298135b803b6da1ac71c45c3e3347de987584b4d5bc2d0af",
+      "named.o": "451094f7dcbd3958b9d4d0d3f3037a5ba84dcc5bf44510e40b569f04345d1e95",
+      "shadow.o": "60197e4d16587707d02e67da1a2d4f1d35eaea7420c88a336b36035916c3e590",
+      "data.o": "7a7f0bc4a3203a7ce63696238380cf43488e4f4629ac1a19fb96f73d0660c810",
+      "prefix.o": "ea4ec2b1910c631a3b5150caea16bbcc3c8fb0a0c44f0a6f25667387c0305b4e"
+    }
   },
   {
     "task_id": "file19_699b30_20261220_usa",
     "branch": "stable/decomp",
-    "base_sha": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+    "base_sha": "08e34dadaecf0e32464132b7b930e68cf80f12c0",
     "region": "usa",
     "function": "func_8020D640_695040",
     "original_rom_offset": "0x695040",
@@ -322,7 +333,7 @@
     "original_bytes": 9344,
     "source_sha256": "c458177726779101dd5725417b6140c3a7230fe1a7a5a5a31184f223c3a8f4d4",
     "toolchain": "IDO 5.3 76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
-    "ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "ledger_sha256": "466a3ddc3aed0500c9f9e8c7ecd8eeac69608026df54eca5f258d3d8264891ad",
     "semantic_tests": {
       "status": "PASS",
       "cases": 1,
@@ -469,6 +480,17 @@
     ],
     "independent_native_builds": 2,
     "diagnostic_listing": "base with -S for source-line inspection",
-    "published_commit": null
+    "published_commit": null,
+    "probe_base_sha": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+    "probe_ledger_sha256": "c3a23ab982712fbf773b7e27db7f1eac7798c12347967668959e714e4b232ce0",
+    "source_archive": 17369301219,
+    "independent_root_objects": {
+      "candidate.o": "d8377307d4403aad761fa8eee5a1c0c19c2cf950eac4a18e2b622018dbb19f69",
+      "negative.o": "938b6d21b7bed022b90a6b963df81bf4a9c23db93c2dc7431dd2602f06e7e2e2",
+      "named.o": "611e2037f91fbe2213b1a654e2461caa4296b0fb68585e59efdd21fd4792b360",
+      "shadow.o": "1daf493cb64cf511afa58795a07c893b3971af40bcfdbceb2275464ec6c9af7a",
+      "data.o": "9eea4e6fc2bd4437e23308ecc09add68efbfb1889c1ea9816e6bc232da7237ad",
+      "prefix.o": "fc449f1897ec4678df4d11309019ca3d2b289e0701dd8172704e785a1d39660d"
+    }
   }
 ]
