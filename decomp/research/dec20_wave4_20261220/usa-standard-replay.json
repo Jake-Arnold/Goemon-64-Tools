@@ -1,0 +1,27 @@
+{
+  "positive": "3021f891bc817f1bb64ca2cf0d1ff46d1657064911da5b2f3d5dba6973302669",
+  "expanded": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+  "retail": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80",
+  "named": 82106,
+  "typed": 82106,
+  "negative_controls": {
+    "func_801E6BC8_5A2AD8": [
+      339
+    ],
+    "func_801E6D30_5A2C40": [
+      339
+    ],
+    "func_801F4754_5B0664": [
+      71
+    ],
+    "func_801E0944_59C854": [
+      87
+    ],
+    "table": [
+      6,
+      7,
+      10,
+      11
+    ]
+  }
+}

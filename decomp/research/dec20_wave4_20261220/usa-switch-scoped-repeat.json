@@ -1,0 +1,102 @@
+{
+  "base": "9927e57387f1b2fdafc06f550f537c619669465c",
+  "owner_scope": "#424 USA File 11 only",
+  "read_only_complete_reference": "a4411c6fab217e18234a9a5b2fac8f2083ad66bd36e579cf4526529096a877d6",
+  "selected_objects": 736,
+  "external_symbols_modeled": 446,
+  "selections": {
+    "code": "build/usa/asm/usa/usa37_20261219_007_000.s.o",
+    "data": "build/usa/asm/usa/data/5B8500.data.s.o"
+  },
+  "input_object_pins": [
+    "b774ad2d9e9c0c94f73f4d9e7f57946765369e047d4afd9bd3590b5b4f48c645",
+    "2153d003ab42bcad5aa41a4efe61ad7d6be4e604bb45fd8d49f5bec36e881ef5"
+  ],
+  "file11_bytes": 267264,
+  "file11_sha256": "d5ad065ecf55538bf64e971fed1906d41f15eac02a57727187546d580e61ade7",
+  "file11_fixups": 8825,
+  "candidates": {
+    "candidate": {
+      "entire_file11_equal": true,
+      "code_equal": true,
+      "six_rows_equal": true,
+      "changed_case_indices": [],
+      "changed_code_byte_offsets": [],
+      "entire_data_input_identical": true,
+      "entire_file11_sha256": "d5ad065ecf55538bf64e971fed1906d41f15eac02a57727187546d580e61ade7",
+      "retained_228_sha256": "3bf7b3075a25d7518c9045408ebb06eca3fc6a1d81a42a5eb07cde4768736e43",
+      "typed_text_relocs": 39,
+      "all_scoped_fixup_names_and_types_unchanged": true,
+      "native_text_fixup_serialization_unchanged_by_adapter": true,
+      "serialized_native_order_already_stock": false,
+      "all_per_symbol_serialized_fixups_identical": true,
+      "abs_undefined_type_guards": [
+        "D_800C7A72_C8672",
+        "D_8020D262_5C9172",
+        "D_8020D260_5C9170"
+      ],
+      "raw_text_sha256": "6cee86d050c5fe120d999c1bbf7dcbbe5a3a83978460bc414e2dbe1f5ca1973a",
+      "bound_sha256": "f339063ca329257ee6abc3f953a8c837b8708f2993695e76fe30c40289fa586a",
+      "data_sha256": "2153d003ab42bcad5aa41a4efe61ad7d6be4e604bb45fd8d49f5bec36e881ef5"
+    },
+    "negative-case": {
+      "entire_file11_equal": false,
+      "code_equal": true,
+      "six_rows_equal": false,
+      "changed_case_indices": [
+        1,
+        2
+      ],
+      "changed_code_byte_offsets": [],
+      "entire_data_input_identical": false,
+      "entire_file11_sha256": "a02ca2c52bbd7968415b4aac3f50e979497a429b31e2a787b5e86aef1e867d9e",
+      "retained_228_sha256": "3bf7b3075a25d7518c9045408ebb06eca3fc6a1d81a42a5eb07cde4768736e43",
+      "typed_text_relocs": 39,
+      "all_scoped_fixup_names_and_types_unchanged": true,
+      "native_text_fixup_serialization_unchanged_by_adapter": true,
+      "serialized_native_order_already_stock": false,
+      "all_per_symbol_serialized_fixups_identical": true,
+      "abs_undefined_type_guards": [
+        "D_800C7A72_C8672",
+        "D_8020D262_5C9172",
+        "D_8020D260_5C9170"
+      ],
+      "raw_text_sha256": "6cee86d050c5fe120d999c1bbf7dcbbe5a3a83978460bc414e2dbe1f5ca1973a",
+      "bound_sha256": "f339063ca329257ee6abc3f953a8c837b8708f2993695e76fe30c40289fa586a",
+      "data_sha256": "7cf72ab80d8bdb6192596323b0963c74456cfcd6e706ddda6f7e83da2afa0f04"
+    },
+    "negative-code": {
+      "entire_file11_equal": false,
+      "code_equal": false,
+      "six_rows_equal": true,
+      "changed_case_indices": [],
+      "changed_code_byte_offsets": [
+        87
+      ],
+      "entire_data_input_identical": true,
+      "entire_file11_sha256": "a4a5185a6eef41469f470e6b3a01361d9be2a016b0fe1e3ce4ac3b3614f908b9",
+      "retained_228_sha256": "3bf7b3075a25d7518c9045408ebb06eca3fc6a1d81a42a5eb07cde4768736e43",
+      "typed_text_relocs": 39,
+      "all_scoped_fixup_names_and_types_unchanged": true,
+      "native_text_fixup_serialization_unchanged_by_adapter": true,
+      "serialized_native_order_already_stock": false,
+      "all_per_symbol_serialized_fixups_identical": true,
+      "abs_undefined_type_guards": [
+        "D_800C7A72_C8672",
+        "D_8020D262_5C9172",
+        "D_8020D260_5C9170"
+      ],
+      "raw_text_sha256": "3289dca1ebb854ce5907863bc47acd7b7550e22129de76338f189371a28b5de1",
+      "bound_sha256": "84f7496b8a7b3ee973bcc862bb3933334b62540952da85cd33f3aba2609c1e2a",
+      "data_sha256": "2153d003ab42bcad5aa41a4efe61ad7d6be4e604bb45fd8d49f5bec36e881ef5"
+    }
+  },
+  "japan_counterpart": "5A1B2C: already canonical as combined_held_diag_20261213; unchanged.",
+  "full_predecessor_typed_graph_comparison": {
+    "stock_reference_records": 8825,
+    "scoped_records": 8825,
+    "missing": 0,
+    "added": 0
+  },
+  "scope_status": "Independent component controls and File 11 check only; whole-ROM, two fresh roots, backup/restore, CI and publication not run."
+}

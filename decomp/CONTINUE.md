@@ -1,5 +1,15 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 20 December 2026: Wave 4 (staged)
+
+[Eight original-C candidates](research/dec20_wave4_20261220/README.md) cover
+3,368 original instruction bytes: four USA (1,972 bytes) and four Japan-0
+(1,396 bytes). Native replay requires the USA File 11 switch/table witnesses
+and the Japan File 13 binding, not generic one-function replay. Six retained
+callers are already counted. Keep the clean #425 predecessor and separate
+private candidate checkpoints; never replace the live baseline before the
+exact reviewed transaction passes hosted CI and the merged archive is verified.
+
 ## 19 December 2026: regional queue of 39 exact functions
 
 38 USA and one Japan-0 functions add 14,756 original instruction bytes. The regional File 22 pose helper interpolates translation, rotation and scale, builds a matrix, and submits display-list commands. The 300-byte existing callers retain their instructions and 44 named references after ABI declaration corrections. The specific animated entity remains unknown. See [per-function evidence and confidence](research/dec19_regional39_20261219/context-confidence.tsv).

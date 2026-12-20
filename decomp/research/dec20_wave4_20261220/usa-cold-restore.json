@@ -1,0 +1,46 @@
+{
+  "region": "usa",
+  "archive_sha256": "5cef3d83cb5793f2c57b35c2854232f537991647c7d0dd4a72113e1e8474fa40",
+  "independent_root": true,
+  "selected_objects": 7448,
+  "successor": {
+    "ld_sha256": "c44067a4c4e7ea23b17260f5b1396d312cfe9f0ddc53cb810bb340d5d20edba6",
+    "objects": 7448,
+    "objects_sha256": "0661552e637e36464b04f3b7b9159001177f705645e5351c8845a8dd9945775b",
+    "selectors": 8154
+  },
+  "linked_elf_sha256": "3021f891bc817f1bb64ca2cf0d1ff46d1657064911da5b2f3d5dba6973302669",
+  "expanded_sha256": "e40bee20508c2e29e651dca4e47504e40f908f0a2186e34a582784bf5a64be4c",
+  "retail_sha256": "1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80",
+  "typed_count": 82106,
+  "typed_sha256": "ac7dcf4c0489bcbe3ff089e54a4878fa18c26e2e5dcc2c3779ec5a00e109feee",
+  "semantic_named_count": 82106,
+  "semantic_named_sha256": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78",
+  "load_geometry_equal": true,
+  "only_removed_markers": [
+    "func_801E0944_59C854.NON_MATCHING",
+    "func_801E6BC8_5A2AD8.NON_MATCHING",
+    "func_801E6D30_5A2C40.NON_MATCHING",
+    "func_801F4754_5B0664.NON_MATCHING"
+  ],
+  "first_root_full_negative_checks": {
+    "func_801E6BC8_5A2AD8": [
+      339
+    ],
+    "func_801E6D30_5A2C40": [
+      339
+    ],
+    "func_801F4754_5B0664": [
+      71
+    ],
+    "func_801E0944_59C854": [
+      87
+    ],
+    "table": [
+      6,
+      7,
+      10,
+      11
+    ]
+  }
+}

@@ -16493,6 +16493,59 @@
         "relocs_after": 82106,
         "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
       }
+    },
+    {
+      "id": "dec20_wave4_20261220",
+      "namespace": "dec20_wave4_20261220",
+      "research_dir": "research/dec20_wave4_20261220",
+      "base_commit": "e38000cf82c43843ba73a6f5fda02649ea7dd19f",
+      "japan_0": {
+        "added": 4,
+        "bytes": 1396,
+        "manifest_sha256": "3ab583625e354abf7c4330eff4213b690b860222aac154d096e8c35a031b456f",
+        "prior_elf_sha256": "f857d8a8b341a3783ca1c6916ad981352d8d3f5df07cff9aa8c3bd280d5bdf65",
+        "elf_sha256": "957cbedefda687e98e81f46cb7920827e8e018a101061a48cd599f775c907051",
+        "proof": "results/japan_0_dec20_wave4_20261220_g2.json",
+        "inventory": "results/japan_0_dec20_wave4_20261220_inventory.json",
+        "guarded_abs": [
+          [
+            "build/japan_0/src/dec19_jp_file13_w4/func_8020BCE8_636768.c.o",
+            "D_801AB00"
+          ]
+        ],
+        "proof_sha256": "3ec8070d1e55ea79582b21288dee13cb1fd05f9307d0dced9e1692039b5f0aac",
+        "cold_receipt_sha256": "48b3df14964e7265d822a2b83547729445dd0b44d2031b2e80795b8891f854d8",
+        "relocs_before": 80636,
+        "relocs_after": 80636,
+        "relocation_sha": "7215348e396453937a2266a7becc4d9f63153eb0db0ae69a9d471249f5219766"
+      },
+      "usa": {
+        "added": 4,
+        "bytes": 1972,
+        "manifest_sha256": "b9350a1b33ae51fa532408eef7f457b5b736ff9b1bf8085f249c3007e5abab32",
+        "prior_elf_sha256": "e2ba7c47d2190b8ec64a2b61d85354adfe6b2b0632135fc2a628864a3735bd92",
+        "elf_sha256": "3021f891bc817f1bb64ca2cf0d1ff46d1657064911da5b2f3d5dba6973302669",
+        "proof": "results/usa_dec20_wave4_20261220_g2.json",
+        "proof_sha256": "bcb5bbf1ba6832b67637e3bdd48c4314cf700c83a6506ac425d3aa467ea4239a",
+        "guarded_abs": [
+          [
+            "build/usa/src/w4_usa_switch/func_801E0944_59C854.c.o",
+            "D_800C7A72_C8672"
+          ],
+          [
+            "build/usa/src/w4_usa_switch/func_801E0944_59C854.c.o",
+            "D_8020D262_5C9172"
+          ],
+          [
+            "build/usa/src/w4_usa_switch/func_801E0944_59C854.c.o",
+            "D_8020D260_5C9170"
+          ]
+        ],
+        "cold_receipt_sha256": "526d437a6eeecf1c458e776be8cdbaeddeea581b36c6a0742153fce40ab11c7e",
+        "relocs_before": 82106,
+        "relocs_after": 82106,
+        "relocation_sha": "878ef1dfc0e3813daaa74086244ba6b5a9bff1c23fcfb147a19b059daa85bd78"
+      }
     }
   ],
   "frozen_usa_before_registry": {
