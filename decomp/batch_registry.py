@@ -270,6 +270,9 @@ def validate_native_proof(
 ) -> dict:
     cfg = batch[region]
     fs = batch_rows(batch, region, root)
+    from .research.dec20_wave4_20261220 import scope as dec20_wave4
+    if dec20_wave4.claims(batch):
+        dec20_wave4.validate(root, batch, region, fs, proof)
     from .research.dec19_regional39_20261219 import scope as dec19
     if dec19.claims(batch, fs, proof):
         dec19.check(root, batch, region, fs, proof)
@@ -680,6 +683,11 @@ def audit_usa(root: Path, m: dict, p: dict, i: dict) -> dict:
 def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: Path, uv: str = "uv", jobs: int = 4) -> dict:
     need(__debug__, "assertions required")
     from .run_promotion import run_single_region_trial
+
+    from .research.dec20_wave4_20261220 import scope as dec20_wave4
+    if dec20_wave4.claims(batch):
+        from .research.dec20_wave4_20261220 import adapter
+        return adapter.run(batch, region, co, pristine, work, uv, jobs)
 
     if "dec19_regional39_20261219" in (batch["id"], batch["namespace"]):
         from .research.dec19_regional39_20261219 import adapter

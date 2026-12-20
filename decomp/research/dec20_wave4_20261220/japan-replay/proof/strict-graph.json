@@ -1,0 +1,48 @@
+{
+  "layout": true,
+  "removed": [
+    [
+      "func_8020BCE8_636768.NON_MATCHING",
+      2149629160,
+      484,
+      "STB_GLOBAL",
+      "STT_OBJECT",
+      "STV_DEFAULT",
+      0,
+      22
+    ],
+    [
+      "func_80207CC8_632748.NON_MATCHING",
+      2149612744,
+      260,
+      "STB_GLOBAL",
+      "STT_OBJECT",
+      "STV_DEFAULT",
+      0,
+      22
+    ],
+    [
+      "func_80205C38_6306B8.NON_MATCHING",
+      2149604408,
+      380,
+      "STB_GLOBAL",
+      "STT_OBJECT",
+      "STV_DEFAULT",
+      0,
+      22
+    ],
+    [
+      "func_8020B6F8_636178.NON_MATCHING",
+      2149627640,
+      272,
+      "STB_GLOBAL",
+      "STT_OBJECT",
+      "STV_DEFAULT",
+      0,
+      22
+    ]
+  ],
+  "added": [],
+  "removed_relocations": [],
+  "added_relocations": []
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "f857d8a8b341a3783ca1c6916ad981352d8d3f5df07cff9aa8c3bd280d5bdf65",
+  "child": "957cbedefda687e98e81f46cb7920827e8e018a101061a48cd599f775c907051",
+  "retired_objects": [
+    "build/japan_0/asm/japan_0/exb008_021_000.s.o",
+    "build/japan_0/asm/japan_0/japan_dec15followup_w1_20261215_005_000.s.o",
+    "build/japan_0/asm/japan_0/japan_dec15followup_w1_20261215_005_tail.s.o",
+    "build/japan_0/asm/japan_0/promo195_010_tail.s.o",
+    "build/japan_0/src/cloud_sweep_20261213/func_8020BECC_63694C.c.o",
+    "build/japan_0/src/promo251/func_80205DB4_630834.c.o"
+  ],
+  "changed_objects": [
+    "build/japan_0/asm/japan_0/dec19_jp_file13_w4_000_000.s.o",
+    "build/japan_0/asm/japan_0/dec19_jp_file13_w4_002_000.s.o",
+    "build/japan_0/src/dec19_jp_file13_w4/func_80205C38_6306B8.c.o",
+    "build/japan_0/src/dec19_jp_file13_w4/func_80205DB4_630834/candidate.c.o",
+    "build/japan_0/src/dec19_jp_file13_w4/func_80207CC8_632748.c.o",
+    "build/japan_0/src/dec19_jp_file13_w4/func_8020B6F8_636178.c.o",
+    "build/japan_0/src/dec19_jp_file13_w4/func_8020BCE8_636768.c.o",
+    "build/japan_0/src/dec19_jp_file13_w4/func_8020BECC_63694C/candidate.c.o"
+  ],
+  "successor": {
+    "selectors": 8798,
+    "objects": 8425,
+    "ld_sha256": "e65f45e9837e2128006da271f16e38cf949a0bf24a08eae3437a8299c2eb066e",
+    "objects_sha256": "0b92c84283ac21bdab9ed7a851a80612d7956c8a46d2f57edd3ee2e185d6fb8d"
+  }
+}

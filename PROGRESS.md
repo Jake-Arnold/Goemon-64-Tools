@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 20 December 2026: staged Wave 4 regional batch
+
+Four USA and four Japan-0 candidates cover 3,368 original instruction bytes. Both retail and expanded ROMs matched in the verified links; named and typed references were preserved. Independent USA source replays covered the three ordinary functions, unchanged callers, and the File 11 switch with a code-only and a table-only control. The locally projected totals are 6,075 USA and 6,210 Japan-0. Standard registry replay rebuilt both retail ROMs and detected all four Japan and five USA code/table controls plus the Japan binding-only fault. Hosted CI and publication are still separate gates.
+
 ## 19 December 2026: follow-up batch of 21 native functions
 
 Two consecutive private successor stages add 18 USA and 3 Japan-0 functions

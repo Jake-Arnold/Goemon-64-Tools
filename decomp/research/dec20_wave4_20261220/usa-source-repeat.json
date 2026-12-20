@@ -1,0 +1,57 @@
+{
+  "func_801E6BC8_5A2AD8": {
+    "positive_object": "863220ff8026efb4a8351769ae71c250afe8831d28e2e81f55d5c267bdf921d7",
+    "frozen_object": "5b380ee6caca1d482132f375e9bb1bbf170c9b17cd0c53429ed14dd785e0b6b5",
+    "only_permitted_difference": ".mdebug",
+    "changed_source_instruction_bytes": [
+      339
+    ],
+    "credit": true
+  },
+  "func_801E6D30_5A2C40": {
+    "positive_object": "4fd63038c061769e6cc48360303ff027fda855120801470506b4f38b2dec0e2f",
+    "frozen_object": "6e6c1881b1cf6e20519e6798a71945b4f079ef162ef71511509bb18fcbeed90a",
+    "only_permitted_difference": ".mdebug",
+    "changed_source_instruction_bytes": [
+      339
+    ],
+    "credit": true
+  },
+  "func_801CF51C_58B42C": {
+    "positive_object": "7bc9cec75a70b8292dc4407ad54b8d075b35145a628c18e40a3d55d3076eed7c",
+    "frozen_object": "de104c8ad9475d253449e7a1b964fcab474bfd726149323671cfc131e9801be0",
+    "only_permitted_difference": ".mdebug",
+    "changed_source_instruction_bytes": [],
+    "credit": false
+  },
+  "func_801DB3A0_5972B0": {
+    "positive_object": "43d316731a2fe21706933af04086a68d35a81032510e386ede00c12ca515d8c4",
+    "frozen_object": "77345e18a3eb07b4cb3b49b6a3824e5cfb217fb141f75e00513c43d62a7a37c8",
+    "only_permitted_difference": ".mdebug",
+    "changed_source_instruction_bytes": [],
+    "credit": false
+  },
+  "func_801DB330_597240": {
+    "positive_object": "7dc41e5b0d2322c95c2f6823412889ad76ced9223d1bbe4b1e5dea2f0a995f5b",
+    "frozen_object": "85ea30ff646d6a1856b107c2983418654fc0a5f8dd94cb6035210427c1c27b32",
+    "only_permitted_difference": ".mdebug",
+    "changed_source_instruction_bytes": [],
+    "credit": false
+  },
+  "func_801F22E0_5AE1F0": {
+    "positive_object": "975899b6fe5d74a3bb58f48f1b45ccfd933a2df70f9363e35933bc62bc287be1",
+    "frozen_object": "cd8ee5aa1f0da5586abd99bfdc037fbeb7f1fc306cacb26d4d5ad443c6f32f68",
+    "only_permitted_difference": ".mdebug",
+    "changed_source_instruction_bytes": [],
+    "credit": false
+  },
+  "func_801F4754_5B0664": {
+    "positive_object": "0a8d1eb81910c0d3ef1053ef28c434dccd2eeeda5ae4281d938d5e476fdd25fc",
+    "frozen_object": "a30a0be25c3d9ad3fe9842f02fef13c24a148e7b137b8da8394ad319ca62a671",
+    "only_permitted_difference": ".mdebug",
+    "changed_source_instruction_bytes": [
+      71
+    ],
+    "credit": true
+  }
+}

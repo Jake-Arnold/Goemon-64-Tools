@@ -1,0 +1,81 @@
+{
+  "approved_four": [
+    "func_80205C38_6306B8",
+    "func_80207CC8_632748",
+    "func_8020B6F8_636178",
+    "func_8020BCE8_636768"
+  ],
+  "prior_bound_elf": "957cbedefda687e98e81f46cb7920827e8e018a101061a48cd599f775c907051",
+  "omitted_elf": "c4050540492a2d292b657db36a607f0d92f0d528396fe97af9c7a967e15f0871",
+  "unchanged_original_expanded_sha256": "cd09a12277060259a9e83ae9ba5a52b80d08722ed89c0e5419c8932e74500271",
+  "matching_original_elf_global_identities_and_load_layout": true,
+  "unbound_wrong_typed_sites": 16,
+  "changed_only": [
+    [
+      2149604408,
+      5
+    ],
+    [
+      2149604412,
+      6
+    ],
+    [
+      2149612768,
+      5
+    ],
+    [
+      2149612772,
+      6
+    ],
+    [
+      2149612940,
+      5
+    ],
+    [
+      2149612952,
+      6
+    ],
+    [
+      2149612956,
+      5
+    ],
+    [
+      2149612968,
+      6
+    ],
+    [
+      2149627656,
+      5
+    ],
+    [
+      2149627664,
+      6
+    ],
+    [
+      2149629172,
+      5
+    ],
+    [
+      2149629176,
+      6
+    ],
+    [
+      2149629380,
+      5
+    ],
+    [
+      2149629384,
+      6
+    ],
+    [
+      2149629604,
+      5
+    ],
+    [
+      2149629608,
+      6
+    ]
+  ],
+  "original_name": "func_80214670_5CFC00",
+  "unadapted_name": "D_JP_BSS_func_80214670_5CFC00"
+}
