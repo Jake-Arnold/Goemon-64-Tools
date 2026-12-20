@@ -388,6 +388,11 @@ def validate_native_proof(
     if file13_dual:
         from .research.usa_file13_switch3_20261210 import adapter
         adapter.check_proof(region, fs, batch, proof)
+    from .research.ending16792_20261219 import adapter as ending
+    ending_dual = ending.claims(batch, fs, proof)
+    if ending_dual:
+        previous = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
+        ending.check(root, batch, region, fs, proof, previous)
     cutscene_dual_reference = batch["namespace"] == "cutscene17k_dual_ref"
     if cutscene_dual_reference:
         from .research.cutscene17k_20261204 import adapter
@@ -528,7 +533,7 @@ def validate_native_proof(
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
     for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
-    if not (cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276 or jp_transition):
+    if not (ending_dual or cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276 or jp_transition):
         need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
         for k in ("relocations_added", "relocations_removed"):
             need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
@@ -683,6 +688,10 @@ def audit_usa(root: Path, m: dict, p: dict, i: dict) -> dict:
 def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: Path, uv: str = "uv", jobs: int = 4) -> dict:
     need(__debug__, "assertions required")
     from .run_promotion import run_single_region_trial
+
+    from .research.ending16792_20261219 import adapter as ending
+    if ending.NS in (batch["id"], batch["namespace"]):
+        return ending.run(batch, region, co, pristine, work, uv, jobs)
 
     from .research.dec20_wave4_20261220 import scope as dec20_wave4
     if dec20_wave4.claims(batch):
