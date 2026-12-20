@@ -816,3 +816,17 @@ a stable relative input path in an independent working directory. Two
 different directories then yielded identical full objects for both
 regions. See [the path controls](research/file19_699b30_20261220/path_controls.json).
 The compiler output retains its original debug information.
+
+### File 18 regional controllers: debug spelling, imported ABS types and actor-index spill
+
+Both File 18 controllers use IDO 5.3 with `-O2 -mips2`. Compile a local file named
+`candidate.c` from each trial directory: the absolute filename affects IDO
+debug bytes and therefore the selected object fingerprint. The actual source
+declares the sound helper's original void contract and preserves the actor
+index across the spawn call in the real 152-byte frame using ordinary C.
+The original ABS imports are `D_3ADF4` (both regions) and `D_800C7ABC` (USA only).
+The replay asserts the predecessor definitions and adjusts only the reviewed
+undefined type byte in each import, then verifies text, data and relocations
+are unchanged by that normalization. The USA link inherits the existing
+guarded regional ABS labels. The two compiler jump tables own 84 bytes and
+add exactly 21 reference edges, with the original table names retained.

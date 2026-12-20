@@ -1,0 +1,34 @@
+[
+  {
+    "name": "func_802182CC_681CAC",
+    "region": "usa",
+    "rom_offset": 6823084,
+    "vma": 2149679820,
+    "original_bytes": 8412,
+    "source": "usa/candidate.c",
+    "negative_source": "usa/negative.c",
+    "include_dir": "decomp/research/file18_8412_20261220/usa",
+    "source_sha256": "7ed4974c11cfce732aa260879f0cf2a52cd1e14280150d5b53cff4c7d088389f",
+    "negative_sha256": "9884523ea63d004159eda44237f3febeaa8f2262178808f60c1cf4023b45c99a",
+    "code_sha256": "c5357a3c15743963a44050d84d82f7ff2f59cdba758bee4af72fcdb78a905e1e",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED"
+  }
+]
