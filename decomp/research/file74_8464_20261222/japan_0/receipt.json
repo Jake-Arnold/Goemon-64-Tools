@@ -1,0 +1,70 @@
+{
+  "first_difference": 28,
+  "linker": "GNU ld (GNU Binutils for Debian) 2.44",
+  "native_trials": {
+    "native": {
+      "forbidden": [],
+      "frame": 128,
+      "n": 8464,
+      "neighbor": true,
+      "pool": true,
+      "q": 2288,
+      "score": 1828,
+      "src": "640bcf3c87c6ba8117b66693a27847ca86255eba22f83f477553d38bcb4fbf86",
+      "table": 19
+    },
+    "negative": {
+      "forbidden": [],
+      "frame": 128,
+      "n": 8464,
+      "neighbor": true,
+      "pool": true,
+      "q": 2288,
+      "score": 1828,
+      "src": "482b97d00050103a8ec7c8afda4989192bd434fb61ebcf9e544c1d401fc1e30d",
+      "table": 19
+    },
+    "parent": {
+      "forbidden": [],
+      "frame": 128,
+      "n": 8464,
+      "neighbor": true,
+      "pool": true,
+      "q": 2288,
+      "score": 1820,
+      "src": "369ca9afe5d6c6c1e1b91ecc4ae5ff557632c6c318439b514b27d07d62605e53",
+      "table": 19
+    },
+    "repeat": {
+      "forbidden": [],
+      "frame": 128,
+      "n": 8464,
+      "neighbor": true,
+      "pool": true,
+      "q": 2288,
+      "score": 1828,
+      "src": "640bcf3c87c6ba8117b66693a27847ca86255eba22f83f477553d38bcb4fbf86",
+      "table": 19
+    }
+  },
+  "net_new_correct_words": 8,
+  "oracle_rodata_sha256": "7d203215312526d20b3a29f42720fda498cc8837600e4d0f16fc5024bf392db0",
+  "oracle_text_sha256": "f2c4d705de8c0243ba9282bb1126a0883e839b73a4229eb7f3b7caab8a94c75c",
+  "raw_and_linked_changes": [
+    5864,
+    5868,
+    5872,
+    5876,
+    5884,
+    5892,
+    5896,
+    5904,
+    5908
+  ],
+  "raw_and_linked_negative_differs_at": 5840,
+  "region": "japan_0",
+  "remaining_words": 288,
+  "repeat_equal": true,
+  "scope": "regional research, not exact or promoted",
+  "standalone_sha256": "7bedaeebabc2ab75c3ed6192e0e1ee45f0c3ff02020eecef18c23fd9b5d62821"
+}

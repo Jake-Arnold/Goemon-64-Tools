@@ -1,5 +1,9 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 22 December 2026: File 74 research checkpoint, not promoted
+
+[USA and Japan File 74 source and replay](decomp/research/file74_8464_20261222/README.md) preserves both native candidates rather than counting a partial match. Each matches 1,828 of 2,116 linked instruction words; 288 remain different. The 8,464-byte extent, 128-byte frame, 19 dispatch entries, read-only window and preceding 2,288 bytes are reproduced. Repeat and changed-source controls are included. Resume with guard and register lifetime in phases 5 and 13. No G2, whole-ROM validation, hosted promotion CI or canonical inventory change.
+
 ## 20 December 2026: paired File 18 controller matches
 
 USA `681CAC` and Japan-0 `68679C` add 8,412 original bytes each.
