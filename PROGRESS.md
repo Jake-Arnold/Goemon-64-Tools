@@ -1,5 +1,14 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 22 December 2026: prospective baseline policy proposed, not adopted
+
+[Draft for review](decomp/research/prospective_baseline_policy/PROPOSAL.md) distinguishes original-ROM output evidence from
+historical input provenance and sets out the proposed custody, cold-restore,
+native and CI evidence for a future decision. This is documentation only:
+no historical guard, release pin or count changes. Four MAIN functions remain
+research-only. No native build or promotion is claimed by this change.
+Next: independent restore evidence and maintainer review before any adoption.
+
 ## 20 December 2026: paired File 18 controller matches
 
 USA `681CAC` and Japan-0 `68679C` add 8,412 original bytes each.
