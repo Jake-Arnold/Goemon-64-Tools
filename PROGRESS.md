@@ -1,5 +1,23 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 22 December 2026: four main collision controllers (research only)
+
+[Four C bodies and reproducible checks](decomp/research/main_twins_20261222/README.md)
+match 28,128 instruction bytes and 1,024 constant-pool bytes in isolation:
+USA 2F710 / 31330 and Japan-0 2F390 / 30FB0. Clean native repeats,
+all 576 named relocations, four changed-C controls and 2,800 host cases
+passed. Both regional preflights on the authenticated **earlier #427**
+parent linked their native pair twice and reproduced both original
+ROM hashes, all function/global identities and the complete expected
+typed graphs (82,106 USA / 80,636 Japan). Each changed-source control
+affected one byte in the intended function; the USA independent assembly
+reference also passed. The full local regression encountered host sanitizer
+failures; this is not a green hosted CI result.
+
+This preservation branch makes no canonical changes. Totals remain
+6,078 USA and 6,213 Japan. Next: resolve the historical #428 raw object
+debug-path discrepancy, and verify against #429 before proposing promotion.
+
 ## 20 December 2026: paired File 18 controller matches
 
 USA `681CAC` and Japan-0 `68679C` add 8,412 original bytes each.

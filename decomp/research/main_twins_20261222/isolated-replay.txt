@@ -1,0 +1,8 @@
+usa func_8002EB10_2F710: 1758/1758 words, 7032-byte function, 256-byte owned pool exact, changed source rejected; all 144 original named relocations and normalized raw span verified; isolated exact, not a whole-ROM promotion.
+jp func_8002E790_2F390: 1758/1758 words, 7032-byte function, 256-byte owned pool exact, changed source rejected; all 144 original named relocations and normalized raw span verified; isolated exact, not a whole-ROM promotion.
+usa func_80030730_31330: 1758/1758 words, 7032-byte function, 256-byte owned pool exact, changed source rejected; all 144 original named relocations and normalized raw span verified; isolated exact, not a whole-ROM promotion.
+jp func_800303B0_30FB0: 1758/1758 words, 7032-byte function, 256-byte owned pool exact, changed source rejected; all 144 original named relocations and normalized raw span verified; isolated exact, not a whole-ROM promotion.
+func_8002E790_2F390 700 boundary/random inputs, 16800 probe invocations; PASS
+func_8002EB10_2F710 700 boundary/random inputs, 16800 probe invocations; PASS
+func_800303B0_30FB0 700 boundary/random inputs, 16800 probe invocations; PASS
+func_80030730_31330 700 boundary/random inputs, 16800 probe invocations; PASS
