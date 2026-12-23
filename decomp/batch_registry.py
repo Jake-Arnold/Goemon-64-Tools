@@ -395,6 +395,11 @@ def validate_native_proof(
     from .research.file19_699b30_20261220 import adapter as file19
     from .research.file18_8412_20261220 import adapter as file18
     file18_dual = file18.claims(batch, fs, proof)
+    from .research.main_twins_7032_20261222 import adapter as main_twins
+    main_twins_dual = main_twins.claims(batch, fs, proof)
+    if main_twins_dual:
+        previous = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
+        main_twins.check(root, batch, region, fs, proof, previous)
     if file18_dual:
         previous = named_relocation_head(load_registry(root), region, before_batch=batch["id"])
         file18.check(root, batch, region, fs, proof, previous)
@@ -547,7 +552,7 @@ def validate_native_proof(
         need(proof.get(k) is True, f"{batch['id']} {region} native gate {k} failed")
     for k in ("errors", "blocked", "function_removed", "function_added", "globals_removed", "globals_added"):
         need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
-    if not (file18_dual or file19_dual or ending_dual or cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276 or jp_transition):
+    if not (main_twins_dual or file18_dual or file19_dual or ending_dual or cutscene_dual_reference or warp_dual_reference or neighbor200_dual or file13_dual or jp_dispatcher or jp_vm224 or jp_file25_72 or warp276 or jp_transition):
         need(proof.get("semantic_relocations_exact") is True, f"{batch['id']} {region} native gate semantic_relocations_exact failed")
         for k in ("relocations_added", "relocations_removed"):
             need(proof.get(k) == [], f"{batch['id']} {region} discrepancy {k}")
@@ -705,6 +710,10 @@ def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: P
 
     from .research.file19_699b30_20261220 import adapter as file19
     from .research.file18_8412_20261220 import adapter as file18
+    from .research.main_twins_7032_20261222 import adapter as main_twins
+    if main_twins.NS in (batch["id"], batch["namespace"]):
+        return main_twins.run(batch, region, co, pristine, work, uv, jobs)
+
     if file18.NS in (batch["id"], batch["namespace"]):
         return file18.run(batch, region, co, pristine, work, uv, jobs)
 
