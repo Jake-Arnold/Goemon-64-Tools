@@ -1,5 +1,23 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 22 December 2026: MAIN collision-query pair in both regions (candidate)
+
+The two 7,032-byte routines per region sample a 12-direction ring at two
+heights, select the nearest qualifying hit and combine horizontal responses.
+The query/response interpretation is inferred from arguments and synthetic
+tests; no in-game scene or original name is asserted. Four native C matches
+contribute 28,128 bytes of code. The four compiler-owned 256-byte literal
+pools are separate and not counted twice.
+
+Five complete links per region against the unchanged original #429 predecessor
+(first, repeat, independently assembled shadow, and a distinct changed C
+control for each routine) preserve the reviewed named/typed graph and exact
+retail/expanded ROM on positives. Only one byte in each changed routine
+differs in the negative links. See
+[procedure and scope](decomp/research/main_twins_7032_20261222/README.md).
+Candidate totals: USA 6,080 C / 986,492 bytes; Japan-0 6,215 C / 1,030,304
+bytes. Promotion to stable and its published source archive are separate gates.
+
 ## 20 December 2026: paired File 18 controller matches
 
 USA `681CAC` and Japan-0 `68679C` add 8,412 original bytes each.

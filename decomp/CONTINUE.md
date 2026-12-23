@@ -1,5 +1,17 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
+## 22 December 2026: four MAIN routines on original #429 (staged)
+
+USA `2F710` and `31330` correspond to Japan-0 `2F390` and `30FB0`.
+The prospective +2 functions per region and 28,128 original code bytes
+exclude compiler constant pools. Separate C and ASM whole-ROM references,
+two changed-source witnesses and the complete typed relocation graph are
+required in each region; equal ROM bytes alone do not establish the #429
+input tree. See [native replay and controls](research/main_twins_7032_20261222/README.md).
+Require the full hosted gate on the exact PR merge SHA; verify the stable
+source archive and both regional restore inputs after merge. Preserve File 74
+and other research as uncounted work.
+
 ## 20 December 2026: paired File 18 controller matches
 
 USA `681CAC` and Japan-0 `68679C` add 8,412 original bytes each.

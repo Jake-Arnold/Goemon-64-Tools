@@ -16709,6 +16709,40 @@
         "inventory": "results/japan_0_file18_8412_20261220_inventory.json",
         "proof_sha256": "b0908002eeb7f8a582d12812b9d42ed07ccb7708e21fa28a64f1a2f328b97645"
       }
+    },
+    {
+      "id": "main_twins_7032_20261222",
+      "namespace": "main_twins_7032_20261222",
+      "research_dir": "research/main_twins_7032_20261222",
+      "base_commit": "b329f9ae7fefd87a9ed36f6061935ab8dd6fc33f",
+      "usa": {
+        "added": 2,
+        "bytes": 14064,
+        "manifest_sha256": "143120badf4145e4dc3b2ecb29fa756fa8150e0412af6f079011f408a3a798d7",
+        "prior_elf_sha256": "4b534962211bc7c86c90617894512410f873b718fb1f1bc4c7279f2ec7e7d75e",
+        "elf_sha256": "0fbb97fa388d9b12a75807bc1ecdc2abbe63d2e847cba0ec363fb2408f84ff2c",
+        "relocs_before": 82196,
+        "relocs_after": 82196,
+        "relocation_sha": "2aa21a2252460b324e572c31474a439f911990eb1662e0ed625d6320e93b2d45",
+        "guarded_abs": [],
+        "proof": "results/usa_main_twins_7032_20261222_g2.json",
+        "inventory": "results/usa_main_twins_7032_20261222_inventory.json",
+        "proof_sha256": "58459843a32a39f148fe2f667b6bf56a74f5da71210733bab8db438c8a039555"
+      },
+      "japan_0": {
+        "added": 2,
+        "bytes": 14064,
+        "manifest_sha256": "9f391a4f4755053f3ba8f710ef9817fab34cd00f86fd0a601bcc3ae17979dccc",
+        "prior_elf_sha256": "3c5dbb2e2fb1e09c3227ef70ad674d609af0ecb9fc43da31cd5e04422268f7d5",
+        "elf_sha256": "5391b39a4a7b6c23874acd516dd096c43ff8eedec82677264fb8e3f1751abbbf",
+        "relocs_before": 80726,
+        "relocs_after": 80726,
+        "relocation_sha": "2d2f63a9e9b44c98e09fe19dff635da1627917fd124c30606510e8575d997e26",
+        "guarded_abs": [],
+        "proof": "results/japan_0_main_twins_7032_20261222_g2.json",
+        "inventory": "results/japan_0_main_twins_7032_20261222_inventory.json",
+        "proof_sha256": "33170196efa07abe7e9cee1474423851e17d7eb13bb58bd226d06878c5a835a5"
+      }
     }
   ],
   "frozen_usa_before_registry": {
