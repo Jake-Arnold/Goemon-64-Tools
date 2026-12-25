@@ -1,6 +1,11 @@
 # Goemon 64 Decomp Continuation Handoff (Active Checkpoint)
 
 
+## 25 December 2026: USA File 67 accumulator callback (candidate)
+
+USA `func_08000AB0_72A050` adds 236 original code bytes. While timer is active, advances float accumulator, wraps at 16399.0f, decrements timer and stores converted accumulator to a shared system field. Japan callback 72E42C inferred, not exact verified. Original four-byte owner retained, 2,592-byte preceding assembly function preserved. Native four-trial proof with changed source at +0x67; full source and evidence in `decomp/research/dec25_file67_pilot`. Projected USA 6,083 / 988,584 B; Japan 6,215 / 1,030,304 B. Hosted CI and archive separate gates.
+
+
 ## 25 December 2026: USA File 72 spawn helper (candidate)
 
 USA `func_080015C8_732878` adds 440 original code bytes. Attempts one initial spawn, plays sound 0x119 on success, sets its scale, then attempts four and two more child spawns with configured motion and timers. The exact gameplay identity and Japan counterpart remain unverified. Two independent full native trials preserve retail/expanded ROM, 82,196 named relocations, stable globals and strict function inventory. Independent ASM shadow recreates predecessor ELF exactly; changed C loop limit differs only at 0x73299B. Original twelve-byte float owner preserved, four-byte value consumed and all compiler pool byte mutations rejected; adjacent 164-byte ASM function retained. Projected USA 6,082 / 988,348 B, Japan 6,215 / 1,030,304 B. CI and published archive remain separate gates.

@@ -80,6 +80,8 @@ def run_single_region_trial(
     uv: str,
     jobs: int,
 ) -> dict:
+    if namespace == "dec25_file67_pilot":
+        raise ValueError("Use the registered, scoped dec25_file67_pilot native replay")
     if namespace == "dec25_file72_pilot":
         raise ValueError("Use the registered, scoped dec25_file72_pilot native replay")
     if namespace == "dec25_file43_pilot":
