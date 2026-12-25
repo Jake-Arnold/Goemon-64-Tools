@@ -80,6 +80,8 @@ def run_single_region_trial(
     uv: str,
     jobs: int,
 ) -> dict:
+    if namespace == "dec25_file43_pilot":
+        raise ValueError("Use the registered, scoped dec25_file43_pilot native replay")
     from decomp.research.jpwhole18_20261212 import adapter as jp18
     if jp18.reserve(None, namespace, manifest_path, region):
         return jp18.run(region, checkout, pristine, manifest_path, work, namespace,

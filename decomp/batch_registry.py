@@ -274,6 +274,9 @@ def validate_native_proof(
 ) -> dict:
     cfg = batch[region]
     fs = batch_rows(batch, region, root)
+    from .research.dec25_file43_pilot import adapter as file43_dec25
+    if file43_dec25.claims(batch, fs, proof):
+        file43_dec25.check(root, batch, region, fs, proof, named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     from .research.dec20_wave4_20261220 import scope as dec20_wave4
     if dec20_wave4.claims(batch):
         dec20_wave4.validate(root, batch, region, fs, proof)
@@ -710,6 +713,9 @@ def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: P
 
     from .research.file19_699b30_20261220 import adapter as file19
     from .research.file18_8412_20261220 import adapter as file18
+    from .research.dec25_file43_pilot import adapter as file43_dec25
+    if file43_dec25.NS in (batch["id"], batch["namespace"]):
+        return file43_dec25.run(batch, region, co, pristine, work, uv, jobs)
     from .research.main_twins_7032_20261222 import adapter as main_twins
     if main_twins.NS in (batch["id"], batch["namespace"]):
         return main_twins.run(batch, region, co, pristine, work, uv, jobs)

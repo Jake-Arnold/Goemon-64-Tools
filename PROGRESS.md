@@ -1,5 +1,10 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 25 December 2026: USA File 43 actor initializer (candidate)
+
+USA `func_08005790_6F8C70` adds 1,416 original code bytes. Its C initializes actor and model fields, chooses scale/position from mode, and handles a special mode and callback registration. The gameplay identity remains unverified. Two independent complete links and a separately assembled shadow preserve the exact original retail/expanded ROM, every named relocation (82,196), all function and stable-global identities, and strict inventory. Changed C differs only at ROM 0x6F8C7F. Scope: [File 43 native replay](decomp/research/dec25_file43_pilot/README.md). Projected USA 6,081 / 987,908 B; Japan remains 6,215 / 1,030,304 B. Hosted CI and published archive are separate gates.
+
+
 ## 22 December 2026: MAIN collision-query pair in both regions (candidate)
 
 The two 7,032-byte routines per region sample a 12-direction ring at two

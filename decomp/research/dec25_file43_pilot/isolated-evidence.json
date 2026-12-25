@@ -1,0 +1,423 @@
+{
+  "canonical_sha": "712b61a87790933efb0770bfbb1923f1f331fd20",
+  "region": "usa",
+  "name": "func_08005790_6F8C70",
+  "rom_offset": "0x6f8c70",
+  "vma": "0x8005790",
+  "stt_func_bytes": 1416,
+  "original_sha256": "70e2e28c983f57312064d4f9c7d2e82203b02e30f006708a54156ba387a8f698",
+  "source_sha256": "5bcfe95965b0413487f2447bb038ec8cabe8adae4d00fd66ef4a6daabc442e58",
+  "ido_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "flags": [
+    "-G",
+    "0",
+    "-non_shared",
+    "-Xfullwarn",
+    "-Xcpluscomm",
+    "-I$GOEMON_INPUTS/upstream/include",
+    "-I$GOEMON_INPUTS/upstream/libultra/include",
+    "-I$GOEMON_INPUTS/upstream/libultra/include/PR",
+    "-I$GOEMON_INPUTS/upstream/src",
+    "-I.",
+    "-Wab,-r4300_mul",
+    "-woff",
+    "649,838,712",
+    "-D_LANGUAGE_C",
+    "-D_FINALROM",
+    "-DF3DEX_GBI",
+    "-D__sgi",
+    "-DNDEBUG",
+    "-O2",
+    "-mips2"
+  ],
+  "positive_raw_sha256": "1abd90ee7d3d2d0c0780cbfc8ffd5737e9c4f0c3ebe428053c6c8fbfe77131a3",
+  "expected_raw_sha256": "1abd90ee7d3d2d0c0780cbfc8ffd5737e9c4f0c3ebe428053c6c8fbfe77131a3",
+  "positive_linked_sha256": "70e2e28c983f57312064d4f9c7d2e82203b02e30f006708a54156ba387a8f698",
+  "independent_repeat_raw_sha256": "1abd90ee7d3d2d0c0780cbfc8ffd5737e9c4f0c3ebe428053c6c8fbfe77131a3",
+  "independent_repeat_linked_sha256": "70e2e28c983f57312064d4f9c7d2e82203b02e30f006708a54156ba387a8f698",
+  "original_address_exact": true,
+  "comparison_scope": "isolated native C .text; every original symbolic HI16/LO16 zero-addend raw word, then independently apply named original addresses; not GNU whole-ROM link",
+  "named_relocations": [
+    {
+      "offset": "0x34",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_80216E1C_5D22EC",
+      "target_vma": "0x80216e1c"
+    },
+    {
+      "offset": "0x38",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_80216E1C_5D22EC",
+      "target_vma": "0x80216e1c"
+    },
+    {
+      "offset": "0x54",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CB8_6FB198",
+      "target_vma": "0x8007cb8"
+    },
+    {
+      "offset": "0x58",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CB8_6FB198",
+      "target_vma": "0x8007cb8"
+    },
+    {
+      "offset": "0x80",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_800240DC_24CDC",
+      "target_vma": "0x800240dc"
+    },
+    {
+      "offset": "0x84",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_800240DC_24CDC",
+      "target_vma": "0x800240dc"
+    },
+    {
+      "offset": "0xb4",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_8003F1D8_3FDD8",
+      "target_vma": "0x8003f1d8"
+    },
+    {
+      "offset": "0xb8",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_8003F1D8_3FDD8",
+      "target_vma": "0x8003f1d8"
+    },
+    {
+      "offset": "0xd4",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_8003D310_3DF10",
+      "target_vma": "0x8003d310"
+    },
+    {
+      "offset": "0xd8",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_8003D310_3DF10",
+      "target_vma": "0x8003d310"
+    },
+    {
+      "offset": "0x104",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_800240DC_24CDC",
+      "target_vma": "0x800240dc"
+    },
+    {
+      "offset": "0x108",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_800240DC_24CDC",
+      "target_vma": "0x800240dc"
+    },
+    {
+      "offset": "0x138",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_80216E1C_5D22EC",
+      "target_vma": "0x80216e1c"
+    },
+    {
+      "offset": "0x13c",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_80216E1C_5D22EC",
+      "target_vma": "0x80216e1c"
+    },
+    {
+      "offset": "0x15c",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_8003521C_35E1C",
+      "target_vma": "0x8003521c"
+    },
+    {
+      "offset": "0x164",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_8003521C_35E1C",
+      "target_vma": "0x8003521c"
+    },
+    {
+      "offset": "0x168",
+      "type": "R_MIPS_HI16",
+      "symbol": "func_08005D18_6F91F8",
+      "target_vma": "0x8005d18"
+    },
+    {
+      "offset": "0x174",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CBC_6FB19C",
+      "target_vma": "0x8007cbc"
+    },
+    {
+      "offset": "0x178",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CBC_6FB19C",
+      "target_vma": "0x8007cbc"
+    },
+    {
+      "offset": "0x17c",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CC0_6FB1A0",
+      "target_vma": "0x8007cc0"
+    },
+    {
+      "offset": "0x18c",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CC0_6FB1A0",
+      "target_vma": "0x8007cc0"
+    },
+    {
+      "offset": "0x1b8",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CC4_6FB1A4",
+      "target_vma": "0x8007cc4"
+    },
+    {
+      "offset": "0x1bc",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CC4_6FB1A4",
+      "target_vma": "0x8007cc4"
+    },
+    {
+      "offset": "0x1c0",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CC8_6FB1A8",
+      "target_vma": "0x8007cc8"
+    },
+    {
+      "offset": "0x1d0",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CC8_6FB1A8",
+      "target_vma": "0x8007cc8"
+    },
+    {
+      "offset": "0x1fc",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CCC_6FB1AC",
+      "target_vma": "0x8007ccc"
+    },
+    {
+      "offset": "0x200",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CCC_6FB1AC",
+      "target_vma": "0x8007ccc"
+    },
+    {
+      "offset": "0x284",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CD0_6FB1B0",
+      "target_vma": "0x8007cd0"
+    },
+    {
+      "offset": "0x288",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CD0_6FB1B0",
+      "target_vma": "0x8007cd0"
+    },
+    {
+      "offset": "0x2c8",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CD4_6FB1B4",
+      "target_vma": "0x8007cd4"
+    },
+    {
+      "offset": "0x2cc",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CD4_6FB1B4",
+      "target_vma": "0x8007cd4"
+    },
+    {
+      "offset": "0x2d0",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CD8_6FB1B8",
+      "target_vma": "0x8007cd8"
+    },
+    {
+      "offset": "0x2e0",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CD8_6FB1B8",
+      "target_vma": "0x8007cd8"
+    },
+    {
+      "offset": "0x30c",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CDC_6FB1BC",
+      "target_vma": "0x8007cdc"
+    },
+    {
+      "offset": "0x310",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CDC_6FB1BC",
+      "target_vma": "0x8007cdc"
+    },
+    {
+      "offset": "0x354",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CE0_6FB1C0",
+      "target_vma": "0x8007ce0"
+    },
+    {
+      "offset": "0x358",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CE0_6FB1C0",
+      "target_vma": "0x8007ce0"
+    },
+    {
+      "offset": "0x35c",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CE4_6FB1C4",
+      "target_vma": "0x8007ce4"
+    },
+    {
+      "offset": "0x370",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CE4_6FB1C4",
+      "target_vma": "0x8007ce4"
+    },
+    {
+      "offset": "0x3a4",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CE8_6FB1C8",
+      "target_vma": "0x8007ce8"
+    },
+    {
+      "offset": "0x3a8",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CE8_6FB1C8",
+      "target_vma": "0x8007ce8"
+    },
+    {
+      "offset": "0x474",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CEC_6FB1CC",
+      "target_vma": "0x8007cec"
+    },
+    {
+      "offset": "0x484",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CEC_6FB1CC",
+      "target_vma": "0x8007cec"
+    },
+    {
+      "offset": "0x488",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CF0_6FB1D0",
+      "target_vma": "0x8007cf0"
+    },
+    {
+      "offset": "0x490",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CF0_6FB1D0",
+      "target_vma": "0x8007cf0"
+    },
+    {
+      "offset": "0x550",
+      "type": "R_MIPS_HI16",
+      "symbol": "D_08007CF4_6FB1D4",
+      "target_vma": "0x8007cf4"
+    },
+    {
+      "offset": "0x568",
+      "type": "R_MIPS_LO16",
+      "symbol": "D_08007CF4_6FB1D4",
+      "target_vma": "0x8007cf4"
+    },
+    {
+      "offset": "0x574",
+      "type": "R_MIPS_LO16",
+      "symbol": "func_08005D18_6F91F8",
+      "target_vma": "0x8005d18"
+    }
+  ],
+  "original_owner_reloc_subledger_count": 34,
+  "named_constant_pool_anchors": {
+    "D_08007CB8_6FB198": {
+      "rom_offset": "0x6fb198",
+      "vma": "0x8007cb8",
+      "sha256": "ab086b9b9d8f6327e5a6475217234808a919c1e2719b15dcfe8e861ebfa671b7"
+    },
+    "D_08007CBC_6FB19C": {
+      "rom_offset": "0x6fb19c",
+      "vma": "0x8007cbc",
+      "sha256": "8cc2f529261b7ea040fe8872580bb7a9d4567a29a4c5ba0ba90074ba6e9e094a"
+    },
+    "D_08007CC0_6FB1A0": {
+      "rom_offset": "0x6fb1a0",
+      "vma": "0x8007cc0",
+      "sha256": "b8d51846fbffc6cddf61f3fa0053e4ef0ecd6114777844fdace955db13882543"
+    },
+    "D_08007CC4_6FB1A4": {
+      "rom_offset": "0x6fb1a4",
+      "vma": "0x8007cc4",
+      "sha256": "cea23fc0ff6ff5c3256ac12d2f117ac6077bc1e314894509962f9ec10ea0a269"
+    },
+    "D_08007CC8_6FB1A8": {
+      "rom_offset": "0x6fb1a8",
+      "vma": "0x8007cc8",
+      "sha256": "a1e75a4df0126e3e31489e69406be35fcc4d33dd5c87ad28ac32ab3307722b8f"
+    },
+    "D_08007CCC_6FB1AC": {
+      "rom_offset": "0x6fb1ac",
+      "vma": "0x8007ccc",
+      "sha256": "cea23fc0ff6ff5c3256ac12d2f117ac6077bc1e314894509962f9ec10ea0a269"
+    },
+    "D_08007CD0_6FB1B0": {
+      "rom_offset": "0x6fb1b0",
+      "vma": "0x8007cd0",
+      "sha256": "602c0ad4e31620e547048b7233e0666cc3ba1151637458f13c344d0aca90e0f5"
+    },
+    "D_08007CD4_6FB1B4": {
+      "rom_offset": "0x6fb1b4",
+      "vma": "0x8007cd4",
+      "sha256": "602c0ad4e31620e547048b7233e0666cc3ba1151637458f13c344d0aca90e0f5"
+    },
+    "D_08007CD8_6FB1B8": {
+      "rom_offset": "0x6fb1b8",
+      "vma": "0x8007cd8",
+      "sha256": "7efbfc11e858366e9104e9fd2dd6c2d98f654f311de962bee944a844e96400d6"
+    },
+    "D_08007CDC_6FB1BC": {
+      "rom_offset": "0x6fb1bc",
+      "vma": "0x8007cdc",
+      "sha256": "602c0ad4e31620e547048b7233e0666cc3ba1151637458f13c344d0aca90e0f5"
+    },
+    "D_08007CE0_6FB1C0": {
+      "rom_offset": "0x6fb1c0",
+      "vma": "0x8007ce0",
+      "sha256": "cea23fc0ff6ff5c3256ac12d2f117ac6077bc1e314894509962f9ec10ea0a269"
+    },
+    "D_08007CE4_6FB1C4": {
+      "rom_offset": "0x6fb1c4",
+      "vma": "0x8007ce4",
+      "sha256": "5340e12aba2ea06c799ddea65cc79ce3f419390c4ad551a18ec2586f62325928"
+    },
+    "D_08007CE8_6FB1C8": {
+      "rom_offset": "0x6fb1c8",
+      "vma": "0x8007ce8",
+      "sha256": "cea23fc0ff6ff5c3256ac12d2f117ac6077bc1e314894509962f9ec10ea0a269"
+    },
+    "D_08007CEC_6FB1CC": {
+      "rom_offset": "0x6fb1cc",
+      "vma": "0x8007cec",
+      "sha256": "0e6be2a739813ff606ef7d18d7f2d6edc602652dfa1ea7d0c7b84e0282aa5370"
+    },
+    "D_08007CF0_6FB1D0": {
+      "rom_offset": "0x6fb1d0",
+      "vma": "0x8007cf0",
+      "sha256": "976f4a2464514af7099f3386d7217eab05f3db3d783d34168ee76f85d21a8b94"
+    },
+    "D_08007CF4_6FB1D4": {
+      "rom_offset": "0x6fb1d4",
+      "vma": "0x8007cf4",
+      "sha256": "7f75d13fad332859ae48834b060d44233fc8373a3527486a79cc8d79495dc60d"
+    }
+  },
+  "negative_source_sha256": "c65d92980000871bdd82ec1fc81218a35e76a7441a4d57e5914aae4d45b0b8b0",
+  "negative_linked_sha256": "ff3105f16499e252b1d0eaa6720cc7581858d93a5efd5ba4f62c21461201fbcd",
+  "negative_original_offset_changed": [
+    "0x6f8c7f"
+  ],
+  "negative_raw_sha256": "45891009c820cc9a66e1f70195d7af9b9bff312bf3cf2378e11e2f1387a5109e",
+  "status": "ISOLATED_NATIVE_EXACT_RESEARCH_ONLY",
+  "g2": "NOT_RUN",
+  "whole_rom": "NOT_RUN",
+  "japan": "paired File43 executable overlay established; exact target identity unresolved without authenticated JP data."
+}
