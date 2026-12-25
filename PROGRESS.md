@@ -1,5 +1,10 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+
+## 25 December 2026: USA File 72 spawn helper (candidate)
+
+USA `func_080015C8_732878` adds 440 original code bytes. Attempts one initial spawn, plays sound 0x119 on success, sets its scale, then attempts four and two more child spawns with configured motion and timers. The exact gameplay identity and Japan counterpart remain unverified. Two independent full native trials preserve retail/expanded ROM, 82,196 named relocations, stable globals and strict function inventory. Independent ASM shadow recreates predecessor ELF exactly; changed C loop limit differs only at 0x73299B. Original twelve-byte float owner preserved, four-byte value consumed and all compiler pool byte mutations rejected; adjacent 164-byte ASM function retained. Projected USA 6,082 / 988,348 B, Japan 6,215 / 1,030,304 B. CI and published archive remain separate gates.
+
 ## 25 December 2026: USA File 43 actor initializer (candidate)
 
 USA `func_08005790_6F8C70` adds 1,416 original code bytes. Its C initializes actor and model fields, chooses scale/position from mode, and handles a special mode and callback registration. The gameplay identity remains unverified. Two independent complete links and a separately assembled shadow preserve the exact original retail/expanded ROM, every named relocation (82,196), all function and stable-global identities, and strict inventory. Changed C differs only at ROM 0x6F8C7F. Scope: [File 43 native replay](decomp/research/dec25_file43_pilot/README.md). Projected USA 6,081 / 987,908 B; Japan remains 6,215 / 1,030,304 B. Hosted CI and published archive are separate gates.

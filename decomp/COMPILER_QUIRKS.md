@@ -830,3 +830,7 @@ undefined type byte in each import, then verifies text, data and relocations
 are unchanged by that normalization. The USA link inherits the existing
 guarded regional ABS labels. The two compiler jump tables own 84 bytes and
 add exactly 21 reference edges, with the original table names retained.
+
+### 25 December 2026: File 72 retained float pool, existing scoped association reproduced
+
+`EXISTING_QUIRK_REPRODUCED`: USA `func_080015C8_732878` (440 bytes) retains source-compiled 0.1f. The pre-relocation instructions match; the first provenance discrepancy is the compiler-local `.rodata` reference at +0x7C/+0x80 versus the original named owner `D_08001C74_732F24`. Verify all twelve original owner bytes, consume only the four-byte literal and reject all sixteen single-byte pool mutations, including padding. The independently linked untouched compiler object uses original VMAs. The reviewed section-symbol association preserves the raw instruction and relocation bytes, discards the duplicate compiler pool, and independently reassembles the adjacent 164-byte ASM function. Two original-ROM native trials, whole-stock independent ASM shadow and changed loop-limit control pass; negative changes only +0x123. The Japan counterpart remains unresolved. No generic compiler exception or historical gate changes. Exact inputs, flags, outcomes and replay in `research/dec25_file72_pilot/`.

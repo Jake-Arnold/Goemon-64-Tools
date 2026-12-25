@@ -16763,6 +16763,26 @@
         "inventory": "results/usa_dec25_file43_pilot_inventory.json",
         "proof_sha256": "039052562264a52228b69d32ac613133805d24bb5118b5c17b40466f073b6acd"
       }
+    },
+    {
+      "id": "dec25_file72_pilot",
+      "namespace": "dec25_file72_pilot",
+      "base_commit": "4ef322fb503061d238833539179fb32034104de6",
+      "research_dir": "research/dec25_file72_pilot",
+      "usa": {
+        "added": 1,
+        "bytes": 440,
+        "manifest_sha256": "f9462646527f28ee526e0784240bec9c798cd908a9ec4c41103b8ed43d3fa9dd",
+        "prior_elf_sha256": "2e1f355c813b5f77cd2802284c22e0cecd57f7a1f2999fffa9a1d362eed52a9c",
+        "elf_sha256": "46391291eaadb6ae4e314e4a05d35c1b41b6fb3e4e0cd0ec9bd81dd28d51fae4",
+        "relocs_before": 82196,
+        "relocs_after": 82196,
+        "relocation_sha": "2aa21a2252460b324e572c31474a439f911990eb1662e0ed625d6320e93b2d45",
+        "guarded_abs": [],
+        "proof": "results/usa_dec25_file72_pilot_g2.json",
+        "inventory": "results/usa_dec25_file72_pilot_inventory.json",
+        "proof_sha256": "d13bd7138c9cac3cc8beea2778795548b1ef251fd3895ac115c70fbbe8729ce3"
+      }
     }
   ],
   "frozen_usa_before_registry": {
