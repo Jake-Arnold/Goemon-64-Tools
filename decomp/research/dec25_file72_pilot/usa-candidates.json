@@ -1,0 +1,146 @@
+[
+  {
+    "active_owner": "asm/usa/exb024_014_000.s",
+    "asm": true,
+    "code_sha256": "6b168612107b647f853ad22166f62144f1dd58e722d57da60f3cfb8f59d1f4b5",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "unresolved",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/dec25_file72_pilot/sources/func_080015C8_732878",
+    "intake_origin": "USA File72 isolated source and independent exact full native replay, 25 Dec 2026",
+    "key": "usa:732878",
+    "name": "func_080015C8_732878",
+    "named_text_relocs": [
+      [
+        8,
+        5,
+        "func_802171A8_5D2678"
+      ],
+      [
+        20,
+        6,
+        "func_802171A8_5D2678"
+      ],
+      [
+        24,
+        5,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        68,
+        6,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        88,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        92,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        104,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        108,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        124,
+        5,
+        "D_08001C74_732F24"
+      ],
+      [
+        128,
+        6,
+        "D_08001C74_732F24"
+      ],
+      [
+        136,
+        5,
+        "func_80212088_5CD558"
+      ],
+      [
+        144,
+        6,
+        "func_80212088_5CD558"
+      ],
+      [
+        204,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        208,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        264,
+        5,
+        "func_8021242C_5CD8FC"
+      ],
+      [
+        268,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        276,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        280,
+        6,
+        "func_8021242C_5CD8FC"
+      ]
+    ],
+    "negative_first_byte": 291,
+    "negative_reason": "Changed second spawn-loop limit from 2 to 3; full ROM rejects exactly +0x123.",
+    "negative_sha256": "70f05a91f55b57ba2540ec3b1226eb4b3a2e42dab7e7d7873443fb9a9836e54f",
+    "negative_source": "sources/func_080015C8_732878/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 440,
+    "owner": "file_72.s",
+    "primary": true,
+    "raw_sha256": "fdd7da33a9df29b7bff64074c324ce40ddd6dfa1cce5ed652453c0e0b50ef2c8",
+    "region": "usa",
+    "relocation_count": 18,
+    "rom_offset": 7547000,
+    "section": ".text",
+    "source": "sources/func_080015C8_732878/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "28fb434fcc8cda599bf22fcf644e048f53b4f3ac8de92d9608ffeee64b4e9256",
+    "vma": 134223304
+  }
+]

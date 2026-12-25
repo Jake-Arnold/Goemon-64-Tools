@@ -1,0 +1,422 @@
+{
+  "baseline": "712b61a87790933efb0770bfbb1923f1f331fd20",
+  "region": "usa",
+  "owner": "file_72.s",
+  "start": "0x732878",
+  "end_exclusive": "0x732A30",
+  "original_whole_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+  "original_function_sha256": "6b168612107b647f853ad22166f62144f1dd58e722d57da60f3cfb8f59d1f4b5",
+  "original_unbound_sha256": "fdd7da33a9df29b7bff64074c324ce40ddd6dfa1cce5ed652453c0e0b50ef2c8",
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "repeat_in_independent_empty_staging_directories": true,
+  "independent_reference": "pinned USA split ASM and true 32 MiB expanded ROM",
+  "positive": {
+    "source_sha256": "28fb434fcc8cda599bf22fcf644e048f53b4f3ac8de92d9608ffeee64b4e9256",
+    "function_extent": 440,
+    "raw_text_sha256": "fdd7da33a9df29b7bff64074c324ce40ddd6dfa1cce5ed652453c0e0b50ef2c8",
+    "raw_text_matches_unbound_assembly": true,
+    "compiler_pool_section_size": 16,
+    "compiler_pool_sha256": "8a8d560f346578a2fea1b4b4f87e139d9d8baee3b9187bee3932a0ed72f7eb59",
+    "pool_value_bytes": 4,
+    "original_pool_owner_bytes": 12,
+    "scope": "18 REL fields evaluated at original VMAs; no external GNU linker, whole ROM or stock ELF",
+    "compiler_raw_refs": [
+      [
+        8,
+        5,
+        "func_802171A8_5D2678"
+      ],
+      [
+        20,
+        6,
+        "func_802171A8_5D2678"
+      ],
+      [
+        24,
+        5,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        68,
+        6,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        88,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        92,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        104,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        108,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        124,
+        5,
+        ".rodata"
+      ],
+      [
+        128,
+        6,
+        ".rodata"
+      ],
+      [
+        136,
+        5,
+        "func_80212088_5CD558"
+      ],
+      [
+        144,
+        6,
+        "func_80212088_5CD558"
+      ],
+      [
+        204,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        208,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        264,
+        5,
+        "func_8021242C_5CD8FC"
+      ],
+      [
+        268,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        276,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        280,
+        6,
+        "func_8021242C_5CD8FC"
+      ]
+    ],
+    "named_refs_after_explicit_pool_binding": [
+      [
+        8,
+        5,
+        "func_802171A8_5D2678"
+      ],
+      [
+        20,
+        6,
+        "func_802171A8_5D2678"
+      ],
+      [
+        24,
+        5,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        68,
+        6,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        88,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        92,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        104,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        108,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        124,
+        5,
+        "D_08001C74_732F24"
+      ],
+      [
+        128,
+        6,
+        "D_08001C74_732F24"
+      ],
+      [
+        136,
+        5,
+        "func_80212088_5CD558"
+      ],
+      [
+        144,
+        6,
+        "func_80212088_5CD558"
+      ],
+      [
+        204,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        208,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        264,
+        5,
+        "func_8021242C_5CD8FC"
+      ],
+      [
+        268,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        276,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        280,
+        6,
+        "func_8021242C_5CD8FC"
+      ]
+    ],
+    "all_18_typed_offsets_and_names_match": true,
+    "extra_text_bytes": 8,
+    "original_vma": "0x080015C8",
+    "bound_text_sha256": "6b168612107b647f853ad22166f62144f1dd58e722d57da60f3cfb8f59d1f4b5",
+    "bound_equal_original": true
+  },
+  "negative": {
+    "source_sha256": "70f05a91f55b57ba2540ec3b1226eb4b3a2e42dab7e7d7873443fb9a9836e54f",
+    "function_extent": 440,
+    "raw_text_sha256": "fe0449ef61ab6a9769ccea599ed98866e5d49e929c4056de99d40a8b99bfc8cb",
+    "raw_text_matches_unbound_assembly": false,
+    "compiler_pool_section_size": 16,
+    "compiler_pool_sha256": "8a8d560f346578a2fea1b4b4f87e139d9d8baee3b9187bee3932a0ed72f7eb59",
+    "pool_value_bytes": 4,
+    "original_pool_owner_bytes": 12,
+    "scope": "18 REL fields evaluated at original VMAs; no external GNU linker, whole ROM or stock ELF",
+    "compiler_raw_refs": [
+      [
+        8,
+        5,
+        "func_802171A8_5D2678"
+      ],
+      [
+        20,
+        6,
+        "func_802171A8_5D2678"
+      ],
+      [
+        24,
+        5,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        68,
+        6,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        88,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        92,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        104,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        108,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        124,
+        5,
+        ".rodata"
+      ],
+      [
+        128,
+        6,
+        ".rodata"
+      ],
+      [
+        136,
+        5,
+        "func_80212088_5CD558"
+      ],
+      [
+        144,
+        6,
+        "func_80212088_5CD558"
+      ],
+      [
+        204,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        208,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        264,
+        5,
+        "func_8021242C_5CD8FC"
+      ],
+      [
+        268,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        276,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        280,
+        6,
+        "func_8021242C_5CD8FC"
+      ]
+    ],
+    "named_refs_after_explicit_pool_binding": [
+      [
+        8,
+        5,
+        "func_802171A8_5D2678"
+      ],
+      [
+        20,
+        6,
+        "func_802171A8_5D2678"
+      ],
+      [
+        24,
+        5,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        68,
+        6,
+        "func_802112EC_5CC7BC"
+      ],
+      [
+        88,
+        5,
+        "func_80038BC8_397C8"
+      ],
+      [
+        92,
+        6,
+        "func_80038BC8_397C8"
+      ],
+      [
+        104,
+        5,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        108,
+        6,
+        "func_80219E08_5D52D8"
+      ],
+      [
+        124,
+        5,
+        "D_08001C74_732F24"
+      ],
+      [
+        128,
+        6,
+        "D_08001C74_732F24"
+      ],
+      [
+        136,
+        5,
+        "func_80212088_5CD558"
+      ],
+      [
+        144,
+        6,
+        "func_80212088_5CD558"
+      ],
+      [
+        204,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        208,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        264,
+        5,
+        "func_8021242C_5CD8FC"
+      ],
+      [
+        268,
+        5,
+        "func_8021F154_5DA624"
+      ],
+      [
+        276,
+        6,
+        "func_8021F154_5DA624"
+      ],
+      [
+        280,
+        6,
+        "func_8021242C_5CD8FC"
+      ]
+    ],
+    "all_18_typed_offsets_and_names_match": true,
+    "extra_text_bytes": 8,
+    "original_vma": "0x080015C8",
+    "bound_text_sha256": "d8c61aa40ee6f622e2b4ac3bc259525b741b517d3c1a42fe9a5ecd37d3091b96",
+    "bound_equal_original": false
+  },
+  "sole_negative_byte_change": [
+    [
+      291,
+      2,
+      3
+    ]
+  ],
+  "g2": false,
+  "publication_count_delta": 0
+}
