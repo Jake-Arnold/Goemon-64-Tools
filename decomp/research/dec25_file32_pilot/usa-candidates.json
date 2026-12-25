@@ -1,0 +1,116 @@
+[
+  {
+    "active_owner": "asm/usa/promo367_110_tail.s",
+    "asm": true,
+    "code_sha256": "af7bd5a519986c8aa131b51d26fad3e2a0f1ff9899b9271076e87c51d3f45f50",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "func_080045B8_6D80B8",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/dec25_file32_pilot/sources/func_08004668_6D3748",
+    "intake_origin": "USA File32 isolated source and independent exact full native replay, 25 Dec 2026",
+    "key": "usa:6D3748",
+    "name": "func_08004668_6D3748",
+    "named_text_relocs": [
+      [
+        4,
+        5,
+        "func_8021A644_5D5B14"
+      ],
+      [
+        16,
+        6,
+        "func_8021A644_5D5B14"
+      ],
+      [
+        40,
+        5,
+        "func_8021C654_5D7B24"
+      ],
+      [
+        56,
+        6,
+        "func_8021C654_5D7B24"
+      ],
+      [
+        84,
+        5,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        88,
+        6,
+        "func_8021664C_5D1B1C"
+      ],
+      [
+        112,
+        5,
+        "func_8021A764_5D5C34"
+      ],
+      [
+        116,
+        6,
+        "func_8021A764_5D5C34"
+      ],
+      [
+        144,
+        5,
+        "func_8003521C_35E1C"
+      ],
+      [
+        148,
+        6,
+        "func_8003521C_35E1C"
+      ],
+      [
+        152,
+        5,
+        "func_0800439C_6D347C"
+      ],
+      [
+        160,
+        6,
+        "func_0800439C_6D347C"
+      ]
+    ],
+    "negative_first_byte": 47,
+    "negative_reason": "Altered original actor literal 0x2E0CE1 to 0x2E0CE0; exact negative byte +0x2F.",
+    "negative_sha256": "368261da1832db9d517e603f8c4c6dce3325195736ac5d741054bb997bd895ac",
+    "negative_source": "sources/func_08004668_6D3748/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 184,
+    "owner": "file_32.s",
+    "primary": true,
+    "raw_sha256": "d8c63fd8e223f25e13d09d41e67e372e061fdd63dbd1bcd857c80a15e6fd902b",
+    "region": "usa",
+    "relocation_count": 12,
+    "rom_offset": 7157576,
+    "section": ".text",
+    "source": "sources/func_08004668_6D3748/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "9799e9bc894c1ed1e95fea502cbcb36d28f57e26468095a4bd338013256c0c40",
+    "vma": 134235752
+  }
+]

@@ -274,7 +274,10 @@ def validate_native_proof(
 ) -> dict:
     cfg = batch[region]
     fs = batch_rows(batch, region, root)
+    from .research.dec25_file32_pilot import adapter as file32_dec25
     from .research.dec25_file67_pilot import adapter as file67_dec25
+    if file32_dec25.claims(batch, fs, proof):
+        file32_dec25.check(root, batch, region, fs, proof, named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     if file67_dec25.claims(batch, fs, proof):
         file67_dec25.check(root, batch, region, fs, proof, named_relocation_head(load_registry(root), region, before_batch=batch["id"]))
     from .research.dec25_file72_pilot import adapter as file72_dec25
@@ -719,7 +722,10 @@ def run_native_batch(batch: dict, region: str, co: Path, pristine: Path, work: P
 
     from .research.file19_699b30_20261220 import adapter as file19
     from .research.file18_8412_20261220 import adapter as file18
+    from .research.dec25_file32_pilot import adapter as file32_dec25
     from .research.dec25_file67_pilot import adapter as file67_dec25
+    if file32_dec25.NS in (batch["id"], batch["namespace"]):
+        return file32_dec25.run(batch, region, co, pristine, work, uv, jobs)
     if file67_dec25.NS in (batch["id"], batch["namespace"]):
         return file67_dec25.run(batch, region, co, pristine, work, uv, jobs)
     from .research.dec25_file72_pilot import adapter as file72_dec25
