@@ -1,0 +1,151 @@
+{
+  "baseline": "712b61a87790933efb0770bfbb1923f1f331fd20",
+  "region": "usa",
+  "owner": "file_67.s",
+  "start": "0x72A050",
+  "end_exclusive": "0x72A13C",
+  "original_whole_expanded_sha1": "6ea0ed71032ce08fc2745f412d84936382197494",
+  "original_function_sha256": "634a367a41ce3f3f8da1c7a2b13e6637aa7f0ddd832922790f050b40dfc8ee76",
+  "original_unbound_sha256": "e27ab34f0d1b37bacec74308f7ed8d3f724d5b979345e85a4091b8d2b766ff5c",
+  "compiler_sha256": "76d796c9591c9f5504949f85b29c32a6039a663791afe2f36f34ca18425b64d0",
+  "repeat_in_independent_empty_staging_directories": true,
+  "independent_reference": "pinned USA split ASM and true 32 MiB expanded ROM",
+  "positive": {
+    "source_sha256": "f4fe470032b0fdc0cd0062af720769607defc2b8c7cb7b399a2e2bca737011c0",
+    "function_extent": 236,
+    "raw_text_sha256": "e27ab34f0d1b37bacec74308f7ed8d3f724d5b979345e85a4091b8d2b766ff5c",
+    "raw_text_matches_unbound_assembly": true,
+    "compiler_pool_section_size": 16,
+    "compiler_pool_sha256": "bf9b952548715a91b16ff5326d08ea9e6636f2e90f779bf896ecdc2e298ecae8",
+    "pool_value_bytes": 4,
+    "original_pool_owner_bytes": 4,
+    "scope": "4 REL fields evaluated at original VMAs; no external GNU linker, whole ROM or stock ELF",
+    "compiler_raw_refs": [
+      [
+        20,
+        5,
+        "D_801FC60C_5B851C"
+      ],
+      [
+        32,
+        5,
+        ".rodata"
+      ],
+      [
+        36,
+        6,
+        ".rodata"
+      ],
+      [
+        212,
+        6,
+        "D_801FC60C_5B851C"
+      ]
+    ],
+    "named_refs_after_explicit_pool_binding": [
+      [
+        20,
+        5,
+        "D_801FC60C_5B851C"
+      ],
+      [
+        32,
+        5,
+        "D_08001474_72AA14"
+      ],
+      [
+        36,
+        6,
+        "D_08001474_72AA14"
+      ],
+      [
+        212,
+        6,
+        "D_801FC60C_5B851C"
+      ]
+    ],
+    "all_4_typed_offsets_and_names_match": true,
+    "extra_text_bytes": 4,
+    "original_vma": "0x08000AB0",
+    "bound_text_sha256": "634a367a41ce3f3f8da1c7a2b13e6637aa7f0ddd832922790f050b40dfc8ee76",
+    "bound_equal_original": true
+  },
+  "negative": {
+    "source_sha256": "fc450799d6ea4e530bf03f7019f09203fc1c0ddbeba4d05b064a6a465040ace6",
+    "function_extent": 236,
+    "raw_text_sha256": "2d939cf41b2545a1ecf940b43dff9567633f3eb4326ca9f9272980025f8f66a7",
+    "raw_text_matches_unbound_assembly": false,
+    "compiler_pool_section_size": 16,
+    "compiler_pool_sha256": "bf9b952548715a91b16ff5326d08ea9e6636f2e90f779bf896ecdc2e298ecae8",
+    "pool_value_bytes": 4,
+    "original_pool_owner_bytes": 4,
+    "scope": "4 REL fields evaluated at original VMAs; no external GNU linker, whole ROM or stock ELF",
+    "compiler_raw_refs": [
+      [
+        20,
+        5,
+        "D_801FC60C_5B851C"
+      ],
+      [
+        32,
+        5,
+        ".rodata"
+      ],
+      [
+        36,
+        6,
+        ".rodata"
+      ],
+      [
+        212,
+        6,
+        "D_801FC60C_5B851C"
+      ]
+    ],
+    "named_refs_after_explicit_pool_binding": [
+      [
+        20,
+        5,
+        "D_801FC60C_5B851C"
+      ],
+      [
+        32,
+        5,
+        "D_08001474_72AA14"
+      ],
+      [
+        36,
+        6,
+        "D_08001474_72AA14"
+      ],
+      [
+        212,
+        6,
+        "D_801FC60C_5B851C"
+      ]
+    ],
+    "all_4_typed_offsets_and_names_match": true,
+    "extra_text_bytes": 4,
+    "original_vma": "0x08000AB0",
+    "bound_text_sha256": "003a4ce0716f3ec01d4e60c7b0acf8e630a4174505a18af5a645bdf756e5edb7",
+    "bound_equal_original": false
+  },
+  "sole_negative_byte_change": [
+    [
+      103,
+      255,
+      254
+    ]
+  ],
+  "japan_hypothesis": {
+    "source_sha256": "38411e4cf5c91850d9e348d5216bef8df63b5114d1845148536707de538e66c7",
+    "compiled_extent": 236,
+    "registration_pair": "USA 72A13C and JP 72E518",
+    "candidate": "func_08000A6C_72E42C",
+    "extent_from_next_registration": 236,
+    "global_name_hypothesis": "D_8020151C_5BD4EC",
+    "status": "source-only hypothesis; original JP ROM, original bytes/relocs and linker unavailable; no match claimed"
+  },
+  "g2": false,
+  "publication_count_delta": 0
+}

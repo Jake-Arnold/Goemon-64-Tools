@@ -1,0 +1,76 @@
+[
+  {
+    "active_owner": "asm/usa/aswusa26_015_tail.s",
+    "asm": true,
+    "code_sha256": "634a367a41ce3f3f8da1c7a2b13e6637aa7f0ddd832922790f050b40dfc8ee76",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "unresolved",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/dec25_file67_pilot/sources/func_08000AB0_72A050",
+    "intake_origin": "USA File67 isolated source and independent exact full native replay, 25 Dec 2026",
+    "key": "usa:72A050",
+    "name": "func_08000AB0_72A050",
+    "named_text_relocs": [
+      [
+        20,
+        5,
+        "D_801FC60C_5B851C"
+      ],
+      [
+        32,
+        5,
+        "D_08001474_72AA14"
+      ],
+      [
+        36,
+        6,
+        "D_08001474_72AA14"
+      ],
+      [
+        212,
+        6,
+        "D_801FC60C_5B851C"
+      ]
+    ],
+    "negative_first_byte": 103,
+    "negative_reason": "Changed timer decrement 1 to 2; exact negative byte +0x67.",
+    "negative_sha256": "fc450799d6ea4e530bf03f7019f09203fc1c0ddbeba4d05b064a6a465040ace6",
+    "negative_source": "sources/func_08000AB0_72A050/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 236,
+    "owner": "file_67.s",
+    "primary": true,
+    "raw_sha256": "e27ab34f0d1b37bacec74308f7ed8d3f724d5b979345e85a4091b8d2b766ff5c",
+    "region": "usa",
+    "relocation_count": 4,
+    "rom_offset": 7512144,
+    "section": ".text",
+    "source": "sources/func_08000AB0_72A050/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "f4fe470032b0fdc0cd0062af720769607defc2b8c7cb7b399a2e2bca737011c0",
+    "vma": 134220464
+  }
+]
