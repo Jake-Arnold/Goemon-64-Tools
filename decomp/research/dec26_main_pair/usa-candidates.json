@@ -1,0 +1,170 @@
+[
+  {
+    "active_owner": "asm/usa/warpdec8a_003_tail.s",
+    "asm": true,
+    "code_sha256": "0bc7108f87fc2a74c19abc9c0fc77fc8b3ee21d525aa8b3b1c58e49de07b7214",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "func_800203A4_20FA4",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/dec26_main_pair/sources/func_800206D4_212D4",
+    "intake_origin": "USA MAIN isolated source and independent native full five-trial replay, 26 Dec 2026",
+    "key": "usa:212D4",
+    "name": "func_800206D4_212D4",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        6,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        8,
+        5,
+        "D_3AE24"
+      ],
+      [
+        12,
+        5,
+        "D_3AE24"
+      ],
+      [
+        20,
+        6,
+        "D_3AE24"
+      ],
+      [
+        36,
+        6,
+        "D_3AE24"
+      ]
+    ],
+    "negative_first_byte": 31,
+    "negative_reason": "Altered flag mask; measured changed source rejected at one original byte.",
+    "negative_sha256": "3731d4787074ea3a36c071f2a05b19d39ae1771af2e86e0196ab025550c4b11b",
+    "negative_source": "sources/func_800206D4_212D4/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 40,
+    "owner": "204B0.s",
+    "primary": true,
+    "raw_sha256": "6f653641971125ef49885404864945b006b808f3d711fa9f3a91353f53ab82d8",
+    "region": "usa",
+    "relocation_count": 6,
+    "rom_offset": 135892,
+    "section": ".text",
+    "source": "sources/func_800206D4_212D4/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "e8fcdf9409e056d71c6807ec75df7dd5289cc3e4de698d3478c61c4c78ff5dc6",
+    "vma": 2147616468
+  },
+  {
+    "active_owner": "asm/usa/warpdec8a_003_tail.s",
+    "asm": true,
+    "code_sha256": "4faa9dc5e4df32728420cf8b84c3333e691786136259b24959c95c2dab0bcdd8",
+    "compiler_quirk_outcome": "EXISTING_QUIRK_REPRODUCED",
+    "counterpart": "func_800203CC_20FCC",
+    "flags": [
+      "-c",
+      "-G",
+      "0",
+      "-non_shared",
+      "-Xfullwarn",
+      "-Xcpluscomm",
+      "-Iinclude",
+      "-Ilibultra/include",
+      "-Ilibultra/include/PR",
+      "-Isrc",
+      "-I.",
+      "-Wab,-r4300_mul",
+      "-woff",
+      "649,838,712",
+      "-D_LANGUAGE_C",
+      "-D_FINALROM",
+      "-DF3DEX_GBI",
+      "-D__sgi",
+      "-DNDEBUG",
+      "-O2",
+      "-mips2"
+    ],
+    "headers_sha256": {},
+    "include_dir": "decomp/research/dec26_main_pair/sources/func_800206FC_212FC",
+    "intake_origin": "USA MAIN isolated source and independent native full five-trial replay, 26 Dec 2026",
+    "key": "usa:212FC",
+    "name": "func_800206FC_212FC",
+    "named_text_relocs": [
+      [
+        0,
+        5,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        4,
+        6,
+        "D_8015C5C8_15D1C8"
+      ],
+      [
+        8,
+        5,
+        "D_3AE24"
+      ],
+      [
+        12,
+        5,
+        "D_3AE24"
+      ],
+      [
+        20,
+        6,
+        "D_3AE24"
+      ],
+      [
+        36,
+        6,
+        "D_3AE24"
+      ]
+    ],
+    "negative_first_byte": 31,
+    "negative_reason": "Altered flag mask; measured changed source rejected at one original byte.",
+    "negative_sha256": "1246fb1f9d1ca67237608b6a4f2d7233ac120b37d4fa48b34367ed688ae3bfea",
+    "negative_source": "sources/func_800206FC_212FC/negative.c",
+    "nonstandard_sdk_flags": false,
+    "original_bytes": 40,
+    "owner": "204B0.s",
+    "primary": true,
+    "raw_sha256": "e9b58cf139e2f157914c90035c4a98b771a18d48bd1a6f16fb3dfed979478da4",
+    "region": "usa",
+    "relocation_count": 6,
+    "rom_offset": 135932,
+    "section": ".text",
+    "source": "sources/func_800206FC_212FC/candidate.c",
+    "source_manifest": "usa-candidates.json",
+    "source_sha256": "7d3973dd240e04ae8c376e1da270dd8dd1deb2b6c7e445242e57d4c5920d51eb",
+    "vma": 2147616508
+  }
+]

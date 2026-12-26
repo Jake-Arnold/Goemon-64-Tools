@@ -1,0 +1,180 @@
+[
+  {
+    "name": "func_800206D4_212D4",
+    "usa_rom_offset": "0x212d4",
+    "original_sha256": "0bc7108f87fc2a74c19abc9c0fc77fc8b3ee21d525aa8b3b1c58e49de07b7214",
+    "original_assembly_words_and_named_relocations_verified": true,
+    "positive": {
+      "source_sha256": "e8fcdf9409e056d71c6807ec75df7dd5289cc3e4de698d3478c61c4c78ff5dc6",
+      "function_extent": 40,
+      "raw_code_sha256": "6f653641971125ef49885404864945b006b808f3d711fa9f3a91353f53ab82d8",
+      "linked_code_sha256": "0bc7108f87fc2a74c19abc9c0fc77fc8b3ee21d525aa8b3b1c58e49de07b7214",
+      "named_text_relocs": [
+        [
+          0,
+          5,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          4,
+          6,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          8,
+          5,
+          "D_3AE24"
+        ],
+        [
+          12,
+          5,
+          "D_3AE24"
+        ],
+        [
+          20,
+          6,
+          "D_3AE24"
+        ],
+        [
+          36,
+          6,
+          "D_3AE24"
+        ]
+      ],
+      "differing_word_offsets": []
+    },
+    "independent_repeat_equal": true,
+    "negative": {
+      "source_sha256": "3731d4787074ea3a36c071f2a05b19d39ae1771af2e86e0196ab025550c4b11b",
+      "function_extent": 40,
+      "raw_code_sha256": "6b83795c8f755f7c2e0b5bb6ec2be179933cd0776d89520c4776410d331fe669",
+      "linked_code_sha256": "86a65756efe7f421d7e1501a5a5c22cedbcfae371e37f26e874caf8061d8c58e",
+      "named_text_relocs": [
+        [
+          0,
+          5,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          4,
+          6,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          8,
+          5,
+          "D_3AE24"
+        ],
+        [
+          12,
+          5,
+          "D_3AE24"
+        ],
+        [
+          20,
+          6,
+          "D_3AE24"
+        ],
+        [
+          36,
+          6,
+          "D_3AE24"
+        ]
+      ],
+      "differing_word_offsets": [
+        28
+      ]
+    },
+    "classification": "EXISTING_QUIRK_REPRODUCED",
+    "gate": "ISOLATED_EXACT; NOT G2"
+  },
+  {
+    "name": "func_800206FC_212FC",
+    "usa_rom_offset": "0x212fc",
+    "original_sha256": "4faa9dc5e4df32728420cf8b84c3333e691786136259b24959c95c2dab0bcdd8",
+    "original_assembly_words_and_named_relocations_verified": true,
+    "positive": {
+      "source_sha256": "7d3973dd240e04ae8c376e1da270dd8dd1deb2b6c7e445242e57d4c5920d51eb",
+      "function_extent": 40,
+      "raw_code_sha256": "e9b58cf139e2f157914c90035c4a98b771a18d48bd1a6f16fb3dfed979478da4",
+      "linked_code_sha256": "4faa9dc5e4df32728420cf8b84c3333e691786136259b24959c95c2dab0bcdd8",
+      "named_text_relocs": [
+        [
+          0,
+          5,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          4,
+          6,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          8,
+          5,
+          "D_3AE24"
+        ],
+        [
+          12,
+          5,
+          "D_3AE24"
+        ],
+        [
+          20,
+          6,
+          "D_3AE24"
+        ],
+        [
+          36,
+          6,
+          "D_3AE24"
+        ]
+      ],
+      "differing_word_offsets": []
+    },
+    "independent_repeat_equal": true,
+    "negative": {
+      "source_sha256": "1246fb1f9d1ca67237608b6a4f2d7233ac120b37d4fa48b34367ed688ae3bfea",
+      "function_extent": 40,
+      "raw_code_sha256": "dd5d2aa7d497eaee870d69f4a6eedf45f292cc516e8d05368d4b6f9f22c4347b",
+      "linked_code_sha256": "7bd3fd15f6b795922f5dac83e536c3b2da3926b982e189d27f9b10ba3cf161b9",
+      "named_text_relocs": [
+        [
+          0,
+          5,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          4,
+          6,
+          "D_8015C5C8_15D1C8"
+        ],
+        [
+          8,
+          5,
+          "D_3AE24"
+        ],
+        [
+          12,
+          5,
+          "D_3AE24"
+        ],
+        [
+          20,
+          6,
+          "D_3AE24"
+        ],
+        [
+          36,
+          6,
+          "D_3AE24"
+        ]
+      ],
+      "differing_word_offsets": [
+        28
+      ]
+    },
+    "classification": "EXISTING_QUIRK_REPRODUCED",
+    "gate": "ISOLATED_EXACT; NOT G2"
+  }
+]
