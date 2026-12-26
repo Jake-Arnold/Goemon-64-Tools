@@ -1,5 +1,13 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
+## 26 December 2026: MAIN pair CI provenance correction
+
+Keep the exact #435 compiler ledger read by the completed MAIN native proof; record the reproduced existing quirk in its scoped README rather than appending an untested ledger. No native source, proof, registry, matching count, or verifier change. Retest historical JP18 ledger/negative checks and full hosted CI before publication.
+
+## 26 December 2026: USA MAIN flag-setter pair (candidate)
+
+USA `func_800206D4_212D4` and `func_800206FC_212FC` add 40 bytes each. They set bits 0 and 7 in the same system-relative halfword without clearing other bits. Japan counterparts 20FA4 and 20FCC are already canonical; gameplay meaning remains unknown. Two independent compiler links, independent original assembly shadow and two changed-source controls preserve full retail/expanded ROM on positives, all 82,196 named relocations, globals and function identities. Controls differ only at 0x212F3 and 0x2131B respectively. Projected USA 6,086 / 988,848 B; Japan 6,215 / 1,030,304 B. Required CI and archive remain separate gates. Scope in `decomp/research/dec26_main_pair/`.
+
 
 ## 25 December 2026: USA File 32 actor initializer (candidate)
 

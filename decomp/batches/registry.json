@@ -16823,6 +16823,35 @@
         "inventory": "results/usa_dec25_file32_pilot_inventory.json",
         "proof_sha256": "3334657aa03531347331f35b7ce25c28679e87cdb7a85129c6648ffcf939249b"
       }
+    },
+    {
+      "id": "dec26_main_pair",
+      "namespace": "dec26_main_pair",
+      "base_commit": "25d77a9dc0a7e8cf5ae283c59a48ea39bdb656c7",
+      "research_dir": "research/dec26_main_pair",
+      "usa": {
+        "added": 2,
+        "bytes": 80,
+        "manifest_sha256": "089c69a96c38fe9cc28a4f0ec66adcc9c8c9da64aa0962736c54b1940e67f7aa",
+        "prior_elf_sha256": "b5ed89d07adaa31f904b2ccf34ae039fce53cda9c0c7359358bc9b4e4e8046e9",
+        "elf_sha256": "b2d86605af6709e8e5b6716071d3e8324b0c4b2c2e2caec9ab129ca7fe514edd",
+        "relocs_before": 82196,
+        "relocs_after": 82196,
+        "relocation_sha": "2aa21a2252460b324e572c31474a439f911990eb1662e0ed625d6320e93b2d45",
+        "guarded_abs": [
+          [
+            "build/usa/src/dec26_main_pair/func_800206D4_212D4.c.o",
+            "D_3AE24"
+          ],
+          [
+            "build/usa/src/dec26_main_pair/func_800206FC_212FC.c.o",
+            "D_3AE24"
+          ]
+        ],
+        "proof": "results/usa_dec26_main_pair_g2.json",
+        "inventory": "results/usa_dec26_main_pair_inventory.json",
+        "proof_sha256": "b24afac9d3fd8fed455d6dbdf9d37fad3ed5c7f2657610f67e0ec04c3f45155e"
+      }
     }
   ],
   "frozen_usa_before_registry": {
