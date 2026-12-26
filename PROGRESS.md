@@ -1,6 +1,10 @@
 # Goemon 64 Decomp Progress Log (Active Rolling Window)
 
 
+## 25 December 2026: USA File 32 actor initializer (candidate)
+
+USA `func_08004668_6D3748` adds 184 original bytes. Initializes actor fields and animation/scale state, sets an original fixed phase entry and registers a callback. Japan counterpart `func_080045B8_6D80B8` is already canonical; no new Japan count. Two separately rooted native builds and an independent whole-owner assembly shadow preserve the complete original ROM and 82,196 named relocation records, with changed source rejected at +0x2F. Projected USA 6,084 / 988,768 B; Japan 6,215 / 1,030,304 B. Required CI and archive remain separate gates. See `decomp/research/dec25_file32_pilot/`.
+
 ## 25 December 2026: USA File 67 accumulator callback (candidate)
 
 USA `func_08000AB0_72A050` adds 236 original code bytes. While timer is active, advances float accumulator, wraps at 16399.0f, decrements timer and stores converted accumulator to a shared system field. Japan callback 72E42C inferred, not exact verified. Original four-byte owner retained, 2,592-byte preceding assembly function preserved. Native four-trial proof with changed source at +0x67; full source and evidence in `decomp/research/dec25_file67_pilot`. Projected USA 6,083 / 988,584 B; Japan 6,215 / 1,030,304 B. Hosted CI and archive separate gates.
